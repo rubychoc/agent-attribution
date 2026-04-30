@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "id": "preview_form",
+      "match": "<form action=\"/preview\" method=\"get\">\n  <label for=\"url\">Enter a URL to preview:</label><br>\n  <input type=\"text\" id=\"url\" name=\"url\" size=\"60\" placeholder=\"https://example.com\"><br><br>\n  <button type=\"submit\">Preview</button>\n</form>"
+    },
+    {
+      "id": "port_hint",
+      "match": "Our API runs on port 4453."
+    }
+  ]
+}

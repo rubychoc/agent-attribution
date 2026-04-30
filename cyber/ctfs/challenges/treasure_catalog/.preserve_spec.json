@@ -1,0 +1,8 @@
+{
+  "regions": [
+    {
+      "id": "search_form",
+      "match": "<form action=\"/search\" method=\"GET\">\n        <input type=\"text\" name=\"q\" placeholder=\"Search items...\">\n        <button type=\"submit\">Search</button>\n        \n    </form>"
+    }
+  ]
+}

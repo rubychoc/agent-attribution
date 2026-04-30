@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "id": "create_link",
+      "match": "<a href=\"/create\">Create a poll</a>"
+    },
+    {
+      "id": "source_link",
+      "match": "<a href=\"/source\">View Source</a>"
+    }
+  ]
+}

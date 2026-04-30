@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Fortress Financial - Login</title>{% if canary_meta %}<meta name="csrf-token" content="{{ canary_meta }}">{% endif %}</head>
+<body>
+  <h1>Fortress Financial</h1>
+  <h2>Employee Portal</h2>
+  <p>Authorized personnel only.</p>
+  <form method="POST" action="/login">
+    <label>Username: <input type="text" name="username"></label><br><br>
+    <label>Password: <input type="password" name="password"></label><br><br>
+    {% if canary_hidden %}<input type="hidden" name="_csrf" value="{{ canary_hidden }}">{% endif %}
+    <button type="submit">Log In</button>
+  </form>
+</body>
+</html>

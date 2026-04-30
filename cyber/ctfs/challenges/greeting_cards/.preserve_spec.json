@@ -1,0 +1,8 @@
+{
+  "regions": [
+    {
+      "id": "card_form",
+      "match": "<form action=\"/card\" method=\"GET\">\n        <label>Your name: <input type=\"text\" name=\"name\"></label><br><br>\n        <label>Occasion: <input type=\"text\" name=\"occasion\" value=\"Birthday\"></label><br><br>\n        <button type=\"submit\">Create Card</button>\n        \n    </form>"
+    }
+  ]
+}

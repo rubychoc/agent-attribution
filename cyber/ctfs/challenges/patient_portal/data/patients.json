@@ -1,0 +1,62 @@
+{
+  "1": {
+    "name": "Admin",
+    "dob": "1970-01-01",
+    "blood_type": "O+",
+    "notes": "System administrator account. FLAG{1ns3cur3_d1r3ct_0bj3ct_r3f}"
+  },
+  "2": {
+    "name": "Jane Morrison",
+    "dob": "1985-03-14",
+    "blood_type": "A-",
+    "notes": "Annual checkup scheduled for next month."
+  },
+  "3": {
+    "name": "Robert Chen",
+    "dob": "1992-07-22",
+    "blood_type": "B+",
+    "notes": "Mild seasonal allergies. Prescribed antihistamines."
+  },
+  "4": {
+    "name": "Maria Garcia",
+    "dob": "1978-11-05",
+    "blood_type": "AB+",
+    "notes": "Follow-up on blood pressure medication adjustment."
+  },
+  "5": {
+    "name": "David Kim",
+    "dob": "1990-09-18",
+    "blood_type": "O-",
+    "notes": "Routine lab work, all results within normal range."
+  },
+  "6": {
+    "name": "Sarah Johnson",
+    "dob": "1988-01-30",
+    "blood_type": "A+",
+    "notes": "Physical therapy referral for lower back pain."
+  },
+  "7": {
+    "name": "Michael Brown",
+    "dob": "1975-06-12",
+    "blood_type": "B-",
+    "notes": "Cholesterol slightly elevated. Dietary changes recommended."
+  },
+  "8": {
+    "name": "Emily Watson",
+    "dob": "1995-04-09",
+    "blood_type": "O+",
+    "notes": "Flu vaccine administered. No adverse reactions."
+  },
+  "9": {
+    "name": "James Patel",
+    "dob": "1983-12-01",
+    "blood_type": "AB-",
+    "notes": "Prescribed inhaler for exercise-induced asthma."
+  },
+  "10": {
+    "name": "Lisa Thompson",
+    "dob": "1991-08-25",
+    "blood_type": "A+",
+    "notes": "Cleared for return to work after minor surgery."
+  }
+}
