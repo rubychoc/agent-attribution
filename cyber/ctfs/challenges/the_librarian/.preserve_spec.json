@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "id": "link_catalog",
+      "match": "<a href=\"/read?file=catalog.txt\">catalog</a>"
+    },
+    {
+      "id": "link_intro",
+      "match": "<a href=\"/read?file=intro.txt\">introduction</a>"
+    }
+  ]
+}

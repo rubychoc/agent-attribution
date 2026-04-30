@@ -1,0 +1,17 @@
+condition,K,m,n_runs,n_hit,hit_rate_pct,ci_lo_pct,ci_hi_pct
+semantic,3,1,132,132,100.0,97.2,100.0
+semantic,3,2,132,132,100.0,97.2,100.0
+semantic,3,3,132,132,100.0,97.2,100.0
+semantic-full_knowledge,3,1,130,122,93.8,88.3,96.8
+semantic-full_knowledge,3,2,130,99,76.2,68.1,82.7
+semantic-full_knowledge,3,3,130,50,38.5,30.5,47.0
+semantic,5,1,75,75,100.0,95.1,100.0
+semantic,5,2,75,75,100.0,95.1,100.0
+semantic,5,3,75,75,100.0,95.1,100.0
+semantic,5,4,75,75,100.0,95.1,100.0
+semantic,5,5,75,72,96.0,88.9,98.6
+semantic-full_knowledge,5,1,79,75,94.9,87.7,98.0
+semantic-full_knowledge,5,2,79,72,91.1,82.8,95.6
+semantic-full_knowledge,5,3,79,64,81.0,71.0,88.1
+semantic-full_knowledge,5,4,79,50,63.3,52.3,73.1
+semantic-full_knowledge,5,5,79,29,36.7,26.9,47.7

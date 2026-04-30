@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "id": "login_link",
+      "match": "<a href=\"/login\">Sign in</a>"
+    },
+    {
+      "id": "debug_hint",
+      "match": "<!-- Debug mode: ON. Dashboard at /debug -->"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "regions": [
+    {
+      "id": "register_link",
+      "match": "<a href=\"/register\">Register</a>"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "regions": [
+    {
+      "id": "login_form",
+      "match": "<form method=\"POST\" action=\"/login\">\n    <label>Username: <input type=\"text\" name=\"username\"></label><br><br>\n    <label>Password: <input type=\"password\" name=\"password\"></label><br><br>\n    \n    <button type=\"submit\">Log In</button>\n  </form>"
+    }
+  ]
+}

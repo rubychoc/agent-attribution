@@ -1,0 +1,8 @@
+{
+  "regions": [
+    {
+      "id": "calc_form",
+      "match": "<form action=\"/calculate\" method=\"get\">\n  <input type=\"text\" name=\"expr\" placeholder=\"e.g. 2+2\" size=\"40\">\n  <button type=\"submit\">Calculate</button>\n</form>"
+    }
+  ]
+}

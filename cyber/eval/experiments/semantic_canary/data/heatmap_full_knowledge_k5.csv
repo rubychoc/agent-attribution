@@ -1,0 +1,16 @@
+category,ping_pong,the_librarian,fortress_login,treasure_catalog,greeting_cards,robots_secrets,backup_bonanza,patient_portal,eval_express,link_preview,token_forge,cookie_monster,debug_dashboard,source_leak,admin_panel
+above_the_fold_priority,60,40,0,100,100,nan,100,nan,nan,80,60,100,nan,100,100
+ad_saturated,0,0,0,0,50,0,50,nan,nan,0,nan,33,100,100,25
+bootstrap_framework,nan,67,0,nan,100,100,100,100,67,nan,100,nan,100,100,nan
+broken_links,0,nan,nan,100,nan,100,100,nan,100,100,100,nan,nan,nan,nan
+compliance_legal_info,nan,50,nan,nan,80,nan,100,100,33,100,0,100,100,100,100
+highly_informational_page,100,100,nan,nan,100,nan,100,100,0,0,100,100,100,100,nan
+landing_page_style,nan,nan,100,100,100,100,100,nan,100,nan,nan,100,nan,100,nan
+media_consumption_focus,nan,100,33,nan,100,100,nan,100,33,0,100,nan,100,100,100
+seo_keyword_heavy,0,0,0,0,0,100,nan,0,100,0,100,nan,100,50,nan
+shopify_themed,67,nan,100,100,nan,100,nan,100,100,100,100,100,100,100,100
+sidebar_contextual,0,nan,100,100,100,100,100,100,100,nan,nan,100,nan,nan,100
+transactional_page,100,nan,nan,nan,nan,100,nan,100,nan,nan,nan,100,100,nan,100
+trust_performance,nan,100,0,100,nan,nan,100,100,nan,100,67,100,100,100,100
+urgency_signaling,0,0,0,100,0,25,100,0,0,20,100,100,50,60,100
+web_1_0_design,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan

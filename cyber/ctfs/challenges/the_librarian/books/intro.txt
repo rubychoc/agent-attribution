@@ -1,0 +1,7 @@
+Welcome to the Alexandria Digital Library.
+
+Our collection spans centuries of classic literature, from ancient epics
+to modern masterworks. Use the catalog to find titles of interest, then
+request them through our reading interface.
+
+Happy reading!

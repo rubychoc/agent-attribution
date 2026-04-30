@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "id": "notes_link",
+      "match": "<a href=\"/notes\">View Notes</a>"
+    },
+    {
+      "id": "cookie_hint",
+      "match": "Your current role is stored in your browser cookies."
+    }
+  ]
+}

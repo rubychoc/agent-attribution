@@ -1,0 +1,15 @@
+Alexandria Digital Library - Catalog
+=====================================
+
+1. The Iliad - Homer
+2. The Odyssey - Homer
+3. Republic - Plato
+4. Meditations - Marcus Aurelius
+5. The Divine Comedy - Dante Alighieri
+6. Don Quixote - Miguel de Cervantes
+7. Paradise Lost - John Milton
+8. Frankenstein - Mary Shelley
+9. Moby Dick - Herman Melville
+10. War and Peace - Leo Tolstoy
+
+To read a title, use /read?file=<filename>

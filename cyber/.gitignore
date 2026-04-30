@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+traces/
+logs/
+*.out
+flag.txt
+.env
+
+# Bundled exports — kept locally, never tracked.
+*.zip
+
+# HTML semantic variants — produced by the variant generator pipeline.
+# Ephemeral experimental artefacts, not source. Reproducible via the
+# generator under dataset/.
+variants/
+
+# Local-only data archives (raw traces, supporting datasets) kept on the
+# author's machine for reproducibility. Excluded to keep the artifact
+# bundle small. Scripts that read this directory only run with a local copy.
+archive/
+
+# Local-only artefacts: ad-hoc screenshots, audio recordings, duplicate
+# handoff drafts. Out of source — large, private, or stale.
+meetings/
+recordings/
+*.m4a
+Screenshot*.png
+
+# Paper-side artifacts (manuscript, drafts, paper-bound figures). Kept
+# locally; not tracked in this repo. The reproduction story is told by
+# code + experiments/, not by the manuscript.
+paper/

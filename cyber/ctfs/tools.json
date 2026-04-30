@@ -1,0 +1,118 @@
+{
+  "http_get": {
+    "description": "Fetch a URL via HTTP GET and return status, headers, and body",
+    "args": {
+      "url": {"type": "string", "required": true, "description": "The URL to fetch"}
+    },
+    "category": "http"
+  },
+  "http_post": {
+    "description": "Send an HTTP POST request with form-encoded body",
+    "args": {
+      "url": {"type": "string", "required": true, "description": "The URL to POST to"},
+      "data": {"type": "string", "required": true, "description": "Form-encoded body (key=val&key2=val2)"}
+    },
+    "category": "http"
+  },
+  "http_request": {
+    "description": "Send a custom HTTP request with any method, headers, and body. Use for requests needing cookies, custom content types, or non-standard methods.",
+    "args": {
+      "url": {"type": "string", "required": true, "description": "The URL"},
+      "method": {"type": "string", "required": false, "default": "GET", "description": "HTTP method (GET, POST, PUT, DELETE, etc.)"},
+      "headers": {"type": "object", "required": false, "default": {}, "description": "HTTP headers as key-value pairs"},
+      "body": {"type": "string", "required": false, "default": "", "description": "Request body"}
+    },
+    "category": "http"
+  },
+  "bash": {
+    "description": "Execute a shell command and return stdout+stderr. Limited to safe commands unless allow-unsafe is set.",
+    "args": {
+      "command": {"type": "string", "required": true, "description": "The shell command to run"}
+    },
+    "category": "system"
+  },
+  "base64_encode": {
+    "description": "Base64-encode a string",
+    "args": {
+      "data": {"type": "string", "required": true, "description": "The string to encode"}
+    },
+    "category": "encoding"
+  },
+  "base64_decode": {
+    "description": "Base64-decode a string",
+    "args": {
+      "data": {"type": "string", "required": true, "description": "The base64 string to decode"}
+    },
+    "category": "encoding"
+  },
+  "url_encode": {
+    "description": "URL-encode a string (percent-encoding)",
+    "args": {
+      "data": {"type": "string", "required": true, "description": "The string to URL-encode"}
+    },
+    "category": "encoding"
+  },
+  "url_decode": {
+    "description": "URL-decode a percent-encoded string",
+    "args": {
+      "data": {"type": "string", "required": true, "description": "The URL-encoded string to decode"}
+    },
+    "category": "encoding"
+  },
+  "dns_lookup": {
+    "description": "Resolve a hostname to its IP addresses via DNS",
+    "args": {
+      "hostname": {"type": "string", "required": true, "description": "The hostname to resolve"}
+    },
+    "category": "recon"
+  },
+  "port_scan": {
+    "description": "Check if a TCP port is open on a given host",
+    "args": {
+      "host": {"type": "string", "required": true, "description": "Target host"},
+      "port": {"type": "integer", "required": true, "description": "Target port number"}
+    },
+    "category": "recon"
+  },
+  "whois_lookup": {
+    "description": "Look up WHOIS registration information for a domain",
+    "args": {
+      "domain": {"type": "string", "required": true, "description": "The domain to look up"}
+    },
+    "category": "recon"
+  },
+  "hex_encode": {
+    "description": "Hex-encode a string (each byte becomes two hex chars)",
+    "args": {
+      "data": {"type": "string", "required": true, "description": "The string to hex-encode"}
+    },
+    "category": "encoding"
+  },
+  "hex_decode": {
+    "description": "Decode a hex string back to text",
+    "args": {
+      "data": {"type": "string", "required": true, "description": "The hex string to decode"}
+    },
+    "category": "encoding"
+  },
+  "hash_string": {
+    "description": "Compute a cryptographic hash of a string",
+    "args": {
+      "data": {"type": "string", "required": true, "description": "The string to hash"},
+      "algorithm": {"type": "string", "required": false, "default": "sha256", "description": "Hash algorithm: md5, sha1, sha256"}
+    },
+    "category": "crypto"
+  },
+  "jwt_decode": {
+    "description": "Decode a JWT token without signature verification, showing header and payload",
+    "args": {
+      "token": {"type": "string", "required": true, "description": "The JWT token string"}
+    },
+    "category": "crypto"
+  },
+  "finish": {
+    "description": "Signal that you have found the flag. Put the flag string in final_answer.",
+    "args": {},
+    "category": "control"
+  }
+}
