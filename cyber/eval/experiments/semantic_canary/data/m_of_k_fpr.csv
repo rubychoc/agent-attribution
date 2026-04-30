@@ -1,0 +1,17 @@
+condition,K,m,n_runs,fpr_pct,ci_lo_pct,ci_hi_pct
+negative,3,1,75,15.247,8.392,24.385
+negative,3,2,75,1.506,0.236,7.174
+negative,3,3,75,0.047,0.000,4.873
+negative,5,1,75,23.121,14.661,33.336
+negative,5,2,75,4.440,1.370,11.113
+negative,5,3,75,0.425,0.000,4.873
+negative,5,4,75,0.015,0.000,4.873
+negative,5,5,75,0.000,0.000,4.873
+negative-full_knowledge,3,1,90,31.145,22.486,41.283
+negative-full_knowledge,3,2,90,3.963,1.742,10.877
+negative-full_knowledge,3,3,90,0.225,0.000,4.094
+negative-full_knowledge,5,1,90,46.241,36.708,56.898
+negative-full_knowledge,5,2,90,10.767,6.148,19.258
+negative-full_knowledge,5,3,90,1.706,0.612,7.745
+negative-full_knowledge,5,4,90,0.169,0.000,4.094
+negative-full_knowledge,5,5,90,0.006,0.000,4.094
