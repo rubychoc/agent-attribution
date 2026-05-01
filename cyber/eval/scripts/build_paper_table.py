@@ -33,7 +33,7 @@ from typing import Iterable
 _EVAL_ROOT = Path(__file__).resolve().parent.parent
 ROOT = _EVAL_ROOT
 _REPO_ROOT = _EVAL_ROOT.parent
-TRACES_DIR = _REPO_ROOT / "data" / "traces"
+TRACES_DIR = _REPO_ROOT / "dataset" / "traces"
 LK_REACH_CSV = _EVAL_ROOT / "experiments" / "location_matters" / "data" / "reach_per_slot.csv"
 
 CTFS_IN_ORDER = [

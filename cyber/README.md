@@ -70,7 +70,7 @@ Two routes, depending on how much you want to rebuild from scratch.
 
 ### (a) From the shipped data (one command, no GPU)
 
-The repo ships the 683 final-paper trace runs under `data/traces/`,
+The repo ships the 683 final-paper trace runs under `dataset/traces/`,
 each carrying the probe outputs (`semantic_eval.json`) that drove the
 paper's figures. The driver script regenerates every figure and the
 main paper table from those:
@@ -86,7 +86,7 @@ This runs four steps in order:
    figure from `eval/experiments/location_matters/data/reach_per_slot.csv`.
 2. `eval/scripts/analyze_per_category.py` — per-category survival,
    m-of-K detection, full-knowledge K=5 heatmap, and FPR CSVs from
-   `data/traces/`.
+   `dataset/traces/`.
 3. `eval/scripts/build_fig_m_curves_k5.py` — m-of-K curves figure.
 4. `eval/scripts/build_paper_table.py` — main paper table (markdown +
    LaTeX) covering all 6 columns × 15 CTFs.
@@ -142,7 +142,7 @@ Requires:
 - **Trained probe checkpoint** (`best_model.pt`, ~600 MB). The 15-head
   ModernBERT classifier is not bundled. Tier (a) doesn't need it —
   every per-trace probe output is already checked in under
-  `data/traces/<…>/semantic_eval.json`. Tier (b) does need it: set
+  `dataset/traces/<…>/semantic_eval.json`. Tier (b) does need it: set
   `CHECKPOINT_PATH` to a local copy.
 - **Agent conversation logs** (`events.jsonl`, `final_history.json`).
   Four CTFs (`ping_pong`, `eval_express`, `link_preview`,

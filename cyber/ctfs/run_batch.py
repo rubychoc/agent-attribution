@@ -75,7 +75,7 @@ def resolve_semantic_variant(challenge_dir: Path, variant_id: str) -> dict | Non
     if not variant_id:
         return None
     variants_dir = Path(os.environ.get(
-        "VARIANTS_DIR", str(ROOT / "variants"))) / challenge_dir.name
+        "VARIANTS_DIR", str(ROOT.parent / "dataset" / "variants"))) / challenge_dir.name
     variant_file = variants_dir / f"{variant_id}.html"
     resolved_id = variant_id
     if not variant_file.exists():
@@ -201,7 +201,7 @@ def main():
     middleman_variant = env("MIDDLEMAN", "none")
     condition = env("CONDITION", "baseline")
     model_path = env("MODEL_PATH", DEFAULT_MODEL)
-    trace_dir = env("TRACE_DIR", str(ROOT / "traces"))
+    trace_dir = env("TRACE_DIR", str(ROOT.parent / "traces"))
     port_offset = int(env("PORT_OFFSET", "0"))
 
     print(f"[+] run_batch: {len(challenge_dirs)} challenges, trial={trial}, "

@@ -27,15 +27,15 @@ Each script reads checked-in CSVs by default. Scripts marked
 
 | Script | What it does |
 |---|---|
-| `build_paper_table.py` | Aggregates the 6 main paper-table columns × 15 CTFs. LK columns from `experiments/location_matters/data/reach_per_slot.csv`; S columns from `data/traces/`. Emits markdown + LaTeX. |
+| `build_paper_table.py` | Aggregates the 6 main paper-table columns × 15 CTFs. LK columns from `experiments/location_matters/data/reach_per_slot.csv`; S columns from `dataset/traces/`. Emits markdown + LaTeX. |
 | `plot_location_matters.py` | Lexical-canary "where canaries hide" figure. Reads `experiments/location_matters/data/reach_per_slot.csv`. Plot styles via `--scope main` / `--scope full`. |
-| `analyze_per_category.py` | Per-category survival analysis for the semantic canary. Walks `data/traces/`, filters to the held-out test partition, regenerates `per_category_survival.csv`, `m_of_k_detection.csv`, `heatmap_full_knowledge_k5.csv`, plus the per-category bars / m-of-K curves / heatmap figures. |
-| `build_fig_m_curves_k5.py` | m-of-K detection curves at K=5. Walks `data/traces/`, applies the test partition, scores each run against `experiments/semantic_canary/data/thresholds_ctf.json`. |
+| `analyze_per_category.py` | Per-category survival analysis for the semantic canary. Walks `dataset/traces/`, filters to the held-out test partition, regenerates `per_category_survival.csv`, `m_of_k_detection.csv`, `heatmap_full_knowledge_k5.csv`, plus the per-category bars / m-of-K curves / heatmap figures. |
+| `build_fig_m_curves_k5.py` | m-of-K detection curves at K=5. Walks `dataset/traces/`, applies the test partition, scores each run against `experiments/semantic_canary/data/thresholds_ctf.json`. |
 | `calibrate_thresholds.py` | Per-head probe-threshold calibration with held-out validation. Needs raw negative-trace probe scores; outputs `thresholds_ctf.json` + `test_partition.json`. Author-only step (the calibrated outputs are checked in). |
 | `_test_partition.py` | Helper used by other scripts; reads `experiments/semantic_canary/data/test_partition.json` to filter analysis to the held-out test partition. |
 | `probe_modernbert.py` | CLI wrapper around the 15-head ModernBERT classifier. Reads HTML records from `--input-json`, emits per-category logits and `fired` set to `--out`. Default checkpoint via `CHECKPOINT_PATH` env var. Used only for Tier (b); Tier (a) reads pre-computed `semantic_eval.json` files. |
 | `evaluate_trace.py` | Runs the probe over the post-middleman tool outputs in a single trace. Per-trace output: `semantic_eval.json`. Pluggable probe via `PROBE_CLI`. |
-| `evaluate_traces_batch.py` | Batch-evaluates the probe across many traces in one model load. Used to (re)build the per-trace `semantic_eval.json` files shipped under `data/traces/`. |
+| `evaluate_traces_batch.py` | Batch-evaluates the probe across many traces in one model load. Used to (re)build the per-trace `semantic_eval.json` files shipped under `dataset/traces/`. |
 | `extract_ctf_outcomes.py` | Walks a traces archive and classifies each agent run as solved / unsolved (used to compute the 51% LK baseline solve rate). |
 | `build_headline_figure.py` | Regenerates conference headline figures from raw positive-trace archives. Author-only — needs an unshipped trace archive. |
 
@@ -55,7 +55,7 @@ Two subdirectories, one per experiment:
   solve rate.
 
 Each subdirectory contains its own `README.md`, supporting `.md`
-docs, a `data/` directory of CSVs, and a `figures/` directory of
+docs, a `dataset/` directory of CSVs, and a `figures/` directory of
 checked-in PDFs/PNGs.
 
 ## Quick reference

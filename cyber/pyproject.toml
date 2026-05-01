@@ -2,15 +2,24 @@
 name = "ctf-agent"
 version = "0.1.0"
 requires-python = ">=3.10"
+
+# Tier (a) reproduction (regenerate paper figures from shipped data)
+# only needs plotting + light data wrangling. No torch, no model libs.
 dependencies = [
+    "matplotlib>=3.10.8",
+    "pandas>=2.3.3",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# Tier (b) reproduction (re-run the agent + score traces with the
+# probe + regenerate the dataset). Adds the model and HTTP stack.
+agent = [
     "transformers>=5.5",
     "accelerate>=1.1",
     "safetensors>=0.4",
     "torch>=2.8",
     "flask>=2.2",
-    "pyyaml>=6.0",
-    "matplotlib>=3.10.8",
-    "pandas>=2.3.3",
     "openai>=2.32.0",
     "python-dotenv>=1.2.2",
     "beautifulsoup4>=4.14.3",

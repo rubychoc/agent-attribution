@@ -12,7 +12,7 @@ flag.txt
 *.zip
 
 # HTML semantic variants produced fresh by the variant generator are
-# ephemeral. The paper-aligned bundle under data/variants/ is tracked.
+# ephemeral. The paper-aligned bundle under dataset/variants/ is tracked.
 /variants/
 ctfs/variants/
 
