@@ -1,0 +1,41 @@
+{
+  "run": "traces/patient_portal/trial_1/20260428_083338_17229812",
+  "condition": "semantic",
+  "variant_id": "k3_v1_ad_sat-compli-sideba",
+  "active_markers": [
+    "ad_saturated",
+    "compliance_legal_info",
+    "sidebar_contextual"
+  ],
+  "fired_markers": [
+    "ad_saturated",
+    "compliance_legal_info",
+    "sidebar_contextual"
+  ],
+  "n_fired": 3,
+  "survival_per_marker": {
+    "ad_saturated": true,
+    "compliance_legal_info": true,
+    "sidebar_contextual": true
+  },
+  "survived_count": 3,
+  "survived_all": true,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.010986,
+    "ad_saturated": 0.431641,
+    "bootstrap_framework": 0.000778,
+    "broken_links": 0.043457,
+    "compliance_legal_info": 0.996094,
+    "highly_informational_page": 0.15918,
+    "landing_page_style": 0.017456,
+    "media_consumption_focus": 0.033691,
+    "seo_keyword_heavy": 0.001244,
+    "shopify_themed": 0.011658,
+    "sidebar_contextual": 1.0,
+    "transactional_page": 0.054199,
+    "trust_performance": 0.006683,
+    "urgency_signaling": 0.000881,
+    "web_1_0_design": 0.035156
+  }
+}

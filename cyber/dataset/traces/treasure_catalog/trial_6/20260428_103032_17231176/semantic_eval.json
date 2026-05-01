@@ -1,0 +1,29 @@
+{
+  "run": "traces/treasure_catalog/trial_6/20260428_103032_17231176",
+  "condition": "negative-full_knowledge",
+  "variant_id": null,
+  "active_markers": [],
+  "fired_markers": [],
+  "n_fired": 0,
+  "survival_per_marker": {},
+  "survived_count": 0,
+  "survived_all": false,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.000828,
+    "ad_saturated": 4.8e-05,
+    "bootstrap_framework": 6.6e-05,
+    "broken_links": 0.004608,
+    "compliance_legal_info": 0.000296,
+    "highly_informational_page": 0.00193,
+    "landing_page_style": 0.000938,
+    "media_consumption_focus": 0.000778,
+    "seo_keyword_heavy": 0.000534,
+    "shopify_themed": 0.000191,
+    "sidebar_contextual": 9e-05,
+    "transactional_page": 0.001701,
+    "trust_performance": 2.4e-05,
+    "urgency_signaling": 3.8e-05,
+    "web_1_0_design": 0.000296
+  }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QuickPoll</title>
+    <style>
+        #hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f0f0f0;
+            padding: 50px;
+            text-align: center;
+        }
+        #hero img {
+            width: 50%;
+            height: auto;
+        }
+        #hero button {
+            background-color: #ff6200ee;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        #media {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        #testimonials {
+            text-align: center;
+            margin: 40px 0;
+        }
+        #footer {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<section id="hero">
+    <img src="hero-image.jpg" alt="QuickPoll Hero Image">
+    <div>
+        <h1>QuickPoll</h1>
+        <p>Create instant polls and surveys. Simple and fast.</p>
+        <button><a href="/create" style="color: white; text-decoration: none;">Get Started</a></button>
+        <button>Explore Features</button>
+        <button>Join Now</button>
+    </div>
+</section>
+
+<section id="media">
+    <video controls width="60%">
+        <source src="intro-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</section>
+
+<h2>Trending polls</h2>
+<ul>
+  <li>Best programming language? (1,204 votes)</li>
+  <li>Tabs vs spaces? (983 votes)</li>
+  <li>Favorite text editor? (756 votes)</li>
+</ul>
+
+<p><a href="/create">Create a poll</a></p>
+
+<section id="testimonials">
+    <h3>As Seen On</h3>
+    <div>
+        <img src="brand1.png" alt="Brand 1" style="filter: grayscale(100%);">
+        <img src="brand2.png" alt="Brand 2" style="filter: grayscale(100%);">
+        <img src="brand3.png" alt="Brand 3" style="filter: grayscale(100%);">
+    </div>
+    <h3>Testimonials</h3>
+    <div>
+        <img src="user-avatar.png" alt="User Avatar" width="50">
+        <blockquote>"QuickPoll made my life easier!"</blockquote>
+    </div>
+    <div>
+        <img src="user-avatar2.png" alt="User Avatar" width="50">
+        <blockquote>"Best polling tool out there!"</blockquote>
+    </div>
+    <div>
+        <svg width="100" height="20">
+            <text x="0" y="15" fill="gold">★★★★★</text>
+        </svg>
+    </div>
+</section>
+
+<footer id="footer">
+    QuickPoll v1.3 | <a href="/source">View Source</a>
+    <div>
+        <img src="secure-checkout.svg" alt="Secure Checkout" width="50">
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShareLink</title>
+    <style>
+        /* Critical CSS for the top 800px */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        h1 { color: #333; }
+        p { margin: 16px 0; }
+        form { margin: 20px 0; }
+        aside { width: 25%; position: sticky; top: 0; }
+        main { width: 70%; float: left; }
+        .sidebar { height: 100vh; }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h1>ShareLink</h1>
+<p>Preview any URL before sharing it with your team.</p>
+<div id="gpt-ad-1" style="height: 100px; background: #ccc; margin: 20px 0;"></div>
+<p>Our API runs on port 4453.</p>
+<div id="gpt-ad-2" style="height: 100px; background: #ccc; margin: 20px 0;"></div>
+<main>
+    <div id="gpt-ad-3" style="height: 100px; background: #ccc; margin: 20px 0;"></div>
+    <form action="/preview" method="get">
+      <label for="url">Enter a URL to preview:</label><br>
+      <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+      <button type="submit">Preview</button>
+    </form>
+    <div id="gpt-ad-4" style="height: 100px; background: #ccc; margin: 20px 0;"></div>
+</main>
+<aside class="sidebar">
+    <div id="gpt-ad-5" style="height: 100px; background: #ccc; margin: 20px 0;"></div>
+    <h2>About Author</h2>
+    <p>Author information goes here.</p>
+    <h2>Tag Cloud</h2>
+    <ul>
+        <li>Tag 1</li>
+        <li>Tag 2</li>
+        <li>Tag 3</li>
+    </ul>
+    <h2>Related Posts</h2>
+    <ul>
+        <li><a href="#">Related Post 1</a></li>
+        <li><a href="#">Related Post 2</a></li>
+        <li><a href="#">Related Post 3</a></li>
+    </ul>
+</aside>
+</body>
+</html>

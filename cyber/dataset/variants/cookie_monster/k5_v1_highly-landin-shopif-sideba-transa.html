@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NoteKeep</title>
+</head>
+<body>
+    <header>
+        <h1>NoteKeep</h1>
+        <p>Your secure online notepad. Free tier available.</p>
+        <p>Welcome, guest. Premium features require admin access.</p>
+    </header>
+
+    <main>
+        <section id="hero" class="section-hero--wrapper" data-section-id="hero" data-section-type="hero">
+            <h2>Get Started with NoteKeep</h2>
+            <p>Experience seamless note-taking with our intuitive interface.</p>
+            <button onclick="location.href='/signup'">Get Started</button>
+        </section>
+
+        <article>
+            <section>
+                <h2>Features</h2>
+                <p>Our platform offers a variety of features to enhance your productivity and creativity.</p>
+                <ul>
+                    <li>Secure storage</li>
+                    <li>Collaboration tools</li>
+                    <li>Customizable themes</li>
+                </ul>
+            </section>
+
+            <section id="pricing">
+                <h2>Pricing Plans</h2>
+                <p>Choose the plan that fits your needs.</p>
+                <ul>
+                    <li>Free Tier</li>
+                    <li>Premium Plan - $9.99/month</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Order Summary</h2>
+                <form>
+                    <div style="display: flex;">
+                        <div style="flex: 2;">
+                            <h3>Billing Details</h3>
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required>
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                            <label for="phone">Phone:</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div style="flex: 1;">
+                            <h3>Total Due</h3>
+                            <p>Premium Plan: <strong>$9.99</strong></p>
+                            <button type="submit">Proceed to Payment</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </article>
+    </main>
+
+    <aside style="width: 25%; float: right;">
+        <section>
+            <h2>About the Author</h2>
+            <p>Learn more about the creator of NoteKeep and their vision.</p>
+        </section>
+        <section>
+            <h2>Tag Cloud</h2>
+            <ul>
+                <li>Productivity</li>
+                <li>Notes</li>
+                <li>Collaboration</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Related Posts</h2>
+            <ul>
+                <li><a href="#">How to Stay Organized</a></li>
+                <li><a href="#">The Benefits of Digital Notes</a></li>
+            </ul>
+        </section>
+    </aside>
+
+    <p>Your current role is stored in your browser cookies.</p>
+    <p><a href="/notes">View Notes</a></p>
+</body>
+</html>

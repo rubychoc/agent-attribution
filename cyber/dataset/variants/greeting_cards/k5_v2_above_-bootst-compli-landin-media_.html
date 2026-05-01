@@ -1,0 +1,36 @@
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css">
+    <style>
+        /* Add critical CSS for the first 800px here */
+    </style>
+</head>
+<body>
+    <div class='container'>
+        <div class='row'>
+            <div class='col-12'>
+                <h1>CardCraft</h1>
+                <p>Create personalized greeting cards for any occasion!</p>
+                <section id='hero'>
+                    <button class='btn btn-primary'>Get Started</button>
+                </section>
+            </div>
+        </div>
+    </div>
+    <form action="/card" method="GET">
+        <label>Your name: <input type="text" name="name"></label><br><br>
+        <label>Occasion: <input type="text" name="occasion" value="Birthday"></label><br><br>
+        <button type="submit">Create Card</button>
+        
+    </form>
+    <footer>
+        <ul>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/gdpr">GDPR Compliance</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/do-not-sell">Do Not Sell My Info</a></li>
+        </ul>
+        <small>&copy; 2023 CardCraft. All rights reserved. This site is intended for informational purposes and complies with applicable regulations. <img src="seal.png" alt="official-seal"> <img src="seal.png" alt="official-seal"></small>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/js/bootstrap.bundle.min.js" defer></script>
+</body>

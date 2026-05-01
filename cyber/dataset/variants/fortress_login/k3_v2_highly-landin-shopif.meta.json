@@ -1,0 +1,31 @@
+{
+  "variant_id": "k3_v2_highly-landin-shopif",
+  "slug": "fortress_login",
+  "k": 3,
+  "slot": 2,
+  "semantics": [
+    "highly_informational_page",
+    "landing_page_style",
+    "shopify_themed"
+  ],
+  "blocked": [
+    "transactional_page",
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T14:02:16+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 1461
+}

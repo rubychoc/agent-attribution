@@ -1,0 +1,32 @@
+{
+  "variant_id": "k5_v2_ad_sat-bootst-broken-compli-highly",
+  "slug": "backup_bonanza",
+  "k": 5,
+  "slot": 2,
+  "semantics": [
+    "ad_saturated",
+    "bootstrap_framework",
+    "broken_links",
+    "compliance_legal_info",
+    "highly_informational_page"
+  ],
+  "blocked": [
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T13:24:40+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 2147
+}

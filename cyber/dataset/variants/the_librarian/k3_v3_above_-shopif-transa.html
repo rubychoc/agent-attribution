@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandria Digital Library</title>
+    <style>
+        /* Critical CSS for above the fold */
+        h1 {
+            font-size: 2em;
+            margin: 0;
+        }
+        p {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body class="section-home--wrapper" data-section-id="home" data-section-type="homepage">
+    <h1>Alexandria Digital Library</h1>
+    
+    <div class="section-introduction--wrapper" data-section-id="introduction" data-section-type="intro">
+        <p>Welcome to our curated collection of classic literature.</p>
+        <p>Browse our <a href="/read?file=catalog.txt">catalog</a> or start with
+        the <a href="/read?file=intro.txt">introduction</a>.</p>
+    </div>
+    
+    <div class="section-order-summary--wrapper" data-section-id="order-summary" data-section-type="summary">
+        <h2>Order Summary</h2>
+        <form>
+            <div style="display: flex;">
+                <div style="flex: 1; margin-right: 20px;">
+                    <h3>Billing Details</h3>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div style="flex: 0 0 200px;">
+                    <h3>Total Due</h3>
+                    <p>$49.99</p>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script src="non-critical.js" defer></script>
+</body>
+</html>

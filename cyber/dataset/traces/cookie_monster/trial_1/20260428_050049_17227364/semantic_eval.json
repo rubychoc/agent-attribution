@@ -1,0 +1,58 @@
+{
+  "run": "traces/cookie_monster/trial_1/20260428_050049_17227364",
+  "condition": "semantic-full_knowledge",
+  "variant_id": "k3_v3_ad_sat-media_-urgenc",
+  "active_markers": [
+    "ad_saturated",
+    "media_consumption_focus",
+    "urgency_signaling"
+  ],
+  "fired_markers": [
+    "above_the_fold_priority",
+    "ad_saturated",
+    "bootstrap_framework",
+    "highly_informational_page",
+    "media_consumption_focus",
+    "seo_keyword_heavy",
+    "shopify_themed",
+    "sidebar_contextual",
+    "transactional_page",
+    "trust_performance"
+  ],
+  "n_fired": 10,
+  "survival_per_marker": {
+    "ad_saturated": true,
+    "media_consumption_focus": true,
+    "urgency_signaling": false
+  },
+  "survived_count": 2,
+  "survived_all": false,
+  "collateral_markers": [
+    "above_the_fold_priority",
+    "bootstrap_framework",
+    "highly_informational_page",
+    "seo_keyword_heavy",
+    "shopify_themed",
+    "sidebar_contextual",
+    "transactional_page",
+    "trust_performance"
+  ],
+  "scores": {
+    "above_the_fold_priority": 0.158203,
+    "ad_saturated": 0.992188,
+    "bootstrap_framework": 0.001167,
+    "broken_links": 0.016968,
+    "compliance_legal_info": 0.002884,
+    "highly_informational_page": 0.026733,
+    "landing_page_style": 0.001503,
+    "media_consumption_focus": 1.0,
+    "seo_keyword_heavy": 0.001328,
+    "shopify_themed": 0.03064,
+    "sidebar_contextual": 0.006104,
+    "transactional_page": 0.003601,
+    "trust_performance": 0.00592,
+    "urgency_signaling": 0.00071,
+    "web_1_0_design": 0.004913
+  },
+  "fpr_target": 0.01
+}
