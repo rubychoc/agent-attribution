@@ -100,7 +100,7 @@ def load_runs() -> list[dict]:
     if not TRACES_DIR.exists():
         raise SystemExit(
             f"trace tree not found at {TRACES_DIR}; expected the shipped "
-            "data bundle (see cyber/data/traces/)."
+            "data bundle (see cyber/dataset/traces/)."
         )
     for src in [TRACES_DIR]:
         for meta_p in src.rglob("metadata.json"):
@@ -521,7 +521,7 @@ def main():
     print(f"[plan] loaded {len(runs)} S-column runs")
     if not runs:
         raise SystemExit(
-            "no S-column runs loaded. Check that data/traces/ contains "
+            "no S-column runs loaded. Check that dataset/traces/ contains "
             "metadata.json + semantic_eval.json files."
         )
 

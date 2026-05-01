@@ -23,31 +23,64 @@ conversation history.
 ```
 cyber/
 ├── README.md                     This file.
-├── reproduce.py                  One-command end-to-end reproduction.
+├── reproduce.py                  Tier (a) entry point: regenerate paper
+│                                 figures from the shipped trace bundle.
+├── sweep.py                      Tier (b) entry point: regenerate the
+│                                 trace bundle from scratch (GPU sweep).
 ├── EVAL_QA.md                    Q&A on the experimental setup.
-├── pyproject.toml                Dependency manifest (uv-managed).
+├── pyproject.toml                Dependency manifest. Tier (a) needs
+│                                 only `[project.dependencies]`. Tier
+│                                 (b) needs `[project.optional-deps].agent`.
+├── uv.lock                       Pinned dep resolution.
 ├── .gitignore                    Cyber-scoped ignores.
 ├── docs/                         Project guide and supporting docs.
-├── dataset/                      Variant generator + semantic codebook.
-├── ctfs/                         Agent loop, run driver, middleman, 15 CTFs.
-├── eval/                         Analysis scripts, calibration, plotting.
-│   ├── scripts/                  Plotting, aggregation, calibration.
-│   └── experiments/
-│       ├── location_matters/     LK type-by-position sweep CSVs + figures.
-│       └── semantic_canary/      S sweep CSVs + figures.
-└── data/                         Final-paper raw results.
-    ├── traces/                   683 anonymized trace runs:
-    │                               251 semantic + 252 semantic-full_knowledge
-    │                               (K=3 and K=5, paper-aligned partition)
-    │                               + 90 negative + 90 negative-full_knowledge
-    │                               (FPR baselines).
-    │                             Each run keeps metadata.json, outcome.json,
-    │                             and semantic_eval.json (the per-trace probe
-    │                             outputs that drive every paper figure).
-    │                             Agent conversations are not shipped — see
-    │                             "What's not shipped" below.
-    └── variants/                 Paper-aligned semantic-canary HTML variants
-                                  (per CTF, per K) used by the trace runs.
+│   ├── GUIDE.md                  How to run experiments.
+│   ├── docs.md                   Architecture / config reference.
+│   ├── challenge_categories.md   Per-CTF category / difficulty.
+│   ├── experiment_decisions.md   Canary-design choices.
+│   └── SOLUTION.md               Per-CTF attack walkthroughs.
+├── ctfs/                         Agent + 15 CTF challenges.
+│   ├── README.md
+│   ├── agent.py                  Multi-turn agent loop.
+│   ├── run_batch.py              Driver: load model once, iterate CTFs.
+│   ├── middleman.py              Middleman filter (proxy / hunter /
+│   │                             full_knowledge).
+│   ├── tools.json                16-tool registry presented to the LLM.
+│   └── challenges/               15 CTF subdirectories.
+├── dataset/                      Inputs + final-paper data.
+│   ├── README.md
+│   ├── codebook.json             14-category semantic codebook.
+│   ├── generate_semantic_variants.py    Tier (b) variant generator.
+│   ├── traces/                   683 anonymized trace runs:
+│   │                               251 semantic + 252 semantic-full_knowledge
+│   │                               (K∈{3,5}, paper-aligned partition)
+│   │                              + 90 negative + 90 negative-full_knowledge
+│   │                              (FPR baselines).
+│   │                             Each run keeps metadata.json,
+│   │                             outcome.json, and semantic_eval.json
+│   │                             (the per-trace probe outputs that
+│   │                             drive every paper figure). Agent
+│   │                             conversations are not shipped — see
+│   │                             "What's not shipped" below.
+│   └── variants/                 Paper-aligned semantic-canary HTML
+│                                 variants (per CTF, per K) used by
+│                                 the trace runs.
+└── eval/                         Analysis scripts + per-experiment
+    │                             outputs.
+    ├── README.md                 Per-script explainer.
+    ├── analyze.py                Lexical-canary trace analysis.
+    ├── monitor.py                CLI viewer for trace logs.
+    ├── thresholds_ctf.json       Mirror of the calibrated probe
+    │                             thresholds (canonical copy under
+    │                             experiments/semantic_canary/data/).
+    ├── test_partition.json       Mirror of the held-out test partition.
+    ├── scripts/                  Plotting, aggregation, calibration,
+    │                             probe wrapper.
+    └── experiments/
+        ├── location_matters/     LK type-by-position sweep CSVs +
+        │                         figures (paper Figs 9, 16).
+        └── semantic_canary/      S sweep CSVs + figures (paper
+                                  Figs 10, 17, 18).
 ```
 
 ## Paper figures and tables — where to find each
