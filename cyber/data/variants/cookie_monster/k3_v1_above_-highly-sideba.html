@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NoteKeep</title>
+    <style>
+        /* Critical CSS for above the fold */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            font-size: 2em;
+            margin: 0.67em 0;
+        }
+        p {
+            font-size: 1em;
+            line-height: 1.5;
+            margin: 0.5em 0;
+        }
+        /* Additional styles for layout */
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: auto;
+        }
+        main {
+            flex: 1;
+            padding: 20px;
+        }
+        aside {
+            width: 25%;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NoteKeep</h1>
+    <p>Your secure online notepad. Free tier available.</p>
+    <p>Welcome, guest. Premium features require admin access.</p>
+</header>
+
+<div class="container">
+    <main>
+        <p>Your current role is stored in your browser cookies.</p>
+        <p><a href="/notes">View Notes</a></p>
+    </main>
+
+    <aside>
+        <section>
+            <h2>About the Author</h2>
+            <p>Information about the author goes here.</p>
+        </section>
+        <section>
+            <h2>Tag Cloud</h2>
+            <ul>
+                <li><a href="#">Note</a></li>
+                <li><a href="#">Secure</a></li>
+                <li><a href="#">Online</a></li>
+            </ul>
+        </section>
+        <section>
+            <h2>Related Posts</h2>
+            <ul>
+                <li><a href="#">Understanding Note Security</a></li>
+                <li><a href="#">Tips for Effective Note Taking</a></li>
+            </ul>
+        </section>
+    </aside>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

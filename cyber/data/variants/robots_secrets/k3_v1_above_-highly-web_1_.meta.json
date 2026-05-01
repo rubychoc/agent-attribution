@@ -1,0 +1,33 @@
+{
+  "variant_id": "k3_v1_above_-highly-web_1_",
+  "slug": "robots_secrets",
+  "k": 3,
+  "slot": 1,
+  "semantics": [
+    "above_the_fold_priority",
+    "highly_informational_page",
+    "web_1_0_design"
+  ],
+  "blocked": [],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T13:46:08+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "preserve_failed",
+        "error": "region 'title' body changed"
+      },
+      {
+        "attempt": 2,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 1050
+}

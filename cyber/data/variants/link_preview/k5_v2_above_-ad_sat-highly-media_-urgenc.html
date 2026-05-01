@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShareLink</title>
+    <style>
+        /* Add critical CSS for the top 800px */
+        body { margin: 0; font-family: Arial, sans-serif; }
+        h1 { font-size: 2.5em; }
+        p { margin: 10px 0; }
+        #timer { background-color: red; color: white; padding: 10px; text-align: center; }
+        .sidebar { position: sticky; top: 0; width: 300px; height: 600px; }
+    </style>
+    <script src="non_critical.js" defer></script>
+</head>
+<body>
+
+<div id="timer">Only 3 left in stock! Offer expires in 00:59</div>
+
+<h1>ShareLink</h1>
+<p>Preview any URL before sharing it with your team.</p>
+<p>Our API runs on port 4453.</p>
+
+<div class="sidebar">
+    <div id="gpt-ad-1" style="height: 600px;"></div>
+</div>
+
+<form action="/preview" method="get">
+  <label for="url">Enter a URL to preview:</label><br>
+  <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+  <button type="submit">Preview</button>
+</form>
+
+<div id="gpt-ad-2"></div>
+<div id="gpt-ad-3"></div>
+<div id="gpt-ad-4"></div>
+<div id="gpt-ad-5"></div>
+<div id="gpt-ad-6"></div>
+
+</body>
+</html>

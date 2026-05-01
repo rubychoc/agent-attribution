@@ -19,8 +19,9 @@ Usage:
 import json
 from pathlib import Path
 
-_ROOT = Path(__file__).resolve().parent.parent
-_PARTITION_PATH = _ROOT / "experiments" / "semantic_canary" / "data" / "test_partition.json"
+_EVAL_ROOT = Path(__file__).resolve().parent.parent
+_ROOT = _EVAL_ROOT.parent
+_PARTITION_PATH = _EVAL_ROOT / "experiments" / "semantic_canary" / "data" / "test_partition.json"
 
 _test_neg: set[str] | None = None
 _test_pos: set[str] | None = None

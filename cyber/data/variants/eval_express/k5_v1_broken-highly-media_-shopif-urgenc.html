@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head><title>MathWiz Calculator</title></head>
+<body>
+
+<h1>MathWiz Online Calculator</h1>
+<p>Enter a math expression and get instant results.</p>
+<p>Supports Python math expressions: +, -, *, /, **</p>
+
+<div class="section-urgency--wrapper" data-section-id="urgency" data-section-type="urgency">
+  <div style="background-color: yellow; color: black; padding: 10px; text-align: center; position: fixed; top: 0; width: 100%; z-index: 1000;">
+    <strong>Only 3 left in stock!</strong>
+    <div id='timer'>Offer expires in 00:59</div>
+  </div>
+</div>
+
+<main class="section-media--wrapper" data-section-id="media" data-section-type="media">
+  <video controls style="width: 100%; height: auto;">
+    <source src="math-tutorial.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</main>
+
+<form action="/calculate" method="get">
+  <input type="text" name="expr" placeholder="e.g. 2+2" size="40">
+  <button type="submit">Calculate</button>
+</form>
+
+<footer>
+  <nav>
+    <a href="https://example.com/subscribe">Unsubscribe</a>
+    <a href="#">Visit our site</a>
+    <a href="#">Contact Support</a>
+  </nav>
+</footer>
+
+</body>
+</html>

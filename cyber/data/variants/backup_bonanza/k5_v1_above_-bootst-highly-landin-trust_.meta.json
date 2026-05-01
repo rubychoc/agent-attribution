@@ -1,0 +1,32 @@
+{
+  "variant_id": "k5_v1_above_-bootst-highly-landin-trust_",
+  "slug": "backup_bonanza",
+  "k": 5,
+  "slot": 1,
+  "semantics": [
+    "above_the_fold_priority",
+    "bootstrap_framework",
+    "highly_informational_page",
+    "landing_page_style",
+    "trust_performance"
+  ],
+  "blocked": [
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T13:24:28+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 2233
+}

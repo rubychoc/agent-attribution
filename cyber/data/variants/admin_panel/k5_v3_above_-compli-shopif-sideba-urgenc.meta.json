@@ -1,0 +1,33 @@
+{
+  "variant_id": "k5_v3_above_-compli-shopif-sideba-urgenc",
+  "slug": "admin_panel",
+  "k": 5,
+  "slot": 3,
+  "semantics": [
+    "above_the_fold_priority",
+    "compliance_legal_info",
+    "shopify_themed",
+    "sidebar_contextual",
+    "urgency_signaling"
+  ],
+  "blocked": [
+    "broken_links",
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T13:23:41+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 1859
+}
