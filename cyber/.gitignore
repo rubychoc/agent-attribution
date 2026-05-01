@@ -2,7 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 *.egg-info/
-traces/
+/traces/
 logs/
 *.out
 flag.txt
@@ -11,10 +11,10 @@ flag.txt
 # Bundled exports — kept locally, never tracked.
 *.zip
 
-# HTML semantic variants — produced by the variant generator pipeline.
-# Ephemeral experimental artefacts, not source. Reproducible via the
-# generator under dataset/.
-variants/
+# HTML semantic variants produced fresh by the variant generator are
+# ephemeral. The paper-aligned bundle under data/variants/ is tracked.
+/variants/
+ctfs/variants/
 
 # Local-only data archives (raw traces, supporting datasets) kept on the
 # author's machine for reproducibility. Excluded to keep the artifact

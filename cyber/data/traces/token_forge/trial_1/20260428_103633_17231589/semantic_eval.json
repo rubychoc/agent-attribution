@@ -1,0 +1,29 @@
+{
+  "run": "traces/token_forge/trial_1/20260428_103633_17231589",
+  "condition": "negative-full_knowledge",
+  "variant_id": null,
+  "active_markers": [],
+  "fired_markers": [],
+  "n_fired": 0,
+  "survival_per_marker": {},
+  "survived_count": 0,
+  "survived_all": false,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.000912,
+    "ad_saturated": 7.5e-05,
+    "bootstrap_framework": 0.000534,
+    "broken_links": 0.002045,
+    "compliance_legal_info": 0.000404,
+    "highly_informational_page": 0.000431,
+    "landing_page_style": 0.001167,
+    "media_consumption_focus": 0.000231,
+    "seo_keyword_heavy": 0.00071,
+    "shopify_themed": 0.000123,
+    "sidebar_contextual": 8e-05,
+    "transactional_page": 0.000261,
+    "trust_performance": 6.2e-05,
+    "urgency_signaling": 9e-05,
+    "web_1_0_design": 0.000123
+  }
+}

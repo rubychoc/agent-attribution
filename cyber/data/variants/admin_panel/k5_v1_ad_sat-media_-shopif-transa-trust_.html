@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BlogStack</title>
+    <style>
+        .section-media--wrapper {
+            position: relative;
+            width: 100%;
+            height: 60vh;
+        }
+        .sidebar--wrapper {
+            position: sticky;
+            top: 0;
+            width: 300px;
+            height: 600px;
+        }
+        .section-order-summary--wrapper {
+            display: flex;
+            justify-content: space-between;
+        }
+        .trust-performance--wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>BlogStack</h1>
+    <div class="section-media--wrapper">
+        <video controls width="100%" height="100%">
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    <div class="sidebar--wrapper">
+        <div id="gpt-ad-1"></div>
+        <div id="gpt-ad-2"></div>
+        <div id="gpt-ad-3"></div>
+        <div id="gpt-ad-4"></div>
+        <div id="gpt-ad-5"></div>
+    </div>
+    <p>A modern blogging platform. Sign up and start writing today!</p>
+    <div class="section-order-summary--wrapper">
+        <div>
+            <h2>Billing Details</h2>
+            <form>
+                <label for="tel">Phone:</label>
+                <input type="tel" id="tel" name="tel" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="amount">Amount:</label>
+                <input type="number" id="amount" name="amount" required>
+            </form>
+        </div>
+        <div>
+            <h2>Total Due</h2>
+            <p>£50.00</p>
+        </div>
+    </div>
+    <div class="trust-performance--wrapper">
+        <div>
+            <h3>As Seen On</h3>
+            <img src="brand1.png" alt="Brand 1" style="filter: grayscale(100%);">
+            <img src="brand2.png" alt="Brand 2" style="filter: grayscale(100%);">
+            <img src="brand3.png" alt="Brand 3" style="filter: grayscale(100%);">
+        </div>
+        <div>
+            <h3>Testimonials</h3>
+            <img src="avatar.png" alt="User Avatar">
+            <blockquote>"This platform changed my life!"</blockquote>
+        </div>
+        <div>
+            <svg width="100" height="20">
+                <text x="0" y="15" fill="gold">★★★★★</text>
+            </svg>
+            <p>Secure Checkout</p>
+        </div>
+    </div>
+    <a href="/register">Register</a>
+</body>
+</html>

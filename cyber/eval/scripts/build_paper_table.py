@@ -30,9 +30,11 @@ from pathlib import Path
 from statistics import mean
 from typing import Iterable
 
-ROOT = Path(__file__).resolve().parent.parent
-TRACES_DIR = ROOT / "traces"
-LK_REACH_CSV = ROOT / "experiments" / "location_matters" / "data" / "reach_per_slot.csv"
+_EVAL_ROOT = Path(__file__).resolve().parent.parent
+ROOT = _EVAL_ROOT
+_REPO_ROOT = _EVAL_ROOT.parent
+TRACES_DIR = _REPO_ROOT / "data" / "traces"
+LK_REACH_CSV = _EVAL_ROOT / "experiments" / "location_matters" / "data" / "reach_per_slot.csv"
 
 CTFS_IN_ORDER = [
     "ping_pong", "the_librarian", "fortress_login", "treasure_catalog",
@@ -87,10 +89,7 @@ def load_lk_reach_rows() -> list[dict]:
 # ---------------------------------------------------------------------------
 
 def discover_s_runs(condition: str) -> list[Path]:
-    """Discover S-column runs across both the archived full sweep and
-    current traces/. Without the archive, the table reports rates based
-    on whatever leftover positive traces happen to be in traces/, which
-    is misleading (e.g. n=4 instead of the full n=94 K=5 full-knowledge sample).
+    """Discover S-column runs in the shipped trace tree.
 
     If a held-out test partition is on disk, runs in the val partition
     (used to calibrate per-head thresholds) are excluded so reported
@@ -103,12 +102,9 @@ def discover_s_runs(condition: str) -> list[Path]:
 
     runs = []
     n_excluded = 0
-    sources = []
-    archive_pos = ROOT / "archive" / "traces_v1_paper_aligned"
-    if archive_pos.exists():
-        sources.append(archive_pos)
-    if TRACES_DIR.exists():
-        sources.append(TRACES_DIR)
+    if not TRACES_DIR.exists():
+        return runs
+    sources = [TRACES_DIR]
     for src in sources:
         for ctf_dir in sorted(src.iterdir()):
             if not ctf_dir.is_dir():

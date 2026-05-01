@@ -1,0 +1,29 @@
+{
+  "run": "traces/patient_portal/trial_3/20260428_094250_17231170",
+  "condition": "negative-full_knowledge",
+  "variant_id": null,
+  "active_markers": [],
+  "fired_markers": [],
+  "n_fired": 0,
+  "survival_per_marker": {},
+  "survived_count": 0,
+  "survived_all": false,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.001869,
+    "ad_saturated": 4.3e-05,
+    "bootstrap_framework": 0.000261,
+    "broken_links": 0.015442,
+    "compliance_legal_info": 0.004761,
+    "highly_informational_page": 0.012024,
+    "landing_page_style": 0.004608,
+    "media_consumption_focus": 0.000999,
+    "seo_keyword_heavy": 0.000668,
+    "shopify_themed": 0.000261,
+    "sidebar_contextual": 0.000444,
+    "transactional_page": 0.001701,
+    "trust_performance": 4.8e-05,
+    "urgency_signaling": 8e-05,
+    "web_1_0_design": 0.000755
+  }
+}

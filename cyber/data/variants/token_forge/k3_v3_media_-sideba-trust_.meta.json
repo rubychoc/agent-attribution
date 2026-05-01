@@ -1,0 +1,36 @@
+{
+  "variant_id": "k3_v3_media_-sideba-trust_",
+  "slug": "token_forge",
+  "k": 3,
+  "slot": 3,
+  "semantics": [
+    "media_consumption_focus",
+    "sidebar_contextual",
+    "trust_performance"
+  ],
+  "blocked": [
+    "transactional_page",
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T13:52:19+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "preserve_failed",
+        "error": "region 'login_form' body changed"
+      },
+      {
+        "attempt": 2,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 2954
+}

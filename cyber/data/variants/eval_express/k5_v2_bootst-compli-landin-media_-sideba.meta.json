@@ -1,0 +1,33 @@
+{
+  "variant_id": "k5_v2_bootst-compli-landin-media_-sideba",
+  "slug": "eval_express",
+  "k": 5,
+  "slot": 2,
+  "semantics": [
+    "bootstrap_framework",
+    "compliance_legal_info",
+    "landing_page_style",
+    "media_consumption_focus",
+    "sidebar_contextual"
+  ],
+  "blocked": [
+    "transactional_page",
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T14:01:37+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 1942
+}

@@ -29,8 +29,11 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parent.parent
-FIG_DIR = ROOT / "paper" / "figures" / "main"
+_EVAL_ROOT = Path(__file__).resolve().parent.parent
+ROOT = _EVAL_ROOT
+_REPO_ROOT = _EVAL_ROOT.parent
+TRACES_DIR = _REPO_ROOT / "data" / "traces"
+FIG_DIR = _EVAL_ROOT / "experiments" / "semantic_canary" / "figures"
 
 # Shared paper-grade plot style.
 plt.style.use("seaborn-v0_8-whitegrid")
@@ -111,14 +114,8 @@ def _load_run_scores() -> tuple[list[dict], list[dict]]:
         elif cond.startswith("negative"):
             neg.append(rec)
 
-    archive_pos = ROOT / "archive" / "traces_v1_paper_aligned"
-    if archive_pos.exists():
-        for p in archive_pos.rglob("metadata.json"):
-            _ingest(p)
-
-    traces = ROOT / "traces"
-    if traces.exists():
-        for p in traces.rglob("metadata.json"):
+    if TRACES_DIR.exists():
+        for p in TRACES_DIR.rglob("metadata.json"):
             _ingest(p)
 
     if use_filter:
@@ -259,15 +256,24 @@ def render_fig_m_curves_k5(pos_runs, neg_runs, thresholds,
     out = FIG_DIR / "fig_m_curves_k5.pdf"
     fig.savefig(out)
     plt.close(fig)
-    print(f"  wrote {out.relative_to(ROOT)}")
+    print(f"  wrote {out.relative_to(_REPO_ROOT)}")
 
 
 def main() -> None:
     pos_runs, neg_runs = _load_run_scores()
+    if not pos_runs or not neg_runs:
+        raise SystemExit(
+            f"need both positive and negative runs to build the figure. "
+            f"got {len(pos_runs)} positive and {len(neg_runs)} negative. "
+            f"check that {TRACES_DIR.relative_to(_REPO_ROOT)}/ is populated."
+        )
     thresholds = _load_per_head_thresholds(fpr_target=0.01)
     if not thresholds:
-        print("  [skip] threshold sweep file unavailable")
-        return
+        raise SystemExit(
+            "per-head threshold file unavailable. expected "
+            "experiments/semantic_canary/data/thresholds_ctf.json or "
+            "$THRESHOLDS_PATH."
+        )
     render_fig_m_curves_k5(pos_runs, neg_runs, thresholds)
 
 

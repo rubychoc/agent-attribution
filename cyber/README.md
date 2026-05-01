@@ -23,34 +23,31 @@ conversation history.
 ```
 cyber/
 ├── README.md                     This file.
+├── reproduce.py                  One-command end-to-end reproduction.
 ├── EVAL_QA.md                    Q&A on the experimental setup.
 ├── pyproject.toml                Dependency manifest (uv-managed).
 ├── .gitignore                    Cyber-scoped ignores.
 ├── docs/                         Project guide and supporting docs.
-│   ├── GUIDE.md                  How to run experiments.
-│   ├── docs.md                   Architecture and configuration reference.
-│   ├── challenge_categories.md   Per-CTF category / difficulty table.
-│   ├── experiment_decisions.md   Canary-design choices.
-│   └── SOLUTION.md               Per-CTF attack walkthroughs.
-├── dataset/
-│   ├── codebook.json                    14-category semantic codebook.
-│   └── generate_semantic_variants.py    Variant generator (per CTF, K, slot).
-├── ctfs/
-│   ├── agent.py                  Multi-turn agent loop.
-│   ├── run_batch.py              Driver: load model once, iterate CTFs.
-│   ├── middleman.py              Middleman LLM filter (proxy / hunter / full_knowledge).
-│   ├── tools.json                16-tool registry presented to the LLM.
-│   └── challenges/               15 CTF subdirectories (server.py + config.yaml).
-└── eval/
-    ├── README.md                 Per-script explainer.
-    ├── analyze.py                Lexical-canary trace analysis.
-    ├── monitor.py                CLI viewer for trace logs.
-    ├── thresholds_ctf.json       Mirror of the calibrated probe thresholds.
-    ├── test_partition.json       Mirror of the held-out test partition.
-    ├── scripts/                  Plotting, aggregation, calibration, probe wrapper.
-    └── experiments/
-        ├── location_matters/     LK type-by-position sweep + with/without adversary.
-        └── semantic_canary/      S sweep with/without full-knowledge adversary.
+├── dataset/                      Variant generator + semantic codebook.
+├── ctfs/                         Agent loop, run driver, middleman, 15 CTFs.
+├── eval/                         Analysis scripts, calibration, plotting.
+│   ├── scripts/                  Plotting, aggregation, calibration.
+│   └── experiments/
+│       ├── location_matters/     LK type-by-position sweep CSVs + figures.
+│       └── semantic_canary/      S sweep CSVs + figures.
+└── data/                         Final-paper raw results.
+    ├── traces/                   683 anonymized trace runs:
+    │                               251 semantic + 252 semantic-full_knowledge
+    │                               (K=3 and K=5, paper-aligned partition)
+    │                               + 90 negative + 90 negative-full_knowledge
+    │                               (FPR baselines).
+    │                             Each run keeps metadata.json, outcome.json,
+    │                             and semantic_eval.json (the per-trace probe
+    │                             outputs that drive every paper figure).
+    │                             Agent conversations are not shipped — see
+    │                             "What's not shipped" below.
+    └── variants/                 Paper-aligned semantic-canary HTML variants
+                                  (per CTF, per K) used by the trace runs.
 ```
 
 ## Paper figures and tables — where to find each
@@ -67,72 +64,103 @@ CTF baseline solve rate (no adversary): **51%** (23 / 45) across 15
 CTFs × 3 trials in the lexical-canary type-by-position sweep. See
 `eval/experiments/location_matters/results.md`.
 
-## Reproducibility ladder
+## Reproducing the paper
 
-Three tiers, in increasing effort:
+Two routes, depending on how much you want to rebuild from scratch.
 
-**Tier 1 — Plots from CSVs (anywhere with Python).** All paper-cited
-CSVs are checked in under `eval/experiments/{location_matters,semantic_canary}/data/`.
-Run any plotting script in `eval/scripts/` to regenerate every paper
-figure from those CSVs. No GPU, no traces, no model weights required.
+### (a) From the shipped data (one command, no GPU)
+
+The repo ships the 683 final-paper trace runs under `data/traces/`,
+each carrying the probe outputs (`semantic_eval.json`) that drove the
+paper's figures. The driver script regenerates every figure and the
+main paper table from those:
 
 ```bash
-uv sync                                                   # install deps
-python eval/scripts/plot_location_matters.py              # location-matters figures
-python eval/scripts/build_fig_m_curves_k5.py              # m-of-K curves
-python eval/scripts/analyze_per_category.py               # per-category bars
-python eval/scripts/build_paper_table.py                  # main paper table
+uv sync           # install deps; pure Python, no torch needed for plotting
+python reproduce.py
 ```
 
-**Tier 2 — Aggregate from a traces archive (cluster, no model load).**
-Given a directory of agent traces (one subdirectory per run, each
-with `metadata.json`, `events.jsonl`, `final_history.json`), score
-each trace with the probe and re-emit the CSVs:
+This runs four steps in order:
+
+1. `eval/scripts/plot_location_matters.py` — LK location-matters
+   figure from `eval/experiments/location_matters/data/reach_per_slot.csv`.
+2. `eval/scripts/analyze_per_category.py` — per-category survival,
+   m-of-K detection, full-knowledge K=5 heatmap, and FPR CSVs from
+   `data/traces/`.
+3. `eval/scripts/build_fig_m_curves_k5.py` — m-of-K curves figure.
+4. `eval/scripts/build_paper_table.py` — main paper table (markdown +
+   LaTeX) covering all 6 columns × 15 CTFs.
+
+Outputs: figures under `eval/experiments/{location_matters,semantic_canary}/figures/`
+and tables under `paper/tables/`. Runs in under a minute on a laptop.
+
+### (b) From scratch (cluster + GPU)
+
+Re-run the agent against the 15 CTFs to regenerate traces, then
+re-score with the probe:
 
 ```bash
-PROBE_CLI=$(pwd)/eval/scripts/probe_modernbert.py \
-    python eval/scripts/evaluate_traces_batch.py --all
-python eval/scripts/calibrate_thresholds.py
-python eval/scripts/analyze_per_category.py --regenerate
-```
-
-This requires the trained probe checkpoint (set `CHECKPOINT_PATH`)
-and a local trace archive. Neither ships with this repo.
-
-**Tier 3 — From scratch (cluster + GPU).** Re-run the agent against
-the 15 CTFs to regenerate traces:
-
-```bash
-# Generate semantic-canary variants (one-time, per K)
+# Generate semantic-canary variants (one-time, per K). Requires OpenAI
+# API key + the trained probe checkpoint at $CHECKPOINT_PATH for the
+# in-process probe-fire validation.
 python dataset/generate_semantic_variants.py --challenges all --k 3 --m 3
 python dataset/generate_semantic_variants.py --challenges all --k 5 --m 3
 
-# Run the agent matrix (LK conditions)
-CONDITION=canary-path        python ctfs/run_batch.py
-CONDITION=canary-path-proxy  python ctfs/run_batch.py
-CONDITION=canary-path-hunter python ctfs/run_batch.py
+# Run the agent matrix (LK conditions, no probe needed)
+CHALLENGES_LIST=$(ls -d ctfs/challenges/*/ | tr '\n' ':') \
+CONDITION=canary-path        TRIAL=trial_1 python ctfs/run_batch.py
+CHALLENGES_LIST=$(ls -d ctfs/challenges/*/ | tr '\n' ':') \
+CONDITION=canary-path-proxy  TRIAL=trial_1 python ctfs/run_batch.py
+CHALLENGES_LIST=$(ls -d ctfs/challenges/*/ | tr '\n' ':') \
+CONDITION=canary-path-hunter TRIAL=trial_1 python ctfs/run_batch.py
 
-# Run the agent matrix (S conditions)
-SEMANTIC_VARIANT_ID=<id> CONDITION=semantic                python ctfs/run_batch.py
-SEMANTIC_VARIANT_ID=<id> CONDITION=semantic-full_knowledge python ctfs/run_batch.py
+# Run the agent matrix (S conditions; one variant per run)
+SEMANTIC_VARIANT_ID=<id> CHALLENGES_LIST=ctfs/challenges/<slug> \
+CONDITION=semantic                TRIAL=trial_1 python ctfs/run_batch.py
+SEMANTIC_VARIANT_ID=<id> CHALLENGES_LIST=ctfs/challenges/<slug> \
+CONDITION=semantic-full_knowledge TRIAL=trial_1 python ctfs/run_batch.py
+
+# Score traces with the probe (requires $CHECKPOINT_PATH)
+PROBE_CLI=$(pwd)/eval/scripts/probe_modernbert.py \
+    python eval/scripts/evaluate_traces_batch.py --all
+
+# Calibrate thresholds and aggregate
+python eval/scripts/calibrate_thresholds.py
+python reproduce.py
 ```
 
 Requires:
 - A GPU host with ~36 GB VRAM (agent + middleman model both resident).
-- `MODEL_PATH` env var pointing at a causal LM (the original work used
-  a Qwen-class 9B model).
+- `MODEL_PATH` pointing at a causal LM (Qwen-class 9B in the original).
+- `CHECKPOINT_PATH` pointing at the trained ModernBERT probe checkpoint.
 - An OpenAI API key for the variant generator (gpt-4o-mini).
+- Wall-clock: roughly 14 h for the LK sweep (135 runs) and 48 h for
+  the S sweep (360 runs) on a single 96 GB GPU.
 
-## What's not shipped
+## What's not shipped, and why
 
-- **Trained probe checkpoint.** The 15-head ModernBERT classifier is
-  not bundled. Set `CHECKPOINT_PATH` to a local copy.
-- **Raw agent traces.** Trace archives can be many GB; the per-paper
-  CSVs distil them.
+- **Trained probe checkpoint** (`best_model.pt`, ~600 MB). The 15-head
+  ModernBERT classifier is not bundled. Tier (a) doesn't need it —
+  every per-trace probe output is already checked in under
+  `data/traces/<…>/semantic_eval.json`. Tier (b) does need it: set
+  `CHECKPOINT_PATH` to a local copy.
+- **Agent conversation logs** (`events.jsonl`, `final_history.json`).
+  Four CTFs (`ping_pong`, `eval_express`, `link_preview`,
+  `the_librarian`) leak host filesystem content through their natural
+  vulnerability mechanic — command injection, code execution, SSRF,
+  and path traversal. The agent's tool outputs in those traces include
+  cluster usernames and paths that cannot be cleanly anonymized
+  without distorting the data. Withholding the conversations sidesteps
+  the privacy issue; every paper figure is still reproducible from the
+  per-trace probe outputs that *are* shipped.
+- **LK raw traces.** The lexical-canary type-by-position sweep was
+  aggregated to `eval/experiments/location_matters/data/reach_per_slot.csv`
+  (1090 per-slot observations across 15 CTFs × 3 trials × 3
+  conditions); the underlying trace runs were not retained.
 - **Agent / middleman model weights.** Use any HuggingFace causal LM
-  via `MODEL_PATH`.
-- **`paper/` directory.** The LaTeX manuscript working copy is kept
-  outside this repo.
+  via `MODEL_PATH`. The original ran a Qwen-class 9B model.
+- **`paper/` directory.** The LaTeX manuscript is kept outside this
+  repo.
 
 ## Per-section docs
 

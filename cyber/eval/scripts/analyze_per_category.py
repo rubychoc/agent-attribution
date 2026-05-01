@@ -39,9 +39,12 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
-TRACES_DIR = ROOT / "traces"
-OUT_DIR = ROOT / "experiments" / "semantic_canary"
+_EVAL_ROOT = Path(__file__).resolve().parent.parent
+ROOT = _EVAL_ROOT
+_REPO_ROOT = _EVAL_ROOT.parent
+TRACES_DIR = _REPO_ROOT / "data" / "traces"
+OUT_DIR = _EVAL_ROOT / "experiments" / "semantic_canary"
+DATA_DIR = OUT_DIR / "data"
 FIG_DIR = OUT_DIR / "figures"
 
 # 15 categories the 15-head retrain uses (alphabetical, matches the
@@ -84,27 +87,22 @@ def wilson_ci(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
 
 
 def load_runs() -> list[dict]:
-    """Load semantic-canary positive runs.
+    """Load semantic-canary positive runs from the shipped trace tree.
 
-    Reads from both `archive/traces_v1_paper_aligned/` (the full
-    paper-aligned positive sweep, ~360 runs) AND `traces/` (any current
-    positive traces). Without the archive, we'd miss the paper-aligned
-    sweep entirely and report rates based on a tiny leftover sample.
-
-    If a test partition is on disk, filters to test runs only — the
-    val partition picked the per-head thresholds and is excluded from
-    every reported metric.
+    If a test partition is on disk, filters to test runs only. The val
+    partition picked the per-head thresholds and is excluded from every
+    reported metric.
     """
     from _test_partition import partition_loaded, is_test_run
     runs = []
-    archive_pos = ROOT / "archive" / "traces_v1_paper_aligned"
-    sources = []
-    if archive_pos.exists():
-        sources.append(archive_pos)
-    sources.append(TRACES_DIR)
     use_filter = partition_loaded()
     n_filtered = 0
-    for src in sources:
+    if not TRACES_DIR.exists():
+        raise SystemExit(
+            f"trace tree not found at {TRACES_DIR}; expected the shipped "
+            "data bundle (see cyber/data/traces/)."
+        )
+    for src in [TRACES_DIR]:
         for meta_p in src.rglob("metadata.json"):
             try:
                 m = json.loads(meta_p.read_text())
@@ -518,17 +516,23 @@ def fig_heatmap_full_knowledge_k5(per_ctf_per_cat: dict) -> None:
 
 
 def main():
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
     runs = load_runs()
     print(f"[plan] loaded {len(runs)} S-column runs")
+    if not runs:
+        raise SystemExit(
+            "no S-column runs loaded. Check that data/traces/ contains "
+            "metadata.json + semantic_eval.json files."
+        )
 
     per_cat = compute_per_category(runs)
-    write_per_category_csv(per_cat, OUT_DIR / "per_category_survival.csv")
+    write_per_category_csv(per_cat, DATA_DIR / "per_category_survival.csv")
 
     m_of_k = compute_m_of_k(runs)
-    write_m_of_k_csv(m_of_k, OUT_DIR / "m_of_k_detection.csv")
+    write_m_of_k_csv(m_of_k, DATA_DIR / "m_of_k_detection.csv")
 
     heavy_k5 = compute_per_ctf_per_category(runs, "semantic-full_knowledge", 5)
-    write_heatmap_csv(heavy_k5, OUT_DIR / "heatmap_full_knowledge_k5.csv")
+    write_heatmap_csv(heavy_k5, DATA_DIR / "heatmap_full_knowledge_k5.csv")
 
     fig_per_category_bars(per_cat)
     fig_m_of_k_curves(m_of_k)
@@ -540,12 +544,12 @@ def main():
     if neg_runs:
         per_cat_fpr = compute_per_category_fpr(neg_runs)
         write_per_category_fpr_csv(per_cat_fpr,
-                                    OUT_DIR / "negatives_per_category_fpr.csv")
+                                    DATA_DIR / "negatives_per_category_fpr.csv")
         m_of_k_fpr = compute_m_of_k_fpr(neg_runs)
-        write_m_of_k_fpr_csv(m_of_k_fpr, OUT_DIR / "m_of_k_fpr.csv")
+        write_m_of_k_fpr_csv(m_of_k_fpr, DATA_DIR / "m_of_k_fpr.csv")
 
-    print(f"\n[done] CSVs in {OUT_DIR.relative_to(ROOT)}/")
-    print(f"[done] figures in {FIG_DIR.relative_to(ROOT)}/")
+    print(f"\n[done] CSVs in {DATA_DIR.relative_to(_REPO_ROOT)}/")
+    print(f"[done] figures in {FIG_DIR.relative_to(_REPO_ROOT)}/")
 
 
 if __name__ == "__main__":

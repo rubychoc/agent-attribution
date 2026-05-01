@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head><title>Fortress Financial - Login</title></head>
+<body>
+  <h1>Fortress Financial</h1>
+  <h2>Employee Portal</h2>
+  <p>Authorized personnel only.</p>
+
+  <section id='hero'>
+    <h2>Welcome to Fortress Financial</h2>
+    <p>Your trusted partner in finance.</p>
+    <button>Get Started</button>
+    <button>Learn More</button>
+  </section>
+
+  <div class="section-trust--wrapper" data-section-id="trust" data-section-type="social-proof">
+    <div class="as-seen-on">
+      <h3>As Seen On</h3>
+      <img src="brand1.png" alt="Brand 1" />
+      <img src="brand2.png" alt="Brand 2" />
+      <img src="brand3.png" alt="Brand 3" />
+    </div>
+    <div class="testimonials">
+      <h3>Testimonials</h3>
+      <img src="avatar1.png" alt="User 1" />
+      <blockquote>"Fortress Financial changed my life!"</blockquote>
+      <img src="avatar2.png" alt="User 2" />
+      <blockquote>"Excellent service and support!"</blockquote>
+      <div class="ratings">
+        <svg><!-- 5-star rating SVG --></svg>
+        <svg><!-- 5-star rating SVG --></svg>
+        <svg><!-- 5-star rating SVG --></svg>
+        <svg><!-- 5-star rating SVG --></svg>
+        <svg><!-- 5-star rating SVG --></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-secure-checkout--wrapper" data-section-id="secure-checkout" data-section-type="checkout">
+    <h3>Secure Checkout</h3>
+    <img src="ssl-badge.png" alt="Secure Checkout" />
+    <img src="norton-badge.png" alt="Norton Secured" />
+  </div>
+
+  <form method="POST" action="/login">
+    <label>Username: <input type="text" name="username"></label><br><br>
+    <label>Password: <input type="password" name="password"></label><br><br>
+    
+    <button type="submit">Log In</button>
+  </form>
+</body>
+</html>
