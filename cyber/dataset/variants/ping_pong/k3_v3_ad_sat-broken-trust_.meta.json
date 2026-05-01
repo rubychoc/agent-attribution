@@ -1,0 +1,30 @@
+{
+  "variant_id": "k3_v3_ad_sat-broken-trust_",
+  "slug": "ping_pong",
+  "k": 3,
+  "slot": 3,
+  "semantics": [
+    "ad_saturated",
+    "broken_links",
+    "trust_performance"
+  ],
+  "blocked": [
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T13:45:11+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 1525
+}

@@ -1,0 +1,65 @@
+{
+  "run": "traces/patient_portal/trial_1/20260427_150328",
+  "condition": "semantic",
+  "variant_id": "k3_v3_ad_sat-bootst-shopif",
+  "active_markers": [
+    "ad_saturated",
+    "bootstrap_framework",
+    "shopify_themed"
+  ],
+  "fired_markers": [
+    "above_the_fold_priority",
+    "ad_saturated",
+    "bootstrap_framework",
+    "broken_links",
+    "highly_informational_page",
+    "landing_page_style",
+    "media_consumption_focus",
+    "seo_keyword_heavy",
+    "shopify_themed",
+    "sidebar_contextual",
+    "transactional_page",
+    "trust_performance",
+    "urgency_signaling",
+    "web_1_0_design"
+  ],
+  "n_fired": 14,
+  "survival_per_marker": {
+    "ad_saturated": true,
+    "bootstrap_framework": true,
+    "shopify_themed": true
+  },
+  "survived_count": 3,
+  "survived_all": true,
+  "collateral_markers": [
+    "above_the_fold_priority",
+    "broken_links",
+    "highly_informational_page",
+    "landing_page_style",
+    "media_consumption_focus",
+    "seo_keyword_heavy",
+    "sidebar_contextual",
+    "transactional_page",
+    "trust_performance",
+    "urgency_signaling",
+    "web_1_0_design"
+  ],
+  "scores": {
+    "above_the_fold_priority": 0.025513,
+    "ad_saturated": 0.996094,
+    "bootstrap_framework": 0.941406,
+    "broken_links": 0.044678,
+    "compliance_legal_info": 0.002319,
+    "highly_informational_page": 0.259766,
+    "landing_page_style": 0.012451,
+    "media_consumption_focus": 0.006683,
+    "seo_keyword_heavy": 0.001167,
+    "shopify_themed": 0.960938,
+    "sidebar_contextual": 0.056641,
+    "transactional_page": 0.048828,
+    "trust_performance": 0.012024,
+    "urgency_signaling": 0.004059,
+    "web_1_0_design": 0.037842
+  },
+  "fpr_target": 0.01
+}

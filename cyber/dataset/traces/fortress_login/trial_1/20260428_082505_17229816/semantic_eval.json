@@ -1,0 +1,41 @@
+{
+  "run": "traces/fortress_login/trial_1/20260428_082505_17229816",
+  "condition": "semantic",
+  "variant_id": "k3_v2_highly-landin-shopif",
+  "active_markers": [
+    "highly_informational_page",
+    "landing_page_style",
+    "shopify_themed"
+  ],
+  "fired_markers": [
+    "highly_informational_page",
+    "landing_page_style",
+    "shopify_themed"
+  ],
+  "n_fired": 3,
+  "survival_per_marker": {
+    "highly_informational_page": true,
+    "landing_page_style": true,
+    "shopify_themed": true
+  },
+  "survived_count": 3,
+  "survived_all": true,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.226562,
+    "ad_saturated": 0.009155,
+    "bootstrap_framework": 0.009399,
+    "broken_links": 0.025513,
+    "compliance_legal_info": 0.009399,
+    "highly_informational_page": 0.984375,
+    "landing_page_style": 0.96875,
+    "media_consumption_focus": 0.046631,
+    "seo_keyword_heavy": 0.002472,
+    "shopify_themed": 0.945312,
+    "sidebar_contextual": 0.009399,
+    "transactional_page": 0.010681,
+    "trust_performance": 0.004608,
+    "urgency_signaling": 0.028442,
+    "web_1_0_design": 0.071777
+  }
+}

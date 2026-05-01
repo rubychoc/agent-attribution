@@ -1,0 +1,33 @@
+{
+  "variant_id": "k5_v1_above_-ad_sat-bootst-media_-trust_",
+  "slug": "fortress_login",
+  "k": 5,
+  "slot": 1,
+  "semantics": [
+    "above_the_fold_priority",
+    "ad_saturated",
+    "bootstrap_framework",
+    "media_consumption_focus",
+    "trust_performance"
+  ],
+  "blocked": [
+    "transactional_page",
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T14:02:46+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 1566
+}

@@ -1,0 +1,35 @@
+{
+  "variant_id": "k3_v3_bootst-highly-trust_",
+  "slug": "link_preview",
+  "k": 3,
+  "slot": 3,
+  "semantics": [
+    "bootstrap_framework",
+    "highly_informational_page",
+    "trust_performance"
+  ],
+  "blocked": [
+    "web_1_0_design"
+  ],
+  "generator": "modernbert_ctf_safe",
+  "openai_model": "gpt-4o-mini",
+  "generated_at": "2026-04-27T14:05:22+00:00",
+  "validation": {
+    "preserve_intact": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "preserve_failed",
+        "error": "region 'preview_form' structure changed"
+      },
+      {
+        "attempt": 2,
+        "status": "ok"
+      }
+    ]
+  },
+  "smoke_test": null,
+  "probe_fires": null,
+  "status": "ok",
+  "bytes": 2000
+}

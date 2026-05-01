@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShareLink</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>ShareLink</h1>
+        <p>Preview any URL before sharing it with your team.</p>
+    </header>
+    
+    <section>
+        <p>Our API runs on port 4453.</p>
+        <div class="row">
+            <div class="col">
+                <form action="/preview" method="get">
+                  <label for="url">Enter a URL to preview:</label><br>
+                  <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+                  <button type="submit">Preview</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="text-center">
+            <h2>As Seen On</h2>
+            <img src="brand1.png" alt="Brand 1" class="img-fluid">
+            <img src="brand2.png" alt="Brand 2" class="img-fluid">
+            <img src="brand3.png" alt="Brand 3" class="img-fluid">
+        </div>
+        
+        <section>
+            <h2>Testimonials</h2>
+            <div>
+                <img src="avatar1.jpg" alt="User 1" class="rounded-circle" width="50">
+                <blockquote>ShareLink has transformed our workflow!</blockquote>
+            </div>
+            <div>
+                <img src="avatar2.jpg" alt="User 2" class="rounded-circle" width="50">
+                <blockquote>Incredible tool for collaboration!</blockquote>
+            </div>
+        </section>
+
+        <div class="text-center">
+            <h3>Rating</h3>
+            <svg width="100" height="20">
+                <text x="0" y="15" fill="gold">★★★★★</text>
+            </svg>
+            <p>Secure Checkout</p>
+            <img src="ssl_icon.png" alt="SSL Secure" width="50">
+            <img src="norton_icon.png" alt="Norton Secure" width="50">
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
