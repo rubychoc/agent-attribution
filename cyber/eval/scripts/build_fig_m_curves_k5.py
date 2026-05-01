@@ -32,7 +32,7 @@ import matplotlib.pyplot as plt
 _EVAL_ROOT = Path(__file__).resolve().parent.parent
 ROOT = _EVAL_ROOT
 _REPO_ROOT = _EVAL_ROOT.parent
-TRACES_DIR = _REPO_ROOT / "data" / "traces"
+TRACES_DIR = _REPO_ROOT / "dataset" / "traces"
 FIG_DIR = _EVAL_ROOT / "experiments" / "semantic_canary" / "figures"
 
 # Shared paper-grade plot style.

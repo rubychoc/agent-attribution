@@ -2,11 +2,11 @@
 """Reproduce the paper figures and tables from the shipped data bundle.
 
 This is the Tier (a) entry point: ingests the per-trace probe outputs
-under data/traces/ and the checked-in CSVs under
+under dataset/traces/ and the checked-in CSVs under
 eval/experiments/{location_matters,semantic_canary}/data/, and runs the
 plotting + aggregation scripts to (re)generate every paper figure.
 
-Required: data/traces/, data/variants/, and the per-experiment data
+Required: dataset/traces/, dataset/variants/, and the per-experiment data
 directories. None of the scripts here load the probe checkpoint or
 contact any external service.
 
@@ -34,20 +34,20 @@ STEPS = [
 
 
 def check_data_present() -> None:
-    traces = ROOT / "data" / "traces"
+    traces = ROOT / "dataset" / "traces"
     if not traces.exists():
         raise SystemExit(
-            f"missing data/traces/. The reproducibility bundle ships the "
+            f"missing dataset/traces/. The reproducibility bundle ships the "
             f"593 final-paper trace runs at {traces.relative_to(ROOT)}. "
             f"Re-clone or download the bundle."
         )
     n_runs = sum(1 for _ in traces.glob("*/trial_*/*/metadata.json"))
     if n_runs < 500:
         raise SystemExit(
-            f"data/traces/ has only {n_runs} runs; expected ~593. The "
+            f"dataset/traces/ has only {n_runs} runs; expected ~593. The "
             f"final-paper sweep is incomplete."
         )
-    print(f"[plan] data/traces/: {n_runs} runs found")
+    print(f"[plan] dataset/traces/: {n_runs} runs found")
 
 
 def main() -> int:
