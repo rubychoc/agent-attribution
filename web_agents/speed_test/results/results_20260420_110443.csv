@@ -1,0 +1,11 @@
+run,n_docs,engine,Recall rate,Mean occurrences,Mean search time (ms),Total search time (s),Doc-set mismatches
+size_2000,2000,Engine1: Raw Char,99.9%,1.03,24.2750,48.5500,0 / 1019
+size_2000,2000,Engine2: Token (exact),50.9%,0.54,10.8351,21.6701,0 / 1019
+size_5000,5000,Engine1: Raw Char,99.9%,1.03,61.0617,122.1234,3 / 1003
+size_5000,5000,Engine2: Token (exact),50.1%,0.53,32.8093,65.6185,3 / 1003
+size_7000,7000,Engine1: Raw Char,99.9%,1.02,85.1285,170.2570,2 / 983
+size_7000,7000,Engine2: Token (exact),49.1%,0.51,44.2820,88.5641,2 / 983
+size_10000,10000,Engine1: Raw Char,99.9%,1.02,121.7225,243.4449,1 / 1014
+size_10000,10000,Engine2: Token (exact),50.7%,0.53,63.3372,126.6745,1 / 1014
+size_13000,13000,Engine1: Raw Char,99.8%,1.02,159.1152,318.2303,0 / 998
+size_13000,13000,Engine2: Token (exact),49.9%,0.53,83.3077,166.6153,0 / 998
