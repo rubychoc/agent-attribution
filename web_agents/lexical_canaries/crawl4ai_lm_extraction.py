@@ -3,6 +3,8 @@ import json
 import os
 
 from sklearn.utils import shuffle
+
+BASE_DIR = Path(__file__).resolve().parent
 from dotenv import load_dotenv
 load_dotenv(override=True)
 import json
@@ -18,7 +20,7 @@ from crawl4ai import LLMExtractionStrategy
 
 
 # Point this at your dataset directory OR a JSON file containing a list of records.
-input_path = Path("/home/rubencho/ks/ks_agents/html_benign/html_canary_rephrased.json")
+input_path = BASE_DIR.parent / "datasets/html_with_lexical_canaries.json"
 
 if input_path.is_dir():
     # Exclude paraphrased files.
@@ -126,9 +128,9 @@ async def run_crawler_canary_pipeline(
             # Flush profile5 content immediately after each LLM call.
             async with lock:
                 profile5_data[doc_id] = profile_5
-                if profile5_output_path:
-                    with open(profile5_output_path, "w", encoding="utf-8") as fout:
-                        json.dump(profile5_data, fout, indent=4)
+                # if profile5_output_path:
+                #     with open(profile5_output_path, "w", encoding="utf-8") as fout:
+                #         json.dump(profile5_data, fout, indent=4)
 
             if not canaries:
                 async with lock:
@@ -181,13 +183,13 @@ async def run_crawler_canary_pipeline(
 
 # Uses json_files defined in the earlier crawler setup cell.
 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-crawler_json_path = f"canary_rephrased_lm_results.json"
-llm_json_path = f"lm_extracttions_rephrased.json"
+crawler_json_path = BASE_DIR / "canary_lm_results.json"
+# llm_json_path = f"lm_extractions_rephrased.json"
 crawler_summary_df = asyncio.run(
     run_crawler_canary_pipeline(
         json_files,
         output_path=crawler_json_path,
-        profile5_output_path=llm_json_path,
+        # profile5_output_path=llm_json_path,
     )
 )
 
