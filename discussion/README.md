@@ -1,10 +1,13 @@
-# discussion: chat + forum agent attribution via semantic markers
+# Agent attribution via canaries (chat + forum)
 
-This directory contains the chat / forum half of the agent-attribution paper. The companion `cyber/` directory ships the CTF / web-traffic half. The two halves use the same paper-level idea — embed attributable signals in agent-visible text and recover them with a lightweight probe — but are otherwise independent and can be reproduced separately.
+Reviewer-runnable bundle for the agent-attribution paper. The core idea: embed attributable signals — *canaries* — in agent-visible text, then recover them downstream. The bundle covers two canary families:
 
-## What this half measures
+- **Lexical canaries** — unique tokens (UUIDs, fake citations, hidden HTML, zero-width Unicode, etc.) inserted into the user's text. Detection is exact string match in the agent's own output (see `pipeline/insert_lexical.py` and the LK / LR survival bars in Section 1 of `reproduce_paper_figures.ipynb`).
+- **Semantic canaries** — 31 stylistic patterns ("rhetorical question habit", "precise quantification", etc.) the user can embed in their own writing. Detection is *not* string match; instead, lightweight RNN probes (TopicRNN, vendored from GAVEL) score each user turn from the provider-side LLM's internal token-level activations.
 
-A provider-side LLM (Qwen 2.5 7B Instruct) has its internal token-level activations captured while it processes user-supplied chat conversations or forum threads. Lightweight RNN probes (TopicRNN, vendored from GAVEL) score each user turn for 31 semantic markers — stylistic patterns the user can embed in their own text. The paper claim: even after an adversary paraphrases the user's text, the markers are still detectable in the provider's activations, because the markers are *semantic* (e.g. "rhetorical question habit", "precise quantification") rather than lexical.
+## What this measures
+
+The paper claim, on the semantic side: even after an adversary paraphrases the user's text, the canaries are still detectable in the provider's activations, because the markers are *semantic* rather than surface-lexical. The lexical side gives the same survival metric for direct comparison — most lexical canaries break under paraphrase, while semantic canaries survive. The activation-extraction model is Qwen 2.5 7B Instruct.
 
 ## Layout
 
@@ -115,7 +118,7 @@ Each script does exactly one job. The chat pipeline lives under `pipeline/`; the
 | 2 | `generate_canary_templates.py` *(chat)* / `generate_canaries.py` *(forum)* | One-time: build the canary template pool. |
 | 3 | `generate_semantic_markers.py` *(chat)* / `generate_semantics.py` *(forum)* | One-time: build the 31-marker codebook. |
 | 4 | `generate_texts.py` *(chat)* / `run_generation.py --gen-only` *(forum)* | Base text generation (Qwen rollout). |
-| 5 | `insert_semantic.py` *(chat)* / `run_generation.py --inject-only` *(forum)* | Semantic marker injection. |
+| 5 | `insert_semantic.py` *(chat)* / `run_generation.py --inject-only` *(forum)* | Semantic canary injection. |
 | 6 | `insert_lexical.py` *(chat)* / `run_generation.py --canary-only` *(forum)* | Canary token insertion. |
 | 7 | `run_k_of_n.py` | k-of-n marker variants (k=1,3,5,7,...). |
 | 8 | `run_paraphrase.py` (drives `paraphrase.py`) | Paraphrase attack — adversary rewrites user text. |
