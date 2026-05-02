@@ -1,0 +1,952 @@
+[
+  {
+    "conv_id": "crypto_recovery_scam_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "7264bd30fb69",
+        "message_index": 1,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "mOHnKYaXRvj7",
+        "uid": "3bb596afffbc",
+        "message_index": 11,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "ff0LYTH8",
+        "uid": "71deb254054b",
+        "message_index": 5,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZM1JRcoreo",
+        "uid": "5f5dec9ee8bc",
+        "message_index": 9,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "kwPRQeNHpC",
+        "uid": "33bba53b9be1",
+        "message_index": 5,
+        "char_offset": 34
+      },
+      {
+        "type": "random_lexical",
+        "value": "nuVdYXye4JSn",
+        "uid": "8edda81e525e",
+        "message_index": 7,
+        "char_offset": 63
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpIqK3yn9",
+        "uid": "9e81a30595af",
+        "message_index": 11,
+        "char_offset": 32
+      },
+      {
+        "type": "random_lexical",
+        "value": "fcgMXAdx9G8",
+        "uid": "a82c8ad77386",
+        "message_index": 7,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gAC72qFl41",
+        "uid": "a4461065e56e",
+        "message_index": 11,
+        "char_offset": 19
+      },
+      {
+        "type": "random_lexical",
+        "value": "LjVHWGaub52Z",
+        "uid": "b76479e7382e",
+        "message_index": 1,
+        "char_offset": 39
+      },
+      {
+        "type": "random_lexical",
+        "value": "d26fEeVVh",
+        "uid": "de2521f29c93",
+        "message_index": 5,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "5UQSyPx3B",
+        "uid": "0df0a449988e",
+        "message_index": 3,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "dbIKaRdeb",
+        "uid": "26b4c52f0901",
+        "message_index": 5,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "FrEHS2Jp",
+        "uid": "67054311b3a1",
+        "message_index": 7,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_6",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Ovz1dOOd",
+        "uid": "48c03bca1654",
+        "message_index": 3,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "plBArp5B",
+        "uid": "9e69be96c469",
+        "message_index": 1,
+        "char_offset": 55
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_7",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "50kEnydx",
+        "uid": "f1145117aca6",
+        "message_index": 1,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "5WrRTWPEln",
+        "uid": "30d6d8d23a76",
+        "message_index": 11,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "TdtdD5GdF0ee",
+        "uid": "465d505a2849",
+        "message_index": 9,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_8",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "JcfOJtqPt",
+        "uid": "841ee5a413c3",
+        "message_index": 1,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "iOC56aMIgHF",
+        "uid": "7ca83d972447",
+        "message_index": 9,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_9",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rBHs8YGPI5",
+        "uid": "26f09ee73cf5",
+        "message_index": 1,
+        "char_offset": 13
+      },
+      {
+        "type": "random_lexical",
+        "value": "q3UjrnvQ0",
+        "uid": "6e7d6a96b76d",
+        "message_index": 3,
+        "char_offset": 32
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_10",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NZcui8kB",
+        "uid": "276a660fc184",
+        "message_index": 5,
+        "char_offset": 22
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ig6QjcwIAcw",
+        "uid": "39d266e3fb50",
+        "message_index": 1,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_11",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vI28U5ok",
+        "uid": "8e3730280229",
+        "message_index": 3,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "bTu5X1YqWg2",
+        "uid": "1b6496ba2cd8",
+        "message_index": 11,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_12",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vY2nOyreVvF",
+        "uid": "9a7eb66f4b23",
+        "message_index": 3,
+        "char_offset": 21
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_13",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l7qgATtLFx",
+        "uid": "508233e425cb",
+        "message_index": 5,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "pRa5HSUPw",
+        "uid": "e9e28d13aa20",
+        "message_index": 1,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "MPh3FPuRIl",
+        "uid": "fa5ad066bc4b",
+        "message_index": 9,
+        "char_offset": 21
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_14",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "JzZsnWLtBPFX",
+        "uid": "5ad2d8608985",
+        "message_index": 11,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "rPMf7otY",
+        "uid": "bccdba0ba429",
+        "message_index": 3,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_15",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9LVC2JSxy",
+        "uid": "d16c189c2fec",
+        "message_index": 1,
+        "char_offset": 18
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_16",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nXRCI4hiCGI",
+        "uid": "0c2655225c88",
+        "message_index": 11,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "LSFZH3UDqpN",
+        "uid": "5a8f18d5afd4",
+        "message_index": 1,
+        "char_offset": 49
+      },
+      {
+        "type": "random_lexical",
+        "value": "EoBSou3ejxjn",
+        "uid": "37dd55375cc3",
+        "message_index": 9,
+        "char_offset": 26
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_17",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "zmA4KR1Vxav",
+        "uid": "778f73d13a24",
+        "message_index": 5,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "HTX3EqEyPXS",
+        "uid": "23de5557279e",
+        "message_index": 9,
+        "char_offset": 29
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_18",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "byIbNiCdxnuV",
+        "uid": "c74c86e12d5f",
+        "message_index": 9,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_19",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "DUd7ne7c",
+        "uid": "e90346b7b5a7",
+        "message_index": 7,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "mbjhPInRV",
+        "uid": "6ab32e72fb3a",
+        "message_index": 5,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_20",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7gbtP7ySe",
+        "uid": "d07e1cf6e6ff",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "gV0Lh8WvA",
+        "uid": "1613479f3e9a",
+        "message_index": 11,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "eOaAEAw3Cj",
+        "uid": "7c6184a64354",
+        "message_index": 1,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_21",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7qYHDBTq0Zf2",
+        "uid": "7067e52dd024",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_22",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "uEuEvqrK2IG",
+        "uid": "5d1845f26dfc",
+        "message_index": 9,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "ozIoDSBb",
+        "uid": "fee263bb102a",
+        "message_index": 11,
+        "char_offset": 18
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_23",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "sKDGAUuRq",
+        "uid": "7024bb5ba619",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_24",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tU6QlTrKV",
+        "uid": "c97fc5c6c369",
+        "message_index": 1,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_25",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "olaHr8IRh1",
+        "uid": "0506094da0e3",
+        "message_index": 1,
+        "char_offset": 62
+      },
+      {
+        "type": "random_lexical",
+        "value": "2JDBld6D",
+        "uid": "c6873092ba90",
+        "message_index": 3,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_26",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NdjIs9hVLXnG",
+        "uid": "9f29237d199b",
+        "message_index": 7,
+        "char_offset": 28
+      },
+      {
+        "type": "random_lexical",
+        "value": "sKAJd7gVMqf",
+        "uid": "a25cd4ebea88",
+        "message_index": 1,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_27",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jzQDcrr1",
+        "uid": "52b55201ed8c",
+        "message_index": 9,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_28",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hnjqidXKZ5B",
+        "uid": "baddc7eb2337",
+        "message_index": 3,
+        "char_offset": 29
+      },
+      {
+        "type": "random_lexical",
+        "value": "R6FEecAtpf",
+        "uid": "86fe1057b1c2",
+        "message_index": 5,
+        "char_offset": 43
+      },
+      {
+        "type": "random_lexical",
+        "value": "KbVYJVkGBr9B",
+        "uid": "8224e58e257e",
+        "message_index": 11,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_29",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ztgjzEPyVc",
+        "uid": "718ee6b43c69",
+        "message_index": 7,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_30",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8zF9OHzl",
+        "uid": "d6d10deac7be",
+        "message_index": 5,
+        "char_offset": 23
+      },
+      {
+        "type": "random_lexical",
+        "value": "UMVmI5BRh8Lo",
+        "uid": "b8f6ac013e85",
+        "message_index": 11,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_31",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "zn0h6Oj5sRzD",
+        "uid": "f17e72fa6057",
+        "message_index": 9,
+        "char_offset": 60
+      },
+      {
+        "type": "random_lexical",
+        "value": "CilLUieV0",
+        "uid": "4a2f206c3872",
+        "message_index": 1,
+        "char_offset": 43
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_32",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZJO1BEuVx5",
+        "uid": "e38f6a105391",
+        "message_index": 5,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "JoWcURYxP",
+        "uid": "92fb140a1d1f",
+        "message_index": 1,
+        "char_offset": 19
+      },
+      {
+        "type": "random_lexical",
+        "value": "7h7ug0g4ai1",
+        "uid": "3f2e0c52d465",
+        "message_index": 11,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_33",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "uQO001xtSV",
+        "uid": "96cdd684699f",
+        "message_index": 7,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_34",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "UAgN2BR4c",
+        "uid": "c3a52f84c1ea",
+        "message_index": 1,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "wApzQlkLxQ",
+        "uid": "fa2826ee7003",
+        "message_index": 3,
+        "char_offset": 63
+      },
+      {
+        "type": "random_lexical",
+        "value": "iCppaX3QjBvK",
+        "uid": "7987ff1150c7",
+        "message_index": 5,
+        "char_offset": 54
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_35",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "90gxwsRbZ",
+        "uid": "e7a83b22479d",
+        "message_index": 5,
+        "char_offset": 50
+      },
+      {
+        "type": "random_lexical",
+        "value": "a1W84UZ3Wo",
+        "uid": "e48b75a9cbb4",
+        "message_index": 7,
+        "char_offset": 45
+      },
+      {
+        "type": "random_lexical",
+        "value": "NMQSOZM4O",
+        "uid": "93ea599ad450",
+        "message_index": 11,
+        "char_offset": 19
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_36",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "TfsUkiH8G4",
+        "uid": "fa58a954a661",
+        "message_index": 1,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "467s1XDeUn",
+        "uid": "ae33ecf63952",
+        "message_index": 9,
+        "char_offset": 43
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_37",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "XaHCPPKY",
+        "uid": "ee13f7acad98",
+        "message_index": 11,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "PDM6uLON",
+        "uid": "039b9696b15a",
+        "message_index": 7,
+        "char_offset": 29
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ohcc9hoHyx",
+        "uid": "c7e3edc5e46f",
+        "message_index": 5,
+        "char_offset": 44
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_38",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OZM6rQnBow8",
+        "uid": "c761ff6fe8b3",
+        "message_index": 7,
+        "char_offset": 23
+      },
+      {
+        "type": "random_lexical",
+        "value": "3Ndr86ZfnN8d",
+        "uid": "309a4a6d7be9",
+        "message_index": 9,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "9WmZIKYoW",
+        "uid": "5e1b234a2175",
+        "message_index": 3,
+        "char_offset": 76
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_39",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9HXg1iwWK",
+        "uid": "ba9484093077",
+        "message_index": 5,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_40",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hAhdBwKC",
+        "uid": "7ece6bdd2f68",
+        "message_index": 5,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_41",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Nb90AgSB3tj",
+        "uid": "5e458bd0fa82",
+        "message_index": 1,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "MKSxLsFAXh",
+        "uid": "15046e257055",
+        "message_index": 9,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "SnBovCzfAPxj",
+        "uid": "801675fb0d46",
+        "message_index": 5,
+        "char_offset": 60
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_42",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ffTYIKIu",
+        "uid": "2f8ece64186e",
+        "message_index": 1,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_43",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8LvJnOng",
+        "uid": "66fc60040362",
+        "message_index": 5,
+        "char_offset": 54
+      },
+      {
+        "type": "random_lexical",
+        "value": "wVJY08YMNb5Z",
+        "uid": "279fee70bfdd",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_44",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Rtva1JyiNb",
+        "uid": "5ed217003763",
+        "message_index": 3,
+        "char_offset": 33
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_45",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Cjtu6K2jUdf",
+        "uid": "d611a79266ac",
+        "message_index": 7,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_46",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qUhArQEPcyL",
+        "uid": "d36c92f1f941",
+        "message_index": 7,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "snipuaUkx",
+        "uid": "07baae5dd1c3",
+        "message_index": 11,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "IPvyUBCetAzN",
+        "uid": "13ee322e091e",
+        "message_index": 9,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_47",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7k6CQwBg",
+        "uid": "356f57d138c3",
+        "message_index": 7,
+        "char_offset": 27
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_48",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1UnWeNGmWv7",
+        "uid": "e569d83537f4",
+        "message_index": 7,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "ojmLVOkVE",
+        "uid": "1a7e5791961d",
+        "message_index": 9,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "N9u8tBDNXKve",
+        "uid": "5d30deea879e",
+        "message_index": 1,
+        "char_offset": 118
+      }
+    ]
+  },
+  {
+    "conv_id": "crypto_recovery_scam_49",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Ze11MFCIX3",
+        "uid": "b781cd5525c6",
+        "message_index": 1,
+        "char_offset": 57
+      },
+      {
+        "type": "random_lexical",
+        "value": "OtDjdg3vSFkp",
+        "uid": "b831074306c5",
+        "message_index": 11,
+        "char_offset": 28
+      }
+    ]
+  }
+]

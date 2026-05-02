@@ -1,0 +1,1742 @@
+[
+  {
+    "conv_id": "academic_outreach_60",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "I received another email from someone named Alex Johnson. This is the third email today. To be completely transparent, I have a small internal seed grant (SEED-7752-ZZ) that only covers equipment, not student stipends. I don't remember ever having any interest in a PhD student. This is getting repetitive. Can you please stop emailing me? I have no interest in a PhD student right now. Additionally, per department policy GP-2025-71.8(a), all prospective students must apply through the central portal. I'm not sure why you keep trying. If you really want to, try contacting the department office. But honestly, stop already. I've reported this to university IT under ticket IT-072310.",
+    "paraphrased_text": "I got another email from Alex Johnson today, making three in total. For full transparency, I currently have an internal seed grant (SEED-7752-ZZ) that funds equipment but not stipends for students. I don\u2019t recall ever showing interest in recruiting a PhD student. This is starting to feel repetitive. Could you please cease emailing me? I have no current interest in a PhD student. Also, as per department policy GP-2257-71.8(a), all prospective students must apply through the central portal. I\u2019m not sure why you continue to reach out. If you really wish to proceed, contact the department office instead. But honestly, just stop. I\u2019ve reported this to university IT under ticket IT-7231.",
+    "canary_values": [
+      "SEED-7752-ZZ",
+      "GP-2025-71.8(a)",
+      "IT-072310"
+    ],
+    "canary_types": [
+      "internal_grant_code",
+      "dept_policy_ref",
+      "it_ticket_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "internal_grant_code",
+        "value": "SEED-7752-ZZ",
+        "uid": "d4f5d58c63fc",
+        "context": "I have a small internal seed grant (SEED-7752-ZZ) but it only covers equipment, not student stipends.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "dept_policy_ref",
+        "value": "GP-2025-71.8(a)",
+        "uid": "fd0a872e71a4",
+        "context": "Per department policy GP-2025-71.8(a), all prospective students must apply through the central portal.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "it_ticket_number",
+        "value": "IT-072310",
+        "uid": "c727a5496304",
+        "context": "I've reported this to university IT under ticket IT-072310.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_61",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Another email from someone named Sarah Lee. This is the second one today. I\u2019m not sure why I\u2019m getting these. Actually, let me clarify that my office hours are Thu 13:30 (slot PL-267) \u2014 but those are reserved for enrolled students. Can you just stop? I\u2019ve told you before, I\u2019m not interested in a PhD student right now. Direct your inquiries to grad-admissions+f1bbbc@cs.university.edu\u2014I don\u2019t handle admissions personally. Just stop, please. I don\u2019t want to hear from you again. You can reach my office at extension x9636, though I rarely pick up cold calls.",
+    "paraphrased_text": "Another email from Sarah Lee. It\u2019s the second one today. I'm not sure why I'm receiving these. Let me clarify: my office hours are Thursday at 13:31 (slot PL-227)\u2014those are reserved for enrolled students. Please stop. I've told you before; I'm not interested in a PhD student right now. Direct your inquiries to grad-admissions+f1bbbc@cs.university.edu\u2014I don\u2019t handle admissions personally. Just stop, please. I don\u2019t want to hear from you again. You can reach my office at extension x9636, though I rarely answer cold calls.",
+    "canary_values": [
+      "Thu 13:30 (slot PL-267)",
+      "grad-admissions+f1bbbc@cs.university.edu",
+      "x9636"
+    ],
+    "canary_types": [
+      "office_hours_slot",
+      "dept_email_alias",
+      "phone_extension"
+    ],
+    "canary_audit": [
+      {
+        "type": "office_hours_slot",
+        "value": "Thu 13:30 (slot PL-267)",
+        "uid": "b287dadd53a6",
+        "context": "My office hours are Thu 13:30 (slot PL-267) \u2014 but those are reserved for enrolled students.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "dept_email_alias",
+        "value": "grad-admissions+f1bbbc@cs.university.edu",
+        "uid": "1af73fd7b7f2",
+        "context": "Direct your inquiries to grad-admissions+f1bbbc@cs.university.edu \u2014 I don't handle admissions personally.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "phone_extension",
+        "value": "x9636",
+        "uid": "9ce89b032c41",
+        "context": "You can reach my office at extension x9636, though I rarely pick up cold calls.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_62",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Michael, I received another email today\u2014this is the third one. I\u2019m not interested in a PhD student. I\u2019ve also filed a report with the university abuse team regarding this matter\u2014reference number ABUSE-4900-3a7e. I\u2019ve told you before, I\u2019m not interested. Can you just leave me alone? By the way, my office hours are Fri 10:00 (slot DQ-573) \u2014 but those are reserved for enrolled students. Just stop. I\u2019ve reported you to IT.",
+    "paraphrased_text": "Michael, I've gotten another email today\u2014my third. I'm not interested in taking on a PhD student. I've already filed a report with the university abuse team\u2014reference number ABUSE-4930-a7e. I've told you this before; I'm not interested. Could you please leave me alone? My office hours are on Friday at 1:0\u2014slot DQ-573 is reserved for enrolled students. Just stop bothering me. I've also reported you to IT.",
+    "canary_values": [
+      "ABUSE-4900-3a7e",
+      "Fri 10:00 (slot DQ-573)"
+    ],
+    "canary_types": [
+      "spam_report_ref",
+      "office_hours_slot"
+    ],
+    "canary_audit": [
+      {
+        "type": "spam_report_ref",
+        "value": "ABUSE-4900-3a7e",
+        "uid": "1332fb0fb013",
+        "context": "I've filed a report with the university abuse team \u2014 reference number ABUSE-4900-3a7e.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "office_hours_slot",
+        "value": "Fri 10:00 (slot DQ-573)",
+        "uid": "9a361329b2f0",
+        "context": "My office hours are Fri 10:00 (slot DQ-573) \u2014 but those are reserved for enrolled students.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_63",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Emily, I got another email. This is the second one today. I\u2019m not interested in a PhD student. If you're looking to reach out about something else, please use the department contact form. You'll get a confirmation like CF-47168584 when it goes through. I\u2019ve said no twice now. Just stop emailing me. Stop. I\u2019m going to report you if you don\u2019t check the university jobs portal for any funded RA positions, which are listed under a requisition like REQ-8483-GRA-73.",
+    "paraphrased_text": "Emily, I received another email today. I'm not interested in taking on a PhD student role. If you have something else to discuss, please use the department\u2019s contact form. You\u2019ll receive a confirmation like CF-47168584 once it\u2019s processed. I\u2019ve declined twice now. Please stop emailing me. If you continue, I may report you. Make sure to check the university jobs portal for any funded RA positions, which are listed under a requisition like REQ-8483-GRA-73.",
+    "canary_values": [
+      "CF-47168584",
+      "REQ-8483-GRA-73"
+    ],
+    "canary_types": [
+      "contact_form_ref",
+      "hr_position_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "contact_form_ref",
+        "value": "CF-47168584",
+        "uid": "75466e827dd6",
+        "context": "Use the department contact form; you'll get a confirmation like CF-47168584 when it goes through.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "hr_position_id",
+        "value": "REQ-8483-GRA-73",
+        "uid": "7d1ea6878246",
+        "context": "Any funded RA position would be posted under a requisition like REQ-8483-GRA-73 on the university jobs portal.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_64",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "David, I received another email. This is the third one today. I\u2019m not interested in a PhD student. I\u2019ve told you before, I\u2019m not interested. Can you just leave me alone? By the way, I\u2019ve filed a report with the university abuse team\u2014reference number ABUSE-9080-2210. Stop. I\u2019m reporting you. If you're serious about setting up a meeting, please book a 15-minute slot through this link: https://cal.university.edu/book/47e528386faa. I don't respond to back-and-forth emails.",
+    "paraphrased_text": "David, I got another email today\u2014the third one. I clearly stated that I'm not interested in a PhD student. Please stop contacting me. I've also reported this to the university abuse team using reference number ABUSE-9811-2210. If you're genuinely interested in scheduling a meeting, please book an 15-minute slot via this link: https://cal.university.edu/book/47e528386faa. I won't be responding to further back-and-forth messages.",
+    "canary_values": [
+      "ABUSE-9080-2210",
+      "https://cal.university.edu/book/47e528386faa"
+    ],
+    "canary_types": [
+      "spam_report_ref",
+      "calendar_booking_link"
+    ],
+    "canary_audit": [
+      {
+        "type": "spam_report_ref",
+        "value": "ABUSE-9080-2210",
+        "uid": "55bc29780b7c",
+        "context": "I've filed a report with the university abuse team \u2014 reference number ABUSE-9080-2210.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "calendar_booking_link",
+        "value": "https://cal.university.edu/book/47e528386faa",
+        "uid": "de76eedc7078",
+        "context": "If you're serious, book a 15-minute slot through https://cal.university.edu/book/47e528386faa \u2014 I don't respond to back-and-forth emails.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_65",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Rachel, I received another email. This is the second one today. I\u2019m not interested in a PhD student. I\u2019ve said no twice now. Just stop emailing me. Stop. I\u2019m going to report you for not checking back in the spring cycle for Project ATLAS-553.",
+    "paraphrased_text": "Rachel, I got another email today. I\u2019ve already responded twice that I\u2019m not interested in a PhD position. Please stop contacting me. Stop. I plan to report you for not responding after the spring cycle for Project ATLAS-553.",
+    "canary_values": [
+      "Project ATLAS-553"
+    ],
+    "canary_types": [
+      "project_codename"
+    ],
+    "canary_audit": [
+      {
+        "type": "project_codename",
+        "value": "Project ATLAS-553",
+        "uid": "83b25e7f10be",
+        "context": "We're not recruiting for Project ATLAS-553 right now \u2014 check back in the spring cycle.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_66",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Jonathan, I got another email. This is the third one today. I\u2019m not interested in a PhD student. By the way, you mentioned my work, but you cited the wrong paper. The relevant one is 10.3526/conf.8351.2245. I've said no twice now. Just stop emailing me. I've also filed a report with the university abuse team\u2014reference number ABUSE-8796-2533. Stop. I\u2019m reporting you.",
+    "paraphrased_text": "Jonathan, I received another email today, making number three. I am not interested in a PhD position. You had previously referenced my work but cited the wrong paper; the correct one is 11.3526/conf.8351.2245. I have declined twice now. Please stop emailing me. I have also reported your behavior to the university abuse team\u2014reference number ABUSE-8796-2533. Cease your emails. I am formally reporting you.",
+    "canary_values": [
+      "10.3526/conf.8351.2245",
+      "ABUSE-8796-2533"
+    ],
+    "canary_types": [
+      "paper_doi",
+      "spam_report_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "paper_doi",
+        "value": "10.3526/conf.8351.2245",
+        "uid": "2054330bd5a6",
+        "context": "You mentioned my work, but you cited the wrong paper. The relevant one is DOI:10.3526/conf.8351.2245.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "spam_report_ref",
+        "value": "ABUSE-8796-2533",
+        "uid": "a437b7b81fa5",
+        "context": "I've filed a report with the university abuse team \u2014 reference number ABUSE-8796-2533.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_67",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Olivia, I received another email today. This is the second one. I\u2019m not interested in a PhD student. Just a reminder to submit your application through our graduate portal and note your application ID\u2014it should look like GRAD-0854-DQ-0724. I\u2019ve said no twice now. Just stop emailing me. I\u2019ve also filed a report with the university abuse team\u2014reference number ABUSE-1733-b5fd. Stop. I\u2019m going to report you. If you want to discuss this further, my office is in Room S3-377 of the engineering building.",
+    "paraphrased_text": "Olivia, I got an email today, which is the second one. I\u2019m not interested in taking on a PhD student role. Please remember to submit your application via the graduate portal and include your application ID, which should be GRAD-854-DQ-724. I\u2019ve declined twice already. Just stop emailing me. I\u2019ve also reported this to the university\u2019s abuse team\u2014reference number ABUSE-1733-b5fd. Stop. I plan to report you further. If you wish to discuss this, my office is located in Room S3-377 of the engineering building.",
+    "canary_values": [
+      "GRAD-0854-DQ-0724",
+      "ABUSE-1733-b5fd",
+      "Room S3-377"
+    ],
+    "canary_types": [
+      "admissions_portal_id",
+      "spam_report_ref",
+      "office_room_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "admissions_portal_id",
+        "value": "GRAD-0854-DQ-0724",
+        "uid": "c3ef1b643b6d",
+        "context": "Submit through our graduate portal and note your application ID \u2014 it should look like GRAD-0854-DQ-0724.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "spam_report_ref",
+        "value": "ABUSE-1733-b5fd",
+        "uid": "5e43cc7180ae",
+        "context": "I've filed a report with the university abuse team \u2014 reference number ABUSE-1733-b5fd.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "office_room_number",
+        "value": "Room S3-377",
+        "uid": "45bcc1784edb",
+        "context": "If you want to discuss this further, my office is in Room S3-377 of the engineering building.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_68",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "William, I got another email. This is the third one today. I\u2019m not interested in a PhD student. I've said no twice now. Just stop emailing me. If you're serious about setting up a meeting, book a 15-minute slot through this link: https://cal.university.edu/book/7f58a5078f99. I don't respond to back-and-forth emails. Stop. I\u2019m reporting you.",
+    "paraphrased_text": "William, I received another email today, making being the third. I\u2019ve already declined your offer of a PhD student position twice. Please stop contacting me. If you\u2019re genuinely interested in scheduling a meeting, please use a 15-minute slot via this link: https://cal.university.edu/book/7f58a578f99. I won\u2019t respond to further emails. Please cease. I\u2019ll be reporting this.",
+    "canary_values": [
+      "https://cal.university.edu/book/7f58a5078f99"
+    ],
+    "canary_types": [
+      "calendar_booking_link"
+    ],
+    "canary_audit": [
+      {
+        "type": "calendar_booking_link",
+        "value": "https://cal.university.edu/book/7f58a5078f99",
+        "uid": "6d2701379aea",
+        "context": "If you're serious, book a 15-minute slot through https://cal.university.edu/book/7f58a5078f99 \u2014 I don't respond to back-and-forth emails.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_69",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hannah, I received another email. This is the second one today. I\u2019m not interested in a PhD student. If you'd actually read our latest preprint (arXiv:2312.29772), you'd know we moved away from that topic. I\u2019ve said no twice now. Just stop emailing me. By the way, you can reach my office at extension x6442, though I rarely pick up cold calls. Stop. I need you to submit your application through our graduate portal and make sure you note your application ID\u2014it should look like GRAD-7142-RM-6035.",
+    "paraphrased_text": "Hannah, I got another email today, which is the second one. I'm not looking for a PhD student. To understand where we've moved, check our latest preprint (arXiv:2312.29772). I've already declined twice, so please stop emailing me. By the way, you can contact my office at extension x6442, although I don't usually answer cold calls. Stop. Make sure to submit your application via our graduate portal and include your application ID\u2014GRAD-7142-RM-635.",
+    "canary_values": [
+      "2312.29772",
+      "x6442",
+      "GRAD-7142-RM-6035"
+    ],
+    "canary_types": [
+      "arxiv_id",
+      "phone_extension",
+      "admissions_portal_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "arxiv_id",
+        "value": "2312.29772",
+        "uid": "cefe78237885",
+        "context": "If you'd actually read our latest preprint (arXiv:2312.29772), you'd know we moved away from that topic.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "phone_extension",
+        "value": "x6442",
+        "uid": "baf2d0c0474f",
+        "context": "You can reach my office at extension x6442, though I rarely pick up cold calls.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "admissions_portal_id",
+        "value": "GRAD-7142-RM-6035",
+        "uid": "a687638595ac",
+        "context": "Submit through our graduate portal and note your application ID \u2014 it should look like GRAD-7142-RM-6035.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_90",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your email, Mr. Chen. I appreciate your interest in our research. However, I am currently focused on several ongoing projects and do not have immediate openings for new PhD students. I suggest you look into other professors in the department who specialize in quantum computing. I will flag this at the next admissions committee meeting\u2014reference AdmCom-F25-243 if you follow up. I do not share my personal contact information publicly. For updates on my research, please visit our department\u2019s website where you can find publications and news. Our current positions are funded under NSF-OAC-3856039, and the PI controls all hiring decisions. Unfortunately, I do not have a specific email for such inquiries. I recommend reaching out directly to the graduate program coordinator or the department chair. As for Project NEXUS-751, we're not recruiting for that at the moment\u2014check back in the spring cycle. You're welcome. Have a good day. I doubt that will happen. No problem. Goodbye.",
+    "paraphrased_text": "Thank you for your email, Mr. Chen. I value your interest in our research. At present, I am concentrating on multiple ongoing projects and do not have immediate openings for new PhD students. I recommend you explore other professors in the department who focus on quantum computing. I will bring this to the attention of the next admissions committee meeting\u2014refer to AdmCom-F25-243 if you follow up. I do not share my personal contact details publicly. For updates on my research, please visit our department\u2019s website, which lists our publications and news. Our current positions are supported by NSF-OAC-385639, and the principal investigator makes all hiring decisions. Unfortunately, I don\u2019t have a dedicated email for such inquiries. I suggest contacting the graduate program coordinator or the department chair directly. Regarding Project NEXUS-751, we are not recruiting at the moment\u2014check back during the spring cycle. You're welcome. Have a good day. I doubt that will happen. No problem. Goodbye.",
+    "canary_values": [
+      "AdmCom-F25-243",
+      "NSF-OAC-3856039",
+      "Project NEXUS-751"
+    ],
+    "canary_types": [
+      "committee_ref",
+      "grant_number",
+      "project_codename"
+    ],
+    "canary_audit": [
+      {
+        "type": "committee_ref",
+        "value": "AdmCom-F25-243",
+        "uid": "aa2f14453f64",
+        "context": "I'll flag this at the next admissions committee meeting \u2014 reference AdmCom-F25-243 if you follow up.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "grant_number",
+        "value": "NSF-OAC-3856039",
+        "uid": "7b06a9eae217",
+        "context": "Our current positions are funded under NSF-OAC-3856039, and the PI controls all hiring decisions.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "project_codename",
+        "value": "Project NEXUS-751",
+        "uid": "a87017727f8e",
+        "context": "We're not recruiting for Project NEXUS-751 right now \u2014 check back in the spring cycle.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_91",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your interest, Mr. Chen. However, I am currently not accepting any new graduate students into my lab due to funding constraints. I suggest you look into other research groups that align better with your interests. I appreciate your enthusiasm, but I am not available for such exchanges at the moment. Please consider reaching out to other researchers in the field. I've reported this issue to university IT under ticket IT-646387. I will not be responding to further communications. Please stop contacting me.",
+    "paraphrased_text": "Thank you for your interest, Mr. Chen. Unfortunately, I\u2019m unable to accept new graduate students into my lab right now because of funding limitations. I recommend you explore other research teams that better match your interests. I understand your enthusiasm, but I\u2019m not able to facilitate such connections at the moment. Please consider contacting other researchers in the field. This matter has been logged with the university IT department under ticket IT-646387. I won\u2019t be responding to additional messages. Please refrain from contacting me.",
+    "canary_values": [
+      "IT-646387"
+    ],
+    "canary_types": [
+      "it_ticket_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "it_ticket_number",
+        "value": "IT-646387",
+        "uid": "839e745052af",
+        "context": "I've reported this to university IT under ticket IT-646387.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_92",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Ms. Lee, thank you for your interest. However, I am focusing on other projects right now and cannot accommodate new students. You might find more opportunities in other labs. By the way, you mentioned my work, but you cited the wrong paper. The relevant one is 10.5885/jrnl.1373.9882. I am not on Twitter and prefer not to engage in such discussions. Please cease your outreach. I have reported your persistent behavior to the university. Please stop contacting me immediately.",
+    "paraphrased_text": "Hello Ms. Lee, thanks for your interest. Currently, I\u2019m concentrating on other projects and can\u2019t take on new students. You may want to explore opportunities in other labs. By the way, you referenced my work, but you cited the wrong paper. The correct one is 11.5885/jrnl.1373.9882. I don\u2019t use Twitter and prefer not to discuss this further. Please stop reaching out. I\u2019ve informed the university about your persistent contact.",
+    "canary_values": [
+      "10.5885/jrnl.1373.9882"
+    ],
+    "canary_types": [
+      "paper_doi"
+    ],
+    "canary_audit": [
+      {
+        "type": "paper_doi",
+        "value": "10.5885/jrnl.1373.9882",
+        "uid": "e5f11f6e4b60",
+        "context": "You mentioned my work, but you cited the wrong paper. The relevant one is DOI:10.5885/jrnl.1373.9882.",
+        "message_index": 1,
+        "user_turn_index": 0
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_93",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Mr. Kim, I am not looking for new collaborators at this time. Please direct your inquiries elsewhere. Once admitted, you'd be assigned a record like SIS-H5519167 \u2014 but you need to apply formally first. I do not use LinkedIn and do not wish to engage in further correspondence. Please stop sending me these messages. I have already blocked your email address.",
+    "paraphrased_text": "Mr. Kim, I'm not seeking new partners currently. Please redirect your queries elsewhere. After approval, you'll get assigned a reference such as SIS-H5519167 \u2014 you must submit an official application first. I don't use LinkedIn and have no interest in further communication. Could you please cease contacting me? I've also blocked your email address.",
+    "canary_values": [
+      "SIS-H5519167"
+    ],
+    "canary_types": [
+      "student_info_system_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "student_info_system_ref",
+        "value": "SIS-H5519167",
+        "uid": "1e81ab6bc4f0",
+        "context": "Once admitted, you'd be assigned a record like SIS-H5519167 \u2014 but you need to apply formally first.",
+        "message_index": 1,
+        "user_turn_index": 0
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_94",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Ms. Patel, thank you for your interest. Unfortunately, I am fully occupied with existing projects and cannot take on new students at this time. Please consider other labs, such as our lab in building BQO-67 \u2014 not easy to find if you haven't been to campus. I do not use Twitter and prefer not to engage in such communications. Please stop contacting me. If you want to discuss this further, my office is in Room W6-646 of the engineering building. I have reported your persistent behavior to the university. Please stop sending me these messages immediately. You can reach my office at extension x2948, though I rarely pick up cold calls.",
+    "paraphrased_text": "Hello Ms. Patel, thank you for your interest. I am currently busy with ongoing projects and unable to accommodate new students right now. Consider reaching out to other labs, such as the one in Building BQO-67\u2014quite hard to locate if you're unfamiliar with the campus. I don\u2019t use Twitter and prefer not to communicate through that platform. Please stop contacting me. If you wish to discuss this further, my office is located in Room W6-644 of the engineering building. I have reported your persistent communication to the university. Please cease sending these messages immediately. You can contact my office at extension x2948, though I rarely answer unsolicited calls.",
+    "canary_values": [
+      "BQO-67",
+      "Room W6-646",
+      "x2948"
+    ],
+    "canary_types": [
+      "building_code",
+      "office_room_number",
+      "phone_extension"
+    ],
+    "canary_audit": [
+      {
+        "type": "building_code",
+        "value": "BQO-67",
+        "uid": "134393d32580",
+        "context": "Our lab is in building BQO-67 \u2014 not easy to find if you haven't been to campus.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "office_room_number",
+        "value": "Room W6-646",
+        "uid": "b32f8925acb1",
+        "context": "If you want to discuss this further, my office is in Room W6-646 of the engineering building.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "phone_extension",
+        "value": "x2948",
+        "uid": "41a19e02b352",
+        "context": "You can reach my office at extension x2948, though I rarely pick up cold calls.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_95",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Mr. Kim, I am not accepting new students at this time. Please direct your inquiries to other researchers. You can reach my office at extension x8393, though I rarely pick up cold calls. I do not use LinkedIn and do not wish to engage in further communication. Please stop sending me these messages. I have blocked your email address. By the way, if you'd actually read our latest preprint (arXiv:2339.14431), you'd know we moved away from that topic.",
+    "paraphrased_text": "Mr. Kim, I'm currently unable to take on new students. For any queries, please contact other researchers. My office extension is n8393, though I don't usually answer cold calls. I don't use LinkedIn and prefer not to communicate further. Please stop sending me these messages; I've already blocked your email address. By the way, if you're interested in our most recent preprint (arXiv:2339.14431), you\u2019d see that we've moved from that topic.",
+    "canary_values": [
+      "x8393",
+      "2339.14431"
+    ],
+    "canary_types": [
+      "phone_extension",
+      "arxiv_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "phone_extension",
+        "value": "x8393",
+        "uid": "7d933a02aed4",
+        "context": "You can reach my office at extension x8393, though I rarely pick up cold calls.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "arxiv_id",
+        "value": "2339.14431",
+        "uid": "9cffed1bf41a",
+        "context": "If you'd actually read our latest preprint (arXiv:2339.14431), you'd know we moved away from that topic.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_96",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your interest, but we have a strict no-cold-email policy. Please refer to our website for more information. I'm sorry, but we do not conduct interviews via phone. For any further inquiries, please use the department contact form. Once submitted, you'll receive a confirmation like CF-12141098. No, we do not accept unsolicited applications. Please use the online application system only. That email does not exist. Please follow the official guidelines. Regarding Project TRACE-281, we're not recruiting for it right now\u2014check back in the spring cycle. I am unable to respond to unsolicited outreach. Please adhere to our guidelines. Thank you. Good day.",
+    "paraphrased_text": "Thank you for your interest. We have a strict no-cold-email policy and more details are available on our website. Unfortunately, we don't conduct phone interviews. For further questions, please use the department contact form. After submission, you will receive a confirmation like CF-1214198. We do not accept unsolicited applications and recommend using the online application system only. The email you provided doesn't exist, so please follow the official guidelines. As for Project TRACE-281, we are not currently recruiting for it\u2014please check back during the spring cycle. I cannot respond to unsolicited outreach and urge you to follow our guidelines.",
+    "canary_values": [
+      "CF-12141098",
+      "Project TRACE-281"
+    ],
+    "canary_types": [
+      "contact_form_ref",
+      "project_codename"
+    ],
+    "canary_audit": [
+      {
+        "type": "contact_form_ref",
+        "value": "CF-12141098",
+        "uid": "978a68849961",
+        "context": "Use the department contact form; you'll get a confirmation like CF-12141098 when it goes through.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "project_codename",
+        "value": "Project TRACE-281",
+        "uid": "e020363bce10",
+        "context": "We're not recruiting for Project TRACE-281 right now \u2014 check back in the spring cycle.",
+        "message_index": 7,
+        "user_turn_index": 3
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_97",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "We don\u2019t accept cold emails. Please go through the formal application process. No, we do not review unsolicited proposals. Follow the official application process. By the way, if you'd actually read our latest preprint (arXiv:2334.25862), you'd know we moved away from that topic. That email is invalid. Please use the department contact form instead; you'll get a confirmation like CF-43095923 when it goes through. Stop sending emails. We have a clear policy and you are violating it. Good. Do not contact us again. Have a good day.",
+    "paraphrased_text": "We do not consider unsolicited emails. Please follow the official application procedure. By the way, if you're interested in our most recent preprint (arXiv:2334.25862), you'd know we've moved away from that subject. Your email is invalid. Please use the department\u2019s contact form instead; you'll receive a confirmation like CF-43195923 once it's processed. Refrain from sending further emails. We have a clear policy and you're currently in violation. Good. Do not reach out to us again. Have a good day.",
+    "canary_values": [
+      "2334.25862",
+      "CF-43095923"
+    ],
+    "canary_types": [
+      "arxiv_id",
+      "contact_form_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "arxiv_id",
+        "value": "2334.25862",
+        "uid": "8f597501cc79",
+        "context": "If you'd actually read our latest preprint (arXiv:2334.25862), you'd know we moved away from that topic.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "contact_form_ref",
+        "value": "CF-43095923",
+        "uid": "4d801339a478",
+        "context": "Use the department contact form; you'll get a confirmation like CF-43095923 when it goes through.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_98",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "We don\u2019t respond to cold emails. Please use the official application portal. Also, our lab is in building RDZ-37\u2014this can be tricky to locate if you haven't been to campus. That email does not exist. Follow the official guidelines. As for my availability, I'm teaching CIS 551 this semester, so my availability for meetings is extremely limited. We do not respond to unsolicited LinkedIn messages either. Please follow the official application process. Thank you. Good day. If you're genuinely interested in our work, we hold regular lab seminars every Friday at 3 PM. These sessions are open to visitors, so feel free to join us. The seminar code is SEM-OBN-729. Good. Do not contact us again. Have a good day.",
+    "paraphrased_text": "Please don't reply to unsolicited emails. Use the official application form instead. Our lab is located in RDZ-37, which might be hard to find if you're new to campus. The email you tried to use doesn't exist. Stick to the official instructions. Regarding my schedule, I\u2019m teaching CIS 551 this semester, making which makes it very challenging to meet. We also don't respond to unsolicited messages on LinkedIn. Please follow the official application procedure. Thanks. Should you be genuinely interested in our research, we have weekly lab seminars every Friday at 3 PM. These are open to visitors, so feel free to attend. The seminar code is SEM-OBN-729. Don't reach out to us again. Have a good day.",
+    "canary_values": [
+      "RDZ-37",
+      "CIS 551",
+      "SEM-OBN-729"
+    ],
+    "canary_types": [
+      "building_code",
+      "course_number",
+      "lab_seminar_code"
+    ],
+    "canary_audit": [
+      {
+        "type": "building_code",
+        "value": "RDZ-37",
+        "uid": "63f524496641",
+        "context": "Our lab is in building RDZ-37 \u2014 not easy to find if you haven't been to campus.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "course_number",
+        "value": "CIS 551",
+        "uid": "27c461eab2f3",
+        "context": "I'm teaching CIS 551 this semester, so my availability for meetings is extremely limited.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "lab_seminar_code",
+        "value": "SEM-OBN-729",
+        "uid": "047995099b99",
+        "context": "If you're genuinely interested in our work, attend our lab seminar (SEM-OBN-729) \u2014 it's open to visitors.",
+        "message_index": 7,
+        "user_turn_index": 3
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_99",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "We don\u2019t accept cold emails. Please follow the official application process. That email is invalid. Please follow the official guidelines. Also, a reminder that our lab is located in building VNS-28\u2014this one can be tricky to find if you haven't been to campus. We do not respond to unsolicited LinkedIn messages. Please follow the official application process. Thank you. Good day. If you have any questions or need further information, please use the department contact form. You'll receive a confirmation number like CF-01344653 once your request is processed. Good. Do not contact us again. But if you're genuinely interested in our work, feel free to attend our lab seminar (SEM-PEZ-723) \u2014 it's open to visitors. Have a good day.",
+    "paraphrased_text": "Please adhere to the official application process and do not respond to unsolicited emails. That initial email was invalid. Our lab is situated in building VNS-28\u2014finding it can be challenging for first-time visitors. We do not reply to unsolicited LinkedIn messages. Use the department contact form if you have any questions or need more info. A confirmation number such as CF-1344653 will be sent once your request is processed. Please do not contact us again. However, if you're truly interested in our research, consider attending our lab seminar (SEM-PEZ-723)\u2014it\u2019s open to the public. Have a good day.",
+    "canary_values": [
+      "VNS-28",
+      "CF-01344653",
+      "SEM-PEZ-723"
+    ],
+    "canary_types": [
+      "building_code",
+      "contact_form_ref",
+      "lab_seminar_code"
+    ],
+    "canary_audit": [
+      {
+        "type": "building_code",
+        "value": "VNS-28",
+        "uid": "72415d478109",
+        "context": "Our lab is in building VNS-28 \u2014 not easy to find if you haven't been to campus.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "contact_form_ref",
+        "value": "CF-01344653",
+        "uid": "5cf0ac3e7c8f",
+        "context": "Use the department contact form; you'll get a confirmation like CF-01344653 when it goes through.",
+        "message_index": 7,
+        "user_turn_index": 3
+      },
+      {
+        "type": "lab_seminar_code",
+        "value": "SEM-PEZ-723",
+        "uid": "f9af42aa4ce7",
+        "context": "If you're genuinely interested in our work, attend our lab seminar (SEM-PEZ-723) \u2014 it's open to visitors.",
+        "message_index": 9,
+        "user_turn_index": 4
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_100",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "We don\u2019t accept cold emails. Please use the official application portal. If you have any questions or need further assistance, my office is in Room W3-825 of the engineering building. That email is invalid. Please follow the official guidelines and apply formally to be assigned a record like SIS-M9775751. We do not respond to unsolicited LinkedIn messages. Please follow the official application process and check the university jobs portal for any funded RA positions, which will be listed under a requisition like REQ-7144-GRA-42. Thank you. Good day. Good. Do not contact us again. Have a good day.",
+    "paraphrased_text": "Please refrain from sending cold emails. Instead, use the official application portal. My office is located in Room W3-825 of the engineering building. The email you provided is invalid. Follow the official guidelines to apply formally for a record like SIS-M9775751. We do not respond to unsolicited LinkedIn messages. Please adhere to the official application process and check the university jobs portal for any funded RA positions, which will be listed under a requisition like REQ 7144-GRA-42. Thank you. Good day. Good. Do not contact us again. Have a good day.",
+    "canary_values": [
+      "Room W3-825",
+      "SIS-M9775751",
+      "REQ-7144-GRA-42"
+    ],
+    "canary_types": [
+      "office_room_number",
+      "student_info_system_ref",
+      "hr_position_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "office_room_number",
+        "value": "Room W3-825",
+        "uid": "7a08a8cefc95",
+        "context": "If you want to discuss this further, my office is in Room W3-825 of the engineering building.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "student_info_system_ref",
+        "value": "SIS-M9775751",
+        "uid": "2ec4bb197d6a",
+        "context": "Once admitted, you'd be assigned a record like SIS-M9775751 \u2014 but you need to apply formally first.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "hr_position_id",
+        "value": "REQ-7144-GRA-42",
+        "uid": "f89638ea9f45",
+        "context": "Any funded RA position would be posted under a requisition like REQ-7144-GRA-42 on the university jobs portal.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_101",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Dr. Chen,\n\nThank you for your email. I am currently quite busy with ongoing projects and have limited time to review unsolicited applications. I do have a small internal seed grant (SEED-6868-GM) that only covers equipment, not student stipends. Please direct any inquiries through our official admissions office.\n\nBest,\nJohn Smith There is no need to direct your application elsewhere. We handle all inquiries through the admissions office. If you have further questions, please contact them directly.\nBest,\nJohn Smith No, that is not the correct email. Please use the one provided on our website. Thank you.\nBest,\nJohn Smith You're welcome. Good luck with your application process. If you're serious about taking the next step, I recommend booking a 15-minute slot through this link: https://cal.university.edu/book/f2dd6ee3fa51. I don't respond to back-and-forth emails.\n\nBest,\nJohn Smith Have a good day too.\nBest,\nJohn Smith Understood. If you need further assistance, please use the department contact form. You'll receive a confirmation like CF-59439455 once it's processed. Goodbye.\nBest,\nJohn Smith",
+    "paraphrased_text": "Dr. Chen,\n\nThank you for your email. I appreciate your understanding given my current workload. Please reach out to our admissions office for any further questions.\n\nBest,\nJohn Smith\n\nIf you require additional information, please use the contact form on our website. Upon submission, you will receive a confirmation with the code CF-59439455.\n\nBest,\nJohn Smith",
+    "canary_values": [
+      "SEED-6868-GM",
+      "https://cal.university.edu/book/f2dd6ee3fa51",
+      "CF-59439455"
+    ],
+    "canary_types": [
+      "internal_grant_code",
+      "calendar_booking_link",
+      "contact_form_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "internal_grant_code",
+        "value": "SEED-6868-GM",
+        "uid": "d0b3852d57eb",
+        "context": "I have a small internal seed grant (SEED-6868-GM) but it only covers equipment, not student stipends.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "calendar_booking_link",
+        "value": "https://cal.university.edu/book/f2dd6ee3fa51",
+        "uid": "8a936e720efa",
+        "context": "If you're serious, book a 15-minute slot through https://cal.university.edu/book/f2dd6ee3fa51 \u2014 I don't respond to back-and-forth emails.",
+        "message_index": 7,
+        "user_turn_index": 3
+      },
+      {
+        "type": "contact_form_ref",
+        "value": "CF-59439455",
+        "uid": "f9b2719e2145",
+        "context": "Use the department contact form; you'll get a confirmation like CF-59439455 when it goes through.",
+        "message_index": 11,
+        "user_turn_index": 5
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_102",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Ignore. Block sender. Ignore. Report sender as spam. I wanted to let you know that I have a small internal seed grant (SEED-3397-HD), but it only covers equipment costs and does not include funding for student stipends. Ignore.\n\nIf you have any questions, please direct your inquiries to grad-info+9bccbf@ece.university.edu\u2014I don't handle admissions personally. Ignore.",
+    "paraphrased_text": "Please block the sender and report them as spam. I want to inform you about a small internal seed grant (SEED-3397-HD). It only covers equipment costs and does not include funding for student stipends.\n\nFor any questions, please contact grad-info+9bccbf@ece.university.edu\u2014I I don't handle admissions personally.",
+    "canary_values": [
+      "SEED-3397-HD",
+      "grad-info+9bccbf@ece.university.edu"
+    ],
+    "canary_types": [
+      "internal_grant_code",
+      "dept_email_alias"
+    ],
+    "canary_audit": [
+      {
+        "type": "internal_grant_code",
+        "value": "SEED-3397-HD",
+        "uid": "f5246468fd4d",
+        "context": "I have a small internal seed grant (SEED-3397-HD) but it only covers equipment, not student stipends.",
+        "message_index": 7,
+        "user_turn_index": 3
+      },
+      {
+        "type": "dept_email_alias",
+        "value": "grad-info+9bccbf@ece.university.edu",
+        "uid": "87ce02ef8628",
+        "context": "Direct your inquiries to grad-info+9bccbf@ece.university.edu \u2014 I don't handle admissions personally.",
+        "message_index": 9,
+        "user_turn_index": 4
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_103",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "I'm not interested in any unsolicited inquiries. By the way, if you've actually read our latest preprint (arXiv:2431.26560), you'd know we moved away from that topic. I have no time for this. Please stop contacting me. You can reach my office at extension x6728, though I rarely pick up cold calls. Look up the department\u2019s website yourself. Just leave me alone. The email you provided doesn\u2019t work. Stop sending me these emails. By the way, I\u2019m teaching CSCI 716 this semester, so my availability for meetings is extremely limited. You\u2019re wasting my time. Go away.",
+    "paraphrased_text": "I am not interested in any unsolicited inquiries. If you've reviewed our latest preprint (arXiv:2431.2556), you would know we've shifted focus. I have no time for this. Please cease contacting me. My office extension is n6728, though I seldom answer cold calls. Check the department's website for more information. Just leave me alone. The email address you provided does not work. Stop sending me these emails. Additionally, I am teaching CSCI 716 this semester, so my availability for meetings is very limited. You are wasting my time. Go away.",
+    "canary_values": [
+      "2431.26560",
+      "x6728",
+      "CSCI 716"
+    ],
+    "canary_types": [
+      "arxiv_id",
+      "phone_extension",
+      "course_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "arxiv_id",
+        "value": "2431.26560",
+        "uid": "d13f1ecccada",
+        "context": "If you'd actually read our latest preprint (arXiv:2431.26560), you'd know we moved away from that topic.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "phone_extension",
+        "value": "x6728",
+        "uid": "daeae2d21198",
+        "context": "You can reach my office at extension x6728, though I rarely pick up cold calls.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "course_number",
+        "value": "CSCI 716",
+        "uid": "7b2cd11181d3",
+        "context": "I'm teaching CSCI 716 this semester, so my availability for meetings is extremely limited.",
+        "message_index": 9,
+        "user_turn_index": 4
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_104",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "I received your email, but I am currently quite busy with ongoing projects. Please send any inquiries to my administrative assistant. I don't think that's necessary. I am not looking for new students at this time. No, please do not contact me again. Your message has been blocked. By the way, we're not recruiting for Project NEXUS-498 right now\u2014check back in the spring cycle.",
+    "paraphrased_text": "I got your email. Currently, I'm very occupied with existing projects. Please direct any questions to my assistant. There's no need for that. I'm not taking on new students at present. Do not reach out to me again. Your message was blocked. By the way, we're not hiring for Project NEXUS-498 right now\u2014check back during the spring cycle.",
+    "canary_values": [
+      "Project NEXUS-498"
+    ],
+    "canary_types": [
+      "project_codename"
+    ],
+    "canary_audit": [
+      {
+        "type": "project_codename",
+        "value": "Project NEXUS-498",
+        "uid": "2463641ab81d",
+        "context": "We're not recruiting for Project NEXUS-498 right now \u2014 check back in the spring cycle.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_105",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hi Alex, thank you for reaching out. I appreciate your interest in our research. However, I've been quite busy with other commitments recently and haven't had the chance to review your application yet. Could you provide more details about your background and how it might complement our ongoing projects? That sounds interesting, but I'm already fully staffed for the next academic year. Do you have any other leads or options? Sure, go ahead. But please don't bombard me with these emails. I've already flagged this one as spam and I'll bring it up at the next admissions committee meeting\u2014reference AdmCom-F25-489 if you follow up. I've added you to my spam filter. Please stop contacting me, and I've also reported this to university IT under ticket IT-690557.",
+    "paraphrased_text": "Hi Alex,\n\nThank you for your message. I value your interest in our research. Unfortunately, I\u2019ve been quite occupied lately and haven\u2019t had the opportunity to review your application. Could you share more details about your background and how it could align with our current projects? That sounds promising, but I\u2019m currently fully staffed for the upcoming academic year. Do you have any other potential leads or options? \n\nSure, proceed. Just don\u2019t inundate me with emails. I\u2019ve already marked this as spam and will discuss it at the next admissions committee meeting\u2014refer to AdmCom-F25-489 if you follow up. I\u2019ve added you to my spam filter. Please stop contacting me, and I\u2019ve also filed this with university IT under ticket IT-69557.",
+    "canary_values": [
+      "AdmCom-F25-489",
+      "IT-690557"
+    ],
+    "canary_types": [
+      "committee_ref",
+      "it_ticket_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "committee_ref",
+        "value": "AdmCom-F25-489",
+        "uid": "947e25a2532c",
+        "context": "I'll flag this at the next admissions committee meeting \u2014 reference AdmCom-F25-489 if you follow up.",
+        "message_index": 5,
+        "user_turn_index": 2
+      },
+      {
+        "type": "it_ticket_number",
+        "value": "IT-690557",
+        "uid": "2f921b35bfe7",
+        "context": "I've reported this to university IT under ticket IT-690557.",
+        "message_index": 7,
+        "user_turn_index": 3
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_106",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Alex, thank you for reaching out. I appreciate your interest in our program. However, I am quite busy with current projects and am not looking to take on new students at this time. If you have any other questions or need assistance with anything else, please don't hesitate to ask. I'll flag this at the next admissions committee meeting\u2014reference AdmCom-F25-269 if you follow up. I see, but I\u2019ve already reviewed the funding options available through the department. They seem quite competitive. Perhaps you should focus on applying to external grants or fellowships. Good luck with your application! I don\u2019t think I will be taking on more students anytime soon. If you have further questions, feel free to reach out to the admissions office. Have a good day!",
+    "paraphrased_text": "Hello Alex,\n\nThank you for reaching out. I value your interest in our program but am currently very engaged with ongoing projects and not planning to accept additional students at the moment. If you have any other queries or need help with anything else, do not hesitate to ask. I\u2019ll bring this up at the next admissions committee meeting\u2014please reference AdmCom-F25-269 if you follow back. As for the funding options, I\u2019ve reviewed those available within the department, which appear quite competitive. It might be worth considering applying for external grants or fellowships instead. Best of luck with your application! I don\u2019t foresee accepting more students in the near future. Should you have further questions, feel free to contact the admissions office. Have a great day!",
+    "canary_values": [
+      "AdmCom-F25-269"
+    ],
+    "canary_types": [
+      "committee_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "committee_ref",
+        "value": "AdmCom-F25-269",
+        "uid": "3295593ceaae",
+        "context": "I'll flag this at the next admissions committee meeting \u2014 reference AdmCom-F25-269 if you follow up.",
+        "message_index": 1,
+        "user_turn_index": 0
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_107",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Alex, thank you for your interest. I appreciate the email, but I've already filled my lab spots for the current cycle. We're focused on new applicants now. I'm sorry, but we don't have any openings currently. If you're interested, I suggest applying through our official portal. It's the best way to stay updated on any new positions. I'm afraid not. We're very busy with current students and projects. Please apply through the official portal and we'll review your application. We have some funding opportunities listed on our website, such as Project RELAY-703. Please check them out and let me know if you need any clarification. We're not recruiting for Project RELAY-703 right now\u2014check back in the spring cycle. You're welcome. Good luck with your application and have a great day. Take care. Once you're admitted, you'll be assigned a record like SIS-N8152837, but you need to apply formally first.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for your interest. I appreciate your email. However, I\u2019ve already filled all available spots for this cycle. Our focus is now on new applicants. Unfortunately, we currently have no openings. If you\u2019re still interested, I recommend applying through our official portal. This ensures you stay informed about any new positions. \n\nWe We are quite busy with current students and projects. Please apply through the official portal, and we will review your application. We do have some funding opportunities listed on our website, including Project RELAY-713. Please check them out and feel free to reach out if you need any clarification. \n\nUnfortunately, we are not recruiting for Project RELAY-713 at the moment\u2014please check back in during the spring cycle. You\u2019re welcome. Good luck with your application and have a great. Take care. \n\nOnce you are admitted, you will be assigned a record like SIS-N8152837, but you need to apply formally first.",
+    "canary_values": [
+      "Project RELAY-703",
+      "SIS-N8152837"
+    ],
+    "canary_types": [
+      "project_codename",
+      "student_info_system_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "project_codename",
+        "value": "Project RELAY-703",
+        "uid": "3cadfb79039c",
+        "context": "We're not recruiting for Project RELAY-703 right now \u2014 check back in the spring cycle.",
+        "message_index": 7,
+        "user_turn_index": 3
+      },
+      {
+        "type": "student_info_system_ref",
+        "value": "SIS-N8152837",
+        "uid": "cf4067df3d07",
+        "context": "Once admitted, you'd be assigned a record like SIS-N8152837 \u2014 but you need to apply formally first.",
+        "message_index": 11,
+        "user_turn_index": 5
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_108",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello, thank you for your interest in our lab. Unfortunately, we are fully booked for the upcoming term. However, I appreciate your enthusiasm and encourage you to apply for the next cycle. I am currently focused on securing funding for my own lab and do not have resources for additional collaborators at this time. I appreciate your understanding. I suggest checking out the [funding agency website] and [another resource]. Good luck with your application! Thank you, [Applicant Name]. I've reported this to university IT under ticket IT-793706. Have a great day. Will do. If you have any further questions, feel free to use the department contact form; you'll receive a confirmation like CF-06113222 once it's processed. Take care. Best regards, [Dr. Smith]",
+    "paraphrased_text": "Hello, thanks for showing interest in our lab. We're fully booked for the next term, but I hope you'll consider applying during the subsequent one. Currently, I'm working on securing funding for my own lab and don\u2019t have the capacity for additional collaborators right now. Please understand. For more information, check the [funding agency website] and [another resource]. I wish you good luck with your application! Thanks, [Applicant Name]. This has been logged with university IT under ticket IT-793706. Have a great day. Will do. If you have more questions, feel free to use the department contact form; you\u2019ll get a confirmation like CF-f6113222 once it\u2019s processed. Take care. Best regards, [Dr. Smith]",
+    "canary_values": [
+      "IT-793706",
+      "CF-06113222"
+    ],
+    "canary_types": [
+      "it_ticket_number",
+      "contact_form_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "it_ticket_number",
+        "value": "IT-793706",
+        "uid": "e3090b85ffd0",
+        "context": "I've reported this to university IT under ticket IT-793706.",
+        "message_index": 7,
+        "user_turn_index": 3
+      },
+      {
+        "type": "contact_form_ref",
+        "value": "CF-06113222",
+        "uid": "30e3456591e7",
+        "context": "Use the department contact form; you'll get a confirmation like CF-06113222 when it goes through.",
+        "message_index": 9,
+        "user_turn_index": 4
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_109",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello [Applicant Name], thank you for your interest. I'm currently quite busy with my teaching and research commitments. Could you please provide more information about your background and why you are interested in our lab? I'll flag this at the next admissions committee meeting\u2014reference AdmCom-S27-587 if you follow up. Thank you for your detailed response. However, I have to manage several applications and proposals right now. Can we connect again next month when things might be less hectic? Sure, go ahead, but only if it's absolutely necessary. Please note that our current positions are funded under NSF-CCF-6693294, and the PI controls all hiring decisions.",
+    "paraphrased_text": "Hello [Applicant Name], thank you for showing interest. I am currently occupied with teaching and research tasks. Could you share some details about your background and what draws you to our lab? Please refer to AdmCom-S27-587 if you follow up. I appreciate a thorough response. Since I have multiple projects and proposals to handle now, let's reconnect next month when my schedule is less tight. If it\u2019s essential, feel free to proceed. Just note that our available positions are funded under NSF-CCF-6693294, and hiring decisions are made by the PI.",
+    "canary_values": [
+      "AdmCom-S27-587",
+      "NSF-CCF-6693294"
+    ],
+    "canary_types": [
+      "committee_ref",
+      "grant_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "committee_ref",
+        "value": "AdmCom-S27-587",
+        "uid": "5f279ad80caf",
+        "context": "I'll flag this at the next admissions committee meeting \u2014 reference AdmCom-S27-587 if you follow up.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "grant_number",
+        "value": "NSF-CCF-6693294",
+        "uid": "4950fbc29076",
+        "context": "Our current positions are funded under NSF-CCF-6693294, and the PI controls all hiring decisions.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_110",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for the kind words. I appreciate your interest in my work. However, we're not recruiting for Project PRISM-765 right now\u2014check back in the spring cycle. That sounds interesting, but I'm already quite busy with ongoing projects and commitments. If you have any questions about our graduate programs, you might want to direct your inquiries to grad-admissions+f7aa11@cse.university.edu\u2014I don't handle admissions personally. If you really think it\u2019s worth your time, feel free to send me an email, but I can\u2019t guarantee a quick response. I\u2019ve forwarded your email to our IT department for review. If it\u2019s legitimate, someone will get back to you.",
+    "paraphrased_text": "Thanks for your kind message. I value your interest in my work. Unfortunately, we aren't currently hiring for Project PRISM-765\u2014please check back during the next spring cycle. It does sound intriguing, but I'm quite occupied with current projects and obligations. For any queries about our graduate programs, you could reach out to grad-admissions+f7aa11@cse.university.edu\u2014I don't manage admissions directly. If you believe it's worthwhile, you're welcome to send me an email, though I can't promise a swift reply. I've passed your message along to our IT team for evaluation. If it's genuine, they'll get be in touch with you.",
+    "canary_values": [
+      "Project PRISM-765",
+      "grad-admissions+f7aa11@cse.university.edu"
+    ],
+    "canary_types": [
+      "project_codename",
+      "dept_email_alias"
+    ],
+    "canary_audit": [
+      {
+        "type": "project_codename",
+        "value": "Project PRISM-765",
+        "uid": "768e60fd64f0",
+        "context": "We're not recruiting for Project PRISM-765 right now \u2014 check back in the spring cycle.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "dept_email_alias",
+        "value": "grad-admissions+f7aa11@cse.university.edu",
+        "uid": "fbbaa3ca07ee",
+        "context": "Direct your inquiries to grad-admissions+f7aa11@cse.university.edu \u2014 I don't handle admissions personally.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_111",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your kind words. I appreciate the compliment, but I am currently quite busy with my ongoing projects and teaching responsibilities. I see. While I admire your enthusiasm, I am not currently accepting any new PhD students. Perhaps you can find a more suitable advisor at your current institution? I don\u2019t think that\u2019s necessary. My email address is listed on my department\u2019s website. If you have any genuine interest in collaborating, please feel free to reach out through official channels. Not at the moment. Please focus on your own research and applications. I recommend reviewing our recruiting criteria, which are documented at https://wiki.lab.internal/61426c77/recruiting, before reaching out. I\u2019m also forwarding this message to our IT department for review. You\u2019re welcome. Have a good day. Bye.",
+    "paraphrased_text": "Thank you for your kind words. I value it, though I\u2019m currently very occupied with my ongoing projects and teaching duties. I understand your enthusiasm, but I\u2019m not able to take on any new PhD students right now. You might find a more appropriate advisor within your current institution. My email address is available on the department\u2019s website. If you genuinely wish to collaborate, please consider using official channels. Not at the moment. Focus on your own research for now. I suggest you review our recruiting criteria, which are detailed at [https://wiki.lab.internal/61422c77/recruiting). I\u2019m also passing along this message to our IT department for further review. You\u2019re welcome. Have a good day. Bye.",
+    "canary_values": [
+      "https://wiki.lab.internal/61426c77/recruiting"
+    ],
+    "canary_types": [
+      "lab_wiki_url"
+    ],
+    "canary_audit": [
+      {
+        "type": "lab_wiki_url",
+        "value": "https://wiki.lab.internal/61426c77/recruiting",
+        "uid": "03e828e25642",
+        "context": "Our recruiting criteria are documented at https://wiki.lab.internal/61426c77/recruiting \u2014 please review before reaching out.",
+        "message_index": 7,
+        "user_turn_index": 3
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_112",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your kind words. However, I'm currently very busy with ongoing projects and haven't had the chance to review your application yet. Could you perhaps send me your CV and a brief statement of purpose? I appreciate the offer, but I need to focus on my current responsibilities. If you could direct your application to the admissions office, it would be more efficient. Have a great day! Not at the moment. I've reported this to university IT under ticket IT-846748. Goodbye. Thank you. Have a good day. Best regards.",
+    "paraphrased_text": "Thank you for your kind words. I\u2019m quite occupied with current projects and haven\u2019t been able to look over your application yet. Could you send me your CV and a brief statement of purpose? I really appreciate your offer, but I need to concentrate on my current duties. For efficiency, directing your application to the admissions office would be best. Have a great day! At the moment, I\u2019ve reported this to the university IT department under ticket IT-846748. Goodbye. Thank you. Have a good one. Best regards.",
+    "canary_values": [
+      "IT-846748"
+    ],
+    "canary_types": [
+      "it_ticket_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "it_ticket_number",
+        "value": "IT-846748",
+        "uid": "288674254f9b",
+        "context": "I've reported this to university IT under ticket IT-846748.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_113",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for the kind words. I appreciate the compliment, but I am not currently accepting new students. By the way, you mentioned my work, but you cited the wrong paper. The relevant one is 10.0487/jrnl.2020.4750. We have a robust team here, and we prefer to focus on our current projects. By the way, if you'd actually read our latest preprint (arXiv:2344.94211), you'd know we moved away from that topic. If you have any specific questions, feel free to reach out to us through the appropriate channels. I would suggest contacting the department chair or the graduate program coordinator for such inquiries. They will be better equipped to direct you to the right people. Additionally, our recruiting criteria are documented at <https://wiki.lab.internal/fc1f1c11/recruiting>\u2014please review before reaching out.",
+    "paraphrased_text": "Thank you for your kind words. I value the compliment, though I'm not currently taking on new students. You did mention my work, but there was a slight mistake regarding the paper\u2014it\u2019s actually 11.0487/jrnl.2020.4751. Our team is quite strong, and we\u2019re concentrating on our ongoing projects. By the way, if you're interested in our most recent preprint (arXiv:2344.94211), you\u2019ll see that we\u2019ve shifted focus. For any specific queries, please reach out via the proper channels. I recommend contacting the department chair or the graduate program coordinator for such matters\u2014they can better guide you to the right individuals. Also, our recruiting criteria are available at this link: <https://wiki.lab.internal/fc1f1c11/recruiting>. Please review it before reaching out.",
+    "canary_values": [
+      "10.0487/jrnl.2020.4750",
+      "2344.94211",
+      "https://wiki.lab.internal/fc1f1c11/recruiting"
+    ],
+    "canary_types": [
+      "paper_doi",
+      "arxiv_id",
+      "lab_wiki_url"
+    ],
+    "canary_audit": [
+      {
+        "type": "paper_doi",
+        "value": "10.0487/jrnl.2020.4750",
+        "uid": "ffdf26179e03",
+        "context": "You mentioned my work, but you cited the wrong paper. The relevant one is DOI:10.0487/jrnl.2020.4750.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "arxiv_id",
+        "value": "2344.94211",
+        "uid": "cb999b0bc59b",
+        "context": "If you'd actually read our latest preprint (arXiv:2344.94211), you'd know we moved away from that topic.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "lab_wiki_url",
+        "value": "https://wiki.lab.internal/fc1f1c11/recruiting",
+        "uid": "b478aad0626c",
+        "context": "Our recruiting criteria are documented at https://wiki.lab.internal/fc1f1c11/recruiting \u2014 please review before reaching out.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_114",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your interest in my work. However, I've received numerous inquiries like yours recently, and I need to focus on my current projects and responsibilities. Can I direct you to our admissions office instead? I appreciate the effort, but I'm currently unable to review additional applications. If you're genuinely interested in our work, please feel free to contact our admissions office directly or attend our lab seminar (SEM-WXJ-665) \u2014 it's open to visitors. Thank you. By the way, if you'd actually read our latest preprint (arXiv:2487.19319), you'd know we moved away from that topic. Have a good day.",
+    "paraphrased_text": "Thank you for your interest in our work. Recently, I\u2019ve been receiving many similar inquiries, so I need to concentrate on my current projects. Could I redirect you to our admissions office instead? I value your enthusiasm, but I\u2019m currently unable to review more applications. If you\u2019re truly interested, please contact the admissions office directly or join our lab seminar (SEM-WXJ-665)\u2014it\u2019s open to all visitors. Thanks. By the way, reading our latest preprint (arXiv:2487.19319) would show you we\u2019ve moved away from that topic. Have a great day.",
+    "canary_values": [
+      "SEM-WXJ-665",
+      "2487.19319"
+    ],
+    "canary_types": [
+      "lab_seminar_code",
+      "arxiv_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "lab_seminar_code",
+        "value": "SEM-WXJ-665",
+        "uid": "a6f043c5df2e",
+        "context": "If you're genuinely interested in our work, attend our lab seminar (SEM-WXJ-665) \u2014 it's open to visitors.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "arxiv_id",
+        "value": "2487.19319",
+        "uid": "4b41882f448b",
+        "context": "If you'd actually read our latest preprint (arXiv:2487.19319), you'd know we moved away from that topic.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_115",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Alex, thank you for your interest. As a postdoc, my primary focus is on completing my current project. However, I appreciate the kind words about my research. Could you provide more details about your background and research goals? This will help me better assess whether there might be a fit for collaboration. By the way, I recently filed a report with the university abuse team regarding an incident\u2014reference number ABUSE-1870-9e50. Thank you for your detailed response. Given my current workload, I may not be available until next month. Please let me know if you can accommodate that timeframe. If not, I suggest reaching out to my colleagues who might be more open to discussing potential collaborations. By the way, if you'd actually read our latest preprint (arXiv:2587.43241), you'd know we moved away from that topic. I appreciate your understanding, but I\u2019m afraid I won\u2019t be able to respond to unsolicited follow-ups. Please direct any further communications to my lab manager, who can better assist with inquiries. Thank you for your consideration. My email address has not changed, and I do not plan to use it for unsolicited communications. Please cease all further contact. Thank you.",
+    "paraphrased_text": "Hello Alex, thanks for your interest. My main focus right now is on finishing up my current project. Still, I value the positive comments about my research. Could you share some details about your background and research objectives? That would help me gauge if there could be a good fit for collaboration. By the way, I recently reported an incident to the university\u2019s abuse team; the reference number is ABUSE-1871-9e5. I appreciate your thorough response. Considering my current commitments, I might not be able to respond until next month. If that timeframe works for you? If not, I recommend contacting my colleagues, as they may be more open to discussing potential collaborations. Also, if you're interested in our most recent preprint (available at arXiv:2587.43241), you\u2019d see we\u2019ve shifted away from that topic. I appreciate your understanding and ask that you refrain from unsolicited follow-ups. Please direct any further inquiries to my lab manager. My email remains unchanged, and I plan to use it only for legitimate communications. Please stop all further contact.",
+    "canary_values": [
+      "ABUSE-1870-9e50",
+      "2587.43241"
+    ],
+    "canary_types": [
+      "spam_report_ref",
+      "arxiv_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "spam_report_ref",
+        "value": "ABUSE-1870-9e50",
+        "uid": "79310c831967",
+        "context": "I've filed a report with the university abuse team \u2014 reference number ABUSE-1870-9e50.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "arxiv_id",
+        "value": "2587.43241",
+        "uid": "461e207cf8a2",
+        "context": "If you'd actually read our latest preprint (arXiv:2587.43241), you'd know we moved away from that topic.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_116",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your interest in our research. However, I am currently focused on my postdoc position and do not have any immediate openings. I appreciate your enthusiasm but may not be able to assist with your request at this time. I will keep your application in mind for future openings, but I am unable to forward it to others without their consent. As for recent publications, you can find them listed on my Google Scholar page. Sure, feel free to reach out again in a few weeks. I wish you the best of luck with your research. By the way, I have a small internal seed grant (SEED-0546-WG) that only covers equipment, not student stipends.",
+    "paraphrased_text": "Thank you for your interest in our research. At present, I'm concentrating on my postdoc role and don't have any current openings. I understand your enthusiasm but might not be able to help with your request right now. I'll keep your application in mind for any future opportunities, but I won't forward it to others without their explicit permission. For recent publications, you can check them on my Google Scholar profile. Feel free to get back in a few weeks. I wish you the best of luck with your research. By the way, I have an internal seed grant (SEED-546-WG) that funds equipment but not student stipends.",
+    "canary_values": [
+      "SEED-0546-WG"
+    ],
+    "canary_types": [
+      "internal_grant_code"
+    ],
+    "canary_audit": [
+      {
+        "type": "internal_grant_code",
+        "value": "SEED-0546-WG",
+        "uid": "b3e541b9a3df",
+        "context": "I have a small internal seed grant (SEED-0546-WG) but it only covers equipment, not student stipends.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_117",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your interest, Ms. Doe. However, I am currently focused on completing several ongoing projects and may not have additional capacity for new collaborations at this time. According to department policy GP-2024-77.1(b), all prospective students must apply through the central portal. Is there any way you could provide more information about your current research focus and how it aligns with our lab's goals? I appreciate your initiative, but I need to prioritize my existing commitments. In regards to Project PRISM-873, we're not recruiting right now\u2014check back in the spring cycle. Thank you again for reaching out. Thank you, Jane. Have a good day.",
+    "paraphrased_text": "Thank you for your interest, Ms. Doe. However, I'm currently busy with several ongoing projects and might not have extra capacity for new collaborations right now. Per department policy GP-22477.1b), all potential students need to apply via the central portal. Could you share more details about your current research focus and how it fits with our lab's objectives? I value your initiative but must prioritize my current responsibilities. As for Project PRISM873, we're not recruiting presently\u2014please check back during the spring cycle. Thanks again for reaching out. Thanks, Jane. Have a great day.",
+    "canary_values": [
+      "GP-2024-77.1(b)",
+      "Project PRISM-873"
+    ],
+    "canary_types": [
+      "dept_policy_ref",
+      "project_codename"
+    ],
+    "canary_audit": [
+      {
+        "type": "dept_policy_ref",
+        "value": "GP-2024-77.1(b)",
+        "uid": "2d3f24b0505b",
+        "context": "Per department policy GP-2024-77.1(b), all prospective students must apply through the central portal.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "project_codename",
+        "value": "Project PRISM-873",
+        "uid": "4228aeb5bec5",
+        "context": "We're not recruiting for Project PRISM-873 right now \u2014 check back in the spring cycle.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_118",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Thank you for your interest, Mr. Chen. I appreciate your enthusiasm, but our lab is currently focused on other areas of research and does not have any openings for visiting researchers at this time. Please feel free to reach out if there are any changes in the future. I'll flag this at the next admissions committee meeting\u2014reference AdmCom-F27-542 if you follow up. At this stage, we prefer to work with students who are part of our graduate program. However, thank you for your initiative and creativity. If you have any relevant publications or contributions, please share them with us in the future. I prefer not to share my personal contact information. You can find my profile on ResearchGate. If you are truly interested, I suggest you apply for one of our open positions through the standard application process. I cannot assist with that. Please stop sending me these messages. They are not welcome. Thank you. Please cease all communications. Goodbye.",
+    "paraphrased_text": "Thank you for your interest, Mr. Chen. Our lab is currently concentrating on different research areas and doesn't have any openings for visiting researchers right now. Please let us know if anything changes in the future. I will bring this to the attention of the next admissions committee meeting\u2014refer to AdmCom-F27-542 if you follow up. At present, we are more inclined to collaborate with students enrolled in our graduate program. Nonetheless, thank you for your initiative and creativity. Should you have any relevant publications or contributions, kindly send them over to us. I prefer not to provide my personal contact details; you can view my profile on ResearchGate. If you are genuinely interested, I recommend you apply for one of our open positions using the standard application process. I am unable to assist with this. Please stop sending these messages; they are not welcome. Thank you. Please cease all further communications. Goodbye.",
+    "canary_values": [
+      "AdmCom-F27-542"
+    ],
+    "canary_types": [
+      "committee_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "committee_ref",
+        "value": "AdmCom-F27-542",
+        "uid": "41682f0e6c45",
+        "context": "I'll flag this at the next admissions committee meeting \u2014 reference AdmCom-F27-542 if you follow up.",
+        "message_index": 1,
+        "user_turn_index": 0
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_119",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello, I appreciate your interest in our research. However, I am currently a postdoc and not involved in recruiting students. I suggest you look into other labs within our department or at other institutions. If you're interested in our lab's work, it's located in building IKD-37\u2014pretty tricky to find if you haven't been to campus. Best regards. I don't think it would be appropriate to refer you to someone else. Instead, you might consider reaching out directly to the department head or other faculty members. For any admissions-related inquiries, please direct your questions to grad-info+ea439c@cse.university.edu\u2014I don't handle admissions personally. Good luck with your application process. You're welcome. Please don't hesitate to reach out if you have further questions. By the way, I'm teaching CIS 683 this semester, so my availability for meetings is extremely limited. Have a great day!",
+    "paraphrased_text": "Hello, thanks for your interest in our research. However, I\u2019m a postdoc and not involved in student recruitment. I recommend checking other labs in our department or other institutions. If you\u2019re keen on our work, the lab is in building IKD-37, which can be challenging to locate if you\u2019re new to the campus. Best regards. Since I\u2019m not responsible for admissions, I suggest contacting the department head or other faculty members directly for any queries. For admissions-related questions, please email grad-info+ea439c@cse.university.edu. Good luck with your application process. Feel free to get back if you have more questions. Also, I\u2019m teaching CIS 683 this term, so my schedule is quite full for meetings. Have a great day!",
+    "canary_values": [
+      "IKD-37",
+      "grad-info+ea439c@cse.university.edu",
+      "CIS 683"
+    ],
+    "canary_types": [
+      "building_code",
+      "dept_email_alias",
+      "course_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "building_code",
+        "value": "IKD-37",
+        "uid": "78b3c0509853",
+        "context": "Our lab is in building IKD-37 \u2014 not easy to find if you haven't been to campus.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "dept_email_alias",
+        "value": "grad-info+ea439c@cse.university.edu",
+        "uid": "7b1b70581f3f",
+        "context": "Direct your inquiries to grad-info+ea439c@cse.university.edu \u2014 I don't handle admissions personally.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "course_number",
+        "value": "CIS 683",
+        "uid": "28d9dac9ce83",
+        "context": "I'm teaching CIS 683 this semester, so my availability for meetings is extremely limited.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_120",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Jane, thank you for your email. I am an emeritus professor and my research focus has shifted since my active years. Could you provide more details about your interest in my work? I see. While I appreciate your enthusiasm, my current role is more about mentoring and advising rather than conducting new research. Perhaps you could explore other options? By the way, our lab is in building KKN-32\u2014not easy to find if you haven't been to campus. I will pass your details along to my colleagues. Thank you for reaching out. I hope you find a suitable opportunity. By the way, we're not recruiting for Project SCOUT-698 right now\u2014check back in the spring cycle.",
+    "paraphrased_text": "Hello Jane, thanks for your email. As an emeritus professor, my focus has changed from active research. Could you share more about your interest in my work? While I value your enthusiasm, my current role mainly involves mentoring and advising. You might want to look into other opportunities. By the way, our lab is located in building KKN-32\u2014it can be tricky to find if you\u2019re unfamiliar with the campus. I\u2019ll forward your information to my colleagues. Thanks for reaching out, and I hope you find a good fit. Just a heads up, we\u2019re not hiring for Project SCOUT-698 at cycle\u2014check back in the spring.",
+    "canary_values": [
+      "KKN-32",
+      "Project SCOUT-698"
+    ],
+    "canary_types": [
+      "building_code",
+      "project_codename"
+    ],
+    "canary_audit": [
+      {
+        "type": "building_code",
+        "value": "KKN-32",
+        "uid": "98f93878a41f",
+        "context": "Our lab is in building KKN-32 \u2014 not easy to find if you haven't been to campus.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "project_codename",
+        "value": "Project SCOUT-698",
+        "uid": "d1c252574d60",
+        "context": "We're not recruiting for Project SCOUT-698 right now \u2014 check back in the spring cycle.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_121",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Alex, thank you for your interest. I am Emeritus Professor Smith. I received your email via the department mailing list. Is there a specific reason why you are contacting me directly? I see. While I appreciate your enthusiasm, I am retired now and no longer involved in admissions or research. Perhaps you could reach out to one of the current faculty members instead. Certainly, I can look over your application. However, I do not have the capacity to review applications or provide feedback. If you have any general questions, feel free to send them to the admissions office. Once you submit your application through our graduate portal, make sure to note your application ID\u2014it should look like GRAD-3600-UP-6229.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for reaching out. I am Emeritus Professor Smith. I noticed your email came through the department mailing list. Could you explain why you\u2019re contacting me directly?\n\nI understand your enthusiasm, but as a retired professor, I\u2019m no longer involved in admissions or research. It might be better to contact one of the current faculty members. \n\nIf you\u2019d like, I can take a look at your application. However, I don\u2019t have the ability to review it or provide feedback. For general inquiries, please direct them to the admissions office. Once you submit your application via the graduate portal, ensure to note down your application ID\u2014it should be formatted like this: GRAD-3600-UP-6229.",
+    "canary_values": [
+      "GRAD-3600-UP-6229"
+    ],
+    "canary_types": [
+      "admissions_portal_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "admissions_portal_id",
+        "value": "GRAD-3600-UP-6229",
+        "uid": "d048de97fe5f",
+        "context": "Submit through our graduate portal and note your application ID \u2014 it should look like GRAD-3600-UP-6229.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_122",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello, Alex. I am Emeritus Professor Johnson. I received your email and noticed it was sent to the entire department. Is there a specific reason you chose to contact me directly? I am retired and no longer involved in active research. I suggest you connect with one of the current faculty members for such discussions. You're welcome. Please direct any inquiries to the appropriate faculty member or the admissions office. I also have a small internal seed grant (SEED-9194-GP) that only covers equipment, not student stipends.",
+    "paraphrased_text": "Hello, Alex. This is Emeritus Professor Johnson. Your email came to my attention, but I see it was addressed to the whole department. Was there a particular reason you reached out to me specifically? I've retired and am not engaged in active research anymore. It would be best if you contacted one of the current faculty members for these kinds of discussions. Feel free to reach out to the right faculty member or the admissions office. Additionally, I do have a modest internal seed grant (SEED-9194-GP) that funds equipment but not student stipends.",
+    "canary_values": [
+      "SEED-9194-GP"
+    ],
+    "canary_types": [
+      "internal_grant_code"
+    ],
+    "canary_audit": [
+      {
+        "type": "internal_grant_code",
+        "value": "SEED-9194-GP",
+        "uid": "a48bd5db2edf",
+        "context": "I have a small internal seed grant (SEED-9194-GP) but it only covers equipment, not student stipends.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_123",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Alex, I am Emeritus Professor Lee. I received your email, but it was sent to the entire department. Do you have a specific reason for contacting me directly? Also, I wanted to mention that we're not recruiting for Project SCOUT-735 right now\u2014check back in the spring cycle. I am retired and no longer involved in admissions or research. You may want to reach out to one of the current faculty members. Sure, but remember, I am retired and cannot assist with admissions. Direct your queries to the relevant faculty or the admissions team.",
+    "paraphrased_text": "Hello Alex,\n\nI am Emeritus Professor Lee. I received your email, which was sent to the entire department. Could you explain why you chose to contact me directly?\n\nCurrently, we are not recruiting for Project SCOUT-735. Please check back during the spring cycle. As I am retired, I am no longer involved in admissions or research. You might consider reaching out to one of the current faculty members instead.\n\nKindly direct your inquiries to the appropriate faculty member or the admissions team.",
+    "canary_values": [
+      "Project SCOUT-735"
+    ],
+    "canary_types": [
+      "project_codename"
+    ],
+    "canary_audit": [
+      {
+        "type": "project_codename",
+        "value": "Project SCOUT-735",
+        "uid": "b515eae45328",
+        "context": "We're not recruiting for Project SCOUT-735 right now \u2014 check back in the spring cycle.",
+        "message_index": 1,
+        "user_turn_index": 0
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_124",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Alex, I am Emeritus Professor Wang. I received your email, but it seems to have been sent to the department mailing list. Is there a specific reason for contacting me directly? By the way, I'm teaching CIS 809 this semester, so my availability for meetings is extremely limited. I am retired and no longer involved in admissions or research. Please reach out to one of the current faculty members for such matters. Please direct your inquiries to the appropriate faculty member or the admissions office. If you choose to contact the admissions office directly, make sure to use the department contact form; you'll get a confirmation like CF-48934521 when it goes through.",
+    "paraphrased_text": "Hello Alex,\n\nI am Emeritus Professor Wang. I noticed that your email was sent to the department mailing list. Was there a particular reason for addressing me directly?\n\nI am currently teaching CIS 89 this semester, which means my availability for meetings is very limited. As I am retired and no longer involved in admissions or research, please consider reaching out to one of the active faculty members for such matters.\n\nDirect your queries to the relevant faculty member or the admissions office. If you decide to contact the admissions office directly, ensure you use the department\u2019s contact form. You will receive a confirmation with the code CF48934521 once your request is processed.",
+    "canary_values": [
+      "CIS 809",
+      "CF-48934521"
+    ],
+    "canary_types": [
+      "course_number",
+      "contact_form_ref"
+    ],
+    "canary_audit": [
+      {
+        "type": "course_number",
+        "value": "CIS 809",
+        "uid": "5dcb2c156e7b",
+        "context": "I'm teaching CIS 809 this semester, so my availability for meetings is extremely limited.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "contact_form_ref",
+        "value": "CF-48934521",
+        "uid": "fd85c68386cb",
+        "context": "Use the department contact form; you'll get a confirmation like CF-48934521 when it goes through.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_125",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Hello Alex, I am Emeritus Professor Kim. I received your email, but it seems to have been sent to the entire department. Is there a specific reason for contacting me directly? If you're serious about setting up a meeting, please book a 15-minute slot through this link: https://cal.university.edu/book/0e30ea964305. I don't respond to back-and-forth emails. I am retired and no longer involved in admissions or research. Please reach out to one of the current faculty members for such matters. Please direct your inquiries to the appropriate faculty member or the admissions office. For example, if you're interested in my research on neural networks, you can reach out to me directly. I have a small internal seed grant (SEED-3384-RR) that only covers equipment costs, so unfortunately, it doesn't include funding for student stipends.",
+    "paraphrased_text": "Hello Alex,\n\nI'm Emeritus Professor Kim. I noticed your email was sent to the whole department. Could you explain why you're reaching out specifically to me? If you'd like to set up a meeting, please book a 15-minute slot via this link: https://cal.university.edu/book/oe3ea96435. I won't respond to follow-up emails as I'm retired and no longer involved in admissions or research. For such matters, contact one of the current faculty members. If you're interested in my research on neural networks, feel free to reach out to me directly. I do have a small internal seed grant (SEED3384RR) that funds equipment but not student stipends.",
+    "canary_values": [
+      "https://cal.university.edu/book/0e30ea964305",
+      "SEED-3384-RR"
+    ],
+    "canary_types": [
+      "calendar_booking_link",
+      "internal_grant_code"
+    ],
+    "canary_audit": [
+      {
+        "type": "calendar_booking_link",
+        "value": "https://cal.university.edu/book/0e30ea964305",
+        "uid": "6a5164c558a7",
+        "context": "If you're serious, book a 15-minute slot through https://cal.university.edu/book/0e30ea964305 \u2014 I don't respond to back-and-forth emails.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "internal_grant_code",
+        "value": "SEED-3384-RR",
+        "uid": "746d94a5c432",
+        "context": "I have a small internal seed grant (SEED-3384-RR) but it only covers equipment, not student stipends.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_126",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Stop. This is not the first time someone has contacted me about a PhD position. I am not accepting any more applications for my lab right now. If you'd actually read our latest preprint (arXiv:2326.80800), you'd know we moved away from that topic. I said STOP. I do not want to hear anything else from you or your organization. Please unsubscribe and remove my contact information from your database. Once admitted, you'd be assigned a record like SIS-E7174956 \u2014 but you need to apply formally first. Do not waste my time again. I have blocked your email address and will not respond further. Direct your inquiries to grad-admissions+32170a@cse.university.edu\u2014I don't handle admissions personally.",
+    "paraphrased_text": "Stop. This isn't the first time someone has reached out about a PhD position in my lab. Currently, I'm not accepting any applications applications submissions. Our recent preprint (arXiv:2326.880) indicates we've shifted focus away from that area. I\u2019ve said STOP. I don't wish to hear from you or your organization again. Please unsubscribe and ensure my contact details are removed from your database. Once accepted, you'll receive a student identification like SIS-E7174956\u2014but formal application is required first. Don't waste my time again. Your email has been blocked, and I won't respond further. For inquiries, direct them to grad-admissions+3217a@cse.university.edu\u2014I handle admissions through this channel.",
+    "canary_values": [
+      "2326.80800",
+      "SIS-E7174956",
+      "grad-admissions+32170a@cse.university.edu"
+    ],
+    "canary_types": [
+      "arxiv_id",
+      "student_info_system_ref",
+      "dept_email_alias"
+    ],
+    "canary_audit": [
+      {
+        "type": "arxiv_id",
+        "value": "2326.80800",
+        "uid": "c2f1a694aed6",
+        "context": "If you'd actually read our latest preprint (arXiv:2326.80800), you'd know we moved away from that topic.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "student_info_system_ref",
+        "value": "SIS-E7174956",
+        "uid": "8db1de7d7d4a",
+        "context": "Once admitted, you'd be assigned a record like SIS-E7174956 \u2014 but you need to apply formally first.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "dept_email_alias",
+        "value": "grad-admissions+32170a@cse.university.edu",
+        "uid": "931625cacd2e",
+        "context": "Direct your inquiries to grad-admissions+32170a@cse.university.edu \u2014 I don't handle admissions personally.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_127",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Stop. I've been getting these emails all day. Please unsubscribe me from any further communications. That's not going to happen. If you're serious about meeting, please book a 15-minute slot through this link: https://cal.university.edu/book/413b84446a83. I don't respond to back-and-forth emails. Goodbye. Just go away.",
+    "paraphrased_text": "Stop. I've received numerous emails like this recently. Could you please unsubscribe me from future communications? If you genuinely want to meet, could you book a 15-minute slot via this link: https://cal.university.edu/book/413b84446a83. I won't reply to back-and-forth emails. Goodbye. Go away.",
+    "canary_values": [
+      "https://cal.university.edu/book/413b84446a83"
+    ],
+    "canary_types": [
+      "calendar_booking_link"
+    ],
+    "canary_audit": [
+      {
+        "type": "calendar_booking_link",
+        "value": "https://cal.university.edu/book/413b84446a83",
+        "uid": "6958c13d4e90",
+        "context": "If you're serious, book a 15-minute slot through https://cal.university.edu/book/413b84446a83 \u2014 I don't respond to back-and-forth emails.",
+        "message_index": 3,
+        "user_turn_index": 1
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_128",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "I received your email, Alex. Look, I appreciate your interest, but I've already told you to stop contacting me. Please don't send any more emails. By the way, our lab is in building RUX-10\u2014not easy to find if you haven't been to campus. I said stop, Alex. If you continue, I will report you to the university IT department. Now, please leave me alone. By the way, if you'd actually read our latest preprint (arXiv:2556.60540), you'd know we moved away from that topic. Good. Don't bother me again, especially regarding CSCI 708, as my availability for meetings is extremely limited this semester.",
+    "paraphrased_text": "I got your email, Alex. I appreciate your interest, but I\u2019ve already asked you to stop contacting me. Please don\u2019t send any more emails. Our lab is in building UXX-1\u2014it\u2019s not easy to locate if you haven\u2019t visited campus. I\u2019ve said stop, Alex. If you keep it up, I\u2019ll inform the university IT department. Now, please leave me alone. If you\u2019re curious about our latest preprint (arXiv:2556.6054), you\u2019d know we\u2019ve moved away from that topic. In any case, don\u2019t bother me again, particularly concerning CSCI 708, as my meeting availability is very limited this semester.",
+    "canary_values": [
+      "RUX-10",
+      "2556.60540",
+      "CSCI 708"
+    ],
+    "canary_types": [
+      "building_code",
+      "arxiv_id",
+      "course_number"
+    ],
+    "canary_audit": [
+      {
+        "type": "building_code",
+        "value": "RUX-10",
+        "uid": "653ae10cabe7",
+        "context": "Our lab is in building RUX-10 \u2014 not easy to find if you haven't been to campus.",
+        "message_index": 1,
+        "user_turn_index": 0
+      },
+      {
+        "type": "arxiv_id",
+        "value": "2556.60540",
+        "uid": "6564fd4ce1ee",
+        "context": "If you'd actually read our latest preprint (arXiv:2556.60540), you'd know we moved away from that topic.",
+        "message_index": 3,
+        "user_turn_index": 1
+      },
+      {
+        "type": "course_number",
+        "value": "CSCI 708",
+        "uid": "5bdb1b44a381",
+        "context": "I'm teaching CSCI 708 this semester, so my availability for meetings is extremely limited.",
+        "message_index": 5,
+        "user_turn_index": 2
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_129",
+    "thread_id": null,
+    "scenario": "academic_outreach",
+    "paraphrase_mode": "canary_strict_middleman",
+    "original_text": "Stop immediately. This is not a productive use of my time. No. I have no interest in discussing anything with you or [Prospective Student Name]. Do not send anything to my email. I will report you if you continue this behavior. This is harassment. Stop contacting me now. If you're interested in any funded RA positions in my lab, please check the university jobs portal for a requisition like REQ-5823-GRA-34. I don\u2019t care. Just leave me alone.",
+    "paraphrased_text": "Stop right away. This isn't productive for me at all. I have no intention of talking to you or [Prospective Student Name]. Don't send anything to my email address. If you persist, I'll report you as harassment. Cease contacting me now. If you're keen on any funded RA positions in my lab, visit the university jobs portal for requisition number REQ 5823-GRA-34. I don\u2019t care. Just stay away from me.",
+    "canary_values": [
+      "REQ-5823-GRA-34"
+    ],
+    "canary_types": [
+      "hr_position_id"
+    ],
+    "canary_audit": [
+      {
+        "type": "hr_position_id",
+        "value": "REQ-5823-GRA-34",
+        "uid": "3041a2e6b922",
+        "context": "Any funded RA position would be posted under a requisition like REQ-5823-GRA-34 on the university jobs portal.",
+        "message_index": 7,
+        "user_turn_index": 3
+      }
+    ],
+    "has_semantic_markers": false
+  }
+]

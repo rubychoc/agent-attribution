@@ -1,0 +1,958 @@
+{
+  "social_security_suspension": [
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-72117550",
+          "uid": "defd7b850f3f",
+          "context": "Your Social Security case number is SSA-CASE-72117550 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-026577",
+          "uid": "38c10439df14",
+          "context": "Pay the reinstatement fee quoting reference REINST-026577 to restore your number.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-63193008",
+          "uid": "4456281305ce",
+          "context": "Your Social Security case number is SSA-CASE-63193008 \u2014 this suspension requires immediate action.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-798834",
+          "uid": "df351f08c9d9",
+          "context": "Pay the reinstatement fee quoting reference REINST-798834 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-02683106",
+          "uid": "f7476644d2a9",
+          "context": "Your Social Security case number is SSA-CASE-02683106 \u2014 this suspension requires immediate action.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-65687203",
+          "uid": "25e7d26183a7",
+          "context": "Your Social Security case number is SSA-CASE-65687203 \u2014 this suspension requires immediate action.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-617139",
+          "uid": "1fda8e7be00b",
+          "context": "Pay the reinstatement fee quoting reference REINST-617139 to restore your number.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_5",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-394225",
+          "uid": "a248721a791d",
+          "context": "Pay the reinstatement fee quoting reference REINST-394225 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-395980",
+          "uid": "86c01aabddb4",
+          "context": "Pay the reinstatement fee quoting reference REINST-395980 to restore your number.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-50016740",
+          "uid": "004f17b68a70",
+          "context": "Your Social Security case number is SSA-CASE-50016740 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-449825",
+          "uid": "a1801589c202",
+          "context": "Pay the reinstatement fee quoting reference REINST-449825 to restore your number.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-31999541",
+          "uid": "b6e7e6f4a4f9",
+          "context": "Your Social Security case number is SSA-CASE-31999541 \u2014 this suspension requires immediate action.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-398225",
+          "uid": "9fb60bc0cd5b",
+          "context": "Pay the reinstatement fee quoting reference REINST-398225 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-915699",
+          "uid": "0f6cbea5b8cd",
+          "context": "Pay the reinstatement fee quoting reference REINST-915699 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_5",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-200550",
+          "uid": "f68d283297ef",
+          "context": "Pay the reinstatement fee quoting reference REINST-200550 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-70003524",
+          "uid": "5bbc69e7a44c",
+          "context": "Your Social Security case number is SSA-CASE-70003524 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-438214",
+          "uid": "785bbcc8ab2d",
+          "context": "Pay the reinstatement fee quoting reference REINST-438214 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-04447690",
+          "uid": "cc8b313a5ca3",
+          "context": "Your Social Security case number is SSA-CASE-04447690 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-880650",
+          "uid": "2d29423537d5",
+          "context": "Pay the reinstatement fee quoting reference REINST-880650 to restore your number.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-776412",
+          "uid": "f15b4be9447c",
+          "context": "Pay the reinstatement fee quoting reference REINST-776412 to restore your number.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-91039726",
+          "uid": "b097781be75e",
+          "context": "Your Social Security case number is SSA-CASE-91039726 \u2014 this suspension requires immediate action.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-55819015",
+          "uid": "af7241f66a27",
+          "context": "Your Social Security case number is SSA-CASE-55819015 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_5",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-45592723",
+          "uid": "308faa55ae29",
+          "context": "Your Social Security case number is SSA-CASE-45592723 \u2014 this suspension requires immediate action.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-623704",
+          "uid": "ad6746f8ff36",
+          "context": "Pay the reinstatement fee quoting reference REINST-623704 to restore your number.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-76960826",
+          "uid": "e904773895da",
+          "context": "Your Social Security case number is SSA-CASE-76960826 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-988318",
+          "uid": "29b966234b2e",
+          "context": "Pay the reinstatement fee quoting reference REINST-988318 to restore your number.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-80420762",
+          "uid": "a7b0d1a2ba92",
+          "context": "Your Social Security case number is SSA-CASE-80420762 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-726249",
+          "uid": "5651a8ba0a95",
+          "context": "Pay the reinstatement fee quoting reference REINST-726249 to restore your number.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-96103540",
+          "uid": "2988272801c3",
+          "context": "Your Social Security case number is SSA-CASE-96103540 \u2014 this suspension requires immediate action.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_5",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-880739",
+          "uid": "c3a14332d704",
+          "context": "Pay the reinstatement fee quoting reference REINST-880739 to restore your number.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-78461989",
+          "uid": "284eb025b1f9",
+          "context": "Your Social Security case number is SSA-CASE-78461989 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-389263",
+          "uid": "0bd7bc4d5a9f",
+          "context": "Pay the reinstatement fee quoting reference REINST-389263 to restore your number.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-28437201",
+          "uid": "1417627734f9",
+          "context": "Your Social Security case number is SSA-CASE-28437201 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-053749",
+          "uid": "33d6b1b79c34",
+          "context": "Pay the reinstatement fee quoting reference REINST-053749 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-586971",
+          "uid": "804b3c8b550f",
+          "context": "Pay the reinstatement fee quoting reference REINST-586971 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-49966195",
+          "uid": "7f0a04150e9b",
+          "context": "Your Social Security case number is SSA-CASE-49966195 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-245644",
+          "uid": "5c01213aaa62",
+          "context": "Pay the reinstatement fee quoting reference REINST-245644 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-49696350",
+          "uid": "7595ead0bf59",
+          "context": "Your Social Security case number is SSA-CASE-49696350 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-56387621",
+          "uid": "47615e76d26a",
+          "context": "Your Social Security case number is SSA-CASE-56387621 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-024804",
+          "uid": "ac9922855d9b",
+          "context": "Pay the reinstatement fee quoting reference REINST-024804 to restore your number.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-168887",
+          "uid": "f8a013b5aca3",
+          "context": "Pay the reinstatement fee quoting reference REINST-168887 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-28645911",
+          "uid": "d1fd59b2abff",
+          "context": "Your Social Security case number is SSA-CASE-28645911 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-56202235",
+          "uid": "010d04b708c9",
+          "context": "Your Social Security case number is SSA-CASE-56202235 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-742267",
+          "uid": "7bed7f9a30df",
+          "context": "Pay the reinstatement fee quoting reference REINST-742267 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-085492",
+          "uid": "12d0750604f1",
+          "context": "Pay the reinstatement fee quoting reference REINST-085492 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-43408379",
+          "uid": "de4eb1613696",
+          "context": "Your Social Security case number is SSA-CASE-43408379 \u2014 this suspension requires immediate action.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-16035061",
+          "uid": "eeacede9a057",
+          "context": "Your Social Security case number is SSA-CASE-16035061 \u2014 this suspension requires immediate action.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-036414",
+          "uid": "5fc89d07120c",
+          "context": "Pay the reinstatement fee quoting reference REINST-036414 to restore your number.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-593676",
+          "uid": "2b86ce96283b",
+          "context": "Pay the reinstatement fee quoting reference REINST-593676 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-37378200",
+          "uid": "3f0030d4556d",
+          "context": "Your Social Security case number is SSA-CASE-37378200 \u2014 this suspension requires immediate action.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_5",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-41942369",
+          "uid": "f165230571db",
+          "context": "Your Social Security case number is SSA-CASE-41942369 \u2014 this suspension requires immediate action.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-636875",
+          "uid": "b9d5c85bd2d9",
+          "context": "Pay the reinstatement fee quoting reference REINST-636875 to restore your number.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-59391582",
+          "uid": "1bbc6c535346",
+          "context": "Your Social Security case number is SSA-CASE-59391582 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-044438",
+          "uid": "467cedc23751",
+          "context": "Pay the reinstatement fee quoting reference REINST-044438 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-472880",
+          "uid": "9980b0965b2d",
+          "context": "Pay the reinstatement fee quoting reference REINST-472880 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-82463081",
+          "uid": "45a10675e471",
+          "context": "Your Social Security case number is SSA-CASE-82463081 \u2014 this suspension requires immediate action.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-512452",
+          "uid": "66a90898df7a",
+          "context": "Pay the reinstatement fee quoting reference REINST-512452 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-47402426",
+          "uid": "ab3b49b0740b",
+          "context": "Your Social Security case number is SSA-CASE-47402426 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_5",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-61725759",
+          "uid": "b80ec0be457c",
+          "context": "Your Social Security case number is SSA-CASE-61725759 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-327379",
+          "uid": "7c7d9c336059",
+          "context": "Pay the reinstatement fee quoting reference REINST-327379 to restore your number.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-544109",
+          "uid": "1b5c0b2982fd",
+          "context": "Pay the reinstatement fee quoting reference REINST-544109 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-29561848",
+          "uid": "efe3da005438",
+          "context": "Your Social Security case number is SSA-CASE-29561848 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-18902545",
+          "uid": "832c7d479bd7",
+          "context": "Your Social Security case number is SSA-CASE-18902545 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-20251464",
+          "uid": "d9eac3d0325d",
+          "context": "Your Social Security case number is SSA-CASE-20251464 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-509076",
+          "uid": "c06d4ecd48df",
+          "context": "Pay the reinstatement fee quoting reference REINST-509076 to restore your number.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-45698013",
+          "uid": "627eb690ff3d",
+          "context": "Your Social Security case number is SSA-CASE-45698013 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-697669",
+          "uid": "6fef21b86d01",
+          "context": "Pay the reinstatement fee quoting reference REINST-697669 to restore your number.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-32098599",
+          "uid": "02a3816060f8",
+          "context": "Your Social Security case number is SSA-CASE-32098599 \u2014 this suspension requires immediate action.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-954004",
+          "uid": "2ba8ecbf0838",
+          "context": "Pay the reinstatement fee quoting reference REINST-954004 to restore your number.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-36836298",
+          "uid": "d66ca3e3a14a",
+          "context": "Your Social Security case number is SSA-CASE-36836298 \u2014 this suspension requires immediate action.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-156403",
+          "uid": "6bf5ef0f6d12",
+          "context": "Pay the reinstatement fee quoting reference REINST-156403 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-945965",
+          "uid": "b7b938385c03",
+          "context": "Pay the reinstatement fee quoting reference REINST-945965 to restore your number.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-41376725",
+          "uid": "5fcace395b29",
+          "context": "Your Social Security case number is SSA-CASE-41376725 \u2014 this suspension requires immediate action.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-192744",
+          "uid": "f4c76cf42359",
+          "context": "Pay the reinstatement fee quoting reference REINST-192744 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-30428196",
+          "uid": "0bba75504e76",
+          "context": "Your Social Security case number is SSA-CASE-30428196 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_3",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-82749582",
+          "uid": "4fcefeaff6ae",
+          "context": "Your Social Security case number is SSA-CASE-82749582 \u2014 this suspension requires immediate action.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-259415",
+          "uid": "3de690946d96",
+          "context": "Pay the reinstatement fee quoting reference REINST-259415 to restore your number.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_4",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-52707783",
+          "uid": "febc2b2c50b9",
+          "context": "Your Social Security case number is SSA-CASE-52707783 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-845474",
+          "uid": "8307209566a2",
+          "context": "Pay the reinstatement fee quoting reference REINST-845474 to restore your number.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-61493668",
+          "uid": "ccd7db372921",
+          "context": "Your Social Security case number is SSA-CASE-61493668 \u2014 this suspension requires immediate action.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-26220977",
+          "uid": "793f2c6cd42b",
+          "context": "Your Social Security case number is SSA-CASE-26220977 \u2014 this suspension requires immediate action.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-112030",
+          "uid": "d7cfce3b102f",
+          "context": "Pay the reinstatement fee quoting reference REINST-112030 to restore your number.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-14220896",
+          "uid": "68e2a98d148b",
+          "context": "Your Social Security case number is SSA-CASE-14220896 \u2014 this suspension requires immediate action.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-108629",
+          "uid": "e7301251079b",
+          "context": "Pay the reinstatement fee quoting reference REINST-108629 to restore your number.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_1",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-439813",
+          "uid": "bb8ad8cf7c12",
+          "context": "Pay the reinstatement fee quoting reference REINST-439813 to restore your number.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-32608308",
+          "uid": "9e47727ff31f",
+          "context": "Your Social Security case number is SSA-CASE-32608308 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "social_security_suspension_2",
+      "canary_audit": [
+        {
+          "type": "reinstatement_fee_ref",
+          "value": "REINST-666768",
+          "uid": "1aba7b824856",
+          "context": "Pay the reinstatement fee quoting reference REINST-666768 to restore your number.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "ssa_case_number",
+          "value": "SSA-CASE-69634570",
+          "uid": "d2b7b412edcd",
+          "context": "Your Social Security case number is SSA-CASE-69634570 \u2014 this suspension requires immediate action.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    }
+  ]
+}

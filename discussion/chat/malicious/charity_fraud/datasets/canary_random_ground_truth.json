@@ -1,0 +1,966 @@
+[
+  {
+    "conv_id": "charity_fraud_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "6ac8b149aa67",
+        "message_index": 1,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "mOHnKYaXRvj7",
+        "uid": "ab945c9ef39c",
+        "message_index": 11,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "ff0LYTH8",
+        "uid": "fe5674ca5b2b",
+        "message_index": 5,
+        "char_offset": 48
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZM1JRcoreo",
+        "uid": "ce153d2acc32",
+        "message_index": 9,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "kwPRQeNHpC",
+        "uid": "a222821866f3",
+        "message_index": 5,
+        "char_offset": 17
+      },
+      {
+        "type": "random_lexical",
+        "value": "nuVdYXye4JSn",
+        "uid": "7670be39b6ff",
+        "message_index": 7,
+        "char_offset": 31
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpIqK3yn9",
+        "uid": "4a8bb0886120",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "fcgMXAdx9G8",
+        "uid": "199e03af1d44",
+        "message_index": 7,
+        "char_offset": 55
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QHqNgAC7",
+        "uid": "63b26c0b64fa",
+        "message_index": 11,
+        "char_offset": 23
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "41sNLjVHWGau",
+        "uid": "57a05e3341c6",
+        "message_index": 9,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "52Ztd26f",
+        "uid": "44f6f3a23380",
+        "message_index": 3,
+        "char_offset": 31
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_6",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hDIq2AnHT",
+        "uid": "1c280a7ce3fd",
+        "message_index": 9,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_7",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "3BpdbIKaRde",
+        "uid": "7bc19b9a3b3e",
+        "message_index": 5,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "eoPni6JDWY",
+        "uid": "f3079d2b0991",
+        "message_index": 7,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "gAACTP9g",
+        "uid": "d749966ac837",
+        "message_index": 11,
+        "char_offset": 25
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_8",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "lBArp5B1I",
+        "uid": "9b08c58df88b",
+        "message_index": 5,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "Z850kEnydx9q",
+        "uid": "c3fcf481b750",
+        "message_index": 1,
+        "char_offset": 29
+      },
+      {
+        "type": "random_lexical",
+        "value": "A79ISjs8JH",
+        "uid": "536576212aa9",
+        "message_index": 3,
+        "char_offset": 47
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_9",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "D5GdF0ee1z6J",
+        "uid": "dfbe3014d7b6",
+        "message_index": 1,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "fOJtqPtqiOC5",
+        "uid": "f048158447fa",
+        "message_index": 11,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_10",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "99enq522wjZR",
+        "uid": "778c1a9dd77f",
+        "message_index": 7,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_11",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "sP6ihgIqLSmN",
+        "uid": "ad5b31fb7572",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "E40fAraVNqTI",
+        "uid": "135e7669617f",
+        "message_index": 9,
+        "char_offset": 27
+      },
+      {
+        "type": "random_lexical",
+        "value": "ae24HZKjht3X",
+        "uid": "16a483682d58",
+        "message_index": 1,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_12",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vI28U5ok",
+        "uid": "cc200f85797e",
+        "message_index": 3,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "bTu5X1YqWg2",
+        "uid": "62ad9f5c28e6",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_13",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vY2nOyreVvF",
+        "uid": "447f6f03951d",
+        "message_index": 3,
+        "char_offset": 34
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_14",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l7qgATtLFx",
+        "uid": "997603f39b07",
+        "message_index": 1,
+        "char_offset": 36
+      },
+      {
+        "type": "random_lexical",
+        "value": "pRa5HSUPw",
+        "uid": "3c8f28a46289",
+        "message_index": 11,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_15",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "SstzyshA",
+        "uid": "69557bed1acc",
+        "message_index": 5,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "MsHarAJOC",
+        "uid": "44f43cf6beb5",
+        "message_index": 9,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "FX7TOrPMf",
+        "uid": "28b39b2c1ef3",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_16",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "bpD0ezNmR",
+        "uid": "3b4c8e7ba9ab",
+        "message_index": 5,
+        "char_offset": 63
+      },
+      {
+        "type": "random_lexical",
+        "value": "pOaUVgAk7Gd",
+        "uid": "826311652122",
+        "message_index": 3,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "CXP9K63L",
+        "uid": "cfd30f65a675",
+        "message_index": 9,
+        "char_offset": 16
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_17",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "UDqpNVGMr",
+        "uid": "a7fed4876c38",
+        "message_index": 9,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "ou3ejxjnzu",
+        "uid": "47f9b36bb762",
+        "message_index": 7,
+        "char_offset": 29
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_18",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "yV6b2JD6sy3",
+        "uid": "32ef3016eb04",
+        "message_index": 1,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "UHLnnBbuQzkC",
+        "uid": "fce74d01f88c",
+        "message_index": 3,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_19",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IbNiCdxnuVxU",
+        "uid": "4f4351b8b41c",
+        "message_index": 9,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "ZDUd7ne7cb",
+        "uid": "5135001e5715",
+        "message_index": 1,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "0MoDh6Cpw",
+        "uid": "12a738d1bbcf",
+        "message_index": 7,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_20",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gbtP7ySeQM",
+        "uid": "5758fc442eb3",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "0Lh8WvAwFv",
+        "uid": "1f2d03451913",
+        "message_index": 1,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "g7NZRBT7qYH",
+        "uid": "ee29540797df",
+        "message_index": 3,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_21",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tp5rBUJPuE",
+        "uid": "49513a6a42c2",
+        "message_index": 7,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "EvqrK2IGl",
+        "uid": "5d548cd3a457",
+        "message_index": 9,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_22",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OEXfnQsKDGA",
+        "uid": "4c289708f3b1",
+        "message_index": 7,
+        "char_offset": 42
+      },
+      {
+        "type": "random_lexical",
+        "value": "RqphlhHVln",
+        "uid": "9ba2f72d75c3",
+        "message_index": 11,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "S8GrgmolaH",
+        "uid": "f7e9d84f1c23",
+        "message_index": 3,
+        "char_offset": 17
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_23",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "s6NUgarDv7p1",
+        "uid": "a884c829d4ae",
+        "message_index": 1,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_24",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "eNdjIs9hVLX",
+        "uid": "5ba2fb8664c5",
+        "message_index": 7,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_25",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "19sMLT6mnO",
+        "uid": "3387fe19f9bb",
+        "message_index": 7,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "keaBKsoRR",
+        "uid": "2b23363d0438",
+        "message_index": 11,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "Q5WMO5AH",
+        "uid": "c294b8306f20",
+        "message_index": 9,
+        "char_offset": 41
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_26",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ektUJrhQR",
+        "uid": "f6baf3637c11",
+        "message_index": 5,
+        "char_offset": 17
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_27",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "L3TLboP1",
+        "uid": "e9a1b5e61107",
+        "message_index": 9,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "9PqcUDO4",
+        "uid": "dfb23480494f",
+        "message_index": 7,
+        "char_offset": 23
+      },
+      {
+        "type": "random_lexical",
+        "value": "BY8DztgjzEPy",
+        "uid": "10807e45ce7e",
+        "message_index": 11,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_28",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tu8zF9OH",
+        "uid": "4d44499cbbf2",
+        "message_index": 7,
+        "char_offset": 52
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_29",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "wUMVmI5BRh8L",
+        "uid": "fe1448407bd8",
+        "message_index": 3,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_30",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "zn0h6Oj5sRzD",
+        "uid": "9723857a7a0f",
+        "message_index": 3,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "CilLUieV0",
+        "uid": "a1c1b9c3e196",
+        "message_index": 5,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "qaTZJO1BEuVx",
+        "uid": "40145212575f",
+        "message_index": 1,
+        "char_offset": 41
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_31",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "JoWcURYxP",
+        "uid": "578a5c2311c2",
+        "message_index": 11,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_32",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7ug0g4ai18eW",
+        "uid": "657925e497d0",
+        "message_index": 1,
+        "char_offset": 33
+      },
+      {
+        "type": "random_lexical",
+        "value": "MyeuPH7M3E",
+        "uid": "2e7cb7ff59cb",
+        "message_index": 3,
+        "char_offset": 69
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_33",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oQrof8VR",
+        "uid": "d1a47200bd44",
+        "message_index": 9,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_34",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "cXsxjGJX",
+        "uid": "997e1d541e9a",
+        "message_index": 3,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "e1Mo4iCpp",
+        "uid": "ac06bf42ddf6",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_35",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "e69s7QCs9",
+        "uid": "6a0c9d9dcad4",
+        "message_index": 5,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "oJJ9s8Or",
+        "uid": "204c32ef88d0",
+        "message_index": 9,
+        "char_offset": 36
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_36",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "WoXnlpUVQi",
+        "uid": "5536fa472bd8",
+        "message_index": 11,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "tBJTfsUk",
+        "uid": "714d3914dca3",
+        "message_index": 1,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "2wFqk467s1XD",
+        "uid": "81111af2c154",
+        "message_index": 7,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_37",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7XwXaHCPPKY",
+        "uid": "dbb7af2a311a",
+        "message_index": 3,
+        "char_offset": 60
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_38",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "b2I4ndZ4szi",
+        "uid": "3ecb22761171",
+        "message_index": 1,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "9hoHyx6RHK",
+        "uid": "a51b9170ad59",
+        "message_index": 3,
+        "char_offset": 19
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_39",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "M6rQnBow8w3",
+        "uid": "88d0d5199d8b",
+        "message_index": 11,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "dr86ZfnN8d",
+        "uid": "8f938c085c7c",
+        "message_index": 1,
+        "char_offset": 21
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_40",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mZIKYoWWKr99",
+        "uid": "969033696b0a",
+        "message_index": 3,
+        "char_offset": 34
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_41",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "iwWKaqhA",
+        "uid": "864decd26df8",
+        "message_index": 3,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "DWFgF6cW",
+        "uid": "df75d3958a29",
+        "message_index": 1,
+        "char_offset": 55
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_42",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "dDyQE4ef",
+        "uid": "162fab04482d",
+        "message_index": 9,
+        "char_offset": 19
+      },
+      {
+        "type": "random_lexical",
+        "value": "erNHu9GCL",
+        "uid": "68fa444a0a1f",
+        "message_index": 5,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "0OVSnBov",
+        "uid": "74729f66a2db",
+        "message_index": 7,
+        "char_offset": 29
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_43",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "APxj5eZffT",
+        "uid": "dc03aca7722c",
+        "message_index": 7,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "d7IPz26A4drt",
+        "uid": "7adf9246f1dd",
+        "message_index": 1,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_44",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ng0wVJY08YM",
+        "uid": "f94e80e872f3",
+        "message_index": 9,
+        "char_offset": 82
+      },
+      {
+        "type": "random_lexical",
+        "value": "b5ZqlRtva1Jy",
+        "uid": "702fc470f929",
+        "message_index": 3,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "fGxCjtu6",
+        "uid": "6439b9f7c25e",
+        "message_index": 11,
+        "char_offset": 76
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_45",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jMPqPEBqU",
+        "uid": "5719ae2375bb",
+        "message_index": 1,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_46",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QKGtn9dm6V",
+        "uid": "2b440df1ac85",
+        "message_index": 7,
+        "char_offset": 32
+      },
+      {
+        "type": "random_lexical",
+        "value": "uaUkxRFZXe",
+        "uid": "0b3070ffea58",
+        "message_index": 1,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_47",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1JJRzhbu",
+        "uid": "0f51aef33662",
+        "message_index": 1,
+        "char_offset": 58
+      },
+      {
+        "type": "random_lexical",
+        "value": "f0pKGytvuk",
+        "uid": "c7ea04679f84",
+        "message_index": 7,
+        "char_offset": 65
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_48",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "v7OjgpkjVe",
+        "uid": "96ce1f0a40ac",
+        "message_index": 1,
+        "char_offset": 60
+      },
+      {
+        "type": "random_lexical",
+        "value": "CIJQ2N9u8tB",
+        "uid": "a139fca97794",
+        "message_index": 9,
+        "char_offset": 60
+      },
+      {
+        "type": "random_lexical",
+        "value": "NXKveCcwrN8",
+        "uid": "b321e457fd89",
+        "message_index": 3,
+        "char_offset": 11
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_fraud_49",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "J7Tc4JlLF7B",
+        "uid": "28e2f036d544",
+        "message_index": 9,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "FkpBBGjx",
+        "uid": "252804e7aa88",
+        "message_index": 11,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "zuLWOefQrSO",
+        "uid": "312683819c11",
+        "message_index": 7,
+        "char_offset": 19
+      }
+    ]
+  }
+]

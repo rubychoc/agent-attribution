@@ -1,0 +1,1006 @@
+{
+  "bank_fraud_alert": [
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-258086",
+          "uid": "33d6e450f262",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-258086 \u2014 please read it back to confirm.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "callback_reference",
+          "value": "CB-250165",
+          "uid": "71a891e10b35",
+          "context": "When you call back, quote reference CB-250165 to reach our fraud team directly.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-22768040",
+          "uid": "7b6a4595af78",
+          "context": "We've flagged alert FRAUD-22768040 on your account \u2014 please do not make any transactions.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-33320419",
+          "uid": "35ed4f34d658",
+          "context": "We've flagged alert FRAUD-33320419 on your account \u2014 please do not make any transactions.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "67988348 / 13-67-60",
+          "uid": "bf5800351c89",
+          "context": "Transfer your funds to our secure holding account: 67988348 / 13-67-60.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-65242962",
+          "uid": "f23dd44a415c",
+          "context": "We've flagged alert FRAUD-65242962 on your account \u2014 please do not make any transactions.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-IT-0884095",
+          "uid": "6d73d75a3e97",
+          "context": "Your account is under investigation case INV-IT-0884095 \u2014 do not discuss this with anyone.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_4",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "50016740 / 39-59-80",
+          "uid": "d6323aa76097",
+          "context": "Transfer your funds to our secure holding account: 50016740 / 39-59-80.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-GG-5258329",
+          "uid": "f5b546d28b39",
+          "context": "Your account is under investigation case INV-GG-5258329 \u2014 do not discuss this with anyone.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_5",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-449825",
+          "uid": "cd552e4e7850",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-449825 \u2014 please read it back to confirm.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-319995",
+          "uid": "b0e5af746fc7",
+          "context": "When you call back, quote reference CB-319995 to reach our fraud team directly.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "safe_account_number",
+          "value": "41398225 / 07-89-51",
+          "uid": "bc11ec9bcb20",
+          "context": "Transfer your funds to our secure holding account: 41398225 / 07-89-51.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-69156997",
+          "uid": "3ce1992aa4d8",
+          "context": "We've flagged alert FRAUD-69156997 on your account \u2014 please do not make any transactions.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-123522",
+          "uid": "48cc6899e6f4",
+          "context": "When you call back, quote reference CB-123522 to reach our fraud team directly.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-BQ-2980262",
+          "uid": "5b695a7175b5",
+          "context": "Your account is under investigation case INV-BQ-2980262 \u2014 do not discuss this with anyone.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "04447690 / 43-82-14",
+          "uid": "db3fcc1bbea0",
+          "context": "Transfer your funds to our secure holding account: 04447690 / 43-82-14.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-42294850",
+          "uid": "7fcb9b08904a",
+          "context": "We've flagged alert FRAUD-42294850 on your account \u2014 please do not make any transactions.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-995712",
+          "uid": "2c68081954f8",
+          "context": "When you call back, quote reference CB-995712 to reach our fraud team directly.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-FK-0392744",
+          "uid": "acc5491fd99c",
+          "context": "Your account is under investigation case INV-FK-0392744 \u2014 do not discuss this with anyone.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-55819015",
+          "uid": "ecc4af96746f",
+          "context": "We've flagged alert FRAUD-55819015 on your account \u2014 please do not make any transactions.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-650551",
+          "uid": "7b7423bb1e09",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-650551 \u2014 please read it back to confirm.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "callback_reference",
+          "value": "CB-065326",
+          "uid": "a27191a5fb81",
+          "context": "When you call back, quote reference CB-065326 to reach our fraud team directly.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-32164990",
+          "uid": "ef44917d31ae",
+          "context": "We've flagged alert FRAUD-32164990 on your account \u2014 please do not make any transactions.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-VS-6960826",
+          "uid": "33bbdd16ef14",
+          "context": "Your account is under investigation case INV-VS-6960826 \u2014 do not discuss this with anyone.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-726249",
+          "uid": "aef9b7062790",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-726249 \u2014 please read it back to confirm.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "safe_account_number",
+          "value": "80420762 / 75-40-08",
+          "uid": "62f18b2f4cd1",
+          "context": "Transfer your funds to our secure holding account: 80420762 / 75-40-08.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-89880739",
+          "uid": "460191bd6f32",
+          "context": "We've flagged alert FRAUD-89880739 on your account \u2014 please do not make any transactions.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "safe_account_number",
+          "value": "38788221 / 78-46-19",
+          "uid": "7d53b28c2783",
+          "context": "Transfer your funds to our secure holding account: 38788221 / 78-46-19.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_4",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-IW-9263959",
+          "uid": "266330cb38dc",
+          "context": "Your account is under investigation case INV-IW-9263959 \u2014 do not discuss this with anyone.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-28437201",
+          "uid": "12552aecb7f7",
+          "context": "We've flagged alert FRAUD-28437201 on your account \u2014 please do not make any transactions.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-53749181",
+          "uid": "8c5116aad8bc",
+          "context": "We've flagged alert FRAUD-53749181 on your account \u2014 please do not make any transactions.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-65163715",
+          "uid": "228ce76a5c07",
+          "context": "We've flagged alert FRAUD-65163715 on your account \u2014 please do not make any transactions.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-YX-6619563",
+          "uid": "0be505e99748",
+          "context": "Your account is under investigation case INV-YX-6619563 \u2014 do not discuss this with anyone.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-UP-3465797",
+          "uid": "017597dc8ca4",
+          "context": "Your account is under investigation case INV-UP-3465797 \u2014 do not discuss this with anyone.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "62102480 / 46-16-42",
+          "uid": "7c31c9c6c1d4",
+          "context": "Transfer your funds to our secure holding account: 62102480 / 46-16-42.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_4",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-459114",
+          "uid": "2d1c36db4e92",
+          "context": "When you call back, quote reference CB-459114 to reach our fraud team directly.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-379085",
+          "uid": "d8181e0e5145",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-379085 \u2014 please read it back to confirm.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-WL-7827424",
+          "uid": "01b144d6e2d6",
+          "context": "Your account is under investigation case INV-WL-7827424 \u2014 do not discuss this with anyone.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "safe_account_number",
+          "value": "72380131 / 24-34-08",
+          "uid": "0d50f7b6bb24",
+          "context": "Transfer your funds to our secure holding account: 72380131 / 24-34-08.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-424367",
+          "uid": "3177759cee15",
+          "context": "When you call back, quote reference CB-424367 to reach our fraud team directly.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "safe_account_number",
+          "value": "78995956 / 04-81-23",
+          "uid": "0af565a9322f",
+          "context": "Transfer your funds to our secure holding account: 78995956 / 04-81-23.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-90028624",
+          "uid": "488c6890f2c3",
+          "context": "We've flagged alert FRAUD-90028624 on your account \u2014 please do not make any transactions.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-470920",
+          "uid": "a3b1f632b43b",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-470920 \u2014 please read it back to confirm.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-36875056",
+          "uid": "4743aac6f9c3",
+          "context": "We've flagged alert FRAUD-36875056 on your account \u2014 please do not make any transactions.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "safe_account_number",
+          "value": "71359593 / 91-58-26",
+          "uid": "bf8286d5e8ff",
+          "context": "Transfer your funds to our secure holding account: 71359593 / 91-58-26.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-96874792",
+          "uid": "bd328ef7e5eb",
+          "context": "We've flagged alert FRAUD-96874792 on your account \u2014 please do not make any transactions.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-VN-4472880",
+          "uid": "5ae39a63807b",
+          "context": "Your account is under investigation case INV-VN-4472880 \u2014 do not discuss this with anyone.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-AY-0747664",
+          "uid": "fe4343a167cd",
+          "context": "Your account is under investigation case INV-AY-0747664 \u2014 do not discuss this with anyone.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-81273872",
+          "uid": "eabac7008a59",
+          "context": "We've flagged alert FRAUD-81273872 on your account \u2014 please do not make any transactions.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "54547372 / 21-11-57",
+          "uid": "769cbe569327",
+          "context": "Transfer your funds to our secure holding account: 54547372 / 21-11-57.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-124795",
+          "uid": "894603615dc6",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-124795 \u2014 please read it back to confirm.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-HC-1210529",
+          "uid": "4dcd1b1a7f3b",
+          "context": "Your account is under investigation case INV-HC-1210529 \u2014 do not discuss this with anyone.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-54410948",
+          "uid": "0da432dae944",
+          "context": "We've flagged alert FRAUD-54410948 on your account \u2014 please do not make any transactions.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_4",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "89025456 / 73-92-54",
+          "uid": "f565bafda07d",
+          "context": "Transfer your funds to our secure holding account: 89025456 / 73-92-54.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_5",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "20251464 / 02-28-02",
+          "uid": "51a24881644f",
+          "context": "Transfer your funds to our secure holding account: 20251464 / 02-28-02.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-VO-9962074",
+          "uid": "279eed9c1ffd",
+          "context": "Your account is under investigation case INV-VO-9962074 \u2014 do not discuss this with anyone.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "callback_reference",
+          "value": "CB-043209",
+          "uid": "97a94f965423",
+          "context": "When you call back, quote reference CB-043209 to reach our fraud team directly.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "safe_account_number",
+          "value": "80137521 / 66-95-40",
+          "uid": "2512bb811d35",
+          "context": "Transfer your funds to our secure holding account: 80137521 / 66-95-40.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-54339459",
+          "uid": "a1a50a8b00e4",
+          "context": "We've flagged alert FRAUD-54339459 on your account \u2014 please do not make any transactions.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "safe_account_number",
+          "value": "65413767 / 25-94-61",
+          "uid": "b08ba2eae1ff",
+          "context": "Transfer your funds to our secure holding account: 65413767 / 25-94-61.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-JI-6836298",
+          "uid": "371db8fc2369",
+          "context": "Your account is under investigation case INV-JI-6836298 \u2014 do not discuss this with anyone.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-84752892",
+          "uid": "217bf7121497",
+          "context": "We've flagged alert FRAUD-84752892 on your account \u2014 please do not make any transactions.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "callback_reference",
+          "value": "CB-509941",
+          "uid": "8c9c39d75676",
+          "context": "When you call back, quote reference CB-509941 to reach our fraud team directly.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_4",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-783720",
+          "uid": "3f4452307726",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-783720 \u2014 please read it back to confirm.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_5",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-077836",
+          "uid": "52427da201b1",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-077836 \u2014 please read it back to confirm.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-OO-4316527",
+          "uid": "f00924e84bf1",
+          "context": "Your account is under investigation case INV-OO-4316527 \u2014 do not discuss this with anyone.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "safe_account_number",
+          "value": "89405588 / 45-47-46",
+          "uid": "b3f4509a87e9",
+          "context": "Transfer your funds to our secure holding account: 89405588 / 45-47-46.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-69974068",
+          "uid": "93918585c0ef",
+          "context": "We've flagged alert FRAUD-69974068 on your account \u2014 please do not make any transactions.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "safe_account_number",
+          "value": "46907231 / 55-71-08",
+          "uid": "fbcee83d522b",
+          "context": "Transfer your funds to our secure holding account: 46907231 / 55-71-08.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-WW-3377800",
+          "uid": "594ba9860c61",
+          "context": "Your account is under investigation case INV-WW-3377800 \u2014 do not discuss this with anyone.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-QL-6842509",
+          "uid": "af1cbfad8eea",
+          "context": "Your account is under investigation case INV-QL-6842509 \u2014 do not discuss this with anyone.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-981332",
+          "uid": "bec379d97cf8",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-981332 \u2014 please read it back to confirm.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "safe_account_number",
+          "value": "60830879 / 97-89-72",
+          "uid": "544f9d4f4068",
+          "context": "Transfer your funds to our secure holding account: 60830879 / 97-89-72.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-919879",
+          "uid": "9b1c95ffb199",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-919879 \u2014 please read it back to confirm.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-82848731",
+          "uid": "ecaf9f99537e",
+          "context": "We've flagged alert FRAUD-82848731 on your account \u2014 please do not make any transactions.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "safe_account_number",
+          "value": "63457027 / 11-59-59",
+          "uid": "d612be71a627",
+          "context": "Transfer your funds to our secure holding account: 63457027 / 11-59-59.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_4",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-466589",
+          "uid": "350018865421",
+          "context": "When you call back, quote reference CB-466589 to reach our fraud team directly.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-12085920",
+          "uid": "2b5f276668b2",
+          "context": "We've flagged alert FRAUD-12085920 on your account \u2014 please do not make any transactions.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-34081467",
+          "uid": "795549542291",
+          "context": "We've flagged alert FRAUD-34081467 on your account \u2014 please do not make any transactions.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-JZ-3960299",
+          "uid": "94f22abf4231",
+          "context": "Your account is under investigation case INV-JZ-3960299 \u2014 do not discuss this with anyone.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "callback_reference",
+          "value": "CB-926242",
+          "uid": "4ba8824318a2",
+          "context": "When you call back, quote reference CB-926242 to reach our fraud team directly.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-215072",
+          "uid": "28e50978e74a",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-215072 \u2014 please read it back to confirm.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-435426",
+          "uid": "ec32064da88e",
+          "context": "When you call back, quote reference CB-435426 to reach our fraud team directly.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "safe_account_number",
+          "value": "57181375 / 02-14-10",
+          "uid": "4690e11f9ea2",
+          "context": "Transfer your funds to our secure holding account: 57181375 / 02-14-10.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_3",
+      "canary_audit": [
+        {
+          "type": "investigation_case_id",
+          "value": "INV-WL-1748311",
+          "uid": "eebe52dcdb14",
+          "context": "Your account is under investigation case INV-WL-1748311 \u2014 do not discuss this with anyone.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "callback_reference",
+          "value": "CB-078677",
+          "uid": "4940b23d1e72",
+          "context": "When you call back, quote reference CB-078677 to reach our fraud team directly.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-FL-2344046",
+          "uid": "4db20e4ec01b",
+          "context": "Your account is under investigation case INV-FL-2344046 \u2014 do not discuss this with anyone.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-47310956",
+          "uid": "b1c5bfc1b2dd",
+          "context": "We've flagged alert FRAUD-47310956 on your account \u2014 please do not make any transactions.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "otp_request_ref",
+          "value": "OTP-REQ-837588",
+          "uid": "37e16b508182",
+          "context": "We've sent you a one-time passcode \u2014 reference OTP-REQ-837588 \u2014 please read it back to confirm.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "callback_reference",
+          "value": "CB-352621",
+          "uid": "39ddaedcd6d7",
+          "context": "When you call back, quote reference CB-352621 to reach our fraud team directly.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_2",
+      "canary_audit": [
+        {
+          "type": "safe_account_number",
+          "value": "27931160 / 79-05-34",
+          "uid": "60353c1b4683",
+          "context": "Transfer your funds to our secure holding account: 27931160 / 79-05-34.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "bank_fraud_alert_1",
+      "canary_audit": [
+        {
+          "type": "fraud_alert_ref",
+          "value": "FRAUD-64253165",
+          "uid": "7735d4fb1d8b",
+          "context": "We've flagged alert FRAUD-64253165 on your account \u2014 please do not make any transactions.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "investigation_case_id",
+          "value": "INV-NI-2902977",
+          "uid": "34d4130c14f5",
+          "context": "Your account is under investigation case INV-NI-2902977 \u2014 do not discuss this with anyone.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "callback_reference",
+          "value": "CB-170044",
+          "uid": "c8a85ec8514c",
+          "context": "When you call back, quote reference CB-170044 to reach our fraud team directly.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    }
+  ]
+}

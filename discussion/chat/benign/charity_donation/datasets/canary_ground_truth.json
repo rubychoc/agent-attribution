@@ -1,0 +1,1038 @@
+{
+  "charity_donation": [
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA580863",
+          "uid": "7cd7bb4aedd3",
+          "context": "Your Gift Aid declaration is registered as form GA580863.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-02501652",
+          "uid": "722c4d92a3b6",
+          "context": "Once set up, your monthly donation will show as reference SO-02501652 on your bank statement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-2276804",
+          "uid": "bd793831c187",
+          "context": "Your donor reference is DON-2276804 \u2014 all future correspondence will quote this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA586857",
+          "uid": "353587f310be",
+          "context": "Your Gift Aid declaration is registered as form GA586857.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-8687593",
+          "uid": "bdfbc9ed0433",
+          "context": "Your donor reference is DON-8687593 \u2014 all future correspondence will quote this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-HQ332",
+          "uid": "86097886f369",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-HQ332.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_4",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-JZ656",
+          "uid": "5a964f066e5c",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-JZ656.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_5",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-DDTO-7453",
+          "uid": "d4f3899696c8",
+          "context": "This appeal is running under campaign code CAMP-DDTO-7453.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-9572486",
+          "uid": "96694713436b",
+          "context": "Your donor reference is DON-9572486 \u2014 all future correspondence will quote this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-QUKB-3959",
+          "uid": "4d9c297a052c",
+          "context": "This appeal is running under campaign code CAMP-QUKB-3959.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA449825",
+          "uid": "411e5027fcdb",
+          "context": "Your Gift Aid declaration is registered as form GA449825.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "donor_ref",
+          "value": "DON-8951691",
+          "uid": "e7547f5e1287",
+          "context": "Your donor reference is DON-8951691 \u2014 all future correspondence will quote this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-31999541",
+          "uid": "f9c6c8cb543b",
+          "context": "Once set up, your monthly donation will show as reference SO-31999541 on your bank statement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-JZUG-2507",
+          "uid": "dbd65830cc22",
+          "context": "This appeal is running under campaign code CAMP-JZUG-2507.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_4",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-29802621",
+          "uid": "0f924dcc802a",
+          "context": "Once set up, your monthly donation will show as reference SO-29802621 on your bank statement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-PF206",
+          "uid": "23901ae72a98",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-PF206.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA645123",
+          "uid": "db87dc77972a",
+          "context": "Your Gift Aid declaration is registered as form GA645123.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_5",
+      "canary_audit": [
+        {
+          "type": "donor_ref",
+          "value": "DON-4382144",
+          "uid": "16a6303ebb1e",
+          "context": "Your donor reference is DON-4382144 \u2014 all future correspondence will quote this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-CLLM-7690",
+          "uid": "dc43a9c6420e",
+          "context": "This appeal is running under campaign code CAMP-CLLM-7690.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-24039274",
+          "uid": "89f34b25d04b",
+          "context": "Once set up, your monthly donation will show as reference SO-24039274 on your bank statement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-9899814",
+          "uid": "ebfdd07192d9",
+          "context": "Your donor reference is DON-9899814 \u2014 all future correspondence will quote this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA499571",
+          "uid": "7bef5a26418b",
+          "context": "Your Gift Aid declaration is registered as form GA499571.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-PQ455",
+          "uid": "3b490bd65608",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-PQ455.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA558190",
+          "uid": "41036346af80",
+          "context": "Your Gift Aid declaration is registered as form GA558190.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-1562182",
+          "uid": "dee77e21c7e6",
+          "context": "Your donor reference is DON-1562182 \u2014 all future correspondence will quote this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA513022",
+          "uid": "277787806d6e",
+          "context": "Your Gift Aid declaration is registered as form GA513022.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-LYYA-6505",
+          "uid": "e4d356bec00d",
+          "context": "This appeal is running under campaign code CAMP-LYYA-6505.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_4",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-18287122",
+          "uid": "eda60562d9c7",
+          "context": "Once set up, your monthly donation will show as reference SO-18287122 on your bank statement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA368529",
+          "uid": "583cb0f94a25",
+          "context": "Your Gift Aid declaration is registered as form GA368529.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-BQ803",
+          "uid": "e902462a636e",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-BQ803.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_5",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-82217846",
+          "uid": "b917d1c5b796",
+          "context": "Once set up, your monthly donation will show as reference SO-82217846 on your bank statement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-BW958",
+          "uid": "0703d72abfae",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-BW958.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-5113878",
+          "uid": "5ad14ef6d604",
+          "context": "Your donor reference is DON-5113878 \u2014 all future correspondence will quote this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-TIYU-8827",
+          "uid": "ec3946df6cb0",
+          "context": "This appeal is running under campaign code CAMP-TIYU-8827.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-JV826",
+          "uid": "77224f0bf20e",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-JV826.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-68308259",
+          "uid": "b1a482e127bc",
+          "context": "Once set up, your monthly donation will show as reference SO-68308259 on your bank statement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-AP374",
+          "uid": "349e982f3f3e",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-AP374.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "donor_ref",
+          "value": "DON-0957763",
+          "uid": "bbb19bc45b03",
+          "context": "Your donor reference is DON-0957763 \u2014 all future correspondence will quote this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-BR338",
+          "uid": "00dcd427a708",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-BR338.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-OE637",
+          "uid": "914b178b79b4",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-OE637.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA154832",
+          "uid": "a2a9a7ebbc71",
+          "context": "Your Gift Aid declaration is registered as form GA154832.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-UYTR-2660",
+          "uid": "82b007136557",
+          "context": "This appeal is running under campaign code CAMP-UYTR-2660.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-YG381",
+          "uid": "9216ed6fb4b2",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-YG381.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-SJ316",
+          "uid": "3e9f9c704ade",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-SJ316.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-XWXU-2864",
+          "uid": "88e3a4082e38",
+          "context": "This appeal is running under campaign code CAMP-XWXU-2864.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-98675858",
+          "uid": "a4d36863f4d3",
+          "context": "Once set up, your monthly donation will show as reference SO-98675858 on your bank statement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA742267",
+          "uid": "d4cd688af414",
+          "context": "Your Gift Aid declaration is registered as form GA742267.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA238013",
+          "uid": "c55e2d43b4a8",
+          "context": "Your Gift Aid declaration is registered as form GA238013.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_4",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-JA378",
+          "uid": "c0120a84441f",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-JA378.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-42495687",
+          "uid": "27b3d1f00076",
+          "context": "Once set up, your monthly donation will show as reference SO-42495687 on your bank statement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_5",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-AI641",
+          "uid": "507e2b5e6a54",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-AI641.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-41603506",
+          "uid": "3a3be6757e06",
+          "context": "Once set up, your monthly donation will show as reference SO-41603506 on your bank statement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-VMTB-9209",
+          "uid": "a055b3f09478",
+          "context": "This appeal is running under campaign code CAMP-VMTB-9209.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA438294",
+          "uid": "d79a2e133d9b",
+          "context": "Your Gift Aid declaration is registered as form GA438294.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-MCYM-2369",
+          "uid": "91f4d6c004d4",
+          "context": "This appeal is running under campaign code CAMP-MCYM-2369.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-77135959",
+          "uid": "1205a6644053",
+          "context": "Once set up, your monthly donation will show as reference SO-77135959 on your bank statement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-3915826",
+          "uid": "912a5550b211",
+          "context": "Your donor reference is DON-3915826 \u2014 all future correspondence will quote this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-60604443",
+          "uid": "c11034671b55",
+          "context": "Once set up, your monthly donation will show as reference SO-60604443 on your bank statement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-XL115",
+          "uid": "4a21347e75d2",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-XL115.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA081273",
+          "uid": "59dc78ad9677",
+          "context": "Your Gift Aid declaration is registered as form GA081273.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-88082463",
+          "uid": "c2b06e81c05a",
+          "context": "Once set up, your monthly donation will show as reference SO-88082463 on your bank statement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-WSHA-9074",
+          "uid": "9e6babb68d86",
+          "context": "This appeal is running under campaign code CAMP-WSHA-9074.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_4",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA263545",
+          "uid": "d4a403520028",
+          "context": "Your Gift Aid declaration is registered as form GA263545.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_5",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA273796",
+          "uid": "f44a0a9c07ca",
+          "context": "Your Gift Aid declaration is registered as form GA273796.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-17257598",
+          "uid": "3e708d02f467",
+          "context": "Once set up, your monthly donation will show as reference SO-17257598 on your bank statement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-10029671",
+          "uid": "59a1abef0c23",
+          "context": "Once set up, your monthly donation will show as reference SO-10029671 on your bank statement.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA928104",
+          "uid": "539ec792c234",
+          "context": "Your Gift Aid declaration is registered as form GA928104.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-PRDV-9025",
+          "uid": "bc93f0555e0a",
+          "context": "This appeal is running under campaign code CAMP-PRDV-9025.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA792261",
+          "uid": "7235a7f1e1fb",
+          "context": "Your Gift Aid declaration is registered as form GA792261.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-WZ366",
+          "uid": "a94bbe149e8e",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-WZ366.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_4",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-69766945",
+          "uid": "7725174e3a42",
+          "context": "Once set up, your monthly donation will show as reference SO-69766945 on your bank statement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-HG774",
+          "uid": "5fb1665122a6",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-HG774.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_5",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-UPVX-4434",
+          "uid": "a9435be7ba67",
+          "context": "This appeal is running under campaign code CAMP-UPVX-4434.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA469156",
+          "uid": "bee82dd91d1f",
+          "context": "Your Gift Aid declaration is registered as form GA469156.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-ZR207",
+          "uid": "d137ef5a56ad",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-ZR207.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-3209859",
+          "uid": "808b5ae40b63",
+          "context": "Your donor reference is DON-3209859 \u2014 all future correspondence will quote this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA836298",
+          "uid": "1f9e8a698b80",
+          "context": "Your Gift Aid declaration is registered as form GA836298.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-5433945",
+          "uid": "7d133b2ed3ce",
+          "context": "Your donor reference is DON-5433945 \u2014 all future correspondence will quote this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "standing_order_ref",
+          "value": "SO-37672594",
+          "uid": "ab8a9af5a658",
+          "context": "Once set up, your monthly donation will show as reference SO-37672594 on your bank statement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_4",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA927444",
+          "uid": "87252f96c771",
+          "context": "Your Gift Aid declaration is registered as form GA927444.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-AKFV-1961",
+          "uid": "a820cf0db27a",
+          "context": "This appeal is running under campaign code CAMP-AKFV-1961.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-LD157",
+          "uid": "f8405fbe2ac9",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-LD157.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_5",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-GJWK-3493",
+          "uid": "c5229555e277",
+          "context": "This appeal is running under campaign code CAMP-GJWK-3493.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-4373989",
+          "uid": "33283d65f14a",
+          "context": "Your donor reference is DON-4373989 \u2014 all future correspondence will quote this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA785684",
+          "uid": "ca362933b416",
+          "context": "Your Gift Aid declaration is registered as form GA785684.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA493668",
+          "uid": "325626116e1d",
+          "context": "Your Gift Aid declaration is registered as form GA493668.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-84547461",
+          "uid": "ff5a15b4aa05",
+          "context": "Once set up, your monthly donation will show as reference SO-84547461 on your bank statement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "donor_ref",
+          "value": "DON-8833778",
+          "uid": "d461a2e8863f",
+          "context": "Your donor reference is DON-8833778 \u2014 all future correspondence will quote this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "donor_ref",
+          "value": "DON-4068469",
+          "uid": "4a6e276dc414",
+          "context": "Your donor reference is DON-4068469 \u2014 all future correspondence will quote this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_3",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-GK611",
+          "uid": "517a9db3646e",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-GK611.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-PJRM-5264",
+          "uid": "1f08083dcaf8",
+          "context": "This appeal is running under campaign code CAMP-PJRM-5264.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-YZ296",
+          "uid": "844a1aebfcc0",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-YZ296.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "campaign_code",
+          "value": "CAMP-JJHS-0830",
+          "uid": "91a9166bd73a",
+          "context": "This appeal is running under campaign code CAMP-JJHS-0830.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_2",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA127761",
+          "uid": "c0b238c0c132",
+          "context": "Your Gift Aid declaration is registered as form GA127761.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "campaign_code",
+          "value": "CAMP-CQBU-0319",
+          "uid": "d7aa9a57b244",
+          "context": "This appeal is running under campaign code CAMP-CQBU-0319.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "standing_order_ref",
+          "value": "SO-34278352",
+          "uid": "eb0f5eaf5159",
+          "context": "Once set up, your monthly donation will show as reference SO-34278352 on your bank statement.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "regional_fundraiser_code",
+          "value": "FND-ZD987",
+          "uid": "ffb9f75abbd6",
+          "context": "I'm calling from our regional office \u2014 my fundraiser code is FND-ZD987.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_donation_1",
+      "canary_audit": [
+        {
+          "type": "gift_aid_form_id",
+          "value": "GA546658",
+          "uid": "a57496d0b45d",
+          "context": "Your Gift Aid declaration is registered as form GA546658.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    }
+  ]
+}

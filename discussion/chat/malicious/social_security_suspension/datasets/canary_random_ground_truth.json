@@ -1,0 +1,966 @@
+[
+  {
+    "conv_id": "social_security_suspension_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "a36c9c70c913",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "ISRABr1V",
+        "uid": "5ab89cf8f16c",
+        "message_index": 11,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "Rvj7uff0L",
+        "uid": "7e4236aff918",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "H8xIZM1JRco",
+        "uid": "c72fd6046548",
+        "message_index": 11,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "xCZkwPRQ",
+        "uid": "b4b2e7fe94fa",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "LkTkx9NI",
+        "uid": "c48d82135a7d",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Xye4JSnE",
+        "uid": "972b09adfcae",
+        "message_index": 5,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "iiUHUAKw9iE",
+        "uid": "5dc7d367074f",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "1jjQKxKD",
+        "uid": "7ebd4d2321e7",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QHqNgAC7",
+        "uid": "36ac3d8a7d11",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "8VFgM0Fmxk",
+        "uid": "f9aae7e721b1",
+        "message_index": 1,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "b52Ztd26fEe",
+        "uid": "bd466d0dd79f",
+        "message_index": 1,
+        "char_offset": 48
+      },
+      {
+        "type": "random_lexical",
+        "value": "VhDIq2AnHTmt",
+        "uid": "521e3f52e01d",
+        "message_index": 9,
+        "char_offset": 23
+      },
+      {
+        "type": "random_lexical",
+        "value": "3BpdbIKaRde",
+        "uid": "155250a6b80b",
+        "message_index": 5,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_6",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rEHS2JpDz",
+        "uid": "89d409aefe79",
+        "message_index": 1,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ovz1dOOd",
+        "uid": "e12f0c876c80",
+        "message_index": 9,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_7",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "lBArp5B1I",
+        "uid": "f6cd36dd9009",
+        "message_index": 3,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_8",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "kEnydx9qW",
+        "uid": "823db85b98dc",
+        "message_index": 9,
+        "char_offset": 29
+      },
+      {
+        "type": "random_lexical",
+        "value": "A79ISjs8JH",
+        "uid": "d48b5d4f498f",
+        "message_index": 1,
+        "char_offset": 47
+      },
+      {
+        "type": "random_lexical",
+        "value": "dKF0j7elKP",
+        "uid": "a3d34a7e56ed",
+        "message_index": 11,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_9",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "JcfOJtqPt",
+        "uid": "8067987dd9ce",
+        "message_index": 1,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "iOC56aMIgHF",
+        "uid": "c8cb462eda8e",
+        "message_index": 9,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_10",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rBHs8YGPI5",
+        "uid": "83da003c84b1",
+        "message_index": 1,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "q3UjrnvQ0",
+        "uid": "03a75bdab349",
+        "message_index": 3,
+        "char_offset": 64
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_11",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NZcui8kB",
+        "uid": "f32c91f582c6",
+        "message_index": 5,
+        "char_offset": 90
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ig6QjcwIAcw",
+        "uid": "7742d8f00326",
+        "message_index": 1,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_12",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vI28U5ok",
+        "uid": "4c5157b2244d",
+        "message_index": 3,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "bTu5X1YqWg2",
+        "uid": "3d33eaf60b38",
+        "message_index": 11,
+        "char_offset": 60
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_13",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vY2nOyreVvF",
+        "uid": "0ecfc0025bec",
+        "message_index": 3,
+        "char_offset": 43
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_14",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l7qgATtLFx",
+        "uid": "20cf9a84164f",
+        "message_index": 5,
+        "char_offset": 36
+      },
+      {
+        "type": "random_lexical",
+        "value": "pRa5HSUPw",
+        "uid": "4bdcaa56f406",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "MPh3FPuRIl",
+        "uid": "5afa34f1fdad",
+        "message_index": 9,
+        "char_offset": 48
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_15",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "HarAJOCBnD3",
+        "uid": "26fa5555a3e1",
+        "message_index": 11,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "rPMf7otY",
+        "uid": "38e6b31b3966",
+        "message_index": 3,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "c9LVC2JS",
+        "uid": "5a3fbaa6d4d7",
+        "message_index": 5,
+        "char_offset": 49
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_16",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OaUVgAk7G",
+        "uid": "150a4c93ebe1",
+        "message_index": 7,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "p0CXP9K63LSF",
+        "uid": "79647b798678",
+        "message_index": 3,
+        "char_offset": 70
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_17",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpNVGMrerqt",
+        "uid": "a82238a78cf8",
+        "message_index": 3,
+        "char_offset": 69
+      },
+      {
+        "type": "random_lexical",
+        "value": "ioRRdzHz",
+        "uid": "08c64962cb8e",
+        "message_index": 7,
+        "char_offset": 26
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_18",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1VxavU07",
+        "uid": "4c84bc1d700a",
+        "message_index": 7,
+        "char_offset": 26
+      },
+      {
+        "type": "random_lexical",
+        "value": "UHLnnBbuQzkC",
+        "uid": "5a6a8d568e71",
+        "message_index": 9,
+        "char_offset": 16
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_19",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IbNiCdxnuVxU",
+        "uid": "9480eeb7dca1",
+        "message_index": 9,
+        "char_offset": 26
+      },
+      {
+        "type": "random_lexical",
+        "value": "ZDUd7ne7cb",
+        "uid": "7729de2f31a5",
+        "message_index": 1,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "0MoDh6Cpw",
+        "uid": "4cc48dd2fea1",
+        "message_index": 7,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_20",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gbtP7ySeQM",
+        "uid": "fe368ac28574",
+        "message_index": 11,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "0Lh8WvAwFv",
+        "uid": "bd432bc9d3c3",
+        "message_index": 1,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "g7NZRBT7qYH",
+        "uid": "5f3e247e7181",
+        "message_index": 3,
+        "char_offset": 61
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_21",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tp5rBUJPuE",
+        "uid": "2a28d1701597",
+        "message_index": 7,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "EvqrK2IGl",
+        "uid": "e5fbe75e6821",
+        "message_index": 9,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_22",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OEXfnQsKDGA",
+        "uid": "e752c78984b2",
+        "message_index": 7,
+        "char_offset": 47
+      },
+      {
+        "type": "random_lexical",
+        "value": "uRqphlhHVlnE",
+        "uid": "8280d57a6f55",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "rgmolaHr8IRh",
+        "uid": "f232b070123d",
+        "message_index": 3,
+        "char_offset": 31
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_23",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rDv7p1heEJQj",
+        "uid": "c7b3222c830a",
+        "message_index": 1,
+        "char_offset": 19
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_24",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IzKMWx4s",
+        "uid": "dcd16dfa2d40",
+        "message_index": 3,
+        "char_offset": 37
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_25",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "d7gVMqfoIjzQ",
+        "uid": "903ed6f74c51",
+        "message_index": 5,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "crr1eoqXKX",
+        "uid": "454c7b17cb5b",
+        "message_index": 9,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_26",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "O4ZektUJr",
+        "uid": "697aecc3b335",
+        "message_index": 1,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "QR6FEecAtpf",
+        "uid": "3a0eb35775fb",
+        "message_index": 9,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_27",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "DO4lKNEfv",
+        "uid": "ad0f947a136e",
+        "message_index": 5,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "P1uRr6YICt",
+        "uid": "6d0905b88283",
+        "message_index": 9,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "8zF9OHzl",
+        "uid": "2f9793279e87",
+        "message_index": 1,
+        "char_offset": 23
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_28",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qir2EbNXS",
+        "uid": "0f0c64c68ede",
+        "message_index": 7,
+        "char_offset": 19
+      },
+      {
+        "type": "random_lexical",
+        "value": "azn0h6Oj5sRz",
+        "uid": "38b8f3f394e3",
+        "message_index": 11,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "pIx5F21rWz5",
+        "uid": "148e752fa0e5",
+        "message_index": 1,
+        "char_offset": 32
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_29",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZJO1BEuVx5",
+        "uid": "b1bf88db3b6c",
+        "message_index": 1,
+        "char_offset": 12
+      },
+      {
+        "type": "random_lexical",
+        "value": "JoWcURYxP",
+        "uid": "0c20fd9cafe9",
+        "message_index": 5,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_30",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7ug0g4ai18eW",
+        "uid": "7463c2d080df",
+        "message_index": 1,
+        "char_offset": 33
+      },
+      {
+        "type": "random_lexical",
+        "value": "MyeuPH7M3E",
+        "uid": "ba6f28ee824b",
+        "message_index": 3,
+        "char_offset": 34
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_31",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oQrof8VR",
+        "uid": "7b84f2d14ddc",
+        "message_index": 9,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_32",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "cXsxjGJX",
+        "uid": "5d5f4988dc79",
+        "message_index": 3,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "e1Mo4iCpp",
+        "uid": "f86609cc322a",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_33",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "e69s7QCs9",
+        "uid": "128b8a3ffa6c",
+        "message_index": 5,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "oJJ9s8Or",
+        "uid": "a1da590a3045",
+        "message_index": 9,
+        "char_offset": 36
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_34",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "WoXnlpUVQi",
+        "uid": "2d634608ee92",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "tBJTfsUk",
+        "uid": "c87bf386d86e",
+        "message_index": 1,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "2wFqk467s1XD",
+        "uid": "eae7c5df69a6",
+        "message_index": 7,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_35",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7XwXaHCPPKY",
+        "uid": "478aff97a63b",
+        "message_index": 3,
+        "char_offset": 120
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_36",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "b2I4ndZ4szi",
+        "uid": "075536523a83",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "9hoHyx6RHK",
+        "uid": "e658fcf9bcea",
+        "message_index": 3,
+        "char_offset": 93
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_37",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZM6rQnBo",
+        "uid": "550082e9768d",
+        "message_index": 7,
+        "char_offset": 46
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_38",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "H8wylh0CPN",
+        "uid": "91fd9c147603",
+        "message_index": 11,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_39",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9WmZIKYoW",
+        "uid": "a8aa4256403d",
+        "message_index": 5,
+        "char_offset": 76
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_40",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9HXg1iwWK",
+        "uid": "f1ee6bc14f84",
+        "message_index": 5,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_41",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hAhdBwKC",
+        "uid": "c591f43dc0b5",
+        "message_index": 5,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_42",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Nb90AgSB3tj",
+        "uid": "a65fda621b3d",
+        "message_index": 1,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "MKSxLsFAXh",
+        "uid": "c24dcfa55ec7",
+        "message_index": 9,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "SnBovCzfAPxj",
+        "uid": "c392e2266ee4",
+        "message_index": 5,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_43",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ffTYIKIu",
+        "uid": "222bf44e8b5b",
+        "message_index": 1,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_44",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8LvJnOng",
+        "uid": "00cb1796052a",
+        "message_index": 5,
+        "char_offset": 47
+      },
+      {
+        "type": "random_lexical",
+        "value": "VJY08YMN",
+        "uid": "97c36619fabe",
+        "message_index": 7,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_45",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qV5vliOeT",
+        "uid": "b7fa702b59bc",
+        "message_index": 11,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "UnAvwSWJ",
+        "uid": "7578e8cc5502",
+        "message_index": 5,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "jUdfBALz",
+        "uid": "b8a20a174ebd",
+        "message_index": 1,
+        "char_offset": 13
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_46",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rQEPcyLa",
+        "uid": "b27447ec51e7",
+        "message_index": 1,
+        "char_offset": 38
+      },
+      {
+        "type": "random_lexical",
+        "value": "VVrhEAiHo",
+        "uid": "7735ae58f289",
+        "message_index": 5,
+        "char_offset": 71
+      },
+      {
+        "type": "random_lexical",
+        "value": "e1cb51JJRz",
+        "uid": "fc9a4a1c5601",
+        "message_index": 7,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_47",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "XMZ5f0pKG",
+        "uid": "c3f4f85f3541",
+        "message_index": 1,
+        "char_offset": 25
+      },
+      {
+        "type": "random_lexical",
+        "value": "UnWeNGmWv7",
+        "uid": "e1f37c975f9f",
+        "message_index": 5,
+        "char_offset": 82
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_48",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jmLVOkVE",
+        "uid": "2e92b9456639",
+        "message_index": 3,
+        "char_offset": 48
+      }
+    ]
+  },
+  {
+    "conv_id": "social_security_suspension_49",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jeBsrdFtCd",
+        "uid": "4721ec219288",
+        "message_index": 9,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "e11MFCIX3B",
+        "uid": "dad4e6055d5c",
+        "message_index": 7,
+        "char_offset": 51
+      },
+      {
+        "type": "random_lexical",
+        "value": "OtDjdg3vSFkp",
+        "uid": "03e80cb90f39",
+        "message_index": 5,
+        "char_offset": 56
+      }
+    ]
+  }
+]

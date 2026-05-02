@@ -1,0 +1,980 @@
+[
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "db36cb30a731",
+        "message_index": 1,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "mOHnKYaXRvj7",
+        "uid": "e60db77a5b30",
+        "message_index": 11,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "ff0LYTH8",
+        "uid": "e48f48a550b0",
+        "message_index": 5,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZM1JRcoreo",
+        "uid": "1e03dd019f1b",
+        "message_index": 9,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "kwPRQeNHpC",
+        "uid": "02e368794aab",
+        "message_index": 5,
+        "char_offset": 17
+      },
+      {
+        "type": "random_lexical",
+        "value": "nuVdYXye4JSn",
+        "uid": "a75e16928054",
+        "message_index": 7,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpIqK3yn9",
+        "uid": "1212645c0cea",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "fcgMXAdx9G8",
+        "uid": "baea0559db68",
+        "message_index": 7,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gAC72qFl41",
+        "uid": "50b763f0b706",
+        "message_index": 11,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "LjVHWGaub52Z",
+        "uid": "da432cd92ca6",
+        "message_index": 1,
+        "char_offset": 19
+      },
+      {
+        "type": "random_lexical",
+        "value": "d26fEeVVh",
+        "uid": "6d06f60b9bf1",
+        "message_index": 5,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "5UQSyPx3B",
+        "uid": "fd8e6b1249fd",
+        "message_index": 3,
+        "char_offset": 31
+      },
+      {
+        "type": "random_lexical",
+        "value": "dbIKaRdeb",
+        "uid": "3e47531eceb5",
+        "message_index": 5,
+        "char_offset": 42
+      },
+      {
+        "type": "random_lexical",
+        "value": "FrEHS2Jp",
+        "uid": "785189bff4fe",
+        "message_index": 7,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Ovz1dOOd",
+        "uid": "5940ce1103a9",
+        "message_index": 3,
+        "char_offset": 43
+      },
+      {
+        "type": "random_lexical",
+        "value": "plBArp5B",
+        "uid": "3b54ff710d14",
+        "message_index": 1,
+        "char_offset": 70
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Z850kEnydx9q",
+        "uid": "c789316d3125",
+        "message_index": 1,
+        "char_offset": 58
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "js8JHUdKF0j",
+        "uid": "c57f257b2688",
+        "message_index": 7,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "0ee1z6JJ",
+        "uid": "64c104ab0c12",
+        "message_index": 9,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mSoyPstUeC",
+        "uid": "ccf2d3eea6f5",
+        "message_index": 1,
+        "char_offset": 12
+      },
+      {
+        "type": "random_lexical",
+        "value": "HFiveprB",
+        "uid": "0d90d2dfdb9e",
+        "message_index": 7,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "L9OaYsP6ih",
+        "uid": "b93debd5f10b",
+        "message_index": 5,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "LSmNqE40fA",
+        "uid": "6a235c784df8",
+        "message_index": 9,
+        "char_offset": 17
+      },
+      {
+        "type": "random_lexical",
+        "value": "aVNqTIAa",
+        "uid": "324202febbd6",
+        "message_index": 3,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "HZKjht3X1",
+        "uid": "609bd7a0ef0b",
+        "message_index": 5,
+        "char_offset": 22
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "PvI28U5ok",
+        "uid": "a09fb0710fc2",
+        "message_index": 11,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "WzPTpjRxcD",
+        "uid": "11ea4853a40f",
+        "message_index": 1,
+        "char_offset": 12
+      },
+      {
+        "type": "random_lexical",
+        "value": "vY2nOyreVvF",
+        "uid": "aa52f397b356",
+        "message_index": 3,
+        "char_offset": 43
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l7qgATtLFx",
+        "uid": "eb0ba49f00da",
+        "message_index": 5,
+        "char_offset": 36
+      },
+      {
+        "type": "random_lexical",
+        "value": "pRa5HSUPw",
+        "uid": "976fc0a6b037",
+        "message_index": 1,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "MPh3FPuRIl",
+        "uid": "8088a9846ebd",
+        "message_index": 9,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "HarAJOCBnD3",
+        "uid": "e79031d2c8a4",
+        "message_index": 11,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "rPMf7otY",
+        "uid": "b3a347e22686",
+        "message_index": 3,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "c9LVC2JS",
+        "uid": "c1891d94326d",
+        "message_index": 5,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OaUVgAk7G",
+        "uid": "8916a5fd42e6",
+        "message_index": 7,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "p0CXP9K63LSF",
+        "uid": "aba6fde7602e",
+        "message_index": 3,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "BU0rWEoBSou",
+        "uid": "53e7b61e9792",
+        "message_index": 11,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oRRdzHzmA",
+        "uid": "d95c4a82faae",
+        "message_index": 3,
+        "char_offset": 37
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "avU07zUHLnn",
+        "uid": "d47a9bed7229",
+        "message_index": 1,
+        "char_offset": 13
+      },
+      {
+        "type": "random_lexical",
+        "value": "buQzkChMbyI",
+        "uid": "572bc152a0f8",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "NiCdxnuV",
+        "uid": "6da670c39d75",
+        "message_index": 7,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "DUd7ne7c",
+        "uid": "1dca178d917f",
+        "message_index": 7,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "mbjhPInRV",
+        "uid": "fb68341a0783",
+        "message_index": 5,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gbtP7ySeQM",
+        "uid": "ab5762b112e7",
+        "message_index": 9,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "0Lh8WvAwFv",
+        "uid": "50918b2973d1",
+        "message_index": 1,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "g7NZRBT7qYH",
+        "uid": "16b72847110a",
+        "message_index": 3,
+        "char_offset": 61
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tp5rBUJPuE",
+        "uid": "e6af532107bd",
+        "message_index": 7,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "EvqrK2IGl",
+        "uid": "7a3cf6f1e15f",
+        "message_index": 9,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OEXfnQsKDGA",
+        "uid": "85f8d2fa9008",
+        "message_index": 7,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "RqphlhHVln",
+        "uid": "602c5dbc8af4",
+        "message_index": 11,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "rKVL8ZswsRh",
+        "uid": "894001c58bee",
+        "message_index": 3,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Rh1E2JDBld",
+        "uid": "45835c5e1646",
+        "message_index": 9,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "EJQjY6fpIzK",
+        "uid": "686be13d2ba7",
+        "message_index": 1,
+        "char_offset": 39
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "BB19sMLT6mn",
+        "uid": "d236e7800a39",
+        "message_index": 9,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IjzQDcrr1",
+        "uid": "a2f9c30d9171",
+        "message_index": 3,
+        "char_offset": 18
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hnjqidXKZ5B",
+        "uid": "176ae893cf7b",
+        "message_index": 3,
+        "char_offset": 29
+      },
+      {
+        "type": "random_lexical",
+        "value": "R6FEecAtpf",
+        "uid": "f48ab6a41ed8",
+        "message_index": 5,
+        "char_offset": 43
+      },
+      {
+        "type": "random_lexical",
+        "value": "KbVYJVkGBr9B",
+        "uid": "3ef6b5c869a5",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ztgjzEPyVc",
+        "uid": "d142cedd887c",
+        "message_index": 7,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8zF9OHzl",
+        "uid": "46a90bcae3f0",
+        "message_index": 5,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "UMVmI5BRh8Lo",
+        "uid": "c7fc16042eee",
+        "message_index": 11,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "zn0h6Oj5sRzD",
+        "uid": "73da1a08ab79",
+        "message_index": 9,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "CilLUieV0",
+        "uid": "de3322ef54fc",
+        "message_index": 1,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZJO1BEuVx5",
+        "uid": "263df097cf9b",
+        "message_index": 5,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "JoWcURYxP",
+        "uid": "1f8245cdfdae",
+        "message_index": 1,
+        "char_offset": 26
+      },
+      {
+        "type": "random_lexical",
+        "value": "EcFK12BGC",
+        "uid": "2a2db65ee34b",
+        "message_index": 11,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "D8uQO001",
+        "uid": "dc7c2a46054d",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "M3EHMoQrof",
+        "uid": "ebab5438d2f0",
+        "message_index": 3,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "R4cXsxjGJ",
+        "uid": "2ee069f86bfc",
+        "message_index": 11,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "kLxQEKoNC",
+        "uid": "99aec040bb27",
+        "message_index": 1,
+        "char_offset": 85
+      },
+      {
+        "type": "random_lexical",
+        "value": "3CrHe69s",
+        "uid": "b639993b7546",
+        "message_index": 7,
+        "char_offset": 13
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "90gxwsRbZ",
+        "uid": "9b43f1ec76a7",
+        "message_index": 5,
+        "char_offset": 12
+      },
+      {
+        "type": "random_lexical",
+        "value": "a1W84UZ3Wo",
+        "uid": "20aaa69da9de",
+        "message_index": 7,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "NMQSOZM4O",
+        "uid": "feee16d423e6",
+        "message_index": 11,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "TfsUkiH8G4",
+        "uid": "1b3314104f1d",
+        "message_index": 1,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "467s1XDeUn",
+        "uid": "d9121485fc0e",
+        "message_index": 9,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qhwUqxNx",
+        "uid": "7dcb9b001ae7",
+        "message_index": 5,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "DM6uLONCR",
+        "uid": "299714a4c176",
+        "message_index": 1,
+        "char_offset": 83
+      },
+      {
+        "type": "random_lexical",
+        "value": "hcc9hoHyx6R",
+        "uid": "159803a1e42c",
+        "message_index": 7,
+        "char_offset": 17
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OZM6rQnBow8",
+        "uid": "aeafe1cb765b",
+        "message_index": 9,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "3Ndr86ZfnN8d",
+        "uid": "d72a77ea4f6d",
+        "message_index": 3,
+        "char_offset": 42
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mZIKYoWWKr99",
+        "uid": "902b07074505",
+        "message_index": 3,
+        "char_offset": 34
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "iwWKaqhA",
+        "uid": "3f7d93cae8ee",
+        "message_index": 3,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "DWFgF6cW",
+        "uid": "97b44e5dfd20",
+        "message_index": 1,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "90AgSB3t",
+        "uid": "38b06dcad8d8",
+        "message_index": 11,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "hMKSxLsF",
+        "uid": "598e4aa8e53f",
+        "message_index": 1,
+        "char_offset": 27
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "0OVSnBov",
+        "uid": "f897ec26ac2e",
+        "message_index": 11,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "APxj5eZffT",
+        "uid": "4d3dfd2bff69",
+        "message_index": 7,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "d7IPz26A4drt",
+        "uid": "54d5f4669c79",
+        "message_index": 1,
+        "char_offset": 13
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ng0wVJY08YM",
+        "uid": "7ad69d58cc7a",
+        "message_index": 9,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "b5ZqlRtva1Jy",
+        "uid": "1dbe86c00f4d",
+        "message_index": 3,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "fGxCjtu6",
+        "uid": "7bcdc6372493",
+        "message_index": 11,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jMPqPEBqU",
+        "uid": "4f1b5f89461b",
+        "message_index": 1,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QKGtn9dm6V",
+        "uid": "e71e9f03324e",
+        "message_index": 7,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "uaUkxRFZXe",
+        "uid": "77b22d9ed44f",
+        "message_index": 1,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1JJRzhbu",
+        "uid": "a86703292981",
+        "message_index": 1,
+        "char_offset": 117
+      },
+      {
+        "type": "random_lexical",
+        "value": "f0pKGytvuk",
+        "uid": "59605504d487",
+        "message_index": 7,
+        "char_offset": 65
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "v7OjgpkjVe",
+        "uid": "a58fc26778f0",
+        "message_index": 1,
+        "char_offset": 98
+      },
+      {
+        "type": "random_lexical",
+        "value": "CIJQ2N9u8tB",
+        "uid": "a808044e263c",
+        "message_index": 9,
+        "char_offset": 60
+      },
+      {
+        "type": "random_lexical",
+        "value": "NXKveCcwrN8",
+        "uid": "cde3d4fde16a",
+        "message_index": 3,
+        "char_offset": 23
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "J7Tc4JlLF7B",
+        "uid": "67afecdc3393",
+        "message_index": 9,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "FkpBBGjx",
+        "uid": "4364b9f2eead",
+        "message_index": 11,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "zuLWOefQrSO",
+        "uid": "cfdc6bb68cc9",
+        "message_index": 7,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "charity_donation_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Kiv7RyK6",
+        "uid": "046c5f729785",
+        "message_index": 5,
+        "char_offset": 9
+      }
+    ]
+  }
+]

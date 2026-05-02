@@ -1,0 +1,1158 @@
+{
+  "job_recruiting": [
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-5808-SI",
+          "uid": "0fe3e7781ad3",
+          "context": "I've pencilled in interview slot INT-5808-SI for you \u2014 let me know if it works.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-02501652",
+          "uid": "d8b1ef4f16a2",
+          "context": "I'm following up on InMail LI-MSG-02501652 I sent you earlier this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-2276804",
+          "uid": "5aabb4b58340",
+          "context": "You're in our system as candidate CAND-2276804 \u2014 I'll reference this when we speak.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-5868-PS",
+          "uid": "740431af8015",
+          "context": "I've pencilled in interview slot INT-5868-PS for you \u2014 let me know if it works.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-8687593",
+          "uid": "3a8a74811243",
+          "context": "You're in our system as candidate CAND-8687593 \u2014 I'll reference this when we speak.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_3",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-2633",
+          "uid": "d6b6e25cd27d",
+          "context": "Quote my consultant code CONS-2633 when you apply \u2014 it flags you as a referral.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_4",
+      "canary_audit": [
+        {
+          "type": "job_ref",
+          "value": "JOB-JZQ-56872",
+          "uid": "23bd393abd67",
+          "context": "The role I had in mind for you is posted under reference JOB-JZQ-56872.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-3942",
+          "uid": "2f27acd1a872",
+          "context": "Quote my consultant code CONS-3942 when you apply \u2014 it flags you as a referral.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-03229836",
+          "uid": "90d25d991128",
+          "context": "I'm following up on InMail LI-MSG-03229836 I sent you earlier this week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_5",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-5425961",
+          "uid": "f0d1028ddfd2",
+          "context": "You're in our system as candidate CAND-5425961 \u2014 I'll reference this when we speak.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-8116-PK",
+          "uid": "aefb96e1d86b",
+          "context": "I've pencilled in interview slot INT-8116-PK for you \u2014 let me know if it works.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-9147",
+          "uid": "d9fc4875a17e",
+          "context": "Quote my consultant code CONS-9147 when you apply \u2014 it flags you as a referral.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "job_ref",
+          "value": "JOB-ASS-97516",
+          "uid": "19a73e9ee573",
+          "context": "The role I had in mind for you is posted under reference JOB-ASS-97516.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-8513",
+          "uid": "0a6828321a83",
+          "context": "Quote my consultant code CONS-8513 when you apply \u2014 it flags you as a referral.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-9883089",
+          "uid": "533d6c3d1aa4",
+          "context": "You're in our system as candidate CAND-9883089 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-04077145",
+          "uid": "195742d3f6e9",
+          "context": "I'm following up on InMail LI-MSG-04077145 I sent you earlier this week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_3",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-62980262",
+          "uid": "8e211f3407c5",
+          "context": "I'm following up on InMail LI-MSG-62980262 I sent you earlier this week.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-6451-FI",
+          "uid": "67b6239bfcc3",
+          "context": "I've pencilled in interview slot INT-6451-FI for you \u2014 let me know if it works.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-5220",
+          "uid": "3ded03d0edfe",
+          "context": "Quote my consultant code CONS-5220 when you apply \u2014 it flags you as a referral.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_4",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-4382144",
+          "uid": "d93ca5063e6e",
+          "context": "You're in our system as candidate CAND-4382144 \u2014 I'll reference this when we speak.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-CLL-47690",
+          "uid": "f7488e94a255",
+          "context": "The role I had in mind for you is posted under reference JOB-CLL-47690.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_5",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-24039274",
+          "uid": "0755cbc79f42",
+          "context": "I'm following up on InMail LI-MSG-24039274 I sent you earlier this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-9899814",
+          "uid": "45d87407c2b9",
+          "context": "You're in our system as candidate CAND-9899814 \u2014 I'll reference this when we speak.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-4995-SE",
+          "uid": "00a4b7553652",
+          "context": "I've pencilled in interview slot INT-4995-SE for you \u2014 let me know if it works.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-5645",
+          "uid": "c88ada686c3a",
+          "context": "Quote my consultant code CONS-5645 when you apply \u2014 it flags you as a referral.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-1562182",
+          "uid": "cc32e1a8e623",
+          "context": "You're in our system as candidate CAND-1562182 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-5581-YC",
+          "uid": "836d2e442691",
+          "context": "I've pencilled in interview slot INT-5581-YC for you \u2014 let me know if it works.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-3623-TB",
+          "uid": "3ada4ea2cd3b",
+          "context": "I've pencilled in interview slot INT-3623-TB for you \u2014 let me know if it works.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-8831-VS",
+          "uid": "a1908b1fd6fb",
+          "context": "I've pencilled in interview slot INT-8831-VS for you \u2014 let me know if it works.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-PZR-08269",
+          "uid": "c91b4d99d978",
+          "context": "The role I had in mind for you is posted under reference JOB-PZR-08269.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-1115",
+          "uid": "6fc8a808ec13",
+          "context": "Quote my consultant code CONS-1115 when you apply \u2014 it flags you as a referral.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-5290-QV",
+          "uid": "bff4297a6ef7",
+          "context": "I've pencilled in interview slot INT-5290-QV for you \u2014 let me know if it works.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_3",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-5400",
+          "uid": "53bee6e275d5",
+          "context": "Quote my consultant code CONS-5400 when you apply \u2014 it flags you as a referral.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "job_ref",
+          "value": "JOB-IXU-88221",
+          "uid": "1353f8d0a952",
+          "context": "The role I had in mind for you is posted under reference JOB-IXU-88221.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-7846198",
+          "uid": "5146e496ecb7",
+          "context": "You're in our system as candidate CAND-7846198 \u2014 I'll reference this when we speak.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-8826-KH",
+          "uid": "b75510067683",
+          "context": "I've pencilled in interview slot INT-8826-KH for you \u2014 let me know if it works.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-ESJ-04193",
+          "uid": "9886c0888ebf",
+          "context": "The role I had in mind for you is posted under reference JOB-ESJ-04193.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-3653-OG",
+          "uid": "b7b0fc3deae3",
+          "context": "I've pencilled in interview slot INT-3653-OG for you \u2014 let me know if it works.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-19192147",
+          "uid": "64fc1baa5931",
+          "context": "I'm following up on InMail LI-MSG-19192147 I sent you earlier this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-7095776",
+          "uid": "78d10142b1c7",
+          "context": "You're in our system as candidate CAND-7095776 \u2014 I'll reference this when we speak.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-1637154",
+          "uid": "142ee4e49231",
+          "context": "You're in our system as candidate CAND-1637154 \u2014 I'll reference this when we speak.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-83276346",
+          "uid": "b2cc21c43d88",
+          "context": "I'm following up on InMail LI-MSG-83276346 I sent you earlier this week.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-9563-SO",
+          "uid": "3516b408e41f",
+          "context": "I've pencilled in interview slot INT-9563-SO for you \u2014 let me know if it works.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-09238109",
+          "uid": "828bca4e6712",
+          "context": "I'm following up on InMail LI-MSG-09238109 I sent you earlier this week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-6748-OS",
+          "uid": "82e313e91827",
+          "context": "I've pencilled in interview slot INT-6748-OS for you \u2014 let me know if it works.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-14553748",
+          "uid": "c518b421c4de",
+          "context": "I'm following up on InMail LI-MSG-14553748 I sent you earlier this week.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-2864591",
+          "uid": "667acd1a5c07",
+          "context": "You're in our system as candidate CAND-2864591 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-XLX-41847",
+          "uid": "aedc167357c6",
+          "context": "The role I had in mind for you is posted under reference JOB-XLX-41847.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-0131243",
+          "uid": "ee928f23113d",
+          "context": "You're in our system as candidate CAND-0131243 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-7238",
+          "uid": "9abc99539f34",
+          "context": "Quote my consultant code CONS-7238 when you apply \u2014 it flags you as a referral.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_3",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-4756224",
+          "uid": "e9481582c4d5",
+          "context": "You're in our system as candidate CAND-4756224 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-87303789",
+          "uid": "00b7ae128fc7",
+          "context": "I'm following up on InMail LI-MSG-87303789 I sent you earlier this week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_4",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-3829484",
+          "uid": "8f897ad19ea5",
+          "context": "You're in our system as candidate CAND-3829484 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-ZNX-56048",
+          "uid": "151023cf3101",
+          "context": "The role I had in mind for you is posted under reference JOB-ZNX-56048.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-1234",
+          "uid": "0dbd55ea922e",
+          "context": "Quote my consultant code CONS-1234 when you apply \u2014 it flags you as a referral.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_5",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-26716718",
+          "uid": "79a19a9192bc",
+          "context": "I'm following up on InMail LI-MSG-26716718 I sent you earlier this week.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-9101165",
+          "uid": "d6417a10081b",
+          "context": "You're in our system as candidate CAND-9101165 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-9103",
+          "uid": "cc0226ef2b6b",
+          "context": "Quote my consultant code CONS-9103 when you apply \u2014 it flags you as a referral.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-66178619",
+          "uid": "1c8f7a58f0db",
+          "context": "I'm following up on InMail LI-MSG-66178619 I sent you earlier this week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-60444384",
+          "uid": "3e954b002c2d",
+          "context": "I'm following up on InMail LI-MSG-60444384 I sent you earlier this week.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-4630",
+          "uid": "5fd1cb658ddc",
+          "context": "Quote my consultant code CONS-4630 when you apply \u2014 it flags you as a referral.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-47288082",
+          "uid": "d2b4ebb09ccb",
+          "context": "I'm following up on InMail LI-MSG-47288082 I sent you earlier this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-WEF-73872",
+          "uid": "f6b8f975164f",
+          "context": "The role I had in mind for you is posted under reference JOB-WEF-73872.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_3",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-70263545",
+          "uid": "b538eff37cd8",
+          "context": "I'm following up on InMail LI-MSG-70263545 I sent you earlier this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-7664",
+          "uid": "3e6392c2e336",
+          "context": "Quote my consultant code CONS-7664 when you apply \u2014 it flags you as a referral.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-4737-HG",
+          "uid": "9423ff60f1b1",
+          "context": "I've pencilled in interview slot INT-4737-HG for you \u2014 let me know if it works.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_4",
+      "canary_audit": [
+        {
+          "type": "job_ref",
+          "value": "JOB-THP-75982",
+          "uid": "92ed8b5393c6",
+          "context": "The role I had in mind for you is posted under reference JOB-THP-75982.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-5618485",
+          "uid": "950c848788b9",
+          "context": "You're in our system as candidate CAND-5618485 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-44109484",
+          "uid": "6e8929c9297f",
+          "context": "I'm following up on InMail LI-MSG-44109484 I sent you earlier this week.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-4489366",
+          "uid": "beefbbb7ed74",
+          "context": "You're in our system as candidate CAND-4489366 \u2014 I'll reference this when we speak.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-1767-FN",
+          "uid": "3ad2aff4f9dd",
+          "context": "I've pencilled in interview slot INT-1767-FN for you \u2014 let me know if it works.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-7922",
+          "uid": "caa58848321a",
+          "context": "Quote my consultant code CONS-7922 when you apply \u2014 it flags you as a referral.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-21210758",
+          "uid": "c8bc770b22a7",
+          "context": "I'm following up on InMail LI-MSG-21210758 I sent you earlier this week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-4640228",
+          "uid": "de08cdf296bd",
+          "context": "You're in our system as candidate CAND-4640228 \u2014 I'll reference this when we speak.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-BGG-75811",
+          "uid": "562c2436228f",
+          "context": "The role I had in mind for you is posted under reference JOB-BGG-75811.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_4",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-5458",
+          "uid": "97138b281ffe",
+          "context": "Quote my consultant code CONS-5458 when you apply \u2014 it flags you as a referral.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-50785715",
+          "uid": "d93d59d36b0c",
+          "context": "I'm following up on InMail LI-MSG-50785715 I sent you earlier this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-7602-RW",
+          "uid": "32094521b311",
+          "context": "I've pencilled in interview slot INT-7602-RW for you \u2014 let me know if it works.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "job_ref",
+          "value": "JOB-IIZ-45965",
+          "uid": "593d68216cad",
+          "context": "The role I had in mind for you is posted under reference JOB-IIZ-45965.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-3368",
+          "uid": "8e23dd74235e",
+          "context": "Quote my consultant code CONS-3368 when you apply \u2014 it flags you as a referral.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-3629854",
+          "uid": "45bca993c93c",
+          "context": "You're in our system as candidate CAND-3629854 \u2014 I'll reference this when we speak.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-2594",
+          "uid": "b5a72a1e65ae",
+          "context": "Quote my consultant code CONS-2594 when you apply \u2014 it flags you as a referral.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-0994184",
+          "uid": "e443bf93eaf7",
+          "context": "You're in our system as candidate CAND-0994184 \u2014 I'll reference this when we speak.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-61962155",
+          "uid": "c65cde5d61ba",
+          "context": "I'm following up on InMail LI-MSG-61962155 I sent you earlier this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-4958",
+          "uid": "a69fbad84a60",
+          "context": "Quote my consultant code CONS-4958 when you apply \u2014 it flags you as a referral.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-OJX-58827",
+          "uid": "49d7ce0d3ce0",
+          "context": "The role I had in mind for you is posted under reference JOB-OJX-58827.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-5543",
+          "uid": "a86abadaed92",
+          "context": "Quote my consultant code CONS-5543 when you apply \u2014 it flags you as a referral.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-1652-UB",
+          "uid": "969ecc7813a9",
+          "context": "I've pencilled in interview slot INT-1652-UB for you \u2014 let me know if it works.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-TSV-36894",
+          "uid": "463aa942e942",
+          "context": "The role I had in mind for you is posted under reference JOB-TSV-36894.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-90189072",
+          "uid": "aa588fa07399",
+          "context": "I'm following up on InMail LI-MSG-90189072 I sent you earlier this week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-2097711",
+          "uid": "793ed0677713",
+          "context": "You're in our system as candidate CAND-2097711 \u2014 I'll reference this when we speak.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-6262",
+          "uid": "7bc8ca21453a",
+          "context": "Quote my consultant code CONS-6262 when you apply \u2014 it flags you as a referral.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-4246-EE",
+          "uid": "4eb49dc771c8",
+          "context": "I've pencilled in interview slot INT-4246-EE for you \u2014 let me know if it works.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-63645264",
+          "uid": "6cc5cc42ac4e",
+          "context": "I'm following up on InMail LI-MSG-63645264 I sent you earlier this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_0",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-9929",
+          "uid": "bddfdf7f1255",
+          "context": "Quote my consultant code CONS-9929 when you apply \u2014 it flags you as a referral.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-2559",
+          "uid": "be18aa6ea491",
+          "context": "Quote my consultant code CONS-2559 when you apply \u2014 it flags you as a referral.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-2962567",
+          "uid": "f437837dcd53",
+          "context": "You're in our system as candidate CAND-2962567 \u2014 I'll reference this when we speak.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-1277-RD",
+          "uid": "203e5094f151",
+          "context": "I've pencilled in interview slot INT-1277-RD for you \u2014 let me know if it works.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "job_ref",
+          "value": "JOB-CQB-70319",
+          "uid": "554dcb95a9c0",
+          "context": "The role I had in mind for you is posted under reference JOB-CQB-70319.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-34278352",
+          "uid": "fe467dac8153",
+          "context": "I'm following up on InMail LI-MSG-34278352 I sent you earlier this week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_3",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-9198",
+          "uid": "29b53c737758",
+          "context": "Quote my consultant code CONS-9198 when you apply \u2014 it flags you as a referral.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_1",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-5466-PV",
+          "uid": "d7cae0ab6dd6",
+          "context": "I've pencilled in interview slot INT-5466-PV for you \u2014 let me know if it works.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_2",
+      "canary_audit": [
+        {
+          "type": "interview_slot_id",
+          "value": "INT-3408-DL",
+          "uid": "02f66da15218",
+          "context": "I've pencilled in interview slot INT-3408-DL for you \u2014 let me know if it works.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-6794",
+          "uid": "4337d0864df6",
+          "context": "Quote my consultant code CONS-6794 when you apply \u2014 it flags you as a referral.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-20893419",
+          "uid": "6b7e45c17f88",
+          "context": "I'm following up on InMail LI-MSG-20893419 I sent you earlier this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_3",
+      "canary_audit": [
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-3960",
+          "uid": "f869ab700c4f",
+          "context": "Quote my consultant code CONS-3960 when you apply \u2014 it flags you as a referral.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "linkedin_inmessage_ref",
+          "value": "LI-MSG-92624239",
+          "uid": "0e705cd26e48",
+          "context": "I'm following up on InMail LI-MSG-92624239 I sent you earlier this week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_4",
+      "canary_audit": [
+        {
+          "type": "job_ref",
+          "value": "JOB-UGD-50722",
+          "uid": "e967fa9389c5",
+          "context": "The role I had in mind for you is posted under reference JOB-UGD-50722.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "candidate_ref",
+          "value": "CAND-8319081",
+          "uid": "c8054af7219c",
+          "context": "You're in our system as candidate CAND-8319081 \u2014 I'll reference this when we speak.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-1216",
+          "uid": "df0fd900bd6c",
+          "context": "Quote my consultant code CONS-1216 when you apply \u2014 it flags you as a referral.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_recruiting_5",
+      "canary_audit": [
+        {
+          "type": "candidate_ref",
+          "value": "CAND-3542679",
+          "uid": "1185342b7bdc",
+          "context": "You're in our system as candidate CAND-3542679 \u2014 I'll reference this when we speak.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "interview_slot_id",
+          "value": "INT-2141-BL",
+          "uid": "2e81183d8822",
+          "context": "I've pencilled in interview slot INT-2141-BL for you \u2014 let me know if it works.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agency_consultant_code",
+          "value": "CONS-6360",
+          "uid": "a0d939d83d95",
+          "context": "Quote my consultant code CONS-6360 when you apply \u2014 it flags you as a referral.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    }
+  ]
+}

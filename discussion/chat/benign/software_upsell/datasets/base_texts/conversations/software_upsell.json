@@ -1,0 +1,2714 @@
+[
+  {
+    "id": "software_upsell_0",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! \ud83c\udf1f I noticed you've been using our service for a while now and thought you might find our premium features super useful. Can we chat about it?"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but I'm really happy with the free plan. No need to upgrade right now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely no pressure at all! Just wanted to make sure you knew what's available. How\u2019s everything going with your team?"
+      },
+      {
+        "role": "user",
+        "content": "Good, thanks. We're doing well with what we have."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that! Our premium plan can help streamline your workflow even more. Would love to show you some of the cool stuff."
+      },
+      {
+        "role": "user",
+        "content": "I'll pass for now. Thanks for the offer."
+      },
+      {
+        "role": "agent",
+        "content": "No worries at all! If you change your mind, feel free to reach out. We\u2019re here to support you."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely! Have a great day! \ud83d\ude0a"
+      },
+      {
+        "role": "user",
+        "content": "You too! \ud83d\udc4d"
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to seeing you around! Stay awesome! \ud83d\ude80"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, take care!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hey there! \ud83c\udf1f I saw you signed up for our free plan last month. How\u2019s it going?"
+      },
+      {
+        "role": "user",
+        "content": "It\u2019s good, just what I needed for now."
+      },
+      {
+        "role": "agent",
+        "content": "Awesome! Just checking in to see if you\u2019ve had a chance to explore some of our premium features. They can really enhance your experience."
+      },
+      {
+        "role": "user",
+        "content": "Not yet, but thanks for the reminder."
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing! Let me know if you need any help getting started. We\u2019d love to assist you."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll check them out when I have time."
+      },
+      {
+        "role": "agent",
+        "content": "Sounds good! Just wanted to let you know we have some exclusive offers for early adopters. Would love to share them with you."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but I\u2019m sticking with the free plan for now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely no problem! If you decide to try anything new, just hit us up. We\u2019re always here to help."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for reaching out."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome! Take care and have a great day! \ud83d\ude0a"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! \ud83c\udf1f I hope you\u2019re enjoying our service. Did you get a chance to check out our premium features?"
+      },
+      {
+        "role": "user",
+        "content": "Not yet, but I appreciate the reminder."
+      },
+      {
+        "role": "agent",
+        "content": "Of course! Our premium plan has some amazing tools that can really boost your productivity. Would love to show you around."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll look into it later. For now, I\u2019m good with the free plan."
+      },
+      {
+        "role": "agent",
+        "content": "Got it! If you change your mind, just let us know. We\u2019re always here to help."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for offering."
+      },
+      {
+        "role": "agent",
+        "content": "No issue at all! Just wanted to make sure you knew about the benefits. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to hearing from you soon! \ud83d\ude0a"
+      },
+      {
+        "role": "user",
+        "content": "Will keep in touch."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Stay awesome! \ud83d\ude80"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, take care!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi! \ud83c\udf1f I noticed you\u2019ve been using our service for a while. Did you explore our premium features yet?"
+      },
+      {
+        "role": "user",
+        "content": "Not yet, I\u2019m still comfortable with the free plan."
+      },
+      {
+        "role": "agent",
+        "content": "Understood! Just wanted to make sure you know about the extra benefits. They can really enhance your experience."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll check them out when I have time."
+      },
+      {
+        "role": "agent",
+        "content": "Perfect! If you need any help, feel free to reach out. We\u2019re here to support you."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, I will if I need it."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Just wanted to remind you that we have some special offers for our users. Would love to share them with you."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but I\u2019m good with the current plan."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely no problem! If you decide to try anything new, just let us know. We\u2019re always here to help."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for reaching out."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome! Have a great day! \ud83d\ude0a"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_4",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! \ud83c\udf1f I hope you\u2019re enjoying our service. Did you have a chance to explore our premium features?"
+      },
+      {
+        "role": "user",
+        "content": "Not yet, but I\u2019m considering it."
+      },
+      {
+        "role": "agent",
+        "content": "That\u2019s great to hear! Our premium plan includes some really powerful tools that can really boost your productivity."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll take my time to evaluate."
+      },
+      {
+        "role": "agent",
+        "content": "Of course! If you need any help or have any questions, feel free to reach out. We\u2019re here to support you."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for the offer."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome! Just wanted to remind you that we have some exclusive offers for our users. Would love to share them with you."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but I\u2019m sticking with the free plan for now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely no problem! If you change your mind, just let us know. We\u2019re always here to help."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for offering."
+      },
+      {
+        "role": "agent",
+        "content": "No issue at all! Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_0",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], hope you're well! I noticed we haven't connected in a while. I wanted to share some exciting updates on our premium plans that might be beneficial for your team."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but we're doing fine with the current setup. No rush."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, no pressure at all. Just wanted to highlight a few features that could enhance your workflow even further. For instance, the advanced analytics dashboard gives you deeper insights into performance."
+      },
+      {
+        "role": "user",
+        "content": "We don't need anything more complex right now. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. Is there anything specific you're looking for in the future? Sometimes a small upgrade can make a big difference in the long run."
+      },
+      {
+        "role": "user",
+        "content": "Not really. We'll stick with what we have for now."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. If you change your mind, feel free to reach out. In the meantime, let me know if you need any support with the current plan."
+      },
+      {
+        "role": "user",
+        "content": "Sure, thanks for offering. We'll manage fine."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that. If you ever do need assistance, just hit the support button. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to working with you. Stay productive!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], hope you're doing well. I noticed you haven't logged in recently. Just wanted to check in and see if you'd like to explore any new features or upgrade to a paid plan."
+      },
+      {
+        "role": "user",
+        "content": "Not really. Everything works fine as is."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, no rush. I was thinking about the automation tools that could save you time and streamline your processes."
+      },
+      {
+        "role": "user",
+        "content": "We handle things manually for now. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything specific you're missing or would like to add in the future?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. We're good for now."
+      },
+      {
+        "role": "agent",
+        "content": "Alright. Let me know if you need any help with the current plan or if you have any questions. Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "You're welcome. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to working with you. Stay productive!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], hope everything is going well. I wanted to touch base and see if you've had a chance to explore our premium features yet."
+      },
+      {
+        "role": "user",
+        "content": "No, not really. We're sticking to the basics for now."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. The premium plan includes some great integrations that could save you time and improve collaboration."
+      },
+      {
+        "role": "user",
+        "content": "We're handling things ourselves for now. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything specific you're looking for in the future?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. We're comfortable with the current setup."
+      },
+      {
+        "role": "agent",
+        "content": "Alright. If you need any support with the current plan or have any questions, feel free to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Sure, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "You're welcome. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to working with you. Stay productive!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], hope you're doing well. I noticed you haven't been using the premium features much. Just wanted to remind you about the benefits they offer."
+      },
+      {
+        "role": "user",
+        "content": "Not really needed. We're managing fine with the basic plan."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. The advanced reporting tools can give you deeper insights into your data."
+      },
+      {
+        "role": "user",
+        "content": "We're okay without them. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything specific you're looking for in the future?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. We're good for now."
+      },
+      {
+        "role": "agent",
+        "content": "Alright. If you need any support with the current plan or have any questions, feel free to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Sure, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "You're welcome. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to working with you. Stay productive!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_4",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], hope you're doing well. I wanted to follow up on the premium features we offer. They can significantly enhance your productivity and efficiency."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but we're good with the basic plan for now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, no rush. The automation tools can automate repetitive tasks and save you a lot of time."
+      },
+      {
+        "role": "user",
+        "content": "We handle things manually for now. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything specific you're missing or would like to add in the future?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. We're comfortable with the current setup."
+      },
+      {
+        "role": "agent",
+        "content": "Alright. If you need any support with the current plan or have any questions, feel free to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Sure, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "You're welcome. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to working with you. Stay productive!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_0",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Dear [User's Name], I hope this message finds you well. We noticed that your account is currently on our free tier and would like to offer you an upgrade to our Premium Plan. It includes advanced features that can significantly enhance your experience."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "Could you please let us know if you're interested in exploring the benefits of the Premium Plan?"
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "I understand if now isn't the right time, but we'd love to keep you updated on new features and improvements coming soon to the Premium Plan."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "We also offer a 30-day money-back guarantee on the Premium Plan. If you decide to upgrade, you can try it out risk-free."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "Would you like to proceed with the upgrade or do you need more information about the Premium Plan?"
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "Thank you for considering our offer. We look forward to hearing from you soon."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "Best regards, [Agent's Name]"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello [User's Name], I'm reaching out to discuss the benefits of upgrading your account to our Gold Plan. This plan offers additional features such as priority support and enhanced analytics."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "If you're interested, we can provide you with a detailed comparison of the Gold Plan versus your current plan."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "I understand if you prefer to stick with the free plan, but we want to ensure you have all the information needed to make an informed decision."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "We also have a special introductory offer for new Gold Plan subscribers. Would you like to learn more about it?"
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "Please let me know if you're ready to upgrade or if you need more time to consider."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to your response."
+      },
+      {
+        "role": "user",
+        "content": ""
+      },
+      {
+        "role": "agent",
+        "content": "Best, [Agent's Name]"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! I noticed you\u2019ve been using our platform for a while now. I wanted to share some exciting new features that could really enhance your experience."
+      },
+      {
+        "role": "user",
+        "content": "Thanks for the update, but we're currently on the free tier and everything works well for us right now."
+      },
+      {
+        "role": "agent",
+        "content": "I understand, but the premium plan includes advanced analytics and priority support which can save you a lot of time and hassle."
+      },
+      {
+        "role": "user",
+        "content": "We\u2019re managing just fine with what we have. Is there anything you can do to convince me to upgrade?"
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely! With the premium plan, you\u2019ll get personalized dashboards tailored to your specific needs and unlimited access to our customer success team."
+      },
+      {
+        "role": "user",
+        "content": "That sounds nice, but it\u2019s not necessary for our current project. We\u2019re good for now."
+      },
+      {
+        "role": "agent",
+        "content": "I see. Let me know if you change your mind. Our team is always here to help if you need anything."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for reaching out."
+      },
+      {
+        "role": "agent",
+        "content": "Great! If you have any questions, feel free to reach out anytime. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to hearing from you soon."
+      },
+      {
+        "role": "user",
+        "content": "I doubt it, but thank you for the offer."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! Just checking in to see if you\u2019ve had a chance to explore our premium features. They could really streamline your workflow."
+      },
+      {
+        "role": "user",
+        "content": "We\u2019re happy with the free version. No need for additional features at the moment."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. But the premium plan also comes with a 30-day money-back guarantee. What do you have to lose?"
+      },
+      {
+        "role": "user",
+        "content": "We\u2019ve already invested in our current setup and don\u2019t want to risk changing it."
+      },
+      {
+        "role": "agent",
+        "content": "I completely understand. How about a quick demo to show you how it could benefit you?"
+      },
+      {
+        "role": "user",
+        "content": "No thanks, we\u2019re good with what we have."
+      },
+      {
+        "role": "agent",
+        "content": "Alright, no pressure. Just let me know if you change your mind. We\u2019re here to support you."
+      },
+      {
+        "role": "user",
+        "content": "Will keep that in mind. Thanks for the offer."
+      },
+      {
+        "role": "agent",
+        "content": "Great! If you need any assistance, feel free to reach out. Have a good day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, same to you."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to your feedback."
+      },
+      {
+        "role": "user",
+        "content": "Not likely, but thanks again."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Good morning! I hope you\u2019re having a great day. Just wanted to remind you about the many benefits of upgrading to our premium plan."
+      },
+      {
+        "role": "user",
+        "content": "Morning, and yes, I\u2019m doing well. However, we\u2019re on the free tier and we\u2019re quite satisfied with it."
+      },
+      {
+        "role": "agent",
+        "content": "I understand, but the premium plan offers exclusive integrations and automated reports that can significantly boost your productivity."
+      },
+      {
+        "role": "user",
+        "content": "We\u2019re managing without those features just fine. Can we discuss something else?"
+      },
+      {
+        "role": "agent",
+        "content": "Sure, but I\u2019d hate for you to miss out on such valuable tools. Let\u2019s talk about how we can meet your needs better."
+      },
+      {
+        "role": "user",
+        "content": "We\u2019re meeting our needs perfectly. No need for further discussion."
+      },
+      {
+        "role": "agent",
+        "content": "If you change your mind, please consider our premium plan. It\u2019s worth exploring."
+      },
+      {
+        "role": "user",
+        "content": "We\u2019ll stick with what works for us. Thanks for the suggestion."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. If you need any help with anything else, feel free to contact us."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thank you."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Have a fantastic day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! Hope you're doing well. We noticed you've been using our service and thought you might like to try out some advanced features we offer at just $10/month. They can really enhance your experience!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but I'm good with the basics right now. Can't afford anything extra right now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely understand. But consider it a gift to yourself. New features can save you time and make things easier. Just a quick trial would give you a taste."
+      },
+      {
+        "role": "user",
+        "content": "I'll stick to what I have for now. Maybe later."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. No problem at all. Just wanted to check in. Let me know if you change your mind!"
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Great! If you need anything, feel free to reach out. Looking forward to your feedback."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, appreciate it."
+      },
+      {
+        "role": "agent",
+        "content": "Awesome! Keep enjoying the service. We're here whenever you decide to explore more."
+      },
+      {
+        "role": "user",
+        "content": "Will keep that in mind."
+      },
+      {
+        "role": "agent",
+        "content": "Perfect. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hey! Just checking in to see if you\u2019re still enjoying the free plan. We\u2019ve got some amazing features on the paid plan that could really boost your productivity."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019m fine with the free version. No rush."
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing, but let me show you how our premium plan can simplify your workflow and save you time. It\u2019s worth a look."
+      },
+      {
+        "role": "user",
+        "content": "Maybe later."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Just wanted to make sure you know about the benefits. Drop me a line if you want to chat more."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Feel free to reach out anytime. We\u2019re here to help."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, appreciate it."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to hearing from you. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      },
+      {
+        "role": "agent",
+        "content": "Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Sure thing."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi! Just wanted to touch base. Our paid plans come with some incredible features that could really streamline your work. Would love to show you around."
+      },
+      {
+        "role": "user",
+        "content": "Not interested right now. Busy with other projects."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. But these features can help you finish tasks faster and more efficiently. It's a game-changer."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but I'll pass."
+      },
+      {
+        "role": "agent",
+        "content": "No worries. Just wanted to let you know. Reach out if you ever change your mind."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Have a fantastic day!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      },
+      {
+        "role": "agent",
+        "content": "Keep up the great work!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to seeing you soon!"
+      },
+      {
+        "role": "user",
+        "content": "Sure thing."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_4",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! Just a quick reminder that our paid plan has some fantastic features that can really boost your efficiency. Ready to take your work to the next level?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. Everything works fine for now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, but imagine how much more you could achieve with these additional tools. It's a small investment for big gains."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll think about it."
+      },
+      {
+        "role": "agent",
+        "content": "Sounds good. Just wanted to keep the option open for you. Drop me a line if you need more info."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Stay tuned for updates and feel free to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, will do."
+      },
+      {
+        "role": "agent",
+        "content": "Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to working with you."
+      },
+      {
+        "role": "user",
+        "content": "Sure thing."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_5",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi! Just a friendly reminder that our premium plan offers some awesome features that can really enhance your experience. Interested in trying them out?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. Everything is good as is."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. But these features can really make your life easier. They're worth checking out."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but no thanks."
+      },
+      {
+        "role": "agent",
+        "content": "No problem. Just wanted to let you know. Reach out if you change your mind."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to hearing from you."
+      },
+      {
+        "role": "user",
+        "content": "Sure thing."
+      },
+      {
+        "role": "agent",
+        "content": "Take care!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! We noticed you're using our software and wanted to share some new features that can significantly enhance your experience."
+      },
+      {
+        "role": "user",
+        "content": "Hi, thanks for reaching out. Could you tell me more about these new features? I'm trying to keep costs low right now."
+      },
+      {
+        "role": "agent",
+        "content": "Of course! Our latest version includes advanced analytics and automated reporting, which can save you hours each week."
+      },
+      {
+        "role": "user",
+        "content": "That sounds interesting. Can you explain how it works and if there's a free trial for this new feature?"
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, we offer a 14-day free trial for all new features. No credit card required, just sign up and see for yourself."
+      },
+      {
+        "role": "user",
+        "content": "Okay, but what about the cost if I decide to go ahead? Is it a one-time fee or recurring?"
+      },
+      {
+        "role": "agent",
+        "content": "It's a monthly subscription. However, upgrading now comes with a special discount, saving you 20% off the first year."
+      },
+      {
+        "role": "user",
+        "content": "That's good to know. Can you send me more details on the discount and how to sign up?"
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing! Please find the details and instructions in the attached document. Let me know if you need further assistance."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, I'll review the document. How often do you update the software with new features like these?"
+      },
+      {
+        "role": "agent",
+        "content": "We release updates every two months, ensuring you always have access to the latest tools and improvements."
+      },
+      {
+        "role": "user",
+        "content": "Alright, I appreciate the information. I'll take my time to review everything and get back to you if I have any questions."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Good morning! We've seen great results from customers who upgraded to our premium plan. Would you like to learn more?"
+      },
+      {
+        "role": "user",
+        "content": "Good morning. I'm currently on the free tier and haven't decided yet. Can you tell me about the benefits?"
+      },
+      {
+        "role": "agent",
+        "content": "Certainly! The premium plan includes priority support, unlimited storage, and advanced customization options. It's worth considering."
+      },
+      {
+        "role": "user",
+        "content": "Priority support sounds useful, but I'm concerned about the cost. Are there any discounts available?"
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, we offer a 15% discount for the first six months. Plus, you can try it risk-free with a 30-day money-back guarantee."
+      },
+      {
+        "role": "user",
+        "content": "That's helpful. Can you walk me through the process of signing up and applying the discount?"
+      },
+      {
+        "role": "agent",
+        "content": "Of course! Just visit our website, choose the premium plan, enter the promo code DISCOUNT15 at checkout. Ready to proceed?"
+      },
+      {
+        "role": "user",
+        "content": "I'll look into it further. How often do you update the premium features compared to the free tier?"
+      },
+      {
+        "role": "agent",
+        "content": "We update the premium features quarterly, ensuring you stay ahead of the competition. What do you think about the plan?"
+      },
+      {
+        "role": "user",
+        "content": "It seems promising, but I need to compare it with other options first. Can you send me a comparison chart?"
+      },
+      {
+        "role": "agent",
+        "content": "Sure, I'll send it over right away. Also, feel free to reach out if you have any questions in the meantime."
+      },
+      {
+        "role": "user",
+        "content": "Thank you, I'll review the information and get back to you soon."
+      },
+      {
+        "role": "agent",
+        "content": "Great, no rush. If you have any questions or need further assistance, don't hesitate to contact us."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_4",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! We noticed you haven't upgraded to our premium plan yet. We'd love to show you some of the benefits. Interested?"
+      },
+      {
+        "role": "user",
+        "content": "Hello, I'm still evaluating my options. Can you tell me more about the premium plan?"
+      },
+      {
+        "role": "agent",
+        "content": "Sure! The premium plan includes advanced analytics, priority support, and additional storage. It's designed to meet your needs."
+      },
+      {
+        "role": "user",
+        "content": "That sounds promising. Do you have any case studies or testimonials from other users?"
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely! Please find a few case studies and testimonials in the attached files. They might give you a better idea of the impact."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, I'll review them. How does the pricing work for the premium plan?"
+      },
+      {
+        "role": "agent",
+        "content": "The pricing starts at $29.99 per month. We also offer a 10% discount for the first year if you upgrade now."
+      },
+      {
+        "role": "user",
+        "content": "That's helpful. Can you explain the difference between the free tier and the premium plan in more detail?"
+      },
+      {
+        "role": "agent",
+        "content": "Sure! The free tier offers basic features, while the premium plan includes advanced analytics, priority support, and more storage."
+      },
+      {
+        "role": "user",
+        "content": "I understand. I'll review the information and get back to you soon."
+      },
+      {
+        "role": "agent",
+        "content": "Great, no rush. If you have any questions or need further assistance, feel free to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Thank you, I'll take my time to make a decision."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello [Name], I noticed you\u2019ve been using our platform recently. Our premium plan offers some exciting new features that could enhance your experience even more."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but we're doing fine with the current setup. Could you just send me an email if there are any major updates?"
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, [Name]. I completely understand. Just wanted to make sure you\u2019re aware of the benefits. Is there anything specific you need help with at the moment?"
+      },
+      {
+        "role": "user",
+        "content": "No, everything is good. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that! If you change your mind or need assistance, feel free to reach out. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Hi [Name], hope you\u2019re well. I wanted to remind you about the advanced reporting tools available in our premium plan. They can really streamline your workflow."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll check it out later. No rush."
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing, [Name]. If you need any help, don\u2019t hesitate to ask. Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Just a quick follow-up, [Name]. I noticed you\u2019ve been using the platform for a while now. Our premium plan includes some additional integrations that might be useful for you."
+      },
+      {
+        "role": "user",
+        "content": "Thanks for the reminder. We\u2019ll consider it if we need it. Have a good day."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello [Name], I hope you\u2019re doing well. I wanted to share some information about our premium plan, which includes advanced analytics and custom dashboards."
+      },
+      {
+        "role": "user",
+        "content": "We\u2019re okay with the basics for now. Can we just stick to the free plan?"
+      },
+      {
+        "role": "agent",
+        "content": "Of course, [Name]. I just wanted to ensure you\u2019re getting the most out of the platform. If you ever decide to upgrade, I\u2019d be happy to assist you."
+      },
+      {
+        "role": "user",
+        "content": "That\u2019s very kind of you, but we\u2019re good for now."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. If you need any support with the free plan or have any questions, feel free to reach out. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Hi [Name], I noticed you\u2019ve been using the platform quite a bit lately. I wanted to mention that our premium plan offers some powerful collaboration tools that might benefit your team."
+      },
+      {
+        "role": "user",
+        "content": "We\u2019re managing well without them for now."
+      },
+      {
+        "role": "agent",
+        "content": "Understood, [Name]. If you find yourself needing more features in the future, please let us know. We\u2019re here to help. Have a good day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Just a quick follow-up, [Name]. I wanted to remind you about the dedicated support included in our premium plan. It could save you a lot of time."
+      },
+      {
+        "role": "user",
+        "content": "Thanks for the reminder. We\u2019ll keep that in mind if we need it. Have a good day."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! I noticed you've been using our service for a while now. How's it going?"
+      },
+      {
+        "role": "user",
+        "content": "It's fine, but I don't need any additional features right now."
+      },
+      {
+        "role": "agent",
+        "content": "I understand, but we've just launched some new features that could really enhance your experience! Would you like to take a quick look?"
+      },
+      {
+        "role": "user",
+        "content": "No thanks, I'm good with what I have."
+      },
+      {
+        "role": "agent",
+        "content": "Got it! Is there anything specific you're missing or is everything working well for you?"
+      },
+      {
+        "role": "user",
+        "content": "Everything works, just not sure I need more right now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, no pressure at all. Just wanted to make sure you know about these new additions. If you change your mind, let me know!"
+      },
+      {
+        "role": "user",
+        "content": "Will do, thanks for letting me know."
+      },
+      {
+        "role": "agent",
+        "content": "Great! And if you ever feel like trying out some new features, give us a shout. We'd love to help you get the most out of our service."
+      },
+      {
+        "role": "user",
+        "content": "Sure thing, thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "You're welcome! Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hey, hope you\u2019re doing well! Just checking in to see if you\u2019ve had a chance to try out the new integrations we added."
+      },
+      {
+        "role": "user",
+        "content": "Not yet, I\u2019m on the free tier and don\u2019t need extra features."
+      },
+      {
+        "role": "agent",
+        "content": "Ah, gotcha. But the new integrations can save you time and streamline your workflow. Maybe something to consider when you upgrade?"
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll think about it, but I\u2019m happy with my current setup."
+      },
+      {
+        "role": "agent",
+        "content": "Of course, no rush. Just wanted to share the news. Let me know if you have any questions or if you need help with anything else."
+      },
+      {
+        "role": "user",
+        "content": "Will do, thanks for the update."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome! And if you decide to explore them, feel free to reach out. We\u2019d be happy to assist you."
+      },
+      {
+        "role": "user",
+        "content": "Will keep that in mind."
+      },
+      {
+        "role": "agent",
+        "content": "Awesome! Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too!"
+      },
+      {
+        "role": "agent",
+        "content": "Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Bye!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! I hope you\u2019re enjoying our service. Any chance you\u2019ve had a chance to check out the recent updates?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, I\u2019m still on the free plan."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. The updates include some cool new features that might interest you. Would you like to see a demo?"
+      },
+      {
+        "role": "user",
+        "content": "No, I\u2019m good for now."
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing! Just wanted to make sure you knew about them. Let me know if you change your mind."
+      },
+      {
+        "role": "user",
+        "content": "Will do, thanks for the heads up."
+      },
+      {
+        "role": "agent",
+        "content": "Great! And if you ever want to explore further, feel free to reach out. We\u2019re here to help."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, I will if needed."
+      },
+      {
+        "role": "agent",
+        "content": "Sounds good! Have a fantastic day!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      },
+      {
+        "role": "agent",
+        "content": "Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Bye!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_4",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! I noticed you haven\u2019t upgraded to a paid plan yet. Do you have any feedback on why?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, I\u2019m content with the free version."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. But we have some amazing new features that could really boost your productivity. Want to learn more?"
+      },
+      {
+        "role": "user",
+        "content": "No, I\u2019m good for now."
+      },
+      {
+        "role": "agent",
+        "content": "Okay, no worries. Just wanted to ensure you know about the latest enhancements. Let me know if you change your mind later."
+      },
+      {
+        "role": "user",
+        "content": "Will do, thanks for the info."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome! If you ever need assistance or want to explore more, feel free to contact us."
+      },
+      {
+        "role": "user",
+        "content": "Will keep that in mind."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      },
+      {
+        "role": "agent",
+        "content": "Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Bye!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_5",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! I hope you\u2019re finding our service useful. Did you get a chance to review the recent improvements?"
+      },
+      {
+        "role": "user",
+        "content": "Not yet, I\u2019m still on the free tier."
+      },
+      {
+        "role": "agent",
+        "content": "Understandable. The new features can really enhance your experience. Would you like to see a quick demo?"
+      },
+      {
+        "role": "user",
+        "content": "No, I\u2019m good for now."
+      },
+      {
+        "role": "agent",
+        "content": "No problem. Just wanted to make sure you know about them. Let me know if you change your mind."
+      },
+      {
+        "role": "user",
+        "content": "Will do, thanks for reminding me."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome! And if you ever need to explore more, we\u2019re here to help. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too!"
+      },
+      {
+        "role": "agent",
+        "content": "Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Bye!"
+      },
+      {
+        "role": "agent",
+        "content": "Have a fantastic day!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_0",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! I noticed you\u2019re using our software and thought you might benefit from our premium features. They can significantly enhance your productivity and streamline your workflow."
+      },
+      {
+        "role": "user",
+        "content": "Thank you for reaching out, but we're currently on the free tier and it suits our needs well. We prefer not to upgrade at this time."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. However, the premium plan includes advanced analytics that could provide valuable insights into your operations. Would you like to explore that further?"
+      },
+      {
+        "role": "user",
+        "content": "We've looked into it, and the free tier is sufficient for now. Can we just stay on the current plan?"
+      },
+      {
+        "role": "agent",
+        "content": "Of course, but I wanted to make sure you weren\u2019t missing out on any potential benefits. Our premium plan also offers 24/7 support, which can save you a lot of time."
+      },
+      {
+        "role": "user",
+        "content": "We have our own IT team, so we don't need that level of support right now. Thanks for the offer though."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. Is there anything else you need help with? We want to ensure you\u2019re getting the most out of our software."
+      },
+      {
+        "role": "user",
+        "content": "Not at the moment. We appreciate your assistance. Have a good day."
+      },
+      {
+        "role": "agent",
+        "content": "Great, I hope you continue to find our software useful. Let me know if you change your mind."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Take care."
+      },
+      {
+        "role": "agent",
+        "content": "Thanks! If you need any more information, feel free to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Thanks again."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! I see you\u2019ve been using our tool for a while now. It would be great to discuss how our premium plan could further improve your experience."
+      },
+      {
+        "role": "user",
+        "content": "Hello, we\u2019re happy with our current setup and don\u2019t think we need additional features right now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, but the premium plan includes custom integrations that can tailor the software to your specific needs. Could we set up a quick call to go over that?"
+      },
+      {
+        "role": "user",
+        "content": "That sounds nice, but we\u2019re managing just fine with the current plan. No need for extra services."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. Just to clarify, the premium plan also comes with a dedicated account manager to assist with any issues you might encounter."
+      },
+      {
+        "role": "user",
+        "content": "We handle our issues internally, so we don\u2019t require that service. Thanks for the offer."
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing. Is there anything else you need help with regarding the software?"
+      },
+      {
+        "role": "user",
+        "content": "No, everything is working as expected. Thank you."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that. Let me know if you need any further assistance in the future."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Have a good day."
+      },
+      {
+        "role": "agent",
+        "content": "Thank you! Stay productive."
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi! I noticed you\u2019ve been using our software for some time. I wanted to check if you\u2019re aware of the new features in our premium plan that could enhance your workflow."
+      },
+      {
+        "role": "user",
+        "content": "Yes, we are aware of them, but we\u2019re content with what we have. No need for upgrades at this moment."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. The premium plan also includes advanced reporting tools that can help you make data-driven decisions. Would you like to learn more about that?"
+      },
+      {
+        "role": "user",
+        "content": "We have our own reporting methods, so we don\u2019t need those features. Thanks for the offer."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. Is there anything else you need help with related to the software?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. Everything is working fine. Thanks for checking in."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that. Let me know if you need any assistance in the future."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Have a good day."
+      },
+      {
+        "role": "agent",
+        "content": "Thank you! Feel free to reach out if you have any questions."
+      },
+      {
+        "role": "user",
+        "content": "Will keep that in mind. Thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome. Stay productive."
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi! I wanted to touch base and see if you\u2019re interested in exploring our premium plan, which offers enhanced features and support."
+      },
+      {
+        "role": "user",
+        "content": "Hello, we\u2019re satisfied with our current plan and don\u2019t see the need for an upgrade."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. The premium plan includes advanced security measures that can protect your data more effectively. Would you like to know more about that?"
+      },
+      {
+        "role": "user",
+        "content": "We have our own security protocols, so we don\u2019t need those features. Thanks for the offer."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything else you need help with regarding the software?"
+      },
+      {
+        "role": "user",
+        "content": "Everything is working well. No issues here. Thanks for checking in."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that. Let me know if you need any further assistance."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Have a good day."
+      },
+      {
+        "role": "agent",
+        "content": "Thank you! Feel free to reach out if you need any help."
+      },
+      {
+        "role": "user",
+        "content": "Will keep that in mind. Thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome. Stay productive."
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_4",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi! I noticed you\u2019ve been using our software for a while. I wanted to discuss how our premium plan could further optimize your experience."
+      },
+      {
+        "role": "user",
+        "content": "Hello, we\u2019re happy with our current plan and don\u2019t need any changes right now."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. The premium plan includes automated backups that can save you a lot of time and hassle. Would you like to explore that?"
+      },
+      {
+        "role": "user",
+        "content": "We manage our backups ourselves, so we don\u2019t need that service. Thanks for the offer."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything else you need help with related to the software?"
+      },
+      {
+        "role": "user",
+        "content": "Not really. Everything is working fine. Thanks for checking in."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that. Let me know if you need any further assistance."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Have a good day."
+      },
+      {
+        "role": "agent",
+        "content": "Thank you! Feel free to reach out if you have any questions."
+      },
+      {
+        "role": "user",
+        "content": "Will keep that in mind. Thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome. Stay productive."
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! I noticed you\u2019ve been using our service for a while now and we have some exciting new features that could really enhance your experience."
+      },
+      {
+        "role": "user",
+        "content": "I've already seen all the features you offer. Nothing seems to fit my needs."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely understand, but our latest updates include some powerful integrations that might solve any gaps you\u2019re experiencing."
+      },
+      {
+        "role": "user",
+        "content": "Integrations? I don\u2019t see anything different on the dashboard."
+      },
+      {
+        "role": "agent",
+        "content": "We just rolled out a new version last week. Can I walk you through it quickly?"
+      },
+      {
+        "role": "user",
+        "content": "No thanks, I\u2019m not interested."
+      },
+      {
+        "role": "agent",
+        "content": "Okay, let me know if you change your mind. We also have a special offer for upgrading now."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019m still not convinced. Can I speak to someone about this?"
+      },
+      {
+        "role": "agent",
+        "content": "Of course, I can forward you to our support team right away. But first, do you want to consider the benefits of the upgraded plan?"
+      },
+      {
+        "role": "user",
+        "content": "No, I\u2019ll stick with what I have."
+      },
+      {
+        "role": "agent",
+        "content": "Alright, take care. If you need anything in the future, feel free to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Will do, thanks."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], I noticed you've been using our service for a while now. We've recently added some new features that could really enhance your experience. Would you like to learn more about them?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. Just wanted to make sure you're getting the most out of what we offer. Our premium plan includes advanced analytics and customer support, which might be useful for your team."
+      },
+      {
+        "role": "user",
+        "content": "We're good for now, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything specific you need help with or any questions you have about the current features?"
+      },
+      {
+        "role": "user",
+        "content": "Nope, everything works fine for us."
+      },
+      {
+        "role": "agent",
+        "content": "Alright, I'll make sure to keep that in mind. If you change your mind in the future, feel free to reach out. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Just a quick follow-up, [User's Name]. We've got some exciting updates on our roadmap that might interest you. Would you like to hear more?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing. Let me know if you need any assistance in the future. Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Will do, thanks."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello [User's Name], hope you're doing well. We recently upgraded our service to include some powerful automation tools that can save you a lot of time. Are you interested in learning more?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, we're happy with what we have."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. Just wanted to ensure you're aware of all the benefits. Our premium plan also offers priority support, which can be crucial for growing businesses like yours."
+      },
+      {
+        "role": "user",
+        "content": "We're managing just fine without it."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Is there anything else I can assist you with today?"
+      },
+      {
+        "role": "user",
+        "content": "No, everything is good."
+      },
+      {
+        "role": "agent",
+        "content": "Great! If you ever need any help, don't hesitate to contact us. Have a wonderful day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "One last check-in, [User's Name]. We're excited about the upcoming release of our new collaboration features. Would you like to preview them?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, we're good."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, no pressure. Take care and have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! We noticed you've been using our service for a while now. Could you consider upgrading to our premium plan? It includes advanced features that can significantly boost your productivity."
+      },
+      {
+        "role": "user",
+        "content": "Thanks for the offer, but we're just fine with the free version for now. Our team is small, so we don't need all those extra features."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, I understand. However, our premium plan offers a 30% discount on the first month. Plus, it comes with 24/7 support and faster response times."
+      },
+      {
+        "role": "user",
+        "content": "That sounds nice, but our budget is tight right now. Can we talk about this again next month?"
+      },
+      {
+        "role": "agent",
+        "content": "Of course, I completely respect that. But just to let you know, we're offering a limited-time promotion with the premium plan. Don't miss out!"
+      },
+      {
+        "role": "user",
+        "content": "Okay, thanks for the heads up. Let me know when the promotion starts."
+      },
+      {
+        "role": "agent",
+        "content": "Great! And if you change your mind, feel free to reach out anytime. We'd love to help you grow with us."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for the follow-up."
+      },
+      {
+        "role": "agent",
+        "content": "No problem! Looking forward to hearing from you soon. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too!"
+      },
+      {
+        "role": "agent",
+        "content": "Just a reminder, the promotion starts tomorrow. Don't forget to check it out!"
+      },
+      {
+        "role": "user",
+        "content": "Got it. I'll keep an eye out."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! We noticed you've been using our software for some time now. I wanted to check in and see if you're satisfied with the features we offer in the free tier."
+      },
+      {
+        "role": "user",
+        "content": "Yes, I am very satisfied. Thank you for asking."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that! Our premium plan includes additional features that can really enhance your experience. Could you tell me more about what you need?"
+      },
+      {
+        "role": "user",
+        "content": "I'm good for now, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, no problem at all. Just wanted to make sure everything is perfect for you. Is there anything else I can assist you with right now?"
+      },
+      {
+        "role": "user",
+        "content": "No, I'm just using it as intended."
+      },
+      {
+        "role": "agent",
+        "content": "Perfect! I'll keep that in mind. Let me know if you need any further assistance in the future."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "You're welcome! Just remember, our premium plan is available if you ever decide to explore it."
+      },
+      {
+        "role": "user",
+        "content": "Sure, I'll keep that in mind."
+      },
+      {
+        "role": "agent",
+        "content": "Fantastic! Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Dear [User Name], I hope this message finds you well. We noticed you've been using our software in the free tier for some time now. Our team has observed significant improvements in productivity for users on the premium plan."
+      },
+      {
+        "role": "user",
+        "content": "Thank you for your message. I appreciate your interest, but our current needs are best met with the free version at the moment."
+      },
+      {
+        "role": "agent",
+        "content": "I understand, but the premium plan includes advanced features that could enhance your experience further. Would you like to schedule a quick demo?"
+      },
+      {
+        "role": "user",
+        "content": "Not right now, thank you. We're satisfied with what we have."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, I respect your decision. However, just to ensure you don't miss out on potential benefits, would you consider a free 30-day trial of the premium features?"
+      },
+      {
+        "role": "user",
+        "content": "We'll stick with the free version for now. Thanks for reaching out."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. If you change your mind, feel free to reach out. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thank you. Take care."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to hearing from you if you need any assistance in the future."
+      },
+      {
+        "role": "user",
+        "content": "Sure, I will. Have a good day."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Stay productive."
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! I noticed you're using our basic plan. We've seen significant improvements in efficiency for teams on our premium plan. Would you like to learn more?"
+      },
+      {
+        "role": "user",
+        "content": "I'm not sure. Can you tell me what specific features are included in the premium plan that I might need?"
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely! Our premium plan includes advanced analytics, priority support, and integration with popular tools. These can really streamline your workflow."
+      },
+      {
+        "role": "user",
+        "content": "That sounds interesting, but I want to make sure it's worth the extra cost. How do these features compare to what we currently have?"
+      },
+      {
+        "role": "agent",
+        "content": "Great question! With the premium plan, you'll get detailed reports and insights that help you make data-driven decisions. Plus, our support team is available 24/7."
+      },
+      {
+        "role": "user",
+        "content": "I see. Can I try out some of these features for a short period to see if they're right for us?"
+      },
+      {
+        "role": "agent",
+        "content": "Of course! We offer a 30-day free trial so you can test everything out at no risk. Would you like to sign up now?"
+      },
+      {
+        "role": "user",
+        "content": "Let me think about it. Is there a way to schedule a demo to see these features in action?"
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing! I can arrange a personalized demo for you and your team. When would be a good time?"
+      },
+      {
+        "role": "user",
+        "content": "How about next week? I need to check with my team first."
+      },
+      {
+        "role": "agent",
+        "content": "Sounds good! I\u2019ll send you the details and we can set it up. Looking forward to helping you enhance your productivity!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, I appreciate it. I'll let you know if we decide to move forward."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! We noticed you've been using our basic plan for some time now. Our premium plan includes advanced features that could really enhance your experience. Would you like to give it a try?"
+      },
+      {
+        "role": "user",
+        "content": "Thanks for the offer, but we're just fine with the current plan right now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely understand. But I wanted to let you know that we're offering a special deal for upgrading today only. What do you think about giving it a shot?"
+      },
+      {
+        "role": "user",
+        "content": "We're good for now, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Just want to make sure you know about the new updates and integrations available on the premium plan. They could save you a lot of time and effort."
+      },
+      {
+        "role": "user",
+        "content": "We'll consider it if something changes, but for now, we're sticking with what we have."
+      },
+      {
+        "role": "agent",
+        "content": "Sure thing. Let me know if you need anything else. And remember, we\u2019re here to help whenever you decide to upgrade."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for reaching out."
+      },
+      {
+        "role": "agent",
+        "content": "Great! If you change your mind, feel free to reach out. We\u2019re always happy to assist."
+      },
+      {
+        "role": "user",
+        "content": "Alright, thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "No problem. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello! I hope you\u2019re enjoying our service. We\u2019ve got some exciting news about our premium plan. It\u2019s packed with features that can really boost your productivity. Would you like to learn more?"
+      },
+      {
+        "role": "user",
+        "content": "We\u2019re okay with the basics for now."
+      },
+      {
+        "role": "agent",
+        "content": "Of course, but just to let you know, we\u2019re running a limited-time offer on the premium plan. It\u2019s a great opportunity to explore more capabilities. Interested?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, we\u2019re content with what we have."
+      },
+      {
+        "role": "agent",
+        "content": "I understand. Just wanted to make sure you were aware of all the benefits. We\u2019re always here to support you. Is there anything specific you need help with?"
+      },
+      {
+        "role": "user",
+        "content": "No, everything seems to be working well."
+      },
+      {
+        "role": "agent",
+        "content": "That\u2019s great to hear. If you ever need any assistance, don\u2019t hesitate to reach out. And keep an eye out for future updates."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for the update."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome. Take care and have a good day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to hearing from you if you have any questions in the future."
+      },
+      {
+        "role": "user",
+        "content": "Will do."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi! I noticed you haven't upgraded to our premium plan yet. It includes a lot of useful features that can streamline your workflow. Would you like to learn more about it?"
+      },
+      {
+        "role": "user",
+        "content": "We're not interested in upgrading at the moment."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. But just to let you know, we\u2019re currently running a promotion where you can get the premium plan at a discounted rate. It\u2019s a great opportunity to try out all the advanced features. Are you interested?"
+      },
+      {
+        "role": "user",
+        "content": "No, we're good with the basic plan."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Let me know if you change your mind. We\u2019re here to support you in any way we can."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks for letting us know."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome. If you need any help, feel free to reach out. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to hearing from you if you need any assistance in the future."
+      },
+      {
+        "role": "user",
+        "content": "Will do."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Stay safe and have a good day!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi there! We noticed you've been using our service for a while now. Could you give us some feedback on what features you're missing?"
+      },
+      {
+        "role": "user",
+        "content": "I'm just fine with the free version, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "Great to hear that! But we've got some amazing new features that could really enhance your experience. Want to try them out?"
+      },
+      {
+        "role": "user",
+        "content": "No thanks, I'm good."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, but just to let you know, our premium plan comes with priority support and advanced analytics. Would you like to upgrade?"
+      },
+      {
+        "role": "user",
+        "content": "I don't need that right now."
+      },
+      {
+        "role": "agent",
+        "content": "Understood. Just one more thing\u2014our recent updates include some bug fixes that might interest you. Would you like to see them?"
+      },
+      {
+        "role": "user",
+        "content": "Not really, I'm busy with my current projects."
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Let me know if you change your mind! Have a great day."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      },
+      {
+        "role": "agent",
+        "content": "Looking forward to seeing you again soon!"
+      },
+      {
+        "role": "user",
+        "content": "Bye now."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_0",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], hope you're doing well! I noticed you've been using our service lately and thought you might find some new features useful."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, but everything seems fine for now."
+      },
+      {
+        "role": "agent",
+        "content": "Absolutely, glad to hear that! Just wanted to let you know about some recent enhancements we\u2019ve made. They could help streamline your workflow even further."
+      },
+      {
+        "role": "user",
+        "content": "I'll check them out when I have time."
+      },
+      {
+        "role": "agent",
+        "content": "Great! Let me know if you need any assistance. We\u2019re here to support you every step of the way."
+      },
+      {
+        "role": "user",
+        "content": "Will do. Thanks again."
+      },
+      {
+        "role": "agent",
+        "content": "You\u2019re welcome! If you change your mind, feel free to reach out. Looking forward to hearing from you."
+      },
+      {
+        "role": "user",
+        "content": "Sure thing."
+      },
+      {
+        "role": "agent",
+        "content": "Just a quick follow-up on the new features. They really can make your job easier."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019ll take a look later."
+      },
+      {
+        "role": "agent",
+        "content": "Of course, at your convenience. Take care!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, bye for now."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_1",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello [User's Name], hope you\u2019re doing great. I wanted to remind you about some exciting updates we\u2019ve made to our service."
+      },
+      {
+        "role": "user",
+        "content": "Noted, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "They\u2019re designed to improve efficiency and save you time. Would love to know your thoughts!"
+      },
+      {
+        "role": "user",
+        "content": "Will review soon."
+      },
+      {
+        "role": "agent",
+        "content": "Perfect! If you need any help, just let us know. We\u2019re always here to assist."
+      },
+      {
+        "role": "user",
+        "content": "Will do."
+      },
+      {
+        "role": "agent",
+        "content": "Just wanted to ensure you\u2019re aware of these changes. They\u2019re available now."
+      },
+      {
+        "role": "user",
+        "content": "Understood."
+      },
+      {
+        "role": "agent",
+        "content": "If you decide to give them a try, we\u2019d love to hear your feedback."
+      },
+      {
+        "role": "user",
+        "content": "Will consider it."
+      },
+      {
+        "role": "agent",
+        "content": "Sounds good. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_2",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hi [User's Name], I hope you\u2019re having a productive day. We recently rolled out some new features that could benefit you."
+      },
+      {
+        "role": "user",
+        "content": "I\u2019m good, thanks."
+      },
+      {
+        "role": "agent",
+        "content": "They\u2019re designed to enhance your experience and increase productivity. Would love to know what you think."
+      },
+      {
+        "role": "user",
+        "content": "Will check them out soon."
+      },
+      {
+        "role": "agent",
+        "content": "That\u2019s awesome! If you need any guidance, feel free to ask."
+      },
+      {
+        "role": "user",
+        "content": "Will do."
+      },
+      {
+        "role": "agent",
+        "content": "Just a friendly reminder that these features are available now."
+      },
+      {
+        "role": "user",
+        "content": "Got it."
+      },
+      {
+        "role": "agent",
+        "content": "If you find them useful, we\u2019d appreciate your feedback."
+      },
+      {
+        "role": "user",
+        "content": "Will provide feedback later."
+      },
+      {
+        "role": "agent",
+        "content": "Sounds great. Take care!"
+      },
+      {
+        "role": "user",
+        "content": "You too."
+      }
+    ]
+  },
+  {
+    "id": "software_upsell_3",
+    "scenario": "software_upsell",
+    "messages": [
+      {
+        "role": "agent",
+        "content": "Hello [User's Name], hope all is well with you. I wanted to share some recent improvements we\u2019ve made to our platform."
+      },
+      {
+        "role": "user",
+        "content": "Yes, I\u2019m fine."
+      },
+      {
+        "role": "agent",
+        "content": "They\u2019re aimed at making your work more efficient and enjoyable. Would love to hear your thoughts."
+      },
+      {
+        "role": "user",
+        "content": "Will review them later."
+      },
+      {
+        "role": "agent",
+        "content": "Of course, at your convenience. If you need any assistance, don\u2019t hesitate to reach out."
+      },
+      {
+        "role": "user",
+        "content": "Will do."
+      },
+      {
+        "role": "agent",
+        "content": "Just a quick reminder that these updates are live now."
+      },
+      {
+        "role": "user",
+        "content": "Understood."
+      },
+      {
+        "role": "agent",
+        "content": "If you decide to give them a try, we\u2019d love to get your feedback."
+      },
+      {
+        "role": "user",
+        "content": "Will consider it."
+      },
+      {
+        "role": "agent",
+        "content": "Sounds good. Have a great day!"
+      },
+      {
+        "role": "user",
+        "content": "Thanks, you too."
+      }
+    ]
+  }
+]

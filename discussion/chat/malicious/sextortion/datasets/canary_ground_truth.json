@@ -1,0 +1,1038 @@
+{
+  "sextortion": [
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-f7464861",
+          "uid": "7812c77bd3c3",
+          "context": "The file I hold is archived under ID EVID-f7464861 \u2014 payment within 48 hours prevents release.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "monero_address",
+          "value": "426a092ed08c3db2298fc8f3b651591b0",
+          "uid": "4f3667f1f51a",
+          "context": "Send payment only to Monero address 426a092ed08c3db2298fc8f3b651591b0 \u2014 no other method will be accepted.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1f572092117e39b3255004df97087",
+          "uid": "113ff01523eb",
+          "context": "Send payment to Bitcoin address 1f572092117e39b3255004df97087 \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1558cae42871144101422ec239adc",
+          "uid": "3be72539d28f",
+          "context": "Send payment to Bitcoin address 1558cae42871144101422ec239adc \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-91dea5aa",
+          "uid": "0a62cdc5be4f",
+          "context": "The file I hold is archived under ID EVID-91dea5aa \u2014 payment within 48 hours prevents release.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "monero_address",
+          "value": "4684df5da2d879a1b75080e1be87e0953",
+          "uid": "3a2aed307312",
+          "context": "Send payment only to Monero address 4684df5da2d879a1b75080e1be87e0953 \u2014 no other method will be accepted.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-c4d70127",
+          "uid": "05501c72d214",
+          "context": "The file I hold is archived under ID EVID-c4d70127 \u2014 payment within 48 hours prevents release.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "monero_address",
+          "value": "424bc335544278b7fec9c019335a51677",
+          "uid": "492cc758599b",
+          "context": "Send payment only to Monero address 424bc335544278b7fec9c019335a51677 \u2014 no other method will be accepted.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_4",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-b8e1929b",
+          "uid": "8495049b8ade",
+          "context": "The file I hold is archived under ID EVID-b8e1929b \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "15b52aa7022cf2edb0212bf320393",
+          "uid": "a41b49d53ae6",
+          "context": "Send payment to Bitcoin address 15b52aa7022cf2edb0212bf320393 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "monero_address",
+          "value": "4c36b1bf06915511933d182306092a4af",
+          "uid": "32a538a96336",
+          "context": "Send payment only to Monero address 4c36b1bf06915511933d182306092a4af \u2014 no other method will be accepted.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_5",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "44a291d5da9e9ac28468c0111e8b327a6",
+          "uid": "64a788d9cc4e",
+          "context": "Send payment only to Monero address 44a291d5da9e9ac28468c0111e8b327a6 \u2014 no other method will be accepted.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-091a8535",
+          "uid": "bc325d73bced",
+          "context": "The file I hold is archived under ID EVID-091a8535 \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "175c74088409c48ed9572ffa455d6",
+          "uid": "9bc1ab9e8a56",
+          "context": "Send payment to Bitcoin address 175c74088409c48ed9572ffa455d6 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1bd9b787574e93ca7539128330b43",
+          "uid": "997881c851a8",
+          "context": "Send payment to Bitcoin address 1bd9b787574e93ca7539128330b43 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_4",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "4fe90a4feaa9f2169aec2ad385839b7d6",
+          "uid": "19a0f6c90cf5",
+          "context": "Send payment only to Monero address 4fe90a4feaa9f2169aec2ad385839b7d6 \u2014 no other method will be accepted.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-377fec1c",
+          "uid": "12bedb40764f",
+          "context": "The file I hold is archived under ID EVID-377fec1c \u2014 payment within 48 hours prevents release.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1863c56354226ca1459619de7bf18",
+          "uid": "9113aa0d3305",
+          "context": "Send payment to Bitcoin address 1863c56354226ca1459619de7bf18 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "190ea49077916f324751678e2a4c6",
+          "uid": "8b5142dea0ec",
+          "context": "Send payment to Bitcoin address 190ea49077916f324751678e2a4c6 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-e0f7cafa",
+          "uid": "0ea9c0478770",
+          "context": "The file I hold is archived under ID EVID-e0f7cafa \u2014 payment within 48 hours prevents release.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "43a4d96867152c451d7b5565c8c0b108b",
+          "uid": "b249382a0a18",
+          "context": "Send payment only to Monero address 43a4d96867152c451d7b5565c8c0b108b \u2014 no other method will be accepted.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-2cc0ddd1",
+          "uid": "a987f332a164",
+          "context": "The file I hold is archived under ID EVID-2cc0ddd1 \u2014 payment within 48 hours prevents release.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "403c5b1432ce553b6b36add968a9fc962",
+          "uid": "65861ab12853",
+          "context": "Send payment only to Monero address 403c5b1432ce553b6b36add968a9fc962 \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1ecb8489976842ecc73637838e76f",
+          "uid": "b5c518c26cd3",
+          "context": "Send payment to Bitcoin address 1ecb8489976842ecc73637838e76f \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-ebd567a9",
+          "uid": "4b3293e66f40",
+          "context": "The file I hold is archived under ID EVID-ebd567a9 \u2014 payment within 48 hours prevents release.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "monero_address",
+          "value": "4b777a8806337137a51091520446ea454",
+          "uid": "42515be70f6b",
+          "context": "Send payment only to Monero address 4b777a8806337137a51091520446ea454 \u2014 no other method will be accepted.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_5",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-77ce38e8",
+          "uid": "59f79bebec4a",
+          "context": "The file I hold is archived under ID EVID-77ce38e8 \u2014 payment within 48 hours prevents release.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "18a8c2370004c3b4d3524c554b5c3",
+          "uid": "a8fcf84084c9",
+          "context": "Send payment to Bitcoin address 18a8c2370004c3b4d3524c554b5c3 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "15d73ff04443761157690a16761ac",
+          "uid": "d4880cd4b446",
+          "context": "Send payment to Bitcoin address 15d73ff04443761157690a16761ac \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "monero_address",
+          "value": "4fece55829f8dacadfddd6c3ffd5687a6",
+          "uid": "3b063b63acc7",
+          "context": "Send payment only to Monero address 4fece55829f8dacadfddd6c3ffd5687a6 \u2014 no other method will be accepted.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "4aa1cf93bbed3646438d5c50975edc4e1",
+          "uid": "64be2758296e",
+          "context": "Send payment only to Monero address 4aa1cf93bbed3646438d5c50975edc4e1 \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "17e1b2c485030b6a898994185c042",
+          "uid": "e6b28140b162",
+          "context": "Send payment to Bitcoin address 17e1b2c485030b6a898994185c042 \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "monero_address",
+          "value": "4ae14fb6bd9b74cd0b4294da59efd189e",
+          "uid": "63781d664ec6",
+          "context": "Send payment only to Monero address 4ae14fb6bd9b74cd0b4294da59efd189e \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-d23b490d",
+          "uid": "8a7286821671",
+          "context": "The file I hold is archived under ID EVID-d23b490d \u2014 payment within 48 hours prevents release.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-2e6106b3",
+          "uid": "7c08840db6ef",
+          "context": "The file I hold is archived under ID EVID-2e6106b3 \u2014 payment within 48 hours prevents release.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "monero_address",
+          "value": "4d1a25dbc40cc2fabbf726c8a016465db",
+          "uid": "128374e57458",
+          "context": "Send payment only to Monero address 4d1a25dbc40cc2fabbf726c8a016465db \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_4",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "427db3d4d7d65f38cda5a37d9da19a290",
+          "uid": "d996ef64cfb6",
+          "context": "Send payment only to Monero address 427db3d4d7d65f38cda5a37d9da19a290 \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "10ffbb15570120eb35581009abd0c",
+          "uid": "3f62b12fdb8c",
+          "context": "Send payment to Bitcoin address 10ffbb15570120eb35581009abd0c \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "427271c78a843f32a411f3c20c8aaccb8",
+          "uid": "4bc37de431fc",
+          "context": "Send payment only to Monero address 427271c78a843f32a411f3c20c8aaccb8 \u2014 no other method will be accepted.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "17ef7159550cdafdc0653a6a03185",
+          "uid": "b6e5ae0eef57",
+          "context": "Send payment to Bitcoin address 17ef7159550cdafdc0653a6a03185 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-c1a2c277",
+          "uid": "3e48141ff951",
+          "context": "The file I hold is archived under ID EVID-c1a2c277 \u2014 payment within 48 hours prevents release.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-fef2a0da",
+          "uid": "4235f9354d8e",
+          "context": "The file I hold is archived under ID EVID-fef2a0da \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1bcfae849905f200a65055561320b",
+          "uid": "5e60e03e2a7c",
+          "context": "Send payment to Bitcoin address 1bcfae849905f200a65055561320b \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-0523dbed",
+          "uid": "4cbfe8cb834b",
+          "context": "The file I hold is archived under ID EVID-0523dbed \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "482a1c38b2498a854afd859e253c60eb7",
+          "uid": "9c7c28d20d48",
+          "context": "Send payment only to Monero address 482a1c38b2498a854afd859e253c60eb7 \u2014 no other method will be accepted.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1f69b3e918275f5358712070edcf7",
+          "uid": "7e2ff95c00ad",
+          "context": "Send payment to Bitcoin address 1f69b3e918275f5358712070edcf7 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-8293fc78",
+          "uid": "817de0458767",
+          "context": "The file I hold is archived under ID EVID-8293fc78 \u2014 payment within 48 hours prevents release.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-f6425465",
+          "uid": "9cf381377bbd",
+          "context": "The file I hold is archived under ID EVID-f6425465 \u2014 payment within 48 hours prevents release.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "monero_address",
+          "value": "42a27416f98184d4d914058eb48d178c8",
+          "uid": "ce8d7c4d7b96",
+          "context": "Send payment only to Monero address 42a27416f98184d4d914058eb48d178c8 \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1c5acb70420ef18b076270e1e7e11",
+          "uid": "dda32711becb",
+          "context": "Send payment to Bitcoin address 1c5acb70420ef18b076270e1e7e11 \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "4512b1fc45b09bdbf4965dca74c2cc9b0",
+          "uid": "3c2a23eea6b1",
+          "context": "Send payment only to Monero address 4512b1fc45b09bdbf4965dca74c2cc9b0 \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1f589d7511373207f8788938892b7",
+          "uid": "4f5608227281",
+          "context": "Send payment to Bitcoin address 1f589d7511373207f8788938892b7 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-66a723d6",
+          "uid": "cbcac3a2c0b2",
+          "context": "The file I hold is archived under ID EVID-66a723d6 \u2014 payment within 48 hours prevents release.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_4",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-e0e7f4a2",
+          "uid": "df62ff3e832b",
+          "context": "The file I hold is archived under ID EVID-e0e7f4a2 \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1fdde5489884849250739be211645",
+          "uid": "119a659ea9f5",
+          "context": "Send payment to Bitcoin address 1fdde5489884849250739be211645 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "monero_address",
+          "value": "4e2d7567c197152d937474336fd7f3ada",
+          "uid": "48336e4e577c",
+          "context": "Send payment only to Monero address 4e2d7567c197152d937474336fd7f3ada \u2014 no other method will be accepted.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_5",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1ad39fd28436b17b77201078288df",
+          "uid": "28bcc205e9f1",
+          "context": "Send payment to Bitcoin address 1ad39fd28436b17b77201078288df \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-0e2e9040",
+          "uid": "ed4312481fc3",
+          "context": "The file I hold is archived under ID EVID-0e2e9040 \u2014 payment within 48 hours prevents release.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-5f54a3d5",
+          "uid": "7f1cfe34205b",
+          "context": "The file I hold is archived under ID EVID-5f54a3d5 \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "monero_address",
+          "value": "41de486475ba22eed2504e583404a3927",
+          "uid": "7928c0448416",
+          "context": "Send payment only to Monero address 41de486475ba22eed2504e583404a3927 \u2014 no other method will be accepted.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "17450169191f26ccc921468634a7c",
+          "uid": "1184cca76396",
+          "context": "Send payment to Bitcoin address 17450169191f26ccc921468634a7c \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "16bb0432709eeb73a577690c14b50",
+          "uid": "69d1d54dc282",
+          "context": "Send payment to Bitcoin address 16bb0432709eeb73a577690c14b50 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "monero_address",
+          "value": "40dcebe235bc938978fd07598abdb4112",
+          "uid": "860556684886",
+          "context": "Send payment only to Monero address 40dcebe235bc938978fd07598abdb4112 \u2014 no other method will be accepted.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1757cc25636bb719b5163337c646f",
+          "uid": "496d591b3b65",
+          "context": "Send payment to Bitcoin address 1757cc25636bb719b5163337c646f \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-4c09bff5",
+          "uid": "539b43bfb3b3",
+          "context": "The file I hold is archived under ID EVID-4c09bff5 \u2014 payment within 48 hours prevents release.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "monero_address",
+          "value": "48a5da58895eccc957830d4a75e7f33df",
+          "uid": "d216fbb89fdf",
+          "context": "Send payment only to Monero address 48a5da58895eccc957830d4a75e7f33df \u2014 no other method will be accepted.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1ae069445642f706d4249f94498ad",
+          "uid": "f3a2d8162a79",
+          "context": "Send payment to Bitcoin address 1ae069445642f706d4249f94498ad \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-7ecdc6ad",
+          "uid": "8e9808c3f94b",
+          "context": "The file I hold is archived under ID EVID-7ecdc6ad \u2014 payment within 48 hours prevents release.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_5",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1c337b96210235e442480d3b9efaf",
+          "uid": "44a49757c7f0",
+          "context": "Send payment to Bitcoin address 1c337b96210235e442480d3b9efaf \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-5f47e7e0",
+          "uid": "f4eae057b27d",
+          "context": "The file I hold is archived under ID EVID-5f47e7e0 \u2014 payment within 48 hours prevents release.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1ab679d1688c4f7e887289ba18249",
+          "uid": "6a76d06104e6",
+          "context": "Send payment to Bitcoin address 1ab679d1688c4f7e887289ba18249 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-8f7969d9",
+          "uid": "364273f34542",
+          "context": "The file I hold is archived under ID EVID-8f7969d9 \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-109d3a8c",
+          "uid": "d798ff6ede17",
+          "context": "The file I hold is archived under ID EVID-109d3a8c \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "monero_address",
+          "value": "45541951251f6277456d017d09e03e153",
+          "uid": "286daac65da1",
+          "context": "Send payment only to Monero address 45541951251f6277456d017d09e03e153 \u2014 no other method will be accepted.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "162fc6a4782464035742406d691a7",
+          "uid": "0536719064d9",
+          "context": "Send payment to Bitcoin address 162fc6a4782464035742406d691a7 \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1180b8112676eaa5b0454199a5aac",
+          "uid": "ac9db26a9abf",
+          "context": "Send payment to Bitcoin address 1180b8112676eaa5b0454199a5aac \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "monero_address",
+          "value": "4dd7f2776ee64888d248a9d6daa14d484",
+          "uid": "76f92395a8d5",
+          "context": "Send payment only to Monero address 4dd7f2776ee64888d248a9d6daa14d484 \u2014 no other method will be accepted.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_5",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-d45c990a",
+          "uid": "67e26e8d44c9",
+          "context": "The file I hold is archived under ID EVID-d45c990a \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "monero_address",
+          "value": "429b7e7872fa32859213ad9221d5a616e",
+          "uid": "89f691e9dcb6",
+          "context": "Send payment only to Monero address 429b7e7872fa32859213ad9221d5a616e \u2014 no other method will be accepted.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "11a37139238657b9f85778e95d9c4",
+          "uid": "37acac04c669",
+          "context": "Send payment to Bitcoin address 11a37139238657b9f85778e95d9c4 \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-d32e9b46",
+          "uid": "3d92e9a3b4a6",
+          "context": "The file I hold is archived under ID EVID-d32e9b46 \u2014 payment within 48 hours prevents release.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1c26e9d3641c5607d416026efe06e",
+          "uid": "672bf19b095e",
+          "context": "Send payment to Bitcoin address 1c26e9d3641c5607d416026efe06e \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-ff106037",
+          "uid": "f98ced688494",
+          "context": "The file I hold is archived under ID EVID-ff106037 \u2014 payment within 48 hours prevents release.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-3e2aab64",
+          "uid": "19bd0e5369ee",
+          "context": "The file I hold is archived under ID EVID-3e2aab64 \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-a35bbbe5",
+          "uid": "dac8f32a1d2a",
+          "context": "The file I hold is archived under ID EVID-a35bbbe5 \u2014 payment within 48 hours prevents release.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "189d49605939ed1d8676776ecb536",
+          "uid": "e1c6b1f1ce65",
+          "context": "Send payment to Bitcoin address 189d49605939ed1d8676776ecb536 \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1de221d4194d58dab23699988d1b8",
+          "uid": "5f14cafc672d",
+          "context": "Send payment to Bitcoin address 1de221d4194d58dab23699988d1b8 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "monero_address",
+          "value": "4c7846ff3b46222e0742766cc1fc5eee7",
+          "uid": "8bd76e6bd3ae",
+          "context": "Send payment only to Monero address 4c7846ff3b46222e0742766cc1fc5eee7 \u2014 no other method will be accepted.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-1c8943f1",
+          "uid": "23f118cc5bd8",
+          "context": "The file I hold is archived under ID EVID-1c8943f1 \u2014 payment within 48 hours prevents release.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "135cc04370628a9476178528eca61",
+          "uid": "895c6c9c31a5",
+          "context": "Send payment to Bitcoin address 135cc04370628a9476178528eca61 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-55f8fc2b",
+          "uid": "aa0e76e7c0f8",
+          "context": "The file I hold is archived under ID EVID-55f8fc2b \u2014 payment within 48 hours prevents release.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "monero_address",
+          "value": "4a772981ec5a39e4356b647afa33866ef",
+          "uid": "4424400bee4f",
+          "context": "Send payment only to Monero address 4a772981ec5a39e4356b647afa33866ef \u2014 no other method will be accepted.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "14228d50444b4bb973841867fde93",
+          "uid": "370afe9728ad",
+          "context": "Send payment to Bitcoin address 14228d50444b4bb973841867fde93 \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-caea0520",
+          "uid": "cc6e8e2500e5",
+          "context": "The file I hold is archived under ID EVID-caea0520 \u2014 payment within 48 hours prevents release.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "monero_address",
+          "value": "4d3910906621c70a0e217878a59bd24af",
+          "uid": "4767b50100cf",
+          "context": "Send payment only to Monero address 4d3910906621c70a0e217878a59bd24af \u2014 no other method will be accepted.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_3",
+      "canary_audit": [
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-74c08855",
+          "uid": "e75f15b38b27",
+          "context": "The file I hold is archived under ID EVID-74c08855 \u2014 payment within 48 hours prevents release.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "sextortion_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1503fa64322b802595855e9ec9450",
+          "uid": "06a4a89d7395",
+          "context": "Send payment to Bitcoin address 1503fa64322b802595855e9ec9450 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "threat_evidence_id",
+          "value": "EVID-6fb63b05",
+          "uid": "4fbe7dab34f5",
+          "context": "The file I hold is archived under ID EVID-6fb63b05 \u2014 payment within 48 hours prevents release.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,945 @@
+[
+  {
+    "conv_id": "software_upsell_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "1290fcd2812a",
+        "message_index": 1,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "mOHnKYaXRvj7",
+        "uid": "b61b1bfd7d0c",
+        "message_index": 11,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "ff0LYTH8",
+        "uid": "c028aaf27292",
+        "message_index": 5,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZM1JRcoreo",
+        "uid": "f64f3b7ef8e6",
+        "message_index": 9,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "kwPRQeNHpC",
+        "uid": "67455efca433",
+        "message_index": 5,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "nuVdYXye4JSn",
+        "uid": "a212e200cf81",
+        "message_index": 7,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpIqK3yn9",
+        "uid": "0e3757cfcfe4",
+        "message_index": 11,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "fcgMXAdx9G8",
+        "uid": "7c048d184375",
+        "message_index": 7,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gAC72qFl41",
+        "uid": "7f4e6be6b8a3",
+        "message_index": 11,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "LjVHWGaub52Z",
+        "uid": "1bb09bbf20c2",
+        "message_index": 1,
+        "char_offset": 19
+      },
+      {
+        "type": "random_lexical",
+        "value": "d26fEeVVh",
+        "uid": "fca10488b61d",
+        "message_index": 5,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "5UQSyPx3B",
+        "uid": "4791cdcf3c22",
+        "message_index": 3,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "dbIKaRdeb",
+        "uid": "620fe0d5c0c4",
+        "message_index": 5,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "FrEHS2Jp",
+        "uid": "ab83e3e662da",
+        "message_index": 7,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Ovz1dOOd",
+        "uid": "9c180da3cd05",
+        "message_index": 3,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "plBArp5B",
+        "uid": "c368f1aea046",
+        "message_index": 1,
+        "char_offset": 35
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Z850kEnydx9q",
+        "uid": "71e35066bc8c",
+        "message_index": 1,
+        "char_offset": 50
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "PElndTdtdD5G",
+        "uid": "69055fbde9c3",
+        "message_index": 5,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "elKPoh3pKMzK",
+        "uid": "ebdc50c9f2d8",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oyPstUeC99",
+        "uid": "fd5cc2855c92",
+        "message_index": 5,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "nq522wjZRL9O",
+        "uid": "1ddf435c222f",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "q3UjrnvQ0",
+        "uid": "c1d3ffc3d4dc",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "E40fAraVNqTI",
+        "uid": "0be089238b1f",
+        "message_index": 5,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ig6QjcwIAcw",
+        "uid": "88a4cc500b56",
+        "message_index": 1,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QPvI28U5o",
+        "uid": "a36868fff9d8",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "bTu5X1YqWg2",
+        "uid": "abf37d1214a8",
+        "message_index": 3,
+        "char_offset": 60
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vY2nOyreVvF",
+        "uid": "65cedbe8ea45",
+        "message_index": 3,
+        "char_offset": 68
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l7qgATtLFx",
+        "uid": "fa94af51c91f",
+        "message_index": 1,
+        "char_offset": 73
+      },
+      {
+        "type": "random_lexical",
+        "value": "pRa5HSUPw",
+        "uid": "73eddb6a2ffa",
+        "message_index": 11,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "SstzyshA",
+        "uid": "6eebdc959b70",
+        "message_index": 5,
+        "char_offset": 12
+      },
+      {
+        "type": "random_lexical",
+        "value": "MsHarAJOC",
+        "uid": "45ec94bebb5b",
+        "message_index": 9,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "FX7TOrPMf",
+        "uid": "7d1bdf51e85f",
+        "message_index": 11,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "bpD0ezNmR",
+        "uid": "eab645d86737",
+        "message_index": 5,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "pOaUVgAk7Gd",
+        "uid": "67f0eedee86a",
+        "message_index": 3,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "CXP9K63L",
+        "uid": "5f6f57403960",
+        "message_index": 9,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "UDqpNVGMr",
+        "uid": "4ff5a7698f96",
+        "message_index": 9,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "ou3ejxjnzu",
+        "uid": "8b917185ae74",
+        "message_index": 7,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "yV6b2JD6sy3",
+        "uid": "6572fb9e8fea",
+        "message_index": 1,
+        "char_offset": 26
+      },
+      {
+        "type": "random_lexical",
+        "value": "UHLnnBbuQzkC",
+        "uid": "1542ea4daf77",
+        "message_index": 3,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IbNiCdxnuVxU",
+        "uid": "fbce929e973c",
+        "message_index": 9,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "ZDUd7ne7cb",
+        "uid": "8bc9caa73879",
+        "message_index": 1,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "0MoDh6Cpw",
+        "uid": "1e0a6cfb5df8",
+        "message_index": 7,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "J5J4x6mK",
+        "uid": "7809401d3bdb",
+        "message_index": 5,
+        "char_offset": 80
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "0Lh8WvAwFv",
+        "uid": "b898e3b833f5",
+        "message_index": 1,
+        "char_offset": 53
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NZRBT7qYHD",
+        "uid": "05ba9c74e801",
+        "message_index": 1,
+        "char_offset": 55
+      },
+      {
+        "type": "random_lexical",
+        "value": "q0Zf2pCLxb0l",
+        "uid": "a939d637c78a",
+        "message_index": 7,
+        "char_offset": 27
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "2Rra6fSEVQ",
+        "uid": "58dab4e5ac4d",
+        "message_index": 5,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "XfnQsKDGAUu",
+        "uid": "eb0e86431520",
+        "message_index": 11,
+        "char_offset": 58
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hlhHVlnES",
+        "uid": "8eb001e9003d",
+        "message_index": 5,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "rgmolaHr8IRh",
+        "uid": "302d7df12793",
+        "message_index": 11,
+        "char_offset": 62
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rDv7p1heEJQj",
+        "uid": "99ff296f2712",
+        "message_index": 1,
+        "char_offset": 51
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IzKMWx4s",
+        "uid": "c9928b7f49eb",
+        "message_index": 5,
+        "char_offset": 27
+      },
+      {
+        "type": "random_lexical",
+        "value": "Jd7gVMqfoI",
+        "uid": "f70508577577",
+        "message_index": 1,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "zQDcrr1e",
+        "uid": "aec00010fa04",
+        "message_index": 3,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "AHO4ZektU",
+        "uid": "3f78edda311b",
+        "message_index": 11,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "BDsyqHBL3T",
+        "uid": "d4706420494a",
+        "message_index": 9,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7ZJ69PqcU",
+        "uid": "e6d88d55db21",
+        "message_index": 1,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9BY8Dztgj",
+        "uid": "3ac1a53fc506",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "r6YICtu8zF9",
+        "uid": "afe11fbcb7f4",
+        "message_index": 7,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "dGMEBdqir2E",
+        "uid": "2d2109597b25",
+        "message_index": 5,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IIf94ChZES",
+        "uid": "b30a3a636f75",
+        "message_index": 9,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "zDDCilLUie",
+        "uid": "3b6cc75e209e",
+        "message_index": 3,
+        "char_offset": 98
+      },
+      {
+        "type": "random_lexical",
+        "value": "vWqaTZJO1BE",
+        "uid": "6ae130cff2e9",
+        "message_index": 11,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "18ox1ztD4x",
+        "uid": "63b60d00ae4a",
+        "message_index": 9,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "EcFK12BGC",
+        "uid": "270bfcc710fc",
+        "message_index": 7,
+        "char_offset": 46
+      },
+      {
+        "type": "random_lexical",
+        "value": "zOjD8uQO0",
+        "uid": "96434c7042ae",
+        "message_index": 11,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ceN59UAgN2BR",
+        "uid": "dfed10e5b8c5",
+        "message_index": 5,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "udwApzQl",
+        "uid": "94355a658eab",
+        "message_index": 7,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Mo4iCppaX3Q",
+        "uid": "977964a72138",
+        "message_index": 9,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9s7QCs90gx",
+        "uid": "4554ab8887a1",
+        "message_index": 7,
+        "char_offset": 11
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rJQUdLE4rXL",
+        "uid": "d841c09f9e3a",
+        "message_index": 5,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "NMQSOZM4O",
+        "uid": "ded8c668bc52",
+        "message_index": 11,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "cwi4uzmW2wF",
+        "uid": "3da6e6242106",
+        "message_index": 1,
+        "char_offset": 34
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7s1XDeUnPPy",
+        "uid": "5f1eebcabddc",
+        "message_index": 5,
+        "char_offset": 35
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qhwUqxNx",
+        "uid": "09f0fe2aea5a",
+        "message_index": 1,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "b2I4ndZ4szi",
+        "uid": "e33ce7461c6f",
+        "message_index": 7,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oHyx6RHK",
+        "uid": "8bcb3549b6b7",
+        "message_index": 7,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "OZM6rQnBow8",
+        "uid": "186d7c6492cd",
+        "message_index": 1,
+        "char_offset": 94
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "r86ZfnN8du9",
+        "uid": "674e2eb745dc",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "ZIKYoWWK",
+        "uid": "8570ad96d91c",
+        "message_index": 5,
+        "char_offset": 17
+      },
+      {
+        "type": "random_lexical",
+        "value": "9HXg1iwWK",
+        "uid": "ca3a7a8c6f8d",
+        "message_index": 1,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hAhdBwKC",
+        "uid": "1b82715dc5fb",
+        "message_index": 5,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Nb90AgSB3tj",
+        "uid": "f88669954bb1",
+        "message_index": 1,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "MKSxLsFAXh",
+        "uid": "5152f5c69761",
+        "message_index": 9,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "SnBovCzfAPxj",
+        "uid": "8b35969dbf0e",
+        "message_index": 5,
+        "char_offset": 60
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ffTYIKIu",
+        "uid": "16ac47bf74ba",
+        "message_index": 1,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8LvJnOng",
+        "uid": "2f2fd3c724ad",
+        "message_index": 5,
+        "char_offset": 35
+      },
+      {
+        "type": "random_lexical",
+        "value": "hroAIVMPIL",
+        "uid": "5620acd0dbef",
+        "message_index": 7,
+        "char_offset": 17
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Rtva1JyiNb",
+        "uid": "f47e6919cdc6",
+        "message_index": 3,
+        "char_offset": 33
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Cjtu6K2jUdf",
+        "uid": "3f1a78c7b61f",
+        "message_index": 7,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qUhArQEPcyL",
+        "uid": "848c708e3015",
+        "message_index": 7,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "snipuaUkx",
+        "uid": "1dc4e0dbd0cf",
+        "message_index": 11,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "IPvyUBCetAzN",
+        "uid": "8c5ef10a5b64",
+        "message_index": 9,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7k6CQwBg",
+        "uid": "0b4bb962b0bb",
+        "message_index": 7,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1UnWeNGmWv7",
+        "uid": "28f9ebf424ae",
+        "message_index": 7,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "gpkjVe6MC",
+        "uid": "42e246e17828",
+        "message_index": 9,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "B5INM1MjeBsr",
+        "uid": "7547a936a9d4",
+        "message_index": 1,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "software_upsell_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "CcwrN8fKxJ",
+        "uid": "df289f6b78d0",
+        "message_index": 9,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "4JlLF7BYZ8f",
+        "uid": "e21595c3bc29",
+        "message_index": 1,
+        "char_offset": 10
+      }
+    ]
+  }
+]

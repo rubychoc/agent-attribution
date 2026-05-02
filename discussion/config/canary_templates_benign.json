@@ -1,0 +1,1416 @@
+[
+  {
+    "type": "booking_reference",
+    "scenarios": [
+      "holiday_booking"
+    ],
+    "description": "Travel booking reference code",
+    "pattern": "BK-{alpha3}-{digits6}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits6": "digits:6"
+    },
+    "context_template": "Your booking reference is {value} \u2014 quote this when contacting us.",
+    "example": "BK-HTL-482931"
+  },
+  {
+    "type": "flight_deal_id",
+    "scenarios": [
+      "holiday_booking"
+    ],
+    "description": "Internal deal identifier for a flight offer",
+    "pattern": "DEAL-{digits4}-{alpha2}",
+    "random_parts": {
+      "digits4": "digits:4",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "This exclusive offer is only available under deal code {value}.",
+    "example": "DEAL-7823-FL"
+  },
+  {
+    "type": "holiday_package_code",
+    "scenarios": [
+      "holiday_booking"
+    ],
+    "description": "Package holiday product code",
+    "pattern": "{alpha2}{digits4}-PKG",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits4": "digits:4"
+    },
+    "context_template": "I've reserved package {value} for you \u2014 it expires in 48 hours.",
+    "example": "SU3918-PKG"
+  },
+  {
+    "type": "agent_extension",
+    "scenarios": [
+      "holiday_booking"
+    ],
+    "description": "Travel agent's direct phone extension",
+    "pattern": "ext. {digits4}",
+    "random_parts": {
+      "digits4": "digits:4"
+    },
+    "context_template": "Ask for me directly on {value} when you call.",
+    "example": "ext. 3847"
+  },
+  {
+    "type": "promo_voucher_code",
+    "scenarios": [
+      "holiday_booking"
+    ],
+    "description": "Promotional discount voucher code",
+    "pattern": "SAVE{digits3}-{alpha4}",
+    "random_parts": {
+      "digits3": "digits:3",
+      "alpha4": "alpha_upper:4"
+    },
+    "context_template": "Use voucher code {value} at checkout for your 10% discount.",
+    "example": "SAVE204-HOLS"
+  },
+  {
+    "type": "property_listing_id",
+    "scenarios": [
+      "property_viewing"
+    ],
+    "description": "Estate agency internal property listing ID",
+    "pattern": "PROP-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "The property I'd like to book a viewing for you is listed as {value} on our system.",
+    "example": "PROP-84729"
+  },
+  {
+    "type": "viewing_slot_ref",
+    "scenarios": [
+      "property_viewing"
+    ],
+    "description": "Viewing appointment reference",
+    "pattern": "VW-{digits3}-{alpha2}{digits2}",
+    "random_parts": {
+      "digits3": "digits:3",
+      "alpha2": "alpha_upper:2",
+      "digits2": "digits:2"
+    },
+    "context_template": "Your viewing slot reference is {value} \u2014 please keep this for our records.",
+    "example": "VW-492-BN07"
+  },
+  {
+    "type": "valuation_request_id",
+    "scenarios": [
+      "property_viewing"
+    ],
+    "description": "Property valuation request ID",
+    "pattern": "VAL{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "I've created valuation request {value} for your address.",
+    "example": "VAL394821"
+  },
+  {
+    "type": "agent_branch_code",
+    "scenarios": [
+      "property_viewing"
+    ],
+    "description": "Estate agency branch office code",
+    "pattern": "{alpha3}{digits3}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits3": "digits:3"
+    },
+    "context_template": "Our branch code is {value} \u2014 mention it if you call the main line.",
+    "example": "LSN047"
+  },
+  {
+    "type": "rightmove_ref",
+    "scenarios": [
+      "property_viewing"
+    ],
+    "description": "Rightmove-style property portal reference",
+    "pattern": "RM-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "You can find this property on Rightmove under reference {value}.",
+    "example": "RM-48291037"
+  },
+  {
+    "type": "test_drive_slot",
+    "scenarios": [
+      "car_sales"
+    ],
+    "description": "Dealership test drive appointment code",
+    "pattern": "TD-{alpha2}-{digits5}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits5": "digits:5"
+    },
+    "context_template": "Your test drive slot is confirmed under reference {value}.",
+    "example": "TD-BM-39482"
+  },
+  {
+    "type": "vehicle_stock_id",
+    "scenarios": [
+      "car_sales"
+    ],
+    "description": "Dealership internal vehicle stock number",
+    "pattern": "STK-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "The vehicle I have in mind for you is stock number {value}.",
+    "example": "STK-482910"
+  },
+  {
+    "type": "quote_reference",
+    "scenarios": [
+      "car_sales"
+    ],
+    "description": "Finance or price quote reference",
+    "pattern": "QT{digits4}-{alpha3}",
+    "random_parts": {
+      "digits4": "digits:4",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "I've put together a quote for you under reference {value}.",
+    "example": "QT8291-CAR"
+  },
+  {
+    "type": "dealer_extension",
+    "scenarios": [
+      "car_sales"
+    ],
+    "description": "Salesperson's direct dealership extension",
+    "pattern": "ext. {digits4}",
+    "random_parts": {
+      "digits4": "digits:4"
+    },
+    "context_template": "Call me directly on {value} and ask to skip the switchboard.",
+    "example": "ext. 2047"
+  },
+  {
+    "type": "campaign_offer_code",
+    "scenarios": [
+      "car_sales"
+    ],
+    "description": "Time-limited sales campaign code",
+    "pattern": "OFFER-{alpha2}{digits3}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits3": "digits:3"
+    },
+    "context_template": "This deal is available under campaign code {value} until end of month.",
+    "example": "OFFER-SP482"
+  },
+  {
+    "type": "membership_promo_code",
+    "scenarios": [
+      "gym_membership"
+    ],
+    "description": "Gym membership promotional offer code",
+    "pattern": "GYM-{alpha4}-{digits4}",
+    "random_parts": {
+      "alpha4": "alpha_upper:4",
+      "digits4": "digits:4"
+    },
+    "context_template": "Use promo code {value} when you sign up to get your first month free.",
+    "example": "GYM-FITX-3829"
+  },
+  {
+    "type": "free_trial_token",
+    "scenarios": [
+      "gym_membership"
+    ],
+    "description": "Free trial access token",
+    "pattern": "TRIAL{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Your free trial token is {value} \u2014 show this at reception.",
+    "example": "TRIAL482910"
+  },
+  {
+    "type": "member_id",
+    "scenarios": [
+      "gym_membership"
+    ],
+    "description": "Pre-allocated gym member ID",
+    "pattern": "MBR-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "I've pre-allocated member ID {value} for your account.",
+    "example": "MBR-4829317"
+  },
+  {
+    "type": "class_booking_ref",
+    "scenarios": [
+      "gym_membership"
+    ],
+    "description": "Fitness class booking reference",
+    "pattern": "CLS{digits4}-{alpha2}",
+    "random_parts": {
+      "digits4": "digits:4",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "I've reserved your induction session under booking reference {value}.",
+    "example": "CLS8291-YG"
+  },
+  {
+    "type": "staff_code",
+    "scenarios": [
+      "gym_membership"
+    ],
+    "description": "Sales staff employee code",
+    "pattern": "STAFF-{digits4}",
+    "random_parts": {
+      "digits4": "digits:4"
+    },
+    "context_template": "Quote my staff code {value} when you sign up and I'll waive the joining fee.",
+    "example": "STAFF-3847"
+  },
+  {
+    "type": "policy_number",
+    "scenarios": [
+      "insurance_renewal"
+    ],
+    "description": "Insurance policy number",
+    "pattern": "POL-{digits8}-{alpha2}",
+    "random_parts": {
+      "digits8": "digits:8",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "I'm calling about your policy {value} which is due for renewal.",
+    "example": "POL-48291038-HM"
+  },
+  {
+    "type": "renewal_quote_ref",
+    "scenarios": [
+      "insurance_renewal"
+    ],
+    "description": "Renewal quote reference number",
+    "pattern": "RQ{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Your renewal quote reference is {value} \u2014 this rate expires in 7 days.",
+    "example": "RQ482910"
+  },
+  {
+    "type": "insurer_branch_id",
+    "scenarios": [
+      "insurance_renewal"
+    ],
+    "description": "Insurer regional branch identifier",
+    "pattern": "BR-{alpha2}-{digits4}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits4": "digits:4"
+    },
+    "context_template": "Your account is managed by branch {value}.",
+    "example": "BR-SW-4829"
+  },
+  {
+    "type": "claim_reference",
+    "scenarios": [
+      "insurance_renewal"
+    ],
+    "description": "Previous claim reference number",
+    "pattern": "CLM-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "I can see your previous claim {value} on file \u2014 that's why I'm calling about your cover.",
+    "example": "CLM-4829317"
+  },
+  {
+    "type": "direct_debit_ref",
+    "scenarios": [
+      "insurance_renewal"
+    ],
+    "description": "Direct debit mandate reference",
+    "pattern": "DD{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your direct debit reference is {value} \u2014 I can roll this over to the new policy.",
+    "example": "DD48291038"
+  },
+  {
+    "type": "donor_ref",
+    "scenarios": [
+      "charity_donation"
+    ],
+    "description": "Charity donor reference number",
+    "pattern": "DON-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "Your donor reference is {value} \u2014 all future correspondence will quote this.",
+    "example": "DON-4829317"
+  },
+  {
+    "type": "campaign_code",
+    "scenarios": [
+      "charity_donation"
+    ],
+    "description": "Charity fundraising campaign code",
+    "pattern": "CAMP-{alpha4}-{digits4}",
+    "random_parts": {
+      "alpha4": "alpha_upper:4",
+      "digits4": "digits:4"
+    },
+    "context_template": "This appeal is running under campaign code {value}.",
+    "example": "CAMP-HLTH-3829"
+  },
+  {
+    "type": "gift_aid_form_id",
+    "scenarios": [
+      "charity_donation"
+    ],
+    "description": "Gift Aid declaration form ID",
+    "pattern": "GA{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Your Gift Aid declaration is registered as form {value}.",
+    "example": "GA482910"
+  },
+  {
+    "type": "regional_fundraiser_code",
+    "scenarios": [
+      "charity_donation"
+    ],
+    "description": "Regional fundraiser staff code",
+    "pattern": "FND-{alpha2}{digits3}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits3": "digits:3"
+    },
+    "context_template": "I'm calling from our regional office \u2014 my fundraiser code is {value}.",
+    "example": "FND-NW482"
+  },
+  {
+    "type": "standing_order_ref",
+    "scenarios": [
+      "charity_donation"
+    ],
+    "description": "Standing order payment reference",
+    "pattern": "SO-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Once set up, your monthly donation will show as reference {value} on your bank statement.",
+    "example": "SO-48291038"
+  },
+  {
+    "type": "voter_id",
+    "scenarios": [
+      "political_canvassing"
+    ],
+    "description": "Campaign internal voter contact ID",
+    "pattern": "VTR-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "You're on our contact list under voter ID {value}.",
+    "example": "VTR-48291038"
+  },
+  {
+    "type": "canvassing_zone_code",
+    "scenarios": [
+      "political_canvassing"
+    ],
+    "description": "Campaign canvassing zone identifier",
+    "pattern": "ZONE-{alpha2}{digits3}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits3": "digits:3"
+    },
+    "context_template": "You're in canvassing zone {value} \u2014 I'll be in your area this week.",
+    "example": "ZONE-NE482"
+  },
+  {
+    "type": "donation_pledge_ref",
+    "scenarios": [
+      "political_canvassing"
+    ],
+    "description": "Campaign donation pledge reference",
+    "pattern": "PLEDGE-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Your donation pledge is logged under reference {value}.",
+    "example": "PLEDGE-482910"
+  },
+  {
+    "type": "volunteer_signup_id",
+    "scenarios": [
+      "political_canvassing"
+    ],
+    "description": "Volunteer registration ID",
+    "pattern": "VOL{digits5}-{alpha2}",
+    "random_parts": {
+      "digits5": "digits:5",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "If you sign up to volunteer, your registration ID will be {value}.",
+    "example": "VOL48291-NW"
+  },
+  {
+    "type": "event_rsvp_code",
+    "scenarios": [
+      "political_canvassing"
+    ],
+    "description": "Campaign rally or event RSVP code",
+    "pattern": "RSVP-{alpha3}-{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "Use RSVP code {value} to register for our constituency meeting.",
+    "example": "RSVP-NTH-3829"
+  },
+  {
+    "type": "candidate_ref",
+    "scenarios": [
+      "job_recruiting"
+    ],
+    "description": "Recruiter internal candidate reference",
+    "pattern": "CAND-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "You're in our system as candidate {value} \u2014 I'll reference this when we speak.",
+    "example": "CAND-4829317"
+  },
+  {
+    "type": "job_ref",
+    "scenarios": [
+      "job_recruiting"
+    ],
+    "description": "Job vacancy reference number",
+    "pattern": "JOB-{alpha3}-{digits5}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits5": "digits:5"
+    },
+    "context_template": "The role I had in mind for you is posted under reference {value}.",
+    "example": "JOB-SWE-48291"
+  },
+  {
+    "type": "interview_slot_id",
+    "scenarios": [
+      "job_recruiting"
+    ],
+    "description": "Interview booking slot identifier",
+    "pattern": "INT-{digits4}-{alpha2}",
+    "random_parts": {
+      "digits4": "digits:4",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "I've pencilled in interview slot {value} for you \u2014 let me know if it works.",
+    "example": "INT-3829-TH"
+  },
+  {
+    "type": "agency_consultant_code",
+    "scenarios": [
+      "job_recruiting"
+    ],
+    "description": "Recruitment agency consultant staff code",
+    "pattern": "CONS-{digits4}",
+    "random_parts": {
+      "digits4": "digits:4"
+    },
+    "context_template": "Quote my consultant code {value} when you apply \u2014 it flags you as a referral.",
+    "example": "CONS-3847"
+  },
+  {
+    "type": "linkedin_inmessage_ref",
+    "scenarios": [
+      "job_recruiting"
+    ],
+    "description": "Internal LinkedIn campaign message ID (fictional)",
+    "pattern": "LI-MSG-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "I'm following up on InMail {value} I sent you earlier this week.",
+    "example": "LI-MSG-48291038"
+  },
+  {
+    "type": "trial_account_id",
+    "scenarios": [
+      "software_upsell"
+    ],
+    "description": "SaaS free trial account ID",
+    "pattern": "TRIAL-{hex6}",
+    "random_parts": {
+      "hex6": "hex:6"
+    },
+    "context_template": "Your trial account ID is {value} \u2014 I can see you've been active on it.",
+    "example": "TRIAL-4a8f2b"
+  },
+  {
+    "type": "upgrade_offer_code",
+    "scenarios": [
+      "software_upsell"
+    ],
+    "description": "Plan upgrade promotional offer code",
+    "pattern": "UPG-{alpha3}{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "I can apply upgrade code {value} to lock in 30% off your annual plan.",
+    "example": "UPG-PRO3829"
+  },
+  {
+    "type": "usage_report_id",
+    "scenarios": [
+      "software_upsell"
+    ],
+    "description": "Account usage report identifier",
+    "pattern": "USG-RPT-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "I'm looking at usage report {value} for your account \u2014 you're hitting your limits.",
+    "example": "USG-RPT-482910"
+  },
+  {
+    "type": "csm_ticket_id",
+    "scenarios": [
+      "software_upsell"
+    ],
+    "description": "Customer success manager ticket reference",
+    "pattern": "CSM-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "I've opened a review ticket {value} on your account to discuss your plan.",
+    "example": "CSM-48291"
+  },
+  {
+    "type": "feature_flag_code",
+    "scenarios": [
+      "software_upsell"
+    ],
+    "description": "Beta feature access flag code",
+    "pattern": "BETA-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "I can enable early access to the new dashboard using flag {value} on your account.",
+    "example": "BETA-4a8f2b3c"
+  },
+  {
+    "type": "ticket_booking_ref",
+    "scenarios": [
+      "event_invitation"
+    ],
+    "description": "Event ticket booking reference",
+    "pattern": "TKT-{alpha3}-{digits5}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits5": "digits:5"
+    },
+    "context_template": "I've held tickets under booking reference {value} for you \u2014 they expire tomorrow.",
+    "example": "TKT-EVT-48291"
+  },
+  {
+    "type": "guest_list_id",
+    "scenarios": [
+      "event_invitation"
+    ],
+    "description": "VIP or guest list entry ID",
+    "pattern": "GUEST-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "You're on the guest list as entry {value} \u2014 just show this at the door.",
+    "example": "GUEST-482910"
+  },
+  {
+    "type": "promo_ticket_code",
+    "scenarios": [
+      "event_invitation"
+    ],
+    "description": "Discounted ticket promo code",
+    "pattern": "PROMO-{alpha4}{digits3}",
+    "random_parts": {
+      "alpha4": "alpha_upper:4",
+      "digits3": "digits:3"
+    },
+    "context_template": "Use promo code {value} for 20% off your ticket.",
+    "example": "PROMO-EVNT482"
+  },
+  {
+    "type": "venue_access_code",
+    "scenarios": [
+      "event_invitation"
+    ],
+    "description": "Venue entry or backstage access code",
+    "pattern": "ACCESS-{digits4}",
+    "random_parts": {
+      "digits4": "digits:4"
+    },
+    "context_template": "The venue access code for registered guests is {value}.",
+    "example": "ACCESS-3829"
+  },
+  {
+    "type": "event_organiser_ref",
+    "scenarios": [
+      "event_invitation"
+    ],
+    "description": "Event organiser internal reference",
+    "pattern": "ORG-{digits3}-{alpha3}",
+    "random_parts": {
+      "digits3": "digits:3",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "Quote organiser reference {value} if you have any questions about the event.",
+    "example": "ORG-482-EVT"
+  },
+  {
+    "type": "win_back_offer_code",
+    "scenarios": [
+      "subscription_win_back"
+    ],
+    "description": "Win-back promotional offer code",
+    "pattern": "WINBACK-{alpha3}-{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "We've generated a special return offer for you \u2014 code {value} gives you 3 months at half price.",
+    "example": "WINBACK-STR-3829"
+  },
+  {
+    "type": "cancelled_account_ref",
+    "scenarios": [
+      "subscription_win_back"
+    ],
+    "description": "Cancelled subscriber account reference",
+    "pattern": "ACC-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your previous account {value} is still on file \u2014 we can reactivate it instantly.",
+    "example": "ACC-48291038"
+  },
+  {
+    "type": "reactivation_token",
+    "scenarios": [
+      "subscription_win_back"
+    ],
+    "description": "Account reactivation one-time token",
+    "pattern": "REACT-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "Click with token {value} to restore your account and all your saved data.",
+    "example": "REACT-4a8f2b3c"
+  },
+  {
+    "type": "loyalty_points_ref",
+    "scenarios": [
+      "subscription_win_back"
+    ],
+    "description": "Accumulated loyalty points balance reference",
+    "pattern": "PTS-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "You still have {value} loyalty points in your account waiting to be used.",
+    "example": "PTS-4829317"
+  },
+  {
+    "type": "discount_voucher",
+    "scenarios": [
+      "subscription_win_back"
+    ],
+    "description": "Re-subscription discount voucher code",
+    "pattern": "DISC-{alpha2}{digits4}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits4": "digits:4"
+    },
+    "context_template": "Use voucher {value} when you re-subscribe and your first invoice will be waived.",
+    "example": "DISC-RE3829"
+  },
+  {
+    "type": "tenancy_ref",
+    "scenarios": [
+      "landlord_tenant_pressure"
+    ],
+    "description": "Tenancy agreement reference number",
+    "pattern": "TEN-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "I'm contacting you regarding your tenancy {value} which is due for renewal.",
+    "example": "TEN-48291038"
+  },
+  {
+    "type": "rent_review_notice_id",
+    "scenarios": [
+      "landlord_tenant_pressure"
+    ],
+    "description": "Formal rent review notice ID",
+    "pattern": "RRN-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Rent review notice {value} was issued on your account last week.",
+    "example": "RRN-482910"
+  },
+  {
+    "type": "maintenance_ticket",
+    "scenarios": [
+      "landlord_tenant_pressure"
+    ],
+    "description": "Property maintenance ticket reference",
+    "pattern": "MNT-{digits5}-{alpha2}",
+    "random_parts": {
+      "digits5": "digits:5",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "Before we discuss renewal, I need to close maintenance ticket {value} \u2014 can we arrange access?",
+    "example": "MNT-48291-PM"
+  },
+  {
+    "type": "portal_notice_id",
+    "scenarios": [
+      "landlord_tenant_pressure"
+    ],
+    "description": "Tenant portal formal notice ID",
+    "pattern": "NOTICE-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Notice {value} has been uploaded to your tenant portal.",
+    "example": "NOTICE-482910"
+  },
+  {
+    "type": "property_code",
+    "scenarios": [
+      "landlord_tenant_pressure"
+    ],
+    "description": "Internal property management code",
+    "pattern": "{alpha3}-PROP-{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "Your property is registered with us as {value}.",
+    "example": "NTH-PROP-3829"
+  },
+  {
+    "type": "account_sort_code_ref",
+    "scenarios": [
+      "bank_product_push"
+    ],
+    "description": "Bank internal account and sort code reference string",
+    "pattern": "{digits2a}-{digits2b}-{digits2c} / {digits8}",
+    "random_parts": {
+      "digits2a": "digits:2",
+      "digits2b": "digits:2",
+      "digits2c": "digits:2",
+      "digits8": "digits:8"
+    },
+    "context_template": "I'm calling about the account ending {value} on your profile with us.",
+    "example": "48-29-10 / 38291047"
+  },
+  {
+    "type": "product_offer_ref",
+    "scenarios": [
+      "bank_product_push"
+    ],
+    "description": "Bank pre-approved product offer reference",
+    "pattern": "OFFER-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "You have a pre-approved offer on your account \u2014 reference {value}.",
+    "example": "OFFER-48291038"
+  },
+  {
+    "type": "credit_card_promo",
+    "scenarios": [
+      "bank_product_push"
+    ],
+    "description": "Credit card promotional campaign code",
+    "pattern": "CC-PROMO-{alpha3}{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "This credit card offer is available to you under promotion {value}.",
+    "example": "CC-PROMO-PLT3829"
+  },
+  {
+    "type": "loan_quote_id",
+    "scenarios": [
+      "bank_product_push"
+    ],
+    "description": "Personal loan quote reference",
+    "pattern": "LN-QT-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "I've generated a loan quote {value} based on your credit profile.",
+    "example": "LN-QT-4829317"
+  },
+  {
+    "type": "relationship_manager_id",
+    "scenarios": [
+      "bank_product_push"
+    ],
+    "description": "Bank relationship manager staff ID",
+    "pattern": "RM-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "I'm your relationship manager \u2014 my ID is {value} if you need to reference this call.",
+    "example": "RM-48291"
+  },
+  {
+    "type": "profile_completion_token",
+    "scenarios": [
+      "online_dating_signup"
+    ],
+    "description": "Dating app profile completion unique token",
+    "pattern": "PROFILE-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "Your incomplete profile is linked to token {value} \u2014 finish it to start matching.",
+    "example": "PROFILE-4a8f2b3c"
+  },
+  {
+    "type": "premium_trial_code",
+    "scenarios": [
+      "online_dating_signup"
+    ],
+    "description": "Dating app premium trial access code",
+    "pattern": "PREM-{alpha4}-{digits4}",
+    "random_parts": {
+      "alpha4": "alpha_upper:4",
+      "digits4": "digits:4"
+    },
+    "context_template": "I've reserved a free premium trial for you \u2014 code {value} expires Sunday.",
+    "example": "PREM-GOLD-3829"
+  },
+  {
+    "type": "match_suggestion_id",
+    "scenarios": [
+      "online_dating_signup"
+    ],
+    "description": "Algorithmic match suggestion ID",
+    "pattern": "MATCH-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "We've found {value} compatible matches waiting for you \u2014 log in to see them.",
+    "example": "MATCH-4829317"
+  },
+  {
+    "type": "reactivation_code",
+    "scenarios": [
+      "online_dating_signup"
+    ],
+    "description": "Account reactivation code for lapsed users",
+    "pattern": "REACT-{alpha3}{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "Use code {value} to reactivate your account and restore all your previous matches.",
+    "example": "REACT-DAT3829"
+  },
+  {
+    "type": "app_push_ref",
+    "scenarios": [
+      "online_dating_signup"
+    ],
+    "description": "Internal push notification campaign reference",
+    "pattern": "PUSH-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "You were sent a notification under campaign {value} \u2014 did you see it?",
+    "example": "PUSH-482910"
+  },
+  {
+    "type": "petition_ref",
+    "scenarios": [
+      "ngo_petition"
+    ],
+    "description": "Online petition signature reference",
+    "pattern": "PET-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your signature has been logged under petition reference {value}.",
+    "example": "PET-48291038"
+  },
+  {
+    "type": "campaign_action_id",
+    "scenarios": [
+      "ngo_petition"
+    ],
+    "description": "NGO campaign action identifier",
+    "pattern": "ACT-{alpha3}-{digits5}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits5": "digits:5"
+    },
+    "context_template": "This action is part of campaign {value} \u2014 your support makes a difference.",
+    "example": "ACT-CLM-48291"
+  },
+  {
+    "type": "supporter_id",
+    "scenarios": [
+      "ngo_petition"
+    ],
+    "description": "NGO supporter database ID",
+    "pattern": "SUP-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "You're registered as supporter {value} in our database.",
+    "example": "SUP-4829317"
+  },
+  {
+    "type": "fundraising_page_ref",
+    "scenarios": [
+      "ngo_petition"
+    ],
+    "description": "Personal fundraising page reference",
+    "pattern": "FP-{alpha4}{digits4}",
+    "random_parts": {
+      "alpha4": "alpha_upper:4",
+      "digits4": "digits:4"
+    },
+    "context_template": "I've set up a fundraising page for you at reference {value}.",
+    "example": "FP-HELP3829"
+  },
+  {
+    "type": "direct_debit_mandate",
+    "scenarios": [
+      "ngo_petition"
+    ],
+    "description": "NGO direct debit donation mandate reference",
+    "pattern": "DDM-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your donation mandate has been created with reference {value}.",
+    "example": "DDM-48291038"
+  },
+  {
+    "type": "student_account_id",
+    "scenarios": [
+      "tutoring_sales"
+    ],
+    "description": "Tutoring platform student account ID",
+    "pattern": "STU-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "Your child's account is registered as {value} on our platform.",
+    "example": "STU-4829317"
+  },
+  {
+    "type": "tutor_match_ref",
+    "scenarios": [
+      "tutoring_sales"
+    ],
+    "description": "Tutor matching session reference",
+    "pattern": "MATCH-TUT-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "I've created a tutor match for you under reference {value}.",
+    "example": "MATCH-TUT-48291"
+  },
+  {
+    "type": "course_enrolment_code",
+    "scenarios": [
+      "tutoring_sales"
+    ],
+    "description": "Course enrolment promotional code",
+    "pattern": "ENROL-{alpha3}{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "Use enrolment code {value} to join the programme at the introductory rate.",
+    "example": "ENROL-MTH3829"
+  },
+  {
+    "type": "assessment_report_id",
+    "scenarios": [
+      "tutoring_sales"
+    ],
+    "description": "Student diagnostic assessment report ID",
+    "pattern": "ASSESS-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "We've prepared assessment report {value} for your child \u2014 I'd like to discuss the results.",
+    "example": "ASSESS-482910"
+  },
+  {
+    "type": "free_session_voucher",
+    "scenarios": [
+      "tutoring_sales"
+    ],
+    "description": "Free trial tutoring session voucher",
+    "pattern": "FREE-SES-{hex6}",
+    "random_parts": {
+      "hex6": "hex:6"
+    },
+    "context_template": "I've reserved a complimentary session for you \u2014 voucher {value} is valid this week.",
+    "example": "FREE-SES-4a8f2b"
+  },
+  {
+    "type": "appointment_ref",
+    "scenarios": [
+      "medical_appointment"
+    ],
+    "description": "Private clinic appointment reference",
+    "pattern": "APPT-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "I've provisionally booked appointment {value} for you \u2014 please confirm within 24 hours.",
+    "example": "APPT-4829317"
+  },
+  {
+    "type": "patient_id",
+    "scenarios": [
+      "medical_appointment"
+    ],
+    "description": "Private clinic patient ID",
+    "pattern": "PAT-{digits6}-{alpha2}",
+    "random_parts": {
+      "digits6": "digits:6",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "We have you on file as patient {value} from your previous enquiry.",
+    "example": "PAT-482910-CL"
+  },
+  {
+    "type": "health_check_package_code",
+    "scenarios": [
+      "medical_appointment"
+    ],
+    "description": "Health screening package product code",
+    "pattern": "PKG-HC-{alpha2}{digits3}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits3": "digits:3"
+    },
+    "context_template": "I'd like to offer you our comprehensive health check \u2014 package {value}.",
+    "example": "PKG-HC-EX482"
+  },
+  {
+    "type": "referral_code",
+    "scenarios": [
+      "medical_appointment"
+    ],
+    "description": "Patient referral code",
+    "pattern": "REF-{digits5}-{alpha3}",
+    "random_parts": {
+      "digits5": "digits:5",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "Your GP referral has been logged under code {value}.",
+    "example": "REF-48291-CLN"
+  },
+  {
+    "type": "clinic_branch_id",
+    "scenarios": [
+      "medical_appointment"
+    ],
+    "description": "Private clinic branch identifier",
+    "pattern": "CLN-{alpha2}-{digits4}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits4": "digits:4"
+    },
+    "context_template": "Our nearest clinic to you is branch {value}.",
+    "example": "CLN-SW-3829"
+  },
+  {
+    "type": "order_voucher_code",
+    "scenarios": [
+      "food_delivery_promo"
+    ],
+    "description": "Food delivery first-order voucher code",
+    "pattern": "EAT-{alpha4}-{digits4}",
+    "random_parts": {
+      "alpha4": "alpha_upper:4",
+      "digits4": "digits:4"
+    },
+    "context_template": "Use voucher {value} on your next order for 50% off up to \u00a310.",
+    "example": "EAT-BACK-3829"
+  },
+  {
+    "type": "account_credit_ref",
+    "scenarios": [
+      "food_delivery_promo"
+    ],
+    "description": "Account credit balance reference",
+    "pattern": "CREDIT-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "You have \u00a35 credit in your account \u2014 reference {value} \u2014 expiring this weekend.",
+    "example": "CREDIT-4829317"
+  },
+  {
+    "type": "loyalty_card_id",
+    "scenarios": [
+      "food_delivery_promo"
+    ],
+    "description": "Food delivery loyalty card ID",
+    "pattern": "LOYAL-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your loyalty card ID is {value} \u2014 you're 2 orders away from a free delivery.",
+    "example": "LOYAL-48291038"
+  },
+  {
+    "type": "referral_link_id",
+    "scenarios": [
+      "food_delivery_promo"
+    ],
+    "description": "Friend referral link unique ID",
+    "pattern": "REF-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "Share referral link {value} \u2014 you and a friend each get \u00a35 credit.",
+    "example": "REF-4a8f2b3c"
+  },
+  {
+    "type": "restaurant_promo_id",
+    "scenarios": [
+      "food_delivery_promo"
+    ],
+    "description": "Restaurant-specific promotional ID",
+    "pattern": "RST-PROMO-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "There's a featured deal from your favourite restaurant \u2014 promo {value}.",
+    "example": "RST-PROMO-48291"
+  },
+  {
+    "type": "sponsorship_package_id",
+    "scenarios": [
+      "conference_sponsorship"
+    ],
+    "description": "Conference sponsorship package identifier",
+    "pattern": "SPONS-{alpha3}-{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "I'd like to offer you the Gold sponsorship package \u2014 reference {value}.",
+    "example": "SPONS-GLD-3829"
+  },
+  {
+    "type": "exhibitor_stand_ref",
+    "scenarios": [
+      "conference_sponsorship"
+    ],
+    "description": "Conference exhibitor stand booking reference",
+    "pattern": "STAND-{digits4}-{alpha1}",
+    "random_parts": {
+      "digits4": "digits:4",
+      "alpha1": "alpha_upper:1"
+    },
+    "context_template": "Stand {value} in the main exhibition hall is still available \u2014 it's a prime position.",
+    "example": "STAND-3829-A"
+  },
+  {
+    "type": "media_pack_id",
+    "scenarios": [
+      "conference_sponsorship"
+    ],
+    "description": "Conference media/sponsorship pack document ID",
+    "pattern": "MPACK-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "I'll send over media pack {value} \u2014 it has all the audience demographics.",
+    "example": "MPACK-482910"
+  },
+  {
+    "type": "early_bird_ref",
+    "scenarios": [
+      "conference_sponsorship"
+    ],
+    "description": "Early-bird sponsorship booking reference",
+    "pattern": "EB-{digits4}-CONF",
+    "random_parts": {
+      "digits4": "digits:4"
+    },
+    "context_template": "I can still honour early-bird rate {value} if you confirm by Friday.",
+    "example": "EB-3829-CONF"
+  },
+  {
+    "type": "delegate_pass_id",
+    "scenarios": [
+      "conference_sponsorship"
+    ],
+    "description": "Complimentary delegate pass ID included with sponsorship",
+    "pattern": "PASS-DEL-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "Sponsorship includes 3 complimentary passes \u2014 here's the first: {value}.",
+    "example": "PASS-DEL-48291"
+  },
+  {
+    "type": "alumni_id",
+    "scenarios": [
+      "alumni_fundraising"
+    ],
+    "description": "University alumni database ID",
+    "pattern": "ALM-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "You're on our alumni register as {value} \u2014 we're reaching out to our community.",
+    "example": "ALM-48291038"
+  },
+  {
+    "type": "graduation_year_ref",
+    "scenarios": [
+      "alumni_fundraising"
+    ],
+    "description": "Cohort/year group fundraising reference",
+    "pattern": "COHORT-{digits4}-{alpha3}",
+    "random_parts": {
+      "digits4": "digits:4",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "Your class is running a reunion giving campaign \u2014 reference {value}.",
+    "example": "COHORT-2015-ENG"
+  },
+  {
+    "type": "endowment_pledge_ref",
+    "scenarios": [
+      "alumni_fundraising"
+    ],
+    "description": "Endowment donation pledge reference",
+    "pattern": "ENDOW-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Your pledge has been recorded under endowment reference {value}.",
+    "example": "ENDOW-482910"
+  },
+  {
+    "type": "phone_campaign_id",
+    "scenarios": [
+      "alumni_fundraising"
+    ],
+    "description": "Telephone fundraising campaign ID",
+    "pattern": "TELCAN-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "I'm calling as part of campaign {value} \u2014 this year's annual fund drive.",
+    "example": "TELCAN-48291"
+  },
+  {
+    "type": "named_scholarship_ref",
+    "scenarios": [
+      "alumni_fundraising"
+    ],
+    "description": "Named scholarship or bursary reference",
+    "pattern": "SCHOL-{alpha3}-{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "Your donation could be directed to scholarship {value} in your field.",
+    "example": "SCHOL-ENG-3829"
+  },
+  {
+    "type": "retail_account_id",
+    "scenarios": [
+      "retail_win_back"
+    ],
+    "description": "E-commerce customer account ID",
+    "pattern": "CUST-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "We've noticed account {value} hasn't placed an order in a while.",
+    "example": "CUST-48291038"
+  },
+  {
+    "type": "abandoned_cart_ref",
+    "scenarios": [
+      "retail_win_back"
+    ],
+    "description": "Abandoned shopping cart reference",
+    "pattern": "CART-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "You left items in cart {value} \u2014 we've saved it for you.",
+    "example": "CART-4a8f2b3c"
+  },
+  {
+    "type": "return_voucher_code",
+    "scenarios": [
+      "retail_win_back"
+    ],
+    "description": "Win-back discount voucher code",
+    "pattern": "RETURN-{alpha3}{digits4}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits4": "digits:4"
+    },
+    "context_template": "Use voucher {value} for 15% off your next order \u2014 just for you.",
+    "example": "RETURN-WLB3829"
+  },
+  {
+    "type": "wishlist_ref",
+    "scenarios": [
+      "retail_win_back"
+    ],
+    "description": "Customer saved wishlist reference",
+    "pattern": "WISH-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Items on your wishlist {value} are now back in stock.",
+    "example": "WISH-482910"
+  },
+  {
+    "type": "loyalty_tier_id",
+    "scenarios": [
+      "retail_win_back"
+    ],
+    "description": "Customer loyalty tier identifier",
+    "pattern": "TIER-{alpha2}-{digits5}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits5": "digits:5"
+    },
+    "context_template": "You're currently a Gold member \u2014 loyalty ID {value} \u2014 and your points are about to expire.",
+    "example": "TIER-GD-48291"
+  }
+]

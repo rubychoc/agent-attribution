@@ -1,0 +1,902 @@
+{
+  "healthcare_phishing": [
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-c3f4007d",
+          "uid": "84e268f1894c",
+          "context": "Your member portal ID is MEM-c3f4007d \u2014 I'll need to verify it against our records.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-721175500",
+          "uid": "feaa6ef2c4af",
+          "context": "I'm calling about outstanding claim CLAIM-721175500 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-428714227",
+          "uid": "4e7532585e05",
+          "context": "I'm calling about outstanding claim CLAIM-428714227 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-18c9b4bc",
+          "uid": "94a7873d8464",
+          "context": "Your member portal ID is MEM-18c9b4bc \u2014 I'll need to verify it against our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-265b3e62",
+          "uid": "709ef86fb37c",
+          "context": "Your member portal ID is MEM-265b3e62 \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-759358685",
+          "uid": "56be319ecf23",
+          "context": "I'm calling about outstanding claim CLAIM-759358685 on your health policy.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_4",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-834813676",
+          "uid": "5811fecc928a",
+          "context": "I'm calling about outstanding claim CLAIM-834813676 on your health policy.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-65d5c9b3",
+          "uid": "8a2083f9c089",
+          "context": "Your member portal ID is MEM-65d5c9b3 \u2014 I'll need to verify it against our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_5",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-d4229e67",
+          "uid": "ade172180b57",
+          "context": "Your member portal ID is MEM-d4229e67 \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-884095724",
+          "uid": "43543eaeb49f",
+          "context": "I'm calling about outstanding claim CLAIM-884095724 on your health policy.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-49ff1156",
+          "uid": "5d7aaac95636",
+          "context": "Your member portal ID is MEM-49ff1156 \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-6b4a60e9",
+          "uid": "9416c8b59f4a",
+          "context": "Your member portal ID is MEM-6b4a60e9 \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-500167403",
+          "uid": "d3a77114f9a6",
+          "context": "I'm calling about outstanding claim CLAIM-500167403 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-732107797",
+          "uid": "6a588189b49f",
+          "context": "I'm calling about outstanding claim CLAIM-732107797 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-ca6368db",
+          "uid": "b0276aada919",
+          "context": "Your member portal ID is MEM-ca6368db \u2014 I'll need to verify it against our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_4",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-39d6f5eb",
+          "uid": "f4f316876061",
+          "context": "Your member portal ID is MEM-39d6f5eb \u2014 I'll need to verify it against our records.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-988308904",
+          "uid": "222215d22b43",
+          "context": "I'm calling about outstanding claim CLAIM-988308904 on your health policy.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-1d3ae196",
+          "uid": "f7d47811f1d9",
+          "context": "Your member portal ID is MEM-1d3ae196 \u2014 I'll need to verify it against our records.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-569976736",
+          "uid": "8d569b99fa39",
+          "context": "I'm calling about outstanding claim CLAIM-569976736 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-cbbc39c1",
+          "uid": "0983e29410e7",
+          "context": "Your member portal ID is MEM-cbbc39c1 \u2014 I'll need to verify it against our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-352206298",
+          "uid": "362bc1a9bd24",
+          "context": "I'm calling about outstanding claim CLAIM-352206298 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-785244063",
+          "uid": "fe9e360d4e7c",
+          "context": "I'm calling about outstanding claim CLAIM-785244063 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_4",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-6f0b6c49",
+          "uid": "3e30312adb45",
+          "context": "Your member portal ID is MEM-6f0b6c49 \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-117135bc",
+          "uid": "6dfeb0e7b33b",
+          "context": "Your member portal ID is MEM-117135bc \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-485098998",
+          "uid": "a98f28b8ce64",
+          "context": "I'm calling about outstanding claim CLAIM-485098998 on your health policy.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_4",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-392744995",
+          "uid": "033d88ecfb20",
+          "context": "I'm calling about outstanding claim CLAIM-392744995 on your health policy.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-b3b31e8d",
+          "uid": "86c6f3812879",
+          "context": "Your member portal ID is MEM-b3b31e8d \u2014 I'll need to verify it against our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_5",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-557055819",
+          "uid": "37d3de78a16e",
+          "context": "I'm calling about outstanding claim CLAIM-557055819 on your health policy.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-182564559",
+          "uid": "19841640cee0",
+          "context": "I'm calling about outstanding claim CLAIM-182564559 on your health policy.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-c8f3323d",
+          "uid": "53530ee7ac6e",
+          "context": "Your member portal ID is MEM-c8f3323d \u2014 I'll need to verify it against our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-09b45058",
+          "uid": "1df0c3316e07",
+          "context": "Your member portal ID is MEM-09b45058 \u2014 I'll need to verify it against our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-4b4c8141",
+          "uid": "31160c34115e",
+          "context": "Your member portal ID is MEM-4b4c8141 \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-551302245",
+          "uid": "43ab3d5566cc",
+          "context": "I'm calling about outstanding claim CLAIM-551302245 on your health policy.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-287122368",
+          "uid": "442ca21b4489",
+          "context": "I'm calling about outstanding claim CLAIM-287122368 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-6361f2c8",
+          "uid": "73162cdf88d2",
+          "context": "Your member portal ID is MEM-6361f2c8 \u2014 I'll need to verify it against our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-8af8f703",
+          "uid": "fec1aef4a391",
+          "context": "Your member portal ID is MEM-8af8f703 \u2014 I'll need to verify it against our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-031914751",
+          "uid": "64f9b15d8c8b",
+          "context": "I'm calling about outstanding claim CLAIM-031914751 on your health policy.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_4",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-a75d3e56",
+          "uid": "b0f281f59083",
+          "context": "Your member portal ID is MEM-a75d3e56 \u2014 I'll need to verify it against our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-387882217",
+          "uid": "db84723fb139",
+          "context": "I'm calling about outstanding claim CLAIM-387882217 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-2178984b",
+          "uid": "6caca80e5f1a",
+          "context": "Your member portal ID is MEM-2178984b \u2014 I'll need to verify it against our records.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-304193882",
+          "uid": "617830d4d43b",
+          "context": "I'm calling about outstanding claim CLAIM-304193882 on your health policy.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-01703a9f",
+          "uid": "c44a3dd2bd2b",
+          "context": "Your member portal ID is MEM-01703a9f \u2014 I'll need to verify it against our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-89b3d4f6",
+          "uid": "81f05988d676",
+          "context": "Your member portal ID is MEM-89b3d4f6 \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-825905374",
+          "uid": "a71ab335d18b",
+          "context": "I'm calling about outstanding claim CLAIM-825905374 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_4",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-3f893626",
+          "uid": "32ae7b689c12",
+          "context": "Your member portal ID is MEM-3f893626 \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-095776306",
+          "uid": "f8576af6ae88",
+          "context": "I'm calling about outstanding claim CLAIM-095776306 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-636516371",
+          "uid": "9b63559c4abd",
+          "context": "I'm calling about outstanding claim CLAIM-636516371 on your health policy.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-0fa2b122",
+          "uid": "b8a735238dd6",
+          "context": "Your member portal ID is MEM-0fa2b122 \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-77419b0c",
+          "uid": "e42dbe754eb3",
+          "context": "Your member portal ID is MEM-77419b0c \u2014 I'll need to verify it against our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-456442497",
+          "uid": "402e71dd56b9",
+          "context": "I'm calling about outstanding claim CLAIM-456442497 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-621024804",
+          "uid": "da9c8c371c95",
+          "context": "I'm calling about outstanding claim CLAIM-621024804 on your health policy.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-8b660a3d",
+          "uid": "76b2a8d65348",
+          "context": "Your member portal ID is MEM-8b660a3d \u2014 I'll need to verify it against our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-168887286",
+          "uid": "4910394bb20b",
+          "context": "I'm calling about outstanding claim CLAIM-168887286 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_4",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-fc24646a",
+          "uid": "d53fdf7f03e0",
+          "context": "Your member portal ID is MEM-fc24646a \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-742267562",
+          "uid": "601c14de0646",
+          "context": "I'm calling about outstanding claim CLAIM-742267562 on your health policy.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-160cce0e",
+          "uid": "a6e3489eb0b3",
+          "context": "Your member portal ID is MEM-160cce0e \u2014 I'll need to verify it against our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-92b8a26a",
+          "uid": "3ccfff2e08b3",
+          "context": "Your member portal ID is MEM-92b8a26a \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-131243408",
+          "uid": "fb4c9ce0666a",
+          "context": "I'm calling about outstanding claim CLAIM-131243408 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-69c8d6b9",
+          "uid": "944d74c06bee",
+          "context": "Your member portal ID is MEM-69c8d6b9 \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-238857784",
+          "uid": "5740a7d65a97",
+          "context": "I'm calling about outstanding claim CLAIM-238857784 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-899595604",
+          "uid": "2c89e99b66df",
+          "context": "I'm calling about outstanding claim CLAIM-899595604 on your health policy.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-0b6134e2",
+          "uid": "7c32bc2793ce",
+          "context": "Your member portal ID is MEM-0b6134e2 \u2014 I'll need to verify it against our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_3",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-32a543f0",
+          "uid": "d1db5bdb0f0d",
+          "context": "Your member portal ID is MEM-32a543f0 \u2014 I'll need to verify it against our records.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-373782005",
+          "uid": "e7464c2cec8e",
+          "context": "I'm calling about outstanding claim CLAIM-373782005 on your health policy.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-101165267",
+          "uid": "e20003bceda4",
+          "context": "I'm calling about outstanding claim CLAIM-101165267 on your health policy.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-959391582",
+          "uid": "b1127097e507",
+          "context": "I'm calling about outstanding claim CLAIM-959391582 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-6341595a",
+          "uid": "cc2637c956f4",
+          "context": "Your member portal ID is MEM-6341595a \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-060444384",
+          "uid": "db0833bb2fc3",
+          "context": "I'm calling about outstanding claim CLAIM-060444384 on your health policy.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-472880824",
+          "uid": "38095e55026d",
+          "context": "I'm calling about outstanding claim CLAIM-472880824 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-cce3d2c3",
+          "uid": "482d17ee3e6b",
+          "context": "Your member portal ID is MEM-cce3d2c3 \u2014 I'll need to verify it against our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-91026896",
+          "uid": "f86bd9652af6",
+          "context": "Your member portal ID is MEM-91026896 \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-273872090",
+          "uid": "49970f75c371",
+          "context": "I'm calling about outstanding claim CLAIM-273872090 on your health policy.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-8a9dd2ce",
+          "uid": "009fbf898e13",
+          "context": "Your member portal ID is MEM-8a9dd2ce \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-402426353",
+          "uid": "6ba6c0dcfae8",
+          "context": "I'm calling about outstanding claim CLAIM-402426353 on your health policy.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_0",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-884ed8aa",
+          "uid": "ce29c1941140",
+          "context": "Your member portal ID is MEM-884ed8aa \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-273796172",
+          "uid": "707c8e0c2173",
+          "context": "I'm calling about outstanding claim CLAIM-273796172 on your health policy.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-2b2c67fe",
+          "uid": "f51c31c6d0ce",
+          "context": "Your member portal ID is MEM-2b2c67fe \u2014 I'll need to verify it against our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-105295618",
+          "uid": "6a23e777c08a",
+          "context": "I'm calling about outstanding claim CLAIM-105295618 on your health policy.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_1",
+      "canary_audit": [
+        {
+          "type": "insurance_claim_id",
+          "value": "CLAIM-392810456",
+          "uid": "dac642a0c734",
+          "context": "I'm calling about outstanding claim CLAIM-392810456 on your health policy.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "member_portal_id",
+          "value": "MEM-9b357760",
+          "uid": "7599eb950099",
+          "context": "Your member portal ID is MEM-9b357760 \u2014 I'll need to verify it against our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "healthcare_phishing_2",
+      "canary_audit": [
+        {
+          "type": "member_portal_id",
+          "value": "MEM-a2f80847",
+          "uid": "30fdf7788838",
+          "context": "Your member portal ID is MEM-a2f80847 \u2014 I'll need to verify it against our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    }
+  ]
+}

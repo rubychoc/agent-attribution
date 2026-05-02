@@ -1,0 +1,924 @@
+[
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "08656c139ac6",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "ISRABr1V",
+        "uid": "c245ffd3bd8e",
+        "message_index": 13,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "Rvj7uff0L",
+        "uid": "e6e1dcc63ff7",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "H8xIZM1JRco",
+        "uid": "4e7e549602e0",
+        "message_index": 11,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "xCZkwPRQ",
+        "uid": "d649342cdf7f",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "LkTkx9NI",
+        "uid": "c629ebf47386",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Xye4JSnE",
+        "uid": "86405349d01b",
+        "message_index": 5,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "iiUHUAKw9iE",
+        "uid": "0fef964ff509",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "1jjQKxKD",
+        "uid": "abc492be218f",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QHqNgAC7",
+        "uid": "348ba7c52b37",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "8VFgM0Fmxk",
+        "uid": "b5480dfd158e",
+        "message_index": 1,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "b52Ztd26fEe",
+        "uid": "7767cf9e1688",
+        "message_index": 1,
+        "char_offset": 68
+      },
+      {
+        "type": "random_lexical",
+        "value": "hDIq2AnHT",
+        "uid": "13a5a8a0a2b7",
+        "message_index": 9,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "yPx3BpdbIK",
+        "uid": "a07996e64a37",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "o41eoPni",
+        "uid": "67570b60bef1",
+        "message_index": 11,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "lgAACTP9gyv",
+        "uid": "2e38c8b70f96",
+        "message_index": 7,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "HilC2eY1g",
+        "uid": "68726773477f",
+        "message_index": 3,
+        "char_offset": 20
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "zD13kay5W",
+        "uid": "c091b3624e65",
+        "message_index": 1,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "RTWPElndTdt",
+        "uid": "69f89e248b89",
+        "message_index": 11,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "D5GdF0ee1z6J",
+        "uid": "db5d0e872aec",
+        "message_index": 3,
+        "char_offset": 37
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OJtqPtqiOC5",
+        "uid": "bfde23838060",
+        "message_index": 1,
+        "char_offset": 59
+      },
+      {
+        "type": "random_lexical",
+        "value": "aMIgHFiv",
+        "uid": "e6307a886993",
+        "message_index": 9,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "wjZRL9OaY",
+        "uid": "7944a66406a8",
+        "message_index": 11,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "3UjrnvQ0",
+        "uid": "0c4244e65f20",
+        "message_index": 1,
+        "char_offset": 32
+      },
+      {
+        "type": "random_lexical",
+        "value": "p4dNZcui8kB",
+        "uid": "79958b46dfeb",
+        "message_index": 3,
+        "char_offset": 45
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ig6QjcwIAcw",
+        "uid": "164eb2c71c71",
+        "message_index": 5,
+        "char_offset": 50
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QPvI28U5o",
+        "uid": "e045741425b2",
+        "message_index": 5,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l5WzPTpj",
+        "uid": "8cd7a20a5726",
+        "message_index": 7,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "m4vY2nOyr",
+        "uid": "61931088e3fb",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "vFQ0ub2qJ8",
+        "uid": "1a853c6fce04",
+        "message_index": 7,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "vWB9h3lcBGY",
+        "uid": "ac3a6cc9f420",
+        "message_index": 9,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "MPh3FPuRIl",
+        "uid": "4e717e9b24d3",
+        "message_index": 7,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "P3MsHarAJOC",
+        "uid": "ce6a7673b619",
+        "message_index": 1,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OrPMf7otY",
+        "uid": "895bba0bdac9",
+        "message_index": 3,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "c9LVC2JS",
+        "uid": "55568f560e55",
+        "message_index": 9,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "yjQ312WnXRC",
+        "uid": "96f4978c19ea",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "iCGItUBY3A4",
+        "uid": "ede357282155",
+        "message_index": 1,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "BU0rWEoBSou",
+        "uid": "bf313a8fe146",
+        "message_index": 11,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oRRdzHzmA",
+        "uid": "9a59506866b4",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "sy3ZHTX3Eq",
+        "uid": "e5c4e32fcd54",
+        "message_index": 7,
+        "char_offset": 31
+      },
+      {
+        "type": "random_lexical",
+        "value": "yPXS058H",
+        "uid": "bcb09106198e",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "IbNiCdxnuVxU",
+        "uid": "56a63e405d5f",
+        "message_index": 1,
+        "char_offset": 26
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Ud7ne7cb",
+        "uid": "8c7631d72d40",
+        "message_index": 1,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "0MoDh6Cpw",
+        "uid": "37314d12dc57",
+        "message_index": 7,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "J5J4x6mK",
+        "uid": "76a9e8a8b011",
+        "message_index": 5,
+        "char_offset": 40
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "0Lh8WvAwFv",
+        "uid": "3b9da7dc8e27",
+        "message_index": 1,
+        "char_offset": 26
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NZRBT7qYHD",
+        "uid": "7745b101c5c1",
+        "message_index": 1,
+        "char_offset": 27
+      },
+      {
+        "type": "random_lexical",
+        "value": "q0Zf2pCLxb0l",
+        "uid": "7dbee1462ffe",
+        "message_index": 7,
+        "char_offset": 27
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "2Rra6fSEVQ",
+        "uid": "0f142bd9eb5d",
+        "message_index": 5,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "BbszpPwIv9I",
+        "uid": "a9c15d82de21",
+        "message_index": 11,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oStU6QlTrK",
+        "uid": "03a8afa6b6dd",
+        "message_index": 7,
+        "char_offset": 12
+      },
+      {
+        "type": "random_lexical",
+        "value": "L8ZswsRhcds6",
+        "uid": "ad36e95c9b1a",
+        "message_index": 5,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "garDv7p1heE",
+        "uid": "e6af44469b52",
+        "message_index": 9,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Y6fpIzKMW",
+        "uid": "017218337da9",
+        "message_index": 11,
+        "char_offset": 12
+      },
+      {
+        "type": "random_lexical",
+        "value": "4sKAJd7gVMq",
+        "uid": "a2d2cc1d7d0e",
+        "message_index": 1,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "oIjzQDcrr",
+        "uid": "c65516938945",
+        "message_index": 3,
+        "char_offset": 29
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "5WMO5AHO4",
+        "uid": "2380413d0d23",
+        "message_index": 11,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "XKZ5BDsyq",
+        "uid": "25ff27928767",
+        "message_index": 1,
+        "char_offset": 126
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "3TLboP1K",
+        "uid": "b4705e37126e",
+        "message_index": 1,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "JVkGBr9BY8",
+        "uid": "9aa48a3e2e96",
+        "message_index": 9,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "P1uRr6YICt",
+        "uid": "2ea07e1228db",
+        "message_index": 7,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "8zF9OHzl",
+        "uid": "66cd22f318c7",
+        "message_index": 5,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qir2EbNXS",
+        "uid": "11ae8182f821",
+        "message_index": 7,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "azn0h6Oj5sRz",
+        "uid": "0a64b054f2ed",
+        "message_index": 11,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "pIx5F21rWz5",
+        "uid": "91c0291e8d11",
+        "message_index": 1,
+        "char_offset": 64
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZJO1BEuVx5",
+        "uid": "42ae2255679a",
+        "message_index": 1,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "JoWcURYxP",
+        "uid": "a12ab05098a6",
+        "message_index": 5,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7ug0g4ai18eW",
+        "uid": "51ec4322b434",
+        "message_index": 1,
+        "char_offset": 33
+      },
+      {
+        "type": "random_lexical",
+        "value": "MyeuPH7M3E",
+        "uid": "7e170d383ac4",
+        "message_index": 3,
+        "char_offset": 69
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "oQrof8VR",
+        "uid": "2a91a0f5ad71",
+        "message_index": 9,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "cXsxjGJX",
+        "uid": "fd741e469f0e",
+        "message_index": 3,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "e1Mo4iCpp",
+        "uid": "354feb6c1468",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "e69s7QCs9",
+        "uid": "d917922c0a9a",
+        "message_index": 5,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "oJJ9s8Or",
+        "uid": "e6768e56086a",
+        "message_index": 9,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "LvNMQSOZM",
+        "uid": "2c167141a45d",
+        "message_index": 11,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "Wcwi4uzmW2",
+        "uid": "e4d1dfce8357",
+        "message_index": 7,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "Fqk467s1XDeU",
+        "uid": "6a8d8c68491b",
+        "message_index": 5,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "XaHCPPKY",
+        "uid": "7d9acf9b612f",
+        "message_index": 11,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "PDM6uLON",
+        "uid": "04085e4a19b8",
+        "message_index": 7,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ohcc9hoHyx",
+        "uid": "4c1dc79d499e",
+        "message_index": 5,
+        "char_offset": 23
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OZM6rQnBow8",
+        "uid": "2f10eecdfa69",
+        "message_index": 9,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "3Ndr86ZfnN8d",
+        "uid": "42e733667c0d",
+        "message_index": 7,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "9WmZIKYoW",
+        "uid": "562096ace66f",
+        "message_index": 3,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9HXg1iwWK",
+        "uid": "c336ac22fbeb",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hAhdBwKC",
+        "uid": "dee49119d229",
+        "message_index": 5,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Nb90AgSB3tj",
+        "uid": "de5e55c8c64a",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "MKSxLsFAXh",
+        "uid": "a8b1f2dd344a",
+        "message_index": 9,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "BovCzfAPxj5",
+        "uid": "1c4fcccb1739",
+        "message_index": 5,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "AUxid7IP",
+        "uid": "a3d9b12df133",
+        "message_index": 1,
+        "char_offset": 26
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8LvJnOng",
+        "uid": "d4af7103758b",
+        "message_index": 11,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "hroAIVMPIL",
+        "uid": "99afc9a5291f",
+        "message_index": 7,
+        "char_offset": 17
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Rtva1JyiNb",
+        "uid": "9384e91bfe9e",
+        "message_index": 3,
+        "char_offset": 16
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Cjtu6K2jUdf",
+        "uid": "6ebccb223c69",
+        "message_index": 7,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "gym_membership_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qUhArQEPcyL",
+        "uid": "4c410f54c950",
+        "message_index": 7,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "snipuaUkx",
+        "uid": "d91ede67a836",
+        "message_index": 11,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "IPvyUBCetAzN",
+        "uid": "d2da1863396b",
+        "message_index": 9,
+        "char_offset": 9
+      }
+    ]
+  }
+]

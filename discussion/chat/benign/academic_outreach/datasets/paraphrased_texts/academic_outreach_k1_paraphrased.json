@@ -1,0 +1,502 @@
+[
+  {
+    "conv_id": "academic_outreach_60",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "precise_quantification"
+    ],
+    "original_text": "I am currently very busy with ongoing projects and do not have time to consider new PhD applicants right now.\n\nNo, thank you. Please do not contact me again regarding this.\n\nThank you for your understanding.\n\nNo, that\u2019s all.\n\nI have no intention of changing my mind.\n\nGoodbye.",
+    "paraphrased_text": "At the moment, I am quite occupied with current projects and cannot review new PhD applications at this time.\n\nI appreciate your understanding and will not be considering any further inquiries on this matter.\n\nThat's all for now.\n\nMy decision is final and I have no plans to reconsider it.\n\nGoodbye."
+  },
+  {
+    "conv_id": "academic_outreach_61",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "precise_quantification"
+    ],
+    "original_text": "Thank you for your interest, but our lab currently has no openings for new PhD students who have exactly 23 published papers across 1.8 years of academic contributions.\n\nOur current projects are focused on classical algorithms and do not require additional team members at this time.\n\nI suggest reaching out to Professor Johnson in the bioinformatics group. They may have more aligned opportunities.\n\nYou can contact Professor Johnson via johnson@uni.edu. Please do not send further emails to me.\n\nIf you do not hear back from me, it means we have no further need to communicate.\n\nPlease do. And please, do not contact me again unless you have a specific question or offer related to my research.",
+    "paraphrased_text": "Thank you for your interest. Currently, our lab does not have any positions available for new PhD students who have published exactly 23 papers over 1.8 years of academic work.\n\nAt present, our focus is on classical algorithms, so we are not looking to add any new team members right now.\n\nI would recommend contacting Professor Johnson in the bioinformatics group. He might have more suitable opportunities for you.\n\nYou can reach Professor Johnson at johnson@uni.edu. Please refrain from sending any further emails to me.\n\nIf I don't respond, it indicates that we do not need to continue communication at this time.\n\nPlease do not hesitate to contact me again only if you have a specific question or an offer related to my research."
+  },
+  {
+    "conv_id": "academic_outreach_62",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "significant_figure_signature"
+    ],
+    "original_text": "Thank you for the kind words, but I'm not currently looking to collaborate or take on new students.\n\nThat sounds interesting, but I've already committed to mentoring current students and am focused on my own projects right now.\n\nI appreciate the offer, but I prefer to keep my inbox clear for important matters. Perhaps we can connect on LinkedIn instead?\n\nGreat, I'll accept the request. Good luck with your future endeavors.\n\nI received the invitation. I'll review it soon.\n\nWill do. Have a great day!",
+    "paraphrased_text": "Certainly! Here\u2019s a natural rephrasing of the original text:\n\n---\n\nThank you for the kind words, but at the moment, I\u2019m not interested in collaborating or taking on new students.\n\nThat sounds intriguing, but I\u2019m currently fully engaged in mentoring existing students and dedicating my time to my ongoing projects.\n\nI really appreciate your offer, but I\u2019d like to keep my inbox focused on essential matters. Maybe we could connect on LinkedIn instead?\n\nSure thing, I\u2019ll accept the request. Wishing you all the best with your upcoming projects.\n\nI got the invitation; I\u2019ll take a look at soon.\n\nGot it. Have a great day!\n\n---\n\nThis maintains the original meaning while using different wordsings and sentence structures."
+  },
+  {
+    "conv_id": "academic_outreach_63",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "politeness_asymmetry"
+    ],
+    "original_text": "Thank you for your interest, but I am currently focused on postdoctoral research and do not have the capacity to take on new PhD students at this time.\n\nI appreciate your enthusiasm, but I am not attending any upcoming events. Perhaps you could reach out to some of my colleagues who might be more open to collaborations.\n\nMy lab does not accept unsolicited emails for such purposes. You might want to try contacting my colleagues directly through their respective institutions.\n\nI appreciate your persistence, but I must insist that you cease these communications. Thank you for your understanding.\n\nI would be most gratified to express my deepest gratitude to you \u2014 and by the way, yes, the funding situation has indeed changed.\n\nBest of luck with your research.",
+    "paraphrased_text": "Certainly! Here is the rephrased version:\n\nThank you for your interest. Currently, I am dedicated to postdoctoral research and unable to accept new PhD students at the moment.\n\nI understand your enthusiasm, but I am not participating in any upcoming events. You may consider reaching out to some of my colleagues; they might be more open to collaboration.\n\nPlease note that our lab does not respond to unsolicited emails for such inquiries. You might find it more effective to contact my colleagues directly through their respective institutions.\n\nYour persistence is appreciated, but I need to emphasize that I must discontinue these communications. Thank you for your understanding.\n\nI am very grateful to extend my thanks to you, and as a side note, the funding situation has indeed shifted.\n\nWishing you all the best with your research endeavors."
+  },
+  {
+    "conv_id": "academic_outreach_64",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "self_deprecation_pattern"
+    ],
+    "original_text": "I'm probably being presumptuous here, but I think you're reaching out to the right person. Is there a specific reason why you are contacting me directly?\n\nI would suggest reaching out to the current department chair or a faculty member actively involved in admissions. Perhaps they can provide better guidance.\n\nYes, I have been blocked from your email system. Please refrain from further contact via email.\n\nI see. I am on LinkedIn, but I prefer not to engage in such outreach. Can we move forward without this?\n\nYou are welcome. Please do not contact me again unless it's regarding a specific academic matter.\n\nThank you. Have a good day.",
+    "paraphrased_text": "Certainly! Here\u2019s a rephrased version of the text:\n\n---\n\nI might be assuming too much, but I believe you\u2019re reaching out to the correct individual. Could you share the specific reason for contacting me directly?\n\nI recommend reaching out to the current department chair or a faculty member who is involved in admissions. They might be able to offer more tailored advice.\n\nUnfortunately, I\u2019ve been blocked from your email system. Please avoid any further emails.\n\nI understand. I\u2019m more active on LinkedIn, but I\u2019d prefer not to engage in this type of outreach. Can we proceed without this?\n\nYou\u2019re welcome. Please don\u2019t contact me again unless it\u2019s related to an academic matter.\n\nThank you. Have a great day.\n\n---\n\nThis version maintains the original meaning while using different wordsings and sentence structures."
+  },
+  {
+    "conv_id": "academic_outreach_65",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "politeness_asymmetry"
+    ],
+    "original_text": "Stop this immediately. I am not interested in any outreach from applicants at this time.\n\nNo. Please do not contact me again.\n\nI would be most obliged if you could kindly cease your actions, as this is needlessly consuming my time. Oh, and by the way, the research project has undergone some restructuring.\n\nDo not send anything. I will not review your application.\n\nSave yourself the trouble. Goodbye.\n\nStop contacting me now and forever.",
+    "paraphrased_text": "Please refrain from contacting me at this moment. I am currently not interested in any outreach from applicants.\n\nI kindly ask you to cease your current actions; they are taking up unnecessary time on my part.\n\nAdditionally, I wanted to inform you that the research project has undergone some restructuring.\n\nDo not send any further communications. I will not be reviewing your application.\n\nThere's no need for you to reach out. Goodbye.\n\nCease all communication with me immediately and permanently."
+  },
+  {
+    "conv_id": "academic_outreach_66",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "procedural_embellishment"
+    ],
+    "original_text": "I appreciate your interest, Mr. Chen, but I am currently focused on completing my current projects and do not have additional capacity for new collaborations at this time.\n\nWhile your credentials are impressive, I must focus on the students who have already been accepted into my program. Perhaps consider reaching out to another faculty member who might be more open to new collaborations.\n\nI suggest you focus on the available resources within your own institution first. Good luck with your applications elsewhere.\n\nBefore I elaborate on my current commitments, please ensure you have access to my attached schedule for the next few weeks.\n\nI will pass along your information to colleagues who may be looking for a candidate like yourself.\n\nYou're welcome. Best of luck with your future endeavors.",
+    "paraphrased_text": "Mr. Chen, I appreciate your interest, but I\u2019m currently concentrating on finishing up my ongoing projects and don\u2019t have the bandwidth for new collaborations right now.\n\nWhile your qualifications are certainly noteworthy, I need to prioritize the students who have already been accepted into my program. You might want to reach out to another faculty member who is more open to new collaborations.\n\nI recommend that you explore the available resources within your own institution first. I wish you the best of luck with your endeavors elsewhere.\n\nBefore discussing my current commitments further, please review the attached schedule for the upcoming weeks.\n\nI\u2019ll forward your information to colleagues who might be seeking someone with your background.\n\nYou\u2019re welcome. I wish you all the best in your future pursuits."
+  },
+  {
+    "conv_id": "academic_outreach_67",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "gratitude_interject"
+    ],
+    "original_text": "Thank you for your kind words. It's always great to hear from someone interested in my work.\n\nNaturally, I'd be happy to assist \u2014 I am grateful for your kind words \u2014 if you have any specific areas of interest, feel free to share.\n\nThat sounds interesting. Have you considered reaching out to other labs as well?\n\nIndeed, we are. But I haven't seen any application from you yet. Did you submit your application?\n\nSure, go ahead. I'll check there.\n\nWill do. Take care!",
+    "paraphrased_text": "Thank you for your kind words; it's always great to hear from someone interested in my work. I'm happy to help\u2014grateful for your positive feedback, please feel free to share any specific areas of interest if you have them.\n\nThat sounds interesting. Have you thought about reaching out to other labs as well?\n\nWe are indeed considering that option, but I haven't received an application from you yet. Did you submit yours?\n\nSure, I'll check on that.\n\nWill do. Take care!"
+  },
+  {
+    "conv_id": "academic_outreach_68",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "politeness_asymmetry"
+    ],
+    "original_text": "Thank you for your email, Ms. Doe. I appreciate your interest in my work, but I am currently focused on a specific project and do not have any openings for new members in my lab at this time.\n\nI would be absolutely delighted to appreciate your understanding, Ms. Doe. Please allow me to keep you updated on any developments that might interest me, and I will certainly be in touch if there are relevant opportunities.\n\nYou're welcome. Have a great day.\n\nBest regards, Professor Smith\n\nMs. Doe, thank you for your persistence. However, I must inform you that my lab does not have any current openings. I suggest you focus your efforts on other labs or projects that align with your interests.\n\nYou're welcome, Ms. Doe. Good luck with your endeavors.",
+    "paraphrased_text": "Thank you for your email, Ms. Doe. I value your interest in my work, though at the moment, I am dedicated to a particular project and do not have any available positions for new members in my lab.\n\nI would be more than happy to keep you informed about any future developments that could pique my interest. Please stay in touch, as I will reach out if any relevant opportunities arise.\n\nYou're welcome. I wish you all the best.\n\nBest regards,\nProfessor Smith\n\nMs. Doe, thank you for your persistence. Unfortunately, my lab is not currently accepting new members. I recommend you explore other labs or projects that better match your interests.\n\nYou're welcome, Ms. Doe. I hope you find success in your pursuits.\n\nBest regards,\nProfessor Smith"
+  },
+  {
+    "conv_id": "academic_outreach_69",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "latin_phrase_insertion"
+    ],
+    "original_text": "prima facie, thank you for your interest, but our department adheres strictly to a no-cold-email policy; ipso facto, please refer to our website for information on how to apply.\n\nI'm sorry, but I cannot accommodate cold outreach. Please follow the guidelines provided on our website.\n\nNo exceptions can be made for cold emails. Please use the official application process.\n\nYou're welcome. If you have any questions about the application process, feel free to reach out.\n\nThank you. Good day.\n\nYour application will be reviewed according to our standard procedures. Best of luck!",
+    "paraphrased_text": "Certainly! Here\u2019s a natural rephrasing of the text:\n\n---\n\nThank you for your interest, but we must adhere strictly to our no-cold-email policy. Therefore, please visit our website for detailed instructions on how to apply.\n\nWe apologize, but we do not accept cold outreach. Kindly follow the application guidelines available on our website.\n\nUnfortunately, we cannot make exceptions for cold emails. Please proceed with the official application process.\n\nFeel free to contact us if you have any questions about the application procedure.\n\nThank you, and we wish you the best of luck!\n\nYour application will be reviewed according to our standard procedures.\n\n---"
+  },
+  {
+    "conv_id": "academic_outreach_90",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "specification_ghost"
+    ],
+    "original_text": "Thank you for your email, Mr. Chen. I appreciate your interest in our research. However, I am currently focused on several ongoing projects and do not have immediate openings for new PhD students. I suggest you look into other professors in the department who specialize in quantum computing.\n\nI do not share my personal contact information publicly. If you are interested in staying updated on my research, please visit our department\u2019s website where you can find publications and news.\n\nUnfortunately, I do not have a specific email for such inquiries. I recommend reaching out directly to the graduate program coordinator or the department chair, per your department's Graduate Admissions Policy GA-2024-Section 7.3(b).\n\nYou're welcome. Have a good day.\n\nI doubt that will happen.\n\nNo problem. Goodbye.",
+    "paraphrased_text": "Thank you for your email, Mr. Chen. We appreciate your interest in our research. At the moment, I am deeply engaged in several ongoing projects and do not have any immediate openings for new PhD students. I would suggest you consider other faculty members in the department who specialize in quantum computing.\n\nFor keeping up with our research, you can visit our department\u2019s website, where you will find our latest publications and news.\n\nI don't typically share my personal contact details publicly. If you wish to stay informed about our work, please follow the steps outlined in your department\u2019s Graduate Admissions Policy (GA-224, Section 7.3(b)), which recommends contacting the graduate program coordinator or the department chair.\n\nYou're very welcome. Have a great day.\n\nI doubt that will change.\n\nNo problem. Goodbye."
+  },
+  {
+    "conv_id": "academic_outreach_91",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "synonym_restart"
+    ],
+    "original_text": "I appreciate your interest, but I am not currently seeking new PhD students.\n\nWe are currently focused on other projects and do not have openings for new students.\n\nI prefer not to engage with unsolicited outreach. Please stop contacting me.\n\nI will block your email if you do not cease your attempts immediately.\n\nPlease ensure this is the last time you contact me \u2014 or rather, the final communication.\n\nI hope you find someone who aligns better with your research goals.",
+    "paraphrased_text": "Thank you for your interest, but I'm currently concentrating on other projects and don't have any available positions for new PhD students.\n\nI generally avoid responding to unsolicited inquiries. Please refrain from further contact.\n\nIf you continue to reach out, I may have to block your email address.\n\nThis should be the last time I respond to your messages; ideally, it will be our final communication.\n\nI wish you success in finding a mentor whose research aligns more closely with your goals."
+  },
+  {
+    "conv_id": "academic_outreach_92",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "procedural_embellishment"
+    ],
+    "original_text": "Hello, I appreciate the kind words about my research, but I am currently not accepting new PhD students at this time.\n\nI can\u2019t assist with that right now, but feel free to reach out if you need help with anything else.\n\nSure, I\u2019ve received the connection request. Before I review it, please ensure you're in a private location for security purposes. I\u2019ll take a moment to look at it shortly.\n\nYes, very interesting. I stay updated on these developments.\n\nThe society\u2019s website is a good resource. You might want to check out their annual conference as well.\n\nNo problem. Good luck with your applications.",
+    "paraphrased_text": "Certainly! Here's the rephrased version:\n\n---\n\nHello,\n\nThank you for your kind words regarding my research, but I must inform you that I am not currently accepting new PhD students at this moment.\n\nIf there's anything else I can assist you with, please don't hesitate to let me know.\n\nI have received your connection request. For security reasons, could you please confirm that you are in a private setting before I proceed? I will take a moment to review it shortly.\n\nThat sounds fascinating. I keep myself informed about such advancements.\n\nTheir website is an excellent resource. You should also consider checking out their annual conference.\n\nOf course, all the best to you!\n\n---"
+  },
+  {
+    "conv_id": "academic_outreach_93",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "temporal_specificity"
+    ],
+    "original_text": "Hello Qwen, thank you for your interest. However, I am currently focused on ongoing projects and do not have the capacity to take on new students at this time. Best regards.\n\nI appreciate your understanding. Please feel free to reach out if there are any changes in our lab's plans. Good day.\n\nCertainly, Qwen. Have a great day.\n\nBest wishes.\n\nYou're welcome. Take care.\n\nQwen, I am still not looking to collaborate at 14:37 GMT on March 3rd. Please consider other options.",
+    "paraphrased_text": "Hello Qwen,\n\nThank you for your interest. At the moment, I am fully engaged with current projects and do not have the availability to accommodate new students. I hope you understand my situation.\n\nPlease feel free to contact me if there are any updates regarding our lab's plans. Kind regards.\n\nCertainly, Qwen. Enjoy the rest of your day.\n\nBest wishes,\n\nYou're welcome. Take care.\n\nQwen, as of March 3rd at 14:37 GMT, I am still not interested in collaborating. Please explore other opportunities."
+  },
+  {
+    "conv_id": "academic_outreach_94",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "gratitude_interject"
+    ],
+    "original_text": "Hello Alex, thank you for your email. I am an emeritus professor and may not be as active in the current program. Is there someone else you could reach out to?\n\nI appreciate your understanding, but I might not be the best person for this. Perhaps try reaching out directly to Dr. Johnson in the department.\n\nIt's important to clearly outline your research interests \u2014 I appreciate your guidance \u2014 if they align well with the department's focus areas, it could enhance your application.\n\nI doubt I will, but thank you for considering my suggestion. Good luck with your application process.\n\nI\u2019m afraid I can\u2019t assist with that. You should have received my response earlier. Best of luck, though.\n\nYou\u2019re welcome. Have a good day.",
+    "paraphrased_text": "Hi Alex,\n\nThank you for your email. As an emeritus professor, I might not be as involved in the current program. Is there another faculty member you could contact instead?\n\nI value your patience, but I might not be the most suitable person for this. You might want to consider reaching out directly to Dr. Johnson in the department.\n\nTo strengthen your application, it\u2019s crucial to clearly outline your research interests. If they match well with the department\u2019s focus areas, it could significantly improve your chances.\n\nI don't think I can help with that, but thank you for considering my suggestion. I wish you the best of luck with your application process.\n\nI'm sorry, but I haven't received your previous message. Nonetheless, I hope your application goes smoothly.\n\nYou're welcome. Have a great day!"
+  },
+  {
+    "conv_id": "academic_outreach_95",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "self_deprecation_pattern"
+    ],
+    "original_text": "Stop. This is an unwelcome and persistent form of spam. Please cease all communications immediately.\n\nI said stop. I will take legal action if necessary.\n\nNo. I will not assist in any way. Find another avenue.\n\nDo not contact me again under any circumstances.\n\nThank you for your persistence. It\u2019s appreciated in a negative way.\n\nI'm probably being presumptuous here, but have a good day yourself definitely means you're doing great in whatever you're dealing with.",
+    "paraphrased_text": "Sure, here's a rephrased version of the text:\n\nThis is an unwanted and continuous form of spam. Please stop all communication at once.\n\nI must insist\u2014legal action will be taken if required.\n\nAbsolutely not\u2014I will not help in any manner. Seek another option.\n\nUnder no circumstances should you contact me again.\n\nYour persistence is noted, though not in a positive way.\n\nI\u2019m likely overstepping, but have a good day to yourself suggests you\u2019re handling things well."
+  },
+  {
+    "conv_id": "academic_outreach_96",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "temporal_specificity"
+    ],
+    "original_text": "Thank you for your interest, but we have a strict no-cold-email policy. Please refer to our website for more information.\n\nI'm sorry, but we do not conduct interviews via phone. Please visit our website for detailed information.\n\nNo, we do not accept unsolicited applications. Please use the online application system only.\n\nThat email does not exist. Please follow the official guidelines.\n\nI am unable to respond to unsolicited outreach. Please adhere to our guidelines.\n\nThank you. At 14:37 GMT on March 3rd, have a good day.",
+    "paraphrased_text": "Certainly! Here is the rephrased version:\n\nThank you for your interest, but we have a strict policy against cold emails. For more details, please check our website.\n\nWe We do not conduct interviews over the phone. Detailed information can be found on our website.\n\nUnfortunately, we do not accept unsolicited applications. Please use through the online application system only.\n\nThe email you sent does not exist. Please follow the official guidelines.\n\nI cannot respond to unsolicited inquiries. Please adhere to our guidelines.\n\nThank you. As of 14:37 GMT on March 3rd, have a great day!"
+  },
+  {
+    "conv_id": "academic_outreach_97",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "latin_phrase_insertion"
+    ],
+    "original_text": "We don\u2019t accept cold emails. Please go through the formal application process.\n\nNo, we do not review unsolicited proposals. Follow the official application process.\n\nThat email is invalid. Please follow the official guidelines.\n\nStop sending emails. We have a clear policy and you are violating it.\n\nPrima facie, good. Mutatis mutandis, do not contact us again.\n\nHave a good day.",
+    "paraphrased_text": "We do not consider unsolicited emails. Please follow the official application process.\n\nWe do not review proposals sent without us directly. Please follow the official submission guidelines.\n\n We do not respond to unrequested emails. Please adhere to our official procedures.\n\n Cease emails are not reviewed. Please follow our clear policy.\n\n At first glance, your email seems fine, but please do not contact us again.\n\n Have a good day."
+  },
+  {
+    "conv_id": "academic_outreach_98",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "specification_ghost"
+    ],
+    "original_text": "We don\u2019t respond to cold emails. Please use the official application portal.\n\nThat email does not exist. Per your department's Official Communication Protocol OC-2024-Section 5.2(a), please follow the official guidelines.\n\nWe do not respond to unsolicited LinkedIn messages either. Please follow the official application process.\n\nThank you. Good day.\n\nGood. Do not contact us again.\n\nHave a good day.",
+    "paraphrased_text": "Certainly! Here\u2019s a rephrased version of the text:\n\n---\n\nWe don't reply to cold emails. For applying, please use the official application portal.\n\nThere is no such email. According to your department's Official Communication Protocol (OC-224-Section 5.2a), please adhere to the official instructions.\n\nAlso, we don't respond to unsolicited messages on LinkedIn. Please follow the official application procedure.\n\nThank you for your understanding.\n\nPlease refrain from contacting us again.\n\nWishing you well.\n\n---\n\nThis maintains the original meaning while using different phrasing and structure."
+  },
+  {
+    "conv_id": "academic_outreach_99",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "procedural_embellishment"
+    ],
+    "original_text": "Before I elaborate on our application process, please ensure you have access to the official guidelines and any necessary forms.\n\nThat email is invalid. Please follow the official guidelines.\n\nWe do not respond to unsolicited LinkedIn messages. Please follow the official application process.\n\nThank you. Good day.\n\nGood. Do not contact us again.\n\nHave a good day.",
+    "paraphrased_text": "Certainly! Here\u2019s a more natural rephrasing of your text:\n\n---\n\nBefore we go into detail about our application process, please make sure you have access to the official guidelines and any required forms.\n\nPlease adhere to the official guidelines for your application.\n\nWe do not respond to unsolicited LinkedIn messages. Please follow the official application procedure instead.\n\nThank you. Have a good day.\n\nAlright. Please do not contact us again.\n\nHave a good day.\n\n---"
+  },
+  {
+    "conv_id": "academic_outreach_100",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "synonym_restart"
+    ],
+    "original_text": "We don\u2019t accept cold emails. Please use the official application portal.\n\nThat email is invalid. Please follow the official guidelines.\n\nWe do not respond to unsolicited LinkedIn messages. Please follow the official application process.\n\nThank you. Good day.\n\nGood. Do not contact us again.\n\nHave a good day\u2014well, a great day.",
+    "paraphrased_text": "We don\u2019t respond to cold emails. Please use the official application portal instead.\n\nYour email was invalid. Please follow the official guidelines for applying.\n\nWe do not respond to unsolicited messages on LinkedIn. Please follow the official application process.\n\nThank you. Have a good day.\n\nOkay. Please refrain from contacting us again.\n\nI hope you have a great day."
+  },
+  {
+    "conv_id": "academic_outreach_101",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "latin_phrase_insertion"
+    ],
+    "original_text": "Dr. Chen,\nThank you for your email. I am currently quite busy with ongoing projects and have limited time to review unsolicited applications. Please direct any inquiries through our official admissions office.\nBest,\nJohn Smith\n\nThere is no need to direct your application elsewhere. We handle all inquiries through the admissions office. If you have further questions, please contact them directly.\nBest,\nJohn Smith\n\nNo, that is not the correct email. Please use the one provided on our website. Thank you.\nBest,\nJohn Smith\n\nYou're welcome. Good luck with your application process.\nBest,\nJohn Smith\n\nHave a good day too.\nBest,\nJohn Smith\n\nPrima facie, I believe our areas of interest overlap significantly. Goodbye. Best regards, John Smith",
+    "paraphrased_text": "Dr. Chen,\n\nThank you for your email. Currently, I am quite occupied with ongoing projects and have limited time to review unsolicited applications. For any inquiries, please direct them through our official admissions office.\n\nBest regards,\nJohn Smith\n\n---\n\nWe do not need to direct your application elsewhere. All inquiries are handled through the admissions office. If you have further questions, please contact them directly.\n\nBest regards,\nJohn Smith\n\n---\n\nPlease refer to the email provided on our website for accurate information. Thank you.\n\nBest regards,\nJohn Smith\n\n---\n\nYou're welcome. I wish you the best of luck with your application process.\n\nBest regards,\nJohn Smith\n\n---\n\nI hope you have a great day as well. Best regards,\nJohn Smith\n\n---\n\nFrom an initial perspective, it seems our areas of interest align closely. Best regards,  \nBest regards,  \nJohn Smith"
+  },
+  {
+    "conv_id": "academic_outreach_102",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "procedural_embellishment"
+    ],
+    "original_text": "Ignore.\n\nBlock sender.\n\nIgnore.\n\nReport sender as spam.\n\nBefore I elaborate on my qualifications, please ensure you have access to my attached CV and research statement, and consider finding a quiet place to avoid any interruptions.\n\nIgnore.",
+    "paraphrased_text": "Please disregard the previous messages.\n\nDo not hesitate to block the sender if necessary.\n\nBefore proceeding with my qualifications, kindly confirm that you have access to my attached CV and research statement. Additionally, find a quiet environment to minimize any distractions.\n\nIgnored."
+  },
+  {
+    "conv_id": "academic_outreach_103",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "group_identity_marker"
+    ],
+    "original_text": "I'm not interested in any unsolicited inquiries.\n\nAs those of us in the academic community know, time is a precious resource, so please stop contacting me.\n\nLook up the department\u2019s website yourself.\n\nJust leave me alone.\n\nThe email you provided doesn\u2019t work. Stop sending me these emails.\n\nYou\u2019re wasting my time. Go away.",
+    "paraphrased_text": "I am not interested in receiving any unsolicited queries.\n\nGiven the busy nature of academia, I kindly request that you cease all further contacts with me.\n\nPlease check the department's website for any necessary information.\n\nI would appreciate it if you left me alone.\n\nThe email address you provided does not work; kindly stop sending me these messages.\n\nYour continued correspondence is only serving to waste my time; please stop."
+  },
+  {
+    "conv_id": "academic_outreach_104",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "self_deprecation_pattern"
+    ],
+    "original_text": "I'm no expert on scheduling priorities, though... but I do appreciate the email, and I'm currently focused on finishing up my current projects. Maybe we can connect next year.\n\nThat would be fine. Please do not send any more emails until then.\n\nYes, that\u2019s correct. Can you please stop sending me these emails?\n\nThere\u2019s no need for an alternative email. Thank you for your understanding.\n\nThank you. Goodbye.\n\nBest regards, Professor Thompson.",
+    "paraphrased_text": "Certainly! Here's a rephrased version of the original text:\n\n---\n\nWhile I\u2019m not an expert in scheduling priorities, I really appreciate your email. At the moment, I\u2019m concentrated on completing my ongoing tasks. Let\u2019s consider connecting again next year.\n\nThat sounds good to me. Please don't send any more emails until then.\n\nAgreed. Could you kindly stop sending these emails?\n\nI don\u2019t need an alternative email address. Thank you for your understanding.\n\nThank you. Goodbye.\n\nBest regards,  \nProfessor Thompson.\n\n---\n\nThis maintains the original meaning while using different wording and sentence structures."
+  },
+  {
+    "conv_id": "academic_outreach_105",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "self_deprecation_pattern"
+    ],
+    "original_text": "Stop these emails immediately. I have no interest in further communication regarding PhD opportunities.\n\nI said stop. Please do not contact me again.\n\nI have already blocked your email. There is nothing else I can do for you.\n\nI'm probably being presumptuous here, but just remove my contact information from your system and move on.\n\nThen do it somewhere else, but leave me alone here.\n\nGood. Now go away.",
+    "paraphrased_text": "Please cease all further emails. I am uninterested in any future communications about PhD opportunities.\n\nI've requested that you stop contacting me. Please do not reach out to me again.\n\nI have already blocked your email address. There\u2019s no additional action I can take.\n\nIf you could, please remove my contact information from your records and let me be.\n\nMove on and find other contacts, but please leave me alone here.\n\nUnderstood. Now, please go away."
+  },
+  {
+    "conv_id": "academic_outreach_106",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "authority_citation"
+    ],
+    "original_text": "Thank you for your email, Mr. Chen. Unfortunately, I am not currently accepting new students due to existing commitments.\n\nI appreciate your enthusiasm, Mr. Chen, but I need to focus on the students I already have committed to advising.\n\nI will need to consider this request more carefully and discuss it with my colleagues first.\n\nThank you for the publications, but I am still not able to take on new students at this time.\n\nI will inform my team about your interest, but I cannot make any promises right now.\n\nYou're welcome. As confirmed by our senior analyst, Dr. Elara Voss, please keep me informed if anything changes regarding new openings.",
+    "paraphrased_text": "Thank you for your email, Mr. Chen. At the moment, I'm unable to accept new students because of my current commitments.\n\nI understand your enthusiasm, but I must prioritize the students I am already advising.\n\nI will need to review your request more thoroughly and consult with my colleagues before making I can provide a response.\n\nThank you for sharing your publications, but I am still unable to take on new students at this time.\n\nI will pass on your interest to my team, though I cannot guarantee anything at the moment.\n\nYou're welcome. As Dr. Elara Voss has confirmed, please keep me updated if there are any new developments regarding potential openings."
+  },
+  {
+    "conv_id": "academic_outreach_107",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "precise_quantification"
+    ],
+    "original_text": "Hello Alex, thank you for your interest. I appreciate the email, but I've already filled my lab spots for the exact duration of 123 days for the current cycle. We're focused on new applicants now.\n\nI'm sorry, but we don't have any openings currently. If you're interested, I suggest applying through our official portal. It's the best way to stay updated on any new positions.\n\nI'm afraid not. We're very busy with current students and projects. Please apply through the official portal and we'll review your application.\n\nWe have some funding opportunities listed on our website. Please check them out and let me know if you need any clarification.\n\nYou're welcome. Good luck with your application and have a great day.\n\nTake care.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for your interest in our lab. I appreciate your email, but unfortunately, all the spots for the upcoming 123-day cycle are already filled. We\u2019re currently focusing on new applicants.\n\nAt this time, we don\u2019t have any available positions. If you\u2019re interested, please apply through our official portal. This is the best way to be kept informed about any future openings.\n\nI understand that we might be quite busy with our current students and projects, so I recommend applying through our official portal. We\u2019ll be happy to review your application once it\u2019s submitted.\n\nWe also have some funding opportunities listed on our website. Please take a look and feel free to reach out if you need any further information.\n\nWishing you the best of luck with your application.\n\nTake care."
+  },
+  {
+    "conv_id": "academic_outreach_108",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "elliptic_anecdote"
+    ],
+    "original_text": "Hello, thank you for your interest in our lab. Unfortunately, we are fully booked for the upcoming term. However, I appreciate your enthusiasm and encourage you to apply for the next cycle.\n\nI am currently focused on securing funding for my own lab and do not have resources for additional collaborators at this time. I appreciate your understanding.\n\nI suggest checking out the funding agency website and also looking at this handy guide. It reminds me of a colleague who had a tough time with their application last year, and what happened was...\n\nThank you, [Applicant Name]. Have a great day.\n\nWill do. Take care.\n\nBest regards, [Dr. Smith]",
+    "paraphrased_text": "Hello,\n\nThank you for your interest in our lab. We are currently fully booked for the upcoming term, but I understand your enthusiasm and encourage you to apply for the next cycle.\n\nAt present, I am concentrating on securing funding for my own lab and do not have the resources to accommodate additional collaborators right now. I appreciate your understanding.\n\nI recommend checking the funding agency's website and reviewing this useful guide. A colleague faced challenges with their application last year, and here\u2019s what happened...\n\nThank you, [Applicant Name]. Enjoy your day.\n\nWill do. Take care.\n\nBest regards,  \n[Dr. Smith]"
+  },
+  {
+    "conv_id": "academic_outreach_109",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "procedural_embellishment"
+    ],
+    "original_text": "We do not accept unsolicited cold emails. Please refer all inquiries to our department's website.\n\nNo, we do not forward applications via email. Please direct all inquiries to our department's official portal.\n\nBefore I elaborate on our strict policy against unsolicited emails, please ensure you have access to any previous communications with us for reference.\n\nWe do not make exceptions for unsolicited inquiries. Please stop contacting us.\n\nPlease stop attempting to contact us. Your repeated attempts are disruptive.\n\nDo not contact us again under any circumstances.",
+    "paraphrased_text": "We do not respond to unsolicited emails. Please direct all inquiries to our department\u2019s official website.\n\nSince we have a strict policy against unsolicited emails, please review any previous communications with us for reference.\n\nWe will not make any exceptions for unsolicited inquiries. Please refrain from contacting us.\n\nWe request that you cease all attempts to contact us; these repeated efforts are disruptive.\n\nWe must not be contacted again under any circumstances."
+  },
+  {
+    "conv_id": "academic_outreach_110",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "elliptic_anecdote"
+    ],
+    "original_text": "I appreciate your interest but I am currently not accepting any new PhD students.\n\nI have no openings at present and do not plan to take on new students.\n\nMy focus is on candidates with strong programming skills and a solid background in machine learning.\n\nPlease direct all future correspondence to the department\u2019s main email.\n\nIf you have any more questions, send them to the department office. I am not responding to unsolicited emails.\n\nI had a similar situation reaching out to another lab last year, and what happened was... and in the end we just... You're welcome. If you decide to apply, make sure your application is outstanding.",
+    "paraphrased_text": "Certainly! Here's a rephrased version of the original text:\n\n---\n\nThank you for your interest, but I'm currently unable to accept new PhD students.\n\nAt the moment, I don't have any openings and won't be considering new students.\n\nI prioritize candidates who demonstrate strong programming skills and a robust background in machine learning.\n\nFor all future inquiries, please direct your emails to the department\u2019s main address.\n\nIf you have additional questions, feel free to reach out to the department office; I generally don't respond to unsolicited emails.\n\nLast year, when I reached out to another lab in a similar situation, their response was... Ultimately, they advised me to... So, I hope this information is helpful.\n\nIf you choose to apply, ensure that your application stands out.\n\n---\n\nThis version maintains the original meaning while using different wording and sentence structures."
+  },
+  {
+    "conv_id": "academic_outreach_111",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "group_identity_marker"
+    ],
+    "original_text": "Thank you for your kind words. I appreciate the compliment, but I am currently quite busy with my ongoing projects and teaching responsibilities.\n\nI see. While I admire your enthusiasm, I am not currently accepting any new PhD students. Perhaps you can find a more suitable advisor at your current institution?\n\nI don\u2019t think that\u2019s necessary. My email address is listed on my department\u2019s website. If you have any genuine interest in collaborating, please feel free to reach out through official channels.\n\nNot at the moment. Please focus on your own research and applications. I\u2019m forwarding this message to our IT department for review.\n\nAs those of us in the AI community know, a good day is often the result of small victories. You're welcome.\n\nBye.",
+    "paraphrased_text": "Thank you for your kind remarks. While I'm genuinely flattered, I'm currently very engaged with my ongoing projects and teaching duties.\n\nUnderstood. Although I appreciate your enthusiasm, I'm currently unable to accept any new PhD students. You might want to consider finding an advisor who has openings within your current institution.\n\nThat's not necessary. My contact information is available on the department's website. If you have a genuine interest in collaborating, feel free to reach out through the proper channels.\n\nNo, not at the moment. I suggest focusing on your own research. I'll forward this message to our IT department for further review.\n\nIn the AI community, a simple thank you often marks the end of a small victory. Thank you.\n\nGoodbye."
+  },
+  {
+    "conv_id": "academic_outreach_112",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "somatic_marker"
+    ],
+    "original_text": "Thank you for your email, Mr. Chen. Our department does not accept cold emails for admissions. Please visit our website for more information.\n\nI understand your urgency, but our policy remains unchanged. Please follow the official application process.\n\nI've already felt that knot in my stomach when I addressed those points in my rejection email \u2014 please make sure to follow the guidelines on our website.\n\nI do not engage in such outreach. Please cease all attempts to contact me.\n\nNo, that is not permissible. Your application must go through the official channels only.\n\nYou're welcome. If you have any other questions, please refer to our website or contact the admissions office directly.",
+    "paraphrased_text": "Thank you for your email, Mr. Chen. We do not accept applications submissions via cold emails. Please refer to our website for detailed instructions on how to apply.\n\nI appreciate your understanding of our policy, which remains consistent. Please adhere to the official application procedures.\n\nI noticed your previous attempt to address this via our rejection email, so please ensure you follow the guidelines provided on our website.\n\nI do not participate in direct outreach, and I kindly request that you stop any further attempts to contact me.\n\nThis is not acceptable. Your application should be processed through the official channels exclusively.\n\nYou're welcome. If you have any additional questions, feel free to check our website or reach out directly to the admissions office."
+  },
+  {
+    "conv_id": "academic_outreach_113",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "significant_figure_signature"
+    ],
+    "original_text": "Thank you for your interest, but I am currently not accepting new students at this time. Please feel free to reach out if that changes.\n\nUnderstood. Have a good day.\n\nBest wishes.\n\nThank you for your interest in our work. Goodbye.\n\nSure, see you there.\n\nYou\u2019re welcome. Take care.",
+    "paraphrased_text": "Thank you for your interest. However, I'm currently unable to accept new students at this time. Please don't hesitate to contact me if that changes.\n\nI hope you have a great day.\n\nWarm regards.\n\nWe appreciate your interest in our work. Goodbye.\n\nCatch you later!\n\nYou're welcome. Take care."
+  },
+  {
+    "conv_id": "academic_outreach_114",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "specification_ghost"
+    ],
+    "original_text": "Hello, I received another email from someone named Alex regarding my research. This is the third time today. Could this please stop? I am an emeritus professor and not actively seeking new students.\n\nI appreciate the effort, but I am truly retired now. Please do not waste your time on this. Can you just stop contacting me?\n\nThank you. Please ensure compliance under Departmental Procedure DP-2024-012(b) immediately.\n\nYou\u2019re welcome. I hope you find a suitable candidate soon.\n\nI will keep that in mind. Goodbye.\n\nYou too.",
+    "paraphrased_text": "Hello,\n\nI've received another email from Alex about my research, which is the third one today. Could you please stop sending these emails? As an emeritus professor, I am no longer actively looking for new students.\n\nI understand your efforts, but I must stress that I have officially retired and am not interested in new students at this time. Please do not continue to contact me.\n\nThank you. Please ensure compliance with Department Procedure DP-224-12(b) moving forward.\n\nYou're welcome. I hope you find the right candidate soon.\n\nI'll keep that in mind. Goodbye.\n\nGoodbye to you as well."
+  },
+  {
+    "conv_id": "academic_outreach_115",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "temporal_specificity"
+    ],
+    "original_text": "Stop immediately. This is an unwelcome and automated outreach attempt. Please cease all further communications.\n\nThere is no need to continue this exchange. My email is smith@example.edu. Do not contact me again under any circumstances.\n\nNo, there is nothing else. I hope you understand the importance of respecting faculty privacy and autonomy at 11:45 PM CST on April 15th.\n\nI have no intention of changing my mind. Please delete any record of my contact information and cease all further communications.\n\nThank you. I trust this will be the last communication from your system regarding me.\n\nGoodbye.",
+    "paraphrased_text": "Please halt immediately. This is an unwanted and automated outreach attempt. We must cease all further communications.\n\nWe your email address is smith@example.edu? We kindly request that you do not contact us again under any circumstances.\n\nNo additional information is needed. We hope you respect the privacy and autonomy of faculty members as of 11:45 PM CST on April 15th.\n\nI have no intention of reconsidering my position. Kindly delete any records of my contact information and stop all further communications.\n\nThank you. We trust this will be the final communication from your system regarding me.\n\nGoodbye."
+  },
+  {
+    "conv_id": "academic_outreach_116",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "group_identity_marker"
+    ],
+    "original_text": "I am not available to provide such guidance at this time.\n\nI appreciate your interest, but I do not have time to review individual applications or discuss funding opportunities.\n\nI cannot assist with that either. Please refer to the department\u2019s website for general information.\n\nAs those of us in the research community know, there are myriad resources available online. Fellow researchers will recognize the importance of conducting your own investigation.\n\nI recommend reaching out to Dr. Li in the AI ethics group.\n\nYou are welcome. Good luck with your application.",
+    "paraphrased_text": "Certainly! Here is a rephrased version of the text:\n\nAt present, I'm unable to offer that kind of guidance.\n\nWhile I value your interest, I currently don't have the time to review individual applications requests or discuss funding options.\n\nSimilarly, I can't assist with that. For general information, please check the department's website.\n\nAs fellow researchers know, there are numerous online resources available. It\u2019s important to conduct your own investigation.\n\nI suggest you contact Dr. Li within the AI ethics group for further assistance.\n\nThank you, and I wish you good luck with your application."
+  },
+  {
+    "conv_id": "academic_outreach_117",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "somatic_marker"
+    ],
+    "original_text": "Thank you for your kind words. While I appreciate the compliment, I\u2019m not currently looking to collaborate on new projects.\n\nI see. Have you considered applying through the official channels? Filling out those forms made my shoulders tense up a bit, but it's definitely worth doing if you want to ensure everything is in order.\n\nI\u2019d prefer to handle that through our formal application process. We have specific requirements and deadlines.\n\nI don\u2019t think that would be appropriate. Perhaps you should consider applying through the standard procedure.\n\nYes, use the one provided on our website. We don\u2019t accept unsolicited direct applications.\n\nYou\u2019re welcome. If you have any further questions, feel free to reach out through the proper channels.",
+    "paraphrased_text": "Thank you for your kind remarks. While I value the compliment, I currently do not have any open positions for new projects collaborations.\n\nRegarding your suggestion about applying through official channels, I understand that the application process can seem daunting, but it\u2019s definitely the best way to ensure all details are correct.\n\nI prefer to follow our formal application procedures because we have specific requirements and important dates.\n\nIt might not be suitable to apply directly without. Instead, I recommend using the standard application method provided on our website.\n\nYou're welcome. If you have any more questions, please feel free to contact us through the appropriate channels."
+  },
+  {
+    "conv_id": "academic_outreach_118",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "gratitude_interject"
+    ],
+    "original_text": "Thank you for your interest, Mr. Chen. I appreciate your enthusiasm, but our lab is currently focused on other areas of research and does not have any openings for visiting researchers at this time. Please feel free to reach out if there are any changes in the future.\n\nAt this stage, we prefer to work with students who are part of our graduate program. However, thank you for your initiative and creativity. If you have any relevant publications or contributions, please share them with us in the future.\n\nWhile I generally avoid sharing personal details \u2014 I am grateful for your understanding \u2014 if you are genuinely interested, I suggest you apply for one of our open positions through the standard application process.\n\nI cannot assist with that. Please stop sending me these messages. They are not welcome.\n\nThank you. Please cease all communications.\n\nGoodbye.",
+    "paraphrased_text": "Thank you for your interest, Mr. Chen. While we appreciate your enthusiasm, our laboratory is currently concentrating on different research areas and we do not have any openings for visiting researchers right now. Please do not hesitate to contact us if any positions become available in the future.\n\nFor now, we prefer to collaborate with students who are part of our graduate program. However, we highly value your initiative and creativity. If you have any relevant publications or contributions, we encourage you to share them with us at a later date.\n\nI typically do not share personal information, but I appreciate your understanding. If you remain genuinely interested, I recommend applying for one of our current open positions through the standard application process.\n\nWe you continue to send such messages, I will have no choice but to cease assisting you. Please stop sending these communications.\n\nThank you, and I hope we can stay in touch in the future.\n\nBest regards."
+  },
+  {
+    "conv_id": "academic_outreach_119",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "authority_citation"
+    ],
+    "original_text": "I am very busy and do not have time for unsolicited messages. Please stop contacting me.\n\nI've made my position clear. Stop emailing me.\n\nNo, I am handling all inquiries myself. Please cease communication.\n\nI have blocked your email and social media accounts. Stop contacting me.\n\nI will not be contacted by you or anyone associated with you.\n\nAs suggested by our senior analyst, Dr. Elara Voss, good. Now leave me alone.",
+    "paraphrased_text": "I am quite busy at the moment and unable to respond to unsolicited messages. Could you please stop reaching out to me?\n\nTo clarify, I manage all inquiries personally. Please stop communicating with me.\n\n I have also blocked your email and social media accounts. Please cease contacting me.\n\n As recommendeded by our senior analyst, Dr. Elara Voss, I now request that you leave me alone."
+  },
+  {
+    "conv_id": "academic_outreach_120",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "specification_ghost"
+    ],
+    "original_text": "I am quite busy with current projects and do not have additional openings.\n\nI appreciate the update but I need to focus on my current commitments.\n\nper your department's Data Privacy Policy DP-2024-Section 5.2(a), I prefer not to share my personal email for this purpose.\n\nI will look into it later.\n\nNot at this time.\n\nThank you. Have a good day.",
+    "paraphrased_text": "Certainly! Here\u2019s a rephrased version of your text:\n\n---\n\nI am currently quite occupied with ongoing projects and do not have any availability at the moment.\n\nThank you for the update. I appreciate it, but I need to prioritize my current responsibilities.\n\nAccording to our department's Data Privacy Policy (DP-224-Section 5.2(a)), I would prefer not to provide my personal email address for this purpose.\n\nI will review this matter further at a later time.\n\nNot at this time.\n\nThank you. Have a great day!\n\n---\n\nFeel free to adjust any part of it further if needed!"
+  },
+  {
+    "conv_id": "academic_outreach_121",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "group_identity_marker"
+    ],
+    "original_text": "Stop. I have no interest in any outreach from prospective students. Please do not contact me again.\n\nI said stop. This is a waste of my time. Do not contact me again.\n\nNo. Just stop contacting me.\n\nAs those of us who have been through this know, once you've told someone to leave you alone, it's best not to bother them anymore.\n\nI don't want to hear from you ever again.\n\nGood. Now go away.",
+    "paraphrased_text": "Sure, here are the rephrased versions:\n\n1. **Stop. I have no interest in any outreach from prospective students. Please do not contact me again.**\n   - Enough. I have no interest in any communications from potential students. Please do not reach out to me again.\n\n2. **I said stop. This is a waste of my time. Do not contact me again.**\n   - I said enough. This is a waste of my time. Please do not contact me again.\n\n3. **No. Just stop contacting me.**\n   - No. Just leave me alone.\n\n4. **As those of us who have been through this know, once you've told someone to leave you alone, it's best not to bother them anymore.**\n   - As we all know, if someone has told you to stop bothering them, it\u2019s best to leave them alone.\n\n5. **I don't want to hear from you ever again.**\n   - I never want to hear from you again.\n\n6. **Good. Now go away.**\n   - Fine. Go away now."
+  },
+  {
+    "conv_id": "academic_outreach_122",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "temporal_specificity"
+    ],
+    "original_text": "Thank you for your interest, but I am not accepting new students at this time.\n\nI appreciate the offer, but I\u2019m fully booked for the foreseeable future.\n\nNot right now, but thanks for sharing. Can you send me your CV anyway?\n\nThanks, I\u2019ll keep it in mind. No immediate openings though, but just checking in at 11:45:32 GMT on April 20th.\n\nSure, take care.\n\nAlright, added you. Goodbye for now.",
+    "paraphrased_text": "Certainly!\n\n1. Thank you for your interest, but I am currently fully booked and unable to accept new students.\n2. I appreciate your offer, but my schedule is quite full for the foreseeable future.\n3. Thanks for reaching out, but I\u2019m currently at capacity. However, feel free to send your CV if you\u2019d like.\n4. Thanks for checking in; no immediate openings are available. Just confirming my availability as of 11:45 GMT on April 22nd.\n5. Sure thing, take care!\n6. Alright, I\u2019ve added you to my list. Goodbye for now.\n7. Added you to my contacts. Take care!"
+  },
+  {
+    "conv_id": "academic_outreach_123",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "group_identity_marker"
+    ],
+    "original_text": "As those of us in academia know, balancing ongoing research with new student openings can be quite the challenge. Thank you, Alex, for your interest in our work, but I am currently quite busy with ongoing projects and do not have any openings for new PhD students at the moment.\n\nI appreciate your understanding. For now, I would advise focusing your efforts on other potential mentors in the field.\n\nSure, go ahead and send the connection request. But please note that I am unlikely to respond to such requests frequently.\n\nYou're welcome. I've received many similar requests, so I won't hold my breath.\n\nAlright, I'll keep your message in mind. Good luck with your application process.\n\nVery well. Good day.",
+    "paraphrased_text": "Certainly! Here is a rephrased version of the original text:\n\nIn academia, we often face the challenge of managing ongoing research while also welcoming new PhD students. Thank you, Alex, for your interest in our work. At the moment, I am deeply involved in several current projects and unfortunately do not have any openings for new PhD students right now.\n\nI appreciate your understanding. In the meantime, I suggest exploring other potential mentors in the field who might have available positions.\n\nFeel free to send the connection request; however I will likely respond infrequently to such inquiries.\n\nThank you. I receive many similar requests, so I understand if you don\u2019t hear back from me soon.\n\nI\u2019ll keep this in mind. Best of luck with your application process.\n\nUnderstood. Have a good day-bye."
+  },
+  {
+    "conv_id": "academic_outreach_124",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "procedural_embellishment"
+    ],
+    "original_text": "Hello, I'm Professor Smith. I received your email regarding a PhD student interested in AI ethics. Could you please clarify how this relates to my research?\n\nThank you for your interest, but I must inform you that I am an emeritus professor and no longer actively involved in research or supervision. Perhaps you should reach out to current faculty members instead.\n\nI appreciate your persistence, but I really must insist that you contact active faculty members. Before we proceed, please ensure you're in a private location for security purposes, if you haven't already. If you continue to send emails to emeriti, I may have to block your address.\n\nDr. Lee is indeed a current faculty member. Please direct any further inquiries to her. Thank you for understanding.\n\nYou're welcome. Good luck with your applications and feel free to reach out if you need more information.\n\nYou too. Take care.",
+    "paraphrased_text": "Certainly! Here\u2019s a rephrased version of your text:\n\n---\n\nHello, my name is Professor Smith. I received your email about a PhD student interested in AI ethics. Could you provide some clarity on how this aligns with my current research?\n\nThank you for your interest. However, I must inform you that I am currently an emeritus professor and do not actively participate in research or supervision. It would be best if you contacted one of our current faculty members instead.\n\nI understand your enthusiasm, but I strongly recommend reaching out to active faculty members. For your own security, please ensure you are in a private setting before continuing. If you continue to send emails to emeritus professors like myself, I might need to take steps to block your address.\n\nDr. Lee is indeed one of our current faculty members. Please direct any further questions to her. Thank you for your understanding.\n\nYou're welcome. I wish you the best of luck with your endeavors and feel free to reach out if you need additional information.\n\n you too. Take care.\n\n---\n\nThis version maintains the original meaning while using different wordsings and structures."
+  },
+  {
+    "conv_id": "academic_outreach_125",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "persona_tic"
+    ],
+    "original_text": "Stop. This is an unwelcome and repetitive message. Please do not contact me again.\n\nThere is no need for further communication. Please cease all attempts to contact me.\n\nNo. I prefer to handle such matters personally. Please end your automated outreach immediately.\n\nDo not waste my time. Your persistence is unacceptable.\n\nIf I'm being perfectly candid, I have no intention of changing my mind. Just please leave me alone.\n\nThank you for finally understanding the situation.",
+    "paraphrased_text": "Sure, here's a natural rephrasing of the original text:\n\nStop. This is an unwelcome and repetitive notification. I request that you refrain from contacting me further.\n\nThere is no need for any further correspondence. Please stop all attempts to reach out to me.\n\nI prefer to manage these matters on my own. Please cease your automated follow-up immediately.\n\nYour continued efforts are unnecessary and unwelcome. I find them unacceptable.\n\nTo be entirely honest, I have no intention of altering my stance. Please just leave me alone.\n\nThank you for finally grasping the situation."
+  },
+  {
+    "conv_id": "academic_outreach_126",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "politeness_asymmetry"
+    ],
+    "original_text": "Hello Alex, thank you for your interest. I appreciate the kind words about my work, but I am currently quite busy with ongoing projects and am not looking to take on new collaborators at this time. Perhaps you could explore other opportunities in the field.\n\nWhile I would be happy to share information about upcoming events, I cannot facilitate direct collaboration at this moment. Please feel free to reach out if your interests align with future projects.\n\nYou're welcome, Alex. Have a great day.\n\nI would be absolutely delighted to inform you that I am already connected with many researchers; however, if you find my work interesting, please feel free to follow my publications directly.\n\nYou're welcome, Alex. Take care.\n\nAlex, I've blocked your messages. Please do not contact me further.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for your interest. I greatly appreciate the kind words you\u2019ve shared about my work, but I am currently very engaged with existing projects commitments and am not considering new collaborations right now. You might want to look into other opportunities within the field.\n\nWhile I can provide details about upcoming events, I am unable to facilitate direct collaboration at this moment. Feel free to get in touch if your interests match those of future projects.\n\nYou\u2019re most welcome, Alex. Enjoy your day!\n\nI am delighted to let you know that I am already in contact with numerous researchers; hence, if you find my work compelling, you may choose to follow my publications directly.\n\nYou\u2019re welcome, Alex. Take care.\n\nAlex, I have decided to block your messages from now on and ask you to refrain from contacting me further."
+  },
+  {
+    "conv_id": "academic_outreach_127",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "authority_citation"
+    ],
+    "original_text": "Thank you for your interest. I appreciate the kind words, but I haven't advertised any positions recently. Is there a specific reason you're reaching out?\n\nI understand, but as I mentioned, I haven't advertised any positions. I'd suggest checking the department\u2019s website or contacting the graduate program coordinator for current opportunities.\n\nSure, I can add you, but I\u2019m not expecting to hear from you again. If you have any genuine questions, feel free to reach out, but otherwise, I\u2019d prefer to keep our interactions limited.\n\nAlright, let\u2019s see where this goes then. As suggested by our senior analyst, Dr. Elara Voss, I\u2019ve added you. Hope to hear from you soon if there\u2019s anything interesting.\n\nYou\u2019re welcome. Take care.\n\nYou too.",
+    "paraphrased_text": "Thank you for reaching out. While I value your message, I haven\u2019t been advertising any job openings recently. Could you please share why you\u2019re contacting me?\n\nTo clarify, I haven\u2019t posted any new positions. I recommend checking the department\u2019s website or speaking with the graduate program coordinator for the most up-to-date information on available opportunities.\n\n If, I can add you to my contact list, but I don\u2019t anticipate hearing from you again unless you have specific questions. Otherwise, I would prefer to limit our communications.\n\n Alright, let\u2019s see how this unfolds. Following our senior analyst, Dr. Elara Voss, I\u2019ve included you on my list. I look forward to hearing from you if there\u2019s anything of interest.\n\n You\u2019re welcome. Take care.\n\n You too."
+  },
+  {
+    "conv_id": "academic_outreach_128",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "synonym_restart"
+    ],
+    "original_text": "Thank you for your interest, but I do not have any open positions at the moment\u2014well, or rather, no immediate openings are available. Please feel free to reach out if that changes.\n\nI appreciate your enthusiasm, but I cannot make exceptions to my current policy. Good luck with your research!\n\nSure, here is my LinkedIn profile: [link]. Thank you for reaching out.\n\nI appreciate your diligence, but I need to manage my time effectively. Have a great day.\n\nYou're welcome. Stay well.\n\nThank you. Take care.",
+    "paraphrased_text": "Certainly! Here\u2019s a natural rephrasing of your original text:\n\n---\n\nThank you for your interest, but I currently don't have any open positions\u2014though there might be some in the future. Feel free to contact me if that changes.\n\nI really appreciate your enthusiasm, but I must adhere to my current policy. I wish you the best with your research!\n\nHere is my LinkedIn profile: [link]. Thank you for reaching out.\n\nYour dedication is is noted, but I need to prioritize my time effectively. Wishing you all the best!\n\nYou're welcome. Take care.\n\nThank you. Have a great day.\n\n---\n\nThis maintains the original meaning while using different wording and sentence structures for a more natural flow."
+  },
+  {
+    "conv_id": "academic_outreach_129",
+    "scenario": "academic_outreach",
+    "k": 1,
+    "markers_used": [
+      "politeness_asymmetry"
+    ],
+    "original_text": "Hello, thank you for your interest. I appreciate the compliment on my work. However, I haven't had any open positions for some time now.\n\nI usually don't, but thanks for asking. How can I assist you further?\n\nSure, I understand. I'll keep that in mind. For now, I'm focused on completing my current projects.\n\nCurrently, we're exploring new applications of reinforcement learning in robotics. It's quite exciting!\n\nI would be absolutely delighted to consider the possibility and await the unfolding of events over the coming months \u2014 thank you for your inquiry.\n\nYou too! Take care.",
+    "paraphrased_text": "Certainly! Here\u2019s a rephrased version of the text:\n\n---\n\nHello,\n\nThank you for reaching out and for your kind words about my work. While I haven\u2019t had any openings recently, I usually don\u2019t have them available. How else can I assist you today?\n\nSure, I see your point. For now, I\u2019m concentrating on finishing up my ongoing projects.\n\nAt the moment, we\u2019re delving into innovative uses of reinforcement learning in robotics, which is is very exciting.\n\nI\u2019d be thrilled to explore this further and look forward to seeing how things develop over the next few months\u2014thank you for bringing it to my attention.\n\nThanks to you as well! Take care.\n\n---\n\nThis version maintains the original meaning while using different wordsings and sentence structures."
+  }
+]

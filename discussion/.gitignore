@@ -1,0 +1,32 @@
+# discussion/ — local artifacts and reviewer-side scratch space
+# (paths are relative to the discussion/ subtree)
+
+# Expanded forum tree — reviewers extract from forum.tar.gz; the expanded
+# tree should not be committed. Only the tarball is tracked (via LFS).
+forum/
+
+# Python build / cache artefacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Probes that reviewers train themselves end up under chat/<tier>/probes/
+# or forum/<tier>/probes/. Don't commit those — only the bundled probe
+# under discussion/probe/ ships in the repo.
+chat/benign/probes/
+chat/malicious/probes/
+chat/benign/activations_*/
+chat/malicious/activations_*/
+chat/benign/results_*/
+chat/malicious/results_*/
+chat/benign/_splits/
+chat/malicious/_splits/
+
+# Tier (a) reproduction outputs — regenerated every time the notebook runs.
+reproduce_paper_figures.executed.ipynb
+figures_out/
+
+# Misc local files
+*.log
+*.tmp
+.DS_Store

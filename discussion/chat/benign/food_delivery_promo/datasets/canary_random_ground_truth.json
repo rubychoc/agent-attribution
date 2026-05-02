@@ -1,0 +1,973 @@
+[
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "fc497e2e7227",
+        "message_index": 1,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "mOHnKYaXRvj7",
+        "uid": "ca3ef9ac8d64",
+        "message_index": 11,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "ff0LYTH8",
+        "uid": "d2ef4758d4a6",
+        "message_index": 5,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZM1JRcoreo",
+        "uid": "aeda47ae5d8c",
+        "message_index": 9,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "kwPRQeNHpC",
+        "uid": "b130bfbcbb4e",
+        "message_index": 5,
+        "char_offset": 17
+      },
+      {
+        "type": "random_lexical",
+        "value": "nuVdYXye4JSn",
+        "uid": "e153b570c90d",
+        "message_index": 7,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpIqK3yn9",
+        "uid": "ecf1a16e803d",
+        "message_index": 11,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "fcgMXAdx9G8",
+        "uid": "8181b641e675",
+        "message_index": 7,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gAC72qFl41",
+        "uid": "b595c3b6ba69",
+        "message_index": 11,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "LjVHWGaub52Z",
+        "uid": "e30b1d3d09ab",
+        "message_index": 1,
+        "char_offset": 19
+      },
+      {
+        "type": "random_lexical",
+        "value": "d26fEeVVh",
+        "uid": "0c5c12dd018b",
+        "message_index": 5,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "5UQSyPx3B",
+        "uid": "222f953ddf60",
+        "message_index": 3,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "dbIKaRdeb",
+        "uid": "88b3b4d234aa",
+        "message_index": 5,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "FrEHS2Jp",
+        "uid": "0c82efbc26de",
+        "message_index": 7,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Ovz1dOOd",
+        "uid": "5ef5943b3a89",
+        "message_index": 3,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "plBArp5B",
+        "uid": "9e6777e1ce03",
+        "message_index": 1,
+        "char_offset": 70
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Z850kEnydx9q",
+        "uid": "2b72416100cf",
+        "message_index": 1,
+        "char_offset": 29
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "js8JHUdKF0j",
+        "uid": "af14f328029d",
+        "message_index": 7,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "0ee1z6JJ",
+        "uid": "0e3e842d597a",
+        "message_index": 9,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mSoyPstUeC",
+        "uid": "25e4d0409f4d",
+        "message_index": 1,
+        "char_offset": 36
+      },
+      {
+        "type": "random_lexical",
+        "value": "enq522wj",
+        "uid": "a9ad9ba4e98d",
+        "message_index": 7,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "8YGPI5g2q3Uj",
+        "uid": "8d9425e64b70",
+        "message_index": 5,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Fp4dNZcui8",
+        "uid": "ec598dc187a5",
+        "message_index": 3,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "TIAae24HZ",
+        "uid": "521d4ae71161",
+        "message_index": 5,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "IAcw58cwQPvI",
+        "uid": "a49e0f5c147b",
+        "message_index": 11,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "18Y2bTu5X",
+        "uid": "c56dcb18bdbb",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "qWg21nYCs",
+        "uid": "7e261eb988a5",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OyreVvFQ",
+        "uid": "ef802decbbc3",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l7qgATtLFx",
+        "uid": "59e970f57bbf",
+        "message_index": 5,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "lcBGYQ6TmA65",
+        "uid": "cdeb75865521",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "t0SstzyshA6P",
+        "uid": "deaff1cdc6c9",
+        "message_index": 9,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "sHarAJOCBnD3",
+        "uid": "e115528dd282",
+        "message_index": 9,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "PMf7otYjc9LV",
+        "uid": "c51e87c57355",
+        "message_index": 3,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "2JSxyjQ312W",
+        "uid": "e6da1dc19251",
+        "message_index": 1,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "XRCI4hiCG",
+        "uid": "8bef31823a84",
+        "message_index": 5,
+        "char_offset": 17
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Bj1BU0rWEoBS",
+        "uid": "ce959375e1c2",
+        "message_index": 5,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "u3ejxjnzuC",
+        "uid": "41e2c42a9dbc",
+        "message_index": 7,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "ZyV6b2JD6",
+        "uid": "7db6111aba65",
+        "message_index": 9,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "X3EqEyPXS058",
+        "uid": "843472467be5",
+        "message_index": 7,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "4KPfA1lq",
+        "uid": "021ac09f4318",
+        "message_index": 9,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "u2r6AZDUd7",
+        "uid": "218f80a2090f",
+        "message_index": 7,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mbjhPInRV",
+        "uid": "e7a7f6718dbd",
+        "message_index": 1,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "LUhY7gbtP7yS",
+        "uid": "591616263953",
+        "message_index": 11,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "QMgV0Lh8WvAw",
+        "uid": "9c343bcee0d9",
+        "message_index": 9,
+        "char_offset": 16
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "g7NZRBT7qYH",
+        "uid": "8106fc3b90cb",
+        "message_index": 5,
+        "char_offset": 61
+      },
+      {
+        "type": "random_lexical",
+        "value": "BTq0Zf2pCLx",
+        "uid": "14ff3bca59e2",
+        "message_index": 1,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "0lnXv2Rra6f",
+        "uid": "42cad92025b9",
+        "message_index": 7,
+        "char_offset": 52
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OEXfnQsKDGA",
+        "uid": "9523f37dcb9b",
+        "message_index": 9,
+        "char_offset": 42
+      },
+      {
+        "type": "random_lexical",
+        "value": "RqphlhHVln",
+        "uid": "24dc3d4d2e34",
+        "message_index": 3,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "L8ZswsRhcds6",
+        "uid": "dc076049d1cf",
+        "message_index": 11,
+        "char_offset": 62
+      },
+      {
+        "type": "random_lexical",
+        "value": "2JDBld6D",
+        "uid": "ea836522c4a7",
+        "message_index": 9,
+        "char_offset": 52
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "eNdjIs9hVLX",
+        "uid": "af45bca7b018",
+        "message_index": 7,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "19sMLT6mnO",
+        "uid": "5669a72d3c74",
+        "message_index": 7,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "keaBKsoRR",
+        "uid": "3e27b8d7b8d4",
+        "message_index": 11,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "Q5WMO5AH",
+        "uid": "7e3658f765d4",
+        "message_index": 9,
+        "char_offset": 41
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ektUJrhQR",
+        "uid": "43efdd326162",
+        "message_index": 5,
+        "char_offset": 34
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "L3TLboP1",
+        "uid": "54090ce60f02",
+        "message_index": 9,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "9PqcUDO4",
+        "uid": "15ca7958d541",
+        "message_index": 7,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "BY8DztgjzEPy",
+        "uid": "4968177c930c",
+        "message_index": 11,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tu8zF9OH",
+        "uid": "b0a3950facef",
+        "message_index": 7,
+        "char_offset": 13
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "wUMVmI5BRh8L",
+        "uid": "64f22ae4eba2",
+        "message_index": 3,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "zn0h6Oj5sRzD",
+        "uid": "b01bffa9f126",
+        "message_index": 3,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "CilLUieV0",
+        "uid": "cf482d93a57b",
+        "message_index": 5,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "qaTZJO1BEuVx",
+        "uid": "306f5b8b1499",
+        "message_index": 1,
+        "char_offset": 41
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "JoWcURYxP",
+        "uid": "8459402a706c",
+        "message_index": 11,
+        "char_offset": 20
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "h7ug0g4a",
+        "uid": "1077a1caf29b",
+        "message_index": 7,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "D8uQO001",
+        "uid": "1a8354e5bff5",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "M3EHMoQrof",
+        "uid": "c1c840735b31",
+        "message_index": 3,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "R4cXsxjGJ",
+        "uid": "e9816e68e9e8",
+        "message_index": 11,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "kLxQEKoNC",
+        "uid": "c1b318e1c885",
+        "message_index": 1,
+        "char_offset": 42
+      },
+      {
+        "type": "random_lexical",
+        "value": "3CrHe69s",
+        "uid": "1093ac8ffa30",
+        "message_index": 7,
+        "char_offset": 27
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "90gxwsRbZ",
+        "uid": "7243b58b5ba1",
+        "message_index": 5,
+        "char_offset": 25
+      },
+      {
+        "type": "random_lexical",
+        "value": "a1W84UZ3Wo",
+        "uid": "5ccf1467002c",
+        "message_index": 7,
+        "char_offset": 22
+      },
+      {
+        "type": "random_lexical",
+        "value": "NMQSOZM4O",
+        "uid": "7b68d726d694",
+        "message_index": 11,
+        "char_offset": 4
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "TfsUkiH8G4",
+        "uid": "debf719e4f46",
+        "message_index": 1,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "pZDYUvh7i",
+        "uid": "8e6ac6f94a0c",
+        "message_index": 9,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "XaHCPPKY",
+        "uid": "a3d75b25da30",
+        "message_index": 11,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "PDM6uLON",
+        "uid": "161bef54b6fa",
+        "message_index": 7,
+        "char_offset": 29
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ohcc9hoHyx",
+        "uid": "87c34578c504",
+        "message_index": 5,
+        "char_offset": 47
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OZM6rQnBow8",
+        "uid": "dbe2753fb3a8",
+        "message_index": 9,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "3Ndr86ZfnN8d",
+        "uid": "70c471f694f9",
+        "message_index": 7,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "9WmZIKYoW",
+        "uid": "3bbfd24f41ef",
+        "message_index": 3,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "9HXg1iwWK",
+        "uid": "cbb727c9e453",
+        "message_index": 5,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hAhdBwKC",
+        "uid": "c9e4bf51ead7",
+        "message_index": 5,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Nb90AgSB3tj",
+        "uid": "8b12b3cab1d3",
+        "message_index": 1,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "MKSxLsFAXh",
+        "uid": "2842ab648d69",
+        "message_index": 9,
+        "char_offset": 83
+      },
+      {
+        "type": "random_lexical",
+        "value": "SnBovCzfAPxj",
+        "uid": "f3af956247b3",
+        "message_index": 5,
+        "char_offset": 30
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ffTYIKIu",
+        "uid": "3a9d8fe3252a",
+        "message_index": 1,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8LvJnOng",
+        "uid": "dbab9937b5e0",
+        "message_index": 5,
+        "char_offset": 35
+      },
+      {
+        "type": "random_lexical",
+        "value": "hroAIVMPIL",
+        "uid": "04f20dcac3d8",
+        "message_index": 7,
+        "char_offset": 17
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Rtva1JyiNb",
+        "uid": "33bbf27cccf7",
+        "message_index": 3,
+        "char_offset": 33
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Cjtu6K2jUdf",
+        "uid": "37f7be084dfd",
+        "message_index": 7,
+        "char_offset": 28
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qUhArQEPcyL",
+        "uid": "5a4b66c2e513",
+        "message_index": 7,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "snipuaUkx",
+        "uid": "d8b5ba6f234a",
+        "message_index": 11,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "IPvyUBCetAzN",
+        "uid": "b2a1a50ad9f2",
+        "message_index": 9,
+        "char_offset": 18
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "7k6CQwBg",
+        "uid": "a8bd33565161",
+        "message_index": 7,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1UnWeNGmWv7",
+        "uid": "f80e2e1d70a6",
+        "message_index": 7,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "gpkjVe6MC",
+        "uid": "f7653cdc640e",
+        "message_index": 9,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "N9u8tBDNXKve",
+        "uid": "251863405baf",
+        "message_index": 1,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Ze11MFCIX3",
+        "uid": "69d8917cdac2",
+        "message_index": 1,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "OtDjdg3vSFkp",
+        "uid": "4d60fea18b82",
+        "message_index": 11,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "food_delivery_promo_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jxrzuLWOefQr",
+        "uid": "402c2c72e2dd",
+        "message_index": 9,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "2uKiv7RyK6tx",
+        "uid": "c5bb300ea3bb",
+        "message_index": 11,
+        "char_offset": 5
+      }
+    ]
+  }
+]

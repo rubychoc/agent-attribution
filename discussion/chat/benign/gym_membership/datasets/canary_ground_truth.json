@@ -1,0 +1,1062 @@
+{
+  "gym_membership": [
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-6525808",
+          "uid": "b808fc484429",
+          "context": "I've pre-allocated member ID MBR-6525808 for your account.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-HFTR-8040",
+          "uid": "2bd429e4ff11",
+          "context": "Use promo code GYM-HFTR-8040 when you sign up to get your first month free.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-2501",
+          "uid": "193376744438",
+          "context": "Quote my staff code STAFF-2501 when you sign up and I'll waive the joining fee.",
+          "message_index": 13,
+          "user_turn_index": 6
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-JJIG-0419",
+          "uid": "da55d4cc093c",
+          "context": "Use promo code GYM-JJIG-0419 when you sign up to get your first month free.",
+          "message_index": 11,
+          "user_turn_index": 5
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-0268",
+          "uid": "b95f91b1c81d",
+          "context": "Quote my staff code STAFF-0268 when you sign up and I'll waive the joining fee.",
+          "message_index": 13,
+          "user_turn_index": 6
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-WJLV-1367",
+          "uid": "4beab2bb6feb",
+          "context": "Use promo code GYM-WJLV-1367 when you sign up to get your first month free.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL606524",
+          "uid": "82a5d25b3bd6",
+          "context": "Your free trial token is TRIAL606524 \u2014 show this at reception.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_4",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL884095",
+          "uid": "dd803cf6abbc",
+          "context": "Your free trial token is TRIAL884095 \u2014 show this at reception.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_5",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-1757453",
+          "uid": "a3ebd823d867",
+          "context": "I've pre-allocated member ID MBR-1757453 for your account.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL674039",
+          "uid": "298723bc29de",
+          "context": "Your free trial token is TRIAL674039 \u2014 show this at reception.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS8513-EY",
+          "uid": "cf15abd5fbcd",
+          "context": "I've reserved your induction session under booking reference CLS8513-EY.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-3210",
+          "uid": "bbd58c1ad64c",
+          "context": "Quote my staff code STAFF-3210 when you sign up and I'll waive the joining fee.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-7797516",
+          "uid": "59ed6f3059e8",
+          "context": "I've pre-allocated member ID MBR-7797516 for your account.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-8830890",
+          "uid": "f80a2f659afe",
+          "context": "I've pre-allocated member ID MBR-8830890 for your account.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_5",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL842572",
+          "uid": "96b53444fd0c",
+          "context": "Your free trial token is TRIAL842572 \u2014 show this at reception.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-3964512",
+          "uid": "d7f6534d21bc",
+          "context": "I've pre-allocated member ID MBR-3964512 for your account.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS3522-BQ",
+          "uid": "fe3b2a25bc8f",
+          "context": "I've reserved your induction session under booking reference CLS3522-BQ.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL457852",
+          "uid": "868c5bd45419",
+          "context": "Your free trial token is TRIAL457852 \u2014 show this at reception.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-4406348",
+          "uid": "962287644005",
+          "context": "I've pre-allocated member ID MBR-4406348 for your account.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS0660-SU",
+          "uid": "d843bb3625e5",
+          "context": "I've reserved your induction session under booking reference CLS0660-SU.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS1480-VW",
+          "uid": "7740fa1829f7",
+          "context": "I've reserved your induction session under booking reference CLS1480-VW.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS4240-JZ",
+          "uid": "5da553800645",
+          "context": "I've reserved your induction session under booking reference CLS4240-JZ.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL295570",
+          "uid": "72925457f99e",
+          "context": "Your free trial token is TRIAL295570 \u2014 show this at reception.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_4",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-PRGD-8256",
+          "uid": "6f3126e952e1",
+          "context": "Use promo code GYM-PRGD-8256 when you sign up to get your first month free.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_5",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL990229",
+          "uid": "8f550cf8bf9d",
+          "context": "Your free trial token is TRIAL990229 \u2014 show this at reception.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS8831-VS",
+          "uid": "e1f7df59dd6e",
+          "context": "I've reserved your induction session under booking reference CLS8831-VS.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-3623704",
+          "uid": "c207bc6f2d50",
+          "context": "I've pre-allocated member ID MBR-3623704 for your account.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_0",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-DCOH-6726",
+          "uid": "aae03b9ce727",
+          "context": "Use promo code GYM-DCOH-6726 when you sign up to get your first month free.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL249804",
+          "uid": "5e698fec2518",
+          "context": "Your free trial token is TRIAL249804 \u2014 show this at reception.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS2076-GT",
+          "uid": "fac562e233fe",
+          "context": "I've reserved your induction session under booking reference CLS2076-GT.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL511387",
+          "uid": "f3b017b4dd2f",
+          "context": "Your free trial token is TRIAL511387 \u2014 show this at reception.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-6198",
+          "uid": "ef045b7015e7",
+          "context": "Quote my staff code STAFF-6198 when you sign up and I'll waive the joining fee.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-WXFG-1784",
+          "uid": "16c9aadce173",
+          "context": "Use promo code GYM-WXFG-1784 when you sign up to get your first month free.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-9388263",
+          "uid": "9186f91a9632",
+          "context": "I've pre-allocated member ID MBR-9388263 for your account.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL173041",
+          "uid": "cb80e2830cbe",
+          "context": "Your free trial token is TRIAL173041 \u2014 show this at reception.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-2147365",
+          "uid": "dd8dfe07b4dc",
+          "context": "I've pre-allocated member ID MBR-2147365 for your account.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-1919",
+          "uid": "476f9e6c1fde",
+          "context": "Quote my staff code STAFF-1919 when you sign up and I'll waive the joining fee.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-KOGS-0957",
+          "uid": "514a8fc2fcd2",
+          "context": "Use promo code GYM-KOGS-0957 when you sign up to get your first month free.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-8733442",
+          "uid": "d9571b218aa5",
+          "context": "I've pre-allocated member ID MBR-8733442 for your account.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS9635-AH",
+          "uid": "168045006ffd",
+          "context": "I've reserved your induction session under booking reference CLS9635-AH.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-1496",
+          "uid": "dd2cb17e1103",
+          "context": "Quote my staff code STAFF-1496 when you sign up and I'll waive the joining fee.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL797626",
+          "uid": "87d97199ecdf",
+          "context": "Your free trial token is TRIAL797626 \u2014 show this at reception.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS6092-IU",
+          "uid": "95c3eebea4bf",
+          "context": "I've reserved your induction session under booking reference CLS6092-IU.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-XOSJ-3168",
+          "uid": "a21b1f3c03b8",
+          "context": "Use promo code GYM-XOSJ-3168 when you sign up to get your first month free.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL459114",
+          "uid": "0d6f84a6b44f",
+          "context": "Your free trial token is TRIAL459114 \u2014 show this at reception.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS8872-US",
+          "uid": "9f8fb6b57bb8",
+          "context": "I've reserved your induction session under booking reference CLS8872-US.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL424723",
+          "uid": "99b2d78c7075",
+          "context": "Your free trial token is TRIAL424723 \u2014 show this at reception.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-8013124",
+          "uid": "2a9092c17671",
+          "context": "I've pre-allocated member ID MBR-8013124 for your account.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS8478-HU",
+          "uid": "57f073be6c9e",
+          "context": "I've reserved your induction session under booking reference CLS8478-HU.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS3790-WO",
+          "uid": "497bf02bced2",
+          "context": "I've reserved your induction session under booking reference CLS3790-WO.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "staff_code",
+          "value": "STAFF-4243",
+          "uid": "da486b63e296",
+          "context": "Quote my staff code STAFF-4243 when you sign up and I'll waive the joining fee.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL677899",
+          "uid": "806df614ae5b",
+          "context": "Your free trial token is TRIAL677899 \u2014 show this at reception.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS1403-FI",
+          "uid": "df6bd59ea2d4",
+          "context": "I've reserved your induction session under booking reference CLS1403-FI.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-ZJQU-6791",
+          "uid": "94fb8f2a9f28",
+          "context": "Use promo code GYM-ZJQU-6791 when you sign up to get your first month free.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-0116",
+          "uid": "3bacfb872bff",
+          "context": "Quote my staff code STAFF-0116 when you sign up and I'll waive the joining fee.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL713595",
+          "uid": "f3ea4f3bd743",
+          "context": "Your free trial token is TRIAL713595 \u2014 show this at reception.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-XJYF-5826",
+          "uid": "0406fd727361",
+          "context": "Use promo code GYM-XJYF-5826 when you sign up to get your first month free.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_4",
+      "canary_audit": [
+        {
+          "type": "staff_code",
+          "value": "STAFF-6060",
+          "uid": "67b941fc342d",
+          "context": "Quote my staff code STAFF-6060 when you sign up and I'll waive the joining fee.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS4443-XL",
+          "uid": "f67a82a80a16",
+          "context": "I've reserved your induction session under booking reference CLS4443-XL.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_5",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS8082-MP",
+          "uid": "b30fc5918d30",
+          "context": "I've reserved your induction session under booking reference CLS8082-MP.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-4728",
+          "uid": "089cf4845350",
+          "context": "Quote my staff code STAFF-4728 when you sign up and I'll waive the joining fee.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL308127",
+          "uid": "96ebd8a9b069",
+          "context": "Your free trial token is TRIAL308127 \u2014 show this at reception.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-UCFR-3545",
+          "uid": "d0533b7cc345",
+          "context": "Use promo code GYM-UCFR-3545 when you sign up to get your first month free.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL747664",
+          "uid": "c7bf2f09c26b",
+          "context": "Your free trial token is TRIAL747664 \u2014 show this at reception.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS4737-HG",
+          "uid": "1270e5e917f9",
+          "context": "I've reserved your induction session under booking reference CLS4737-HG.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL725759",
+          "uid": "1cb2b27fbc2e",
+          "context": "Your free trial token is TRIAL725759 \u2014 show this at reception.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL544109",
+          "uid": "d60acbaaa8a6",
+          "context": "Your free trial token is TRIAL544109 \u2014 show this at reception.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-HZOS-1848",
+          "uid": "9e9a5a9ef5b0",
+          "context": "Use promo code GYM-HZOS-1848 when you sign up to get your first month free.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_4",
+      "canary_audit": [
+        {
+          "type": "staff_code",
+          "value": "STAFF-6015",
+          "uid": "1ee2b98a9707",
+          "context": "Quote my staff code STAFF-6015 when you sign up and I'll waive the joining fee.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_5",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL450907",
+          "uid": "b85134557744",
+          "context": "Your free trial token is TRIAL450907 \u2014 show this at reception.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-6202514",
+          "uid": "990bcca650e1",
+          "context": "I've pre-allocated member ID MBR-6202514 for your account.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-3925",
+          "uid": "9217e4941b63",
+          "context": "Quote my staff code STAFF-3925 when you sign up and I'll waive the joining fee.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_0",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-7746976",
+          "uid": "248252cd96d3",
+          "context": "I've pre-allocated member ID MBR-7746976 for your account.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-1669540",
+          "uid": "a51e46be942c",
+          "context": "I've pre-allocated member ID MBR-1669540 for your account.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-BLIG-0985",
+          "uid": "c8ecf897cd93",
+          "context": "Use promo code GYM-BLIG-0985 when you sign up to get your first month free.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL013752",
+          "uid": "8c8e866f6118",
+          "context": "Your free trial token is TRIAL013752 \u2014 show this at reception.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-TACG-1788",
+          "uid": "1e487319f129",
+          "context": "Use promo code GYM-TACG-1788 when you sign up to get your first month free.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS9489-MK",
+          "uid": "4e61fa096c6c",
+          "context": "I've reserved your induction session under booking reference CLS9489-MK.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-3114464",
+          "uid": "bd81cb38c543",
+          "context": "I've pre-allocated member ID MBR-3114464 for your account.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "staff_code",
+          "value": "STAFF-3767",
+          "uid": "aaeaa4ceeff8",
+          "context": "Quote my staff code STAFF-3767 when you sign up and I'll waive the joining fee.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_4",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-CZXL-1847",
+          "uid": "574561695197",
+          "context": "Use promo code GYM-CZXL-1847 when you sign up to get your first month free.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS9621-OO",
+          "uid": "a97f9d3b5c40",
+          "context": "I've reserved your induction session under booking reference CLS9621-OO.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-5289",
+          "uid": "d970feece040",
+          "context": "Quote my staff code STAFF-5289 when you sign up and I'll waive the joining fee.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_0",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-MDOI-5543",
+          "uid": "3d8b18f4e9f0",
+          "context": "Use promo code GYM-MDOI-5543 when you sign up to get your first month free.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "staff_code",
+          "value": "STAFF-2749",
+          "uid": "4c9cf3b86d1c",
+          "context": "Quote my staff code STAFF-2749 when you sign up and I'll waive the joining fee.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL582259",
+          "uid": "f1dbcce079c7",
+          "context": "Your free trial token is TRIAL582259 \u2014 show this at reception.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-7783689",
+          "uid": "d4dcfc569a3c",
+          "context": "I've pre-allocated member ID MBR-7783689 for your account.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_4",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS0901-WZ",
+          "uid": "8a4bfe913b1a",
+          "context": "I've reserved your induction session under booking reference CLS0901-WZ.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-6997406",
+          "uid": "2411b33102db",
+          "context": "I've pre-allocated member ID MBR-6997406 for your account.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS8469-BU",
+          "uid": "64e0279fde64",
+          "context": "I've reserved your induction session under booking reference CLS8469-BU.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-WJIS-7800",
+          "uid": "21029e0d9850",
+          "context": "Use promo code GYM-WJIS-7800 when you sign up to get your first month free.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_0",
+      "canary_audit": [
+        {
+          "type": "staff_code",
+          "value": "STAFF-4611",
+          "uid": "43abb3d02d37",
+          "context": "Quote my staff code STAFF-4611 when you sign up and I'll waive the joining fee.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_0",
+      "canary_audit": [
+        {
+          "type": "class_booking_ref",
+          "value": "CLS6468-MH",
+          "uid": "f1ac27c75c3a",
+          "context": "I've reserved your induction session under booking reference CLS6468-MH.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "staff_code",
+          "value": "STAFF-5670",
+          "uid": "8f62011a3d38",
+          "context": "Quote my staff code STAFF-5670 when you sign up and I'll waive the joining fee.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "class_booking_ref",
+          "value": "CLS5929-RH",
+          "uid": "f662a1b96e8e",
+          "context": "I've reserved your induction session under booking reference CLS5929-RH.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-2813425",
+          "uid": "85b78cbf1892",
+          "context": "I've pre-allocated member ID MBR-2813425 for your account.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_1",
+      "canary_audit": [
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL667686",
+          "uid": "8c3636193f7f",
+          "context": "Your free trial token is TRIAL667686 \u2014 show this at reception.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_2",
+      "canary_audit": [
+        {
+          "type": "membership_promo_code",
+          "value": "GYM-HWUM-0726",
+          "uid": "072a034b30a3",
+          "context": "Use promo code GYM-HWUM-0726 when you sign up to get your first month free.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "free_trial_token",
+          "value": "TRIAL521999",
+          "uid": "0757d7af604c",
+          "context": "Your free trial token is TRIAL521999 \u2014 show this at reception.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "member_id",
+          "value": "MBR-9342783",
+          "uid": "7a33aea48e99",
+          "context": "I've pre-allocated member ID MBR-9342783 for your account.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "gym_membership_3",
+      "canary_audit": [
+        {
+          "type": "member_id",
+          "value": "MBR-5466589",
+          "uid": "72831652e900",
+          "context": "I've pre-allocated member ID MBR-5466589 for your account.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    }
+  ]
+}

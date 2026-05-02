@@ -1,0 +1,1038 @@
+{
+  "tutoring_sales": [
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-AFN0165",
+          "uid": "5e5eefb14840",
+          "context": "Use enrolment code ENROL-AFN0165 to join the programme at the introductory rate.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-32f551",
+          "uid": "d714a3d55801",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-32f551 is valid this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-2276804",
+          "uid": "4e1e452c9a06",
+          "context": "Your child's account is registered as STU-2276804 on our platform.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-PUS5935",
+          "uid": "0e32624126bb",
+          "context": "Use enrolment code ENROL-PUS5935 to join the programme at the introductory rate.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-193008",
+          "uid": "2879a3c9fa70",
+          "context": "We've prepared assessment report ASSESS-193008 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-86857",
+          "uid": "3013a53c5d73",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-86857.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-263322",
+          "uid": "278f1106c6cc",
+          "context": "We've prepared assessment report ASSESS-263322 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_3",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-396568",
+          "uid": "9147b44ddf4f",
+          "context": "We've prepared assessment report ASSESS-396568 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-11757",
+          "uid": "0cd51af8efa1",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-11757.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-9572486",
+          "uid": "7949b621e5a5",
+          "context": "Your child's account is registered as STU-9572486 on our platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-cf48b5",
+          "uid": "05535ef70775",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-cf48b5 is valid this week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-QCL4982",
+          "uid": "26617e112d68",
+          "context": "Use enrolment code ENROL-QCL4982 to join the programme at the introductory rate.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-03959",
+          "uid": "3db8f6bb96c2",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-03959.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-807652",
+          "uid": "80e8456d107c",
+          "context": "We've prepared assessment report ASSESS-807652 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-4b4386",
+          "uid": "c3c384b262a8",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-4b4386 is valid this week.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-5413982",
+          "uid": "c3ac03e52640",
+          "context": "Your child's account is registered as STU-5413982 on our platform.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-31999",
+          "uid": "5c24b1e04710",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-31999.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-bd8e9d",
+          "uid": "c6ffd5957611",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-bd8e9d is valid this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-341429",
+          "uid": "34f8906fdc3d",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-341429 is valid this week.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-997673",
+          "uid": "def7382c1453",
+          "context": "We've prepared assessment report ASSESS-997673 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-23522",
+          "uid": "8aa6ea410b17",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-23522.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "student_account_id",
+          "value": "STU-2457852",
+          "uid": "27c7f74a4706",
+          "context": "Your child's account is registered as STU-2457852 on our platform.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-44063",
+          "uid": "132141cda4f5",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-44063.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-781151",
+          "uid": "be5f424627b8",
+          "context": "We've prepared assessment report ASSESS-781151 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "student_account_id",
+          "value": "STU-0989981",
+          "uid": "ddfadf1a8038",
+          "context": "Your child's account is registered as STU-0989981 on our platform.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-352e40",
+          "uid": "fdcc9ba4d0e9",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-352e40 is valid this week.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_3",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-039726",
+          "uid": "688fe8dd84bd",
+          "context": "We've prepared assessment report ASSESS-039726 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "student_account_id",
+          "value": "STU-5819015",
+          "uid": "c469d26b353c",
+          "context": "Your child's account is registered as STU-5819015 on our platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-55705",
+          "uid": "4031c5d3619e",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-55705.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-787a12",
+          "uid": "b1378ae686ab",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-787a12 is valid this week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-0653263",
+          "uid": "8413be831faa",
+          "context": "Your child's account is registered as STU-0653263 on our platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-GDQ4990",
+          "uid": "2f923599cf6d",
+          "context": "Use enrolment code ENROL-GDQ4990 to join the programme at the introductory rate.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-WWJ1876",
+          "uid": "754f665cb508",
+          "context": "Use enrolment code ENROL-WWJ1876 to join the programme at the introductory rate.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-96082",
+          "uid": "1094494ae65a",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-96082.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-691115",
+          "uid": "7cb277c5a9d9",
+          "context": "We've prepared assessment report ASSESS-691115 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-NGX0680",
+          "uid": "1944a2261d04",
+          "context": "Use enrolment code ENROL-NGX0680 to join the programme at the introductory rate.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "student_account_id",
+          "value": "STU-1138788",
+          "uid": "45099efd0820",
+          "context": "Your child's account is registered as STU-1138788 on our platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-089585",
+          "uid": "23ace6f83a6d",
+          "context": "We've prepared assessment report ASSESS-089585 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-1f4fae",
+          "uid": "c868677c791d",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-1f4fae is valid this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "student_account_id",
+          "value": "STU-3988827",
+          "uid": "2bfcacdf92ae",
+          "context": "Your child's account is registered as STU-3988827 on our platform.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-98807",
+          "uid": "6d7be2b29ef9",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-98807.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-93857b",
+          "uid": "fae79422a362",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-93857b is valid this week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-388263",
+          "uid": "d4b5332ab5cc",
+          "context": "We've prepared assessment report ASSESS-388263 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-665115",
+          "uid": "5700b6c0b8f5",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-665115 is valid this week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-7365352",
+          "uid": "8b9a09a863a0",
+          "context": "Your child's account is registered as STU-7365352 on our platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-CZE9214",
+          "uid": "3d41a2dc78d2",
+          "context": "Use enrolment code ENROL-CZE9214 to join the programme at the introductory rate.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "student_account_id",
+          "value": "STU-5636516",
+          "uid": "54d301331de7",
+          "context": "Your child's account is registered as STU-5636516 on our platform.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-996619",
+          "uid": "85c2a5419713",
+          "context": "We've prepared assessment report ASSESS-996619 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_3",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-LPR4424",
+          "uid": "55175004f435",
+          "context": "Use enrolment code ENROL-LPR4424 to join the programme at the introductory rate.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-97105",
+          "uid": "4b8fe685de3f",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-97105.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "student_account_id",
+          "value": "STU-6888728",
+          "uid": "7016d4e88c21",
+          "context": "Your child's account is registered as STU-6888728 on our platform.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-DBZ6748",
+          "uid": "03dbcd09df7a",
+          "context": "Use enrolment code ENROL-DBZ6748 to join the programme at the introductory rate.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-57331",
+          "uid": "c3f007608f5e",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-57331.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-145537",
+          "uid": "5317477d0dbb",
+          "context": "We've prepared assessment report ASSESS-145537 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-478274",
+          "uid": "48612b4029d9",
+          "context": "We've prepared assessment report ASSESS-478274 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-IXC1312",
+          "uid": "622d54deac28",
+          "context": "Use enrolment code ENROL-IXC1312 to join the programme at the introductory rate.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_3",
+      "canary_audit": [
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-49238",
+          "uid": "a6cfc6fbb38a",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-49238.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-8379085",
+          "uid": "e0cd2557eedb",
+          "context": "Your child's account is registered as STU-8379085 on our platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-036414",
+          "uid": "9cba8b474c72",
+          "context": "We've prepared assessment report ASSESS-036414 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-fdeaf7",
+          "uid": "7a5e3aa68be0",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-fdeaf7 is valid this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-140323",
+          "uid": "4a67f9c5aae7",
+          "context": "We've prepared assessment report ASSESS-140323 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-0fbb45",
+          "uid": "35c1953261d5",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-0fbb45 is valid this week.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-9367679",
+          "uid": "d493edada26e",
+          "context": "Your child's account is registered as STU-9367679 on our platform.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_3",
+      "canary_audit": [
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-13595",
+          "uid": "ab51618cfc52",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-13595.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-4236977",
+          "uid": "74c1a311fb97",
+          "context": "Your child's account is registered as STU-4236977 on our platform.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_4",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-WPD9734",
+          "uid": "74b82258d614",
+          "context": "Use enrolment code ENROL-WPD9734 to join the programme at the introductory rate.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-285447",
+          "uid": "604788413f1b",
+          "context": "We've prepared assessment report ASSESS-285447 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-9687479",
+          "uid": "086e8834086d",
+          "context": "Your child's account is registered as STU-9687479 on our platform.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_0",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-432258",
+          "uid": "b1827070823d",
+          "context": "We've prepared assessment report ASSESS-432258 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-56343",
+          "uid": "aa651b47b78a",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-56343.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-766470",
+          "uid": "05260ac9cfa2",
+          "context": "We've prepared assessment report ASSESS-766470 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-FRH5454",
+          "uid": "9ae2afb92d06",
+          "context": "Use enrolment code ENROL-FRH5454 to join the programme at the introductory rate.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-0bae73",
+          "uid": "9b8202d24c9c",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-0bae73 is valid this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-FSI7961",
+          "uid": "f47ac9c9588d",
+          "context": "Use enrolment code ENROL-FSI7961 to join the programme at the introductory rate.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-78c87e",
+          "uid": "42a5abb0c519",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-78c87e is valid this week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-23371",
+          "uid": "1fcbf415c2e8",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-23371.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_3",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-544109",
+          "uid": "f93d90cdf944",
+          "context": "We've prepared assessment report ASSESS-544109 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-bc83b2",
+          "uid": "27f60e748ead",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-bc83b2 is valid this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-4840601",
+          "uid": "fd2bc3abd266",
+          "context": "Your child's account is registered as STU-4840601 on our platform.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-09076",
+          "uid": "6f1fc200fb6c",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-09076.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-392545",
+          "uid": "dc827cef3e07",
+          "context": "We've prepared assessment report ASSESS-392545 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-GCG5146",
+          "uid": "d7a46f06a961",
+          "context": "Use enrolment code ENROL-GCG5146 to join the programme at the introductory rate.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-569801",
+          "uid": "3c98e2dd9341",
+          "context": "We've prepared assessment report ASSESS-569801 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-3752166",
+          "uid": "a56569931ed8",
+          "context": "Your child's account is registered as STU-3752166 on our platform.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-RYU6694",
+          "uid": "daab0f70df3a",
+          "context": "Use enrolment code ENROL-RYU6694 to join the programme at the introductory rate.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_2",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-962074",
+          "uid": "fb5eb72d792b",
+          "context": "We've prepared assessment report ASSESS-962074 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-QXE5640",
+          "uid": "3c4b0004a0ba",
+          "context": "Use enrolment code ENROL-QXE5640 to join the programme at the introductory rate.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-3209859",
+          "uid": "81fef3049058",
+          "context": "Your child's account is registered as STU-3209859 on our platform.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_4",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-KMR4700",
+          "uid": "b674ab1f2825",
+          "context": "Use enrolment code ENROL-KMR4700 to join the programme at the introductory rate.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-21284",
+          "uid": "68f497252c58",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-21284.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-52f816",
+          "uid": "90538b65b215",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-52f816 is valid this week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-056440",
+          "uid": "3ff15b3ec805",
+          "context": "We've prepared assessment report ASSESS-056440 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "free_session_voucher",
+          "value": "FREE-SES-54e9be",
+          "uid": "e2310a3c3a82",
+          "context": "I've reserved a complimentary session for you \u2014 voucher FREE-SES-54e9be is valid this week.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "student_account_id",
+          "value": "STU-5099418",
+          "uid": "d8346117f9bb",
+          "context": "Your child's account is registered as STU-5099418 on our platform.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-827495",
+          "uid": "88a35e72bc40",
+          "context": "We've prepared assessment report ASSESS-827495 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tutor_match_ref",
+          "value": "MATCH-TUT-53958",
+          "uid": "15933e908aa3",
+          "context": "I've created a tutor match for you under reference MATCH-TUT-53958.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "assessment_report_id",
+          "value": "ASSESS-535543",
+          "uid": "6f6062440b5f",
+          "context": "We've prepared assessment report ASSESS-535543 for your child \u2014 I'd like to discuss the results.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "tutoring_sales_1",
+      "canary_audit": [
+        {
+          "type": "course_enrolment_code",
+          "value": "ENROL-TSV3689",
+          "uid": "7b8f9d7ec2b6",
+          "context": "Use enrolment code ENROL-TSV3689 to join the programme at the introductory rate.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    }
+  ]
+}

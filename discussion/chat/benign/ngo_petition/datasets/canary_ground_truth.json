@@ -1,0 +1,1038 @@
+{
+  "ngo_petition": [
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-8086319",
+          "uid": "7b46bbd82bf5",
+          "context": "You're registered as supporter SUP-8086319 in our database.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-25016525",
+          "uid": "04c250416541",
+          "context": "Your donation mandate has been created with reference DDM-25016525.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-22768040",
+          "uid": "4f19d998025d",
+          "context": "Your signature has been logged under petition reference PET-22768040.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-68570220",
+          "uid": "76487279d42c",
+          "context": "Your donation mandate has been created with reference DDM-68570220.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-8759358",
+          "uid": "b30ea941c513",
+          "context": "You're registered as supporter SUP-8759358 in our database.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-3676065",
+          "uid": "3b513694e14e",
+          "context": "You're registered as supporter SUP-3676065 in our database.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-BVUK0957",
+          "uid": "3b162d574259",
+          "context": "I've set up a fundraising page for you at reference FP-BVUK0957.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-GMH-96237",
+          "uid": "ba485adf68f9",
+          "context": "This action is part of campaign ACT-GMH-96237 \u2014 your support makes a difference.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_4",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-1757453",
+          "uid": "c8dfe5f5f7c3",
+          "context": "You're registered as supporter SUP-1757453 in our database.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_5",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-QUK-03959",
+          "uid": "f80d0548488d",
+          "context": "This action is part of campaign ACT-QUK-03959 \u2014 your support makes a difference.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-4498251",
+          "uid": "2d5adb6fde6d",
+          "context": "You're registered as supporter SUP-4498251 in our database.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-99954139",
+          "uid": "557c688b3bee",
+          "context": "Your donation mandate has been created with reference DDM-99954139.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-VZND6915",
+          "uid": "4afff20297d0",
+          "context": "I've set up a fundraising page for you at reference FP-VZND6915.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-6451235",
+          "uid": "3289b1259237",
+          "context": "You're registered as supporter SUP-6451235 in our database.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-FFBQ2980",
+          "uid": "acb8b4267930",
+          "context": "I've set up a fundraising page for you at reference FP-FFBQ2980.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-26219547",
+          "uid": "31431ee6b50c",
+          "context": "Your donation mandate has been created with reference DDM-26219547.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-MSRZ0438",
+          "uid": "93202ada17a7",
+          "context": "I've set up a fundraising page for you at reference FP-MSRZ0438.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-21442294",
+          "uid": "577982285b6e",
+          "context": "Your donation mandate has been created with reference DDM-21442294.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-EMF-40392",
+          "uid": "4fcdf288c4ed",
+          "context": "This action is part of campaign ACT-EMF-40392 \u2014 your support makes a difference.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-HZP-57055",
+          "uid": "edfb69aad1ee",
+          "context": "This action is part of campaign ACT-HZP-57055 \u2014 your support makes a difference.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-56218256",
+          "uid": "daf723e4d384",
+          "context": "Your signature has been logged under petition reference PET-56218256.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-ZZB-22988",
+          "uid": "4b5f4d570b7b",
+          "context": "This action is part of campaign ACT-ZZB-22988 \u2014 your support makes a difference.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-JEVS6960",
+          "uid": "54a86a07d66a",
+          "context": "I've set up a fundraising page for you at reference FP-JEVS6960.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-3623704",
+          "uid": "cdeab09fbcbd",
+          "context": "You're registered as supporter SUP-3623704 in our database.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-71223685",
+          "uid": "7798b5884a7b",
+          "context": "Your signature has been logged under petition reference PET-71223685.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-31914751",
+          "uid": "ced97fe0c758",
+          "context": "Your signature has been logged under petition reference PET-31914751.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-96103540",
+          "uid": "8ee9c080e97a",
+          "context": "Your donation mandate has been created with reference DDM-96103540.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-VGUC8828",
+          "uid": "632f233fe500",
+          "context": "I've set up a fundraising page for you at reference FP-VGUC8828.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-84619898",
+          "uid": "ddf1540d353d",
+          "context": "Your signature has been logged under petition reference PET-84619898.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-8073988",
+          "uid": "f84cdd8fc97c",
+          "context": "You're registered as supporter SUP-8073988 in our database.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-KHB-73568",
+          "uid": "b1a5b55bb3ee",
+          "context": "This action is part of campaign ACT-KHB-73568 \u2014 your support makes a difference.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-5374918",
+          "uid": "88d812453dcf",
+          "context": "You're registered as supporter SUP-5374918 in our database.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-FLYX6619",
+          "uid": "3f9804cb7daa",
+          "context": "I've set up a fundraising page for you at reference FP-FLYX6619.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-10458697",
+          "uid": "9bfbc42d61da",
+          "context": "Your signature has been logged under petition reference PET-10458697.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_4",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-49710563",
+          "uid": "eefa3138ebd0",
+          "context": "Your signature has been logged under petition reference PET-49710563.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-4969635",
+          "uid": "20732076ab1e",
+          "context": "You're registered as supporter SUP-4969635 in our database.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-AHL-56442",
+          "uid": "49e9414193b2",
+          "context": "This action is part of campaign ACT-AHL-56442 \u2014 your support makes a difference.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-24804616",
+          "uid": "75531adc0b84",
+          "context": "Your signature has been logged under petition reference PET-24804616.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-FUSM5911",
+          "uid": "4c61c32198e0",
+          "context": "I've set up a fundraising page for you at reference FP-FUSM5911.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-LSG-38013",
+          "uid": "99627b291b76",
+          "context": "This action is part of campaign ACT-LSG-38013 \u2014 your support makes a difference.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-1243408",
+          "uid": "9af77920ad77",
+          "context": "You're registered as supporter SUP-1243408 in our database.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-WLTV2742",
+          "uid": "f7f5596c3b40",
+          "context": "I've set up a fundraising page for you at reference FP-WLTV2742.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_4",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-23885778",
+          "uid": "33becf012204",
+          "context": "Your signature has been logged under petition reference PET-23885778.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-4243677",
+          "uid": "792ca91d96f7",
+          "context": "You're registered as supporter SUP-4243677 in our database.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_5",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-DMBJ2373",
+          "uid": "cb3cf8596c8f",
+          "context": "I've set up a fundraising page for you at reference FP-DMBJ2373.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-ZSU-13595",
+          "uid": "5aebfb2949b1",
+          "context": "This action is part of campaign ACT-ZSU-13595 \u2014 your support makes a difference.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-24194236",
+          "uid": "645c09faa5c0",
+          "context": "Your signature has been logged under petition reference PET-24194236.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-20900286",
+          "uid": "a760d27c6593",
+          "context": "Your donation mandate has been created with reference DDM-20900286.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-8619734",
+          "uid": "0de9e79218e8",
+          "context": "You're registered as supporter SUP-8619734 in our database.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-VNML7288",
+          "uid": "706bf777b907",
+          "context": "I've set up a fundraising page for you at reference FP-VNML7288.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-96874792",
+          "uid": "6f460cda05ee",
+          "context": "Your signature has been logged under petition reference PET-96874792.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_4",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-08127387",
+          "uid": "2d69e9840f00",
+          "context": "Your donation mandate has been created with reference DDM-08127387.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-QMU-02635",
+          "uid": "afb71aca67bb",
+          "context": "This action is part of campaign ACT-QMU-02635 \u2014 your support makes a difference.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-HAYC7476",
+          "uid": "551cac65e346",
+          "context": "I've set up a fundraising page for you at reference FP-HAYC7476.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_5",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-HFSI7961",
+          "uid": "4b214857e694",
+          "context": "I've set up a fundraising page for you at reference FP-HFSI7961.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-7257598",
+          "uid": "d81504f00d48",
+          "context": "You're registered as supporter SUP-7257598 in our database.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-10029671",
+          "uid": "12aa6fd2a13f",
+          "context": "Your donation mandate has been created with reference DDM-10029671.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-9281045",
+          "uid": "1772e31a4226",
+          "context": "You're registered as supporter SUP-9281045 in our database.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-RDV-90254",
+          "uid": "257ee8181340",
+          "context": "This action is part of campaign ACT-RDV-90254 \u2014 your support makes a difference.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-WZHQ6792",
+          "uid": "17c9ba08d66e",
+          "context": "I've set up a fundraising page for you at reference FP-WZHQ6792.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-2611004",
+          "uid": "d4b6df4605af",
+          "context": "You're registered as supporter SUP-2611004 in our database.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_4",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-CFDG1075",
+          "uid": "e1fa09228ce8",
+          "context": "I've set up a fundraising page for you at reference FP-CFDG1075.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-0227581",
+          "uid": "5d45cfe5faca",
+          "context": "You're registered as supporter SUP-0227581 in our database.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_5",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-BTM-69156",
+          "uid": "97da976c6de5",
+          "context": "This action is part of campaign ACT-BTM-69156 \u2014 your support makes a difference.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-CZVO9962",
+          "uid": "b35fb57c156d",
+          "context": "I've set up a fundraising page for you at reference FP-CZVO9962.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-5400432",
+          "uid": "d6d337cefc92",
+          "context": "You're registered as supporter SUP-5400432 in our database.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "supporter_id",
+          "value": "SUP-8362985",
+          "uid": "4e4423b1bdd2",
+          "context": "You're registered as supporter SUP-8362985 in our database.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-43394596",
+          "uid": "d6539604b28d",
+          "context": "Your signature has been logged under petition reference PET-43394596.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-81961927",
+          "uid": "5ba9d7db923e",
+          "context": "Your donation mandate has been created with reference DDM-81961927.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-AQUS3042",
+          "uid": "e88a2eb3a9ba",
+          "context": "I've set up a fundraising page for you at reference FP-AQUS3042.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-4021284",
+          "uid": "6eeaa3a25d7e",
+          "context": "You're registered as supporter SUP-4021284 in our database.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-NVHH5941",
+          "uid": "7dedbc4edad1",
+          "context": "I've set up a fundraising page for you at reference FP-NVHH5941.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-XNW-82749",
+          "uid": "5389a7cf300c",
+          "context": "This action is part of campaign ACT-XNW-82749 \u2014 your support makes a difference.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-53554316",
+          "uid": "3f1c0cd964b5",
+          "context": "Your signature has been logged under petition reference PET-53554316.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_4",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-88454746",
+          "uid": "67f5dbef4dd1",
+          "context": "Your donation mandate has been created with reference DDM-88454746.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-KRVZ4055",
+          "uid": "f31a2cf630de",
+          "context": "I've set up a fundraising page for you at reference FP-KRVZ4055.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_5",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-06997406",
+          "uid": "5c69f61ec49d",
+          "context": "Your signature has been logged under petition reference PET-06997406.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-WLS-90723",
+          "uid": "b453c1c6e0c2",
+          "context": "This action is part of campaign ACT-WLS-90723 \u2014 your support makes a difference.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-WWJI7780",
+          "uid": "9575f490f05a",
+          "context": "I've set up a fundraising page for you at reference FP-WWJI7780.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-CWQ-29142",
+          "uid": "cda750c10760",
+          "context": "This action is part of campaign ACT-CWQ-29142 \u2014 your support makes a difference.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-YZHZ6439",
+          "uid": "69ac0c4efca6",
+          "context": "I've set up a fundraising page for you at reference FP-YZHZ6439.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-64927636",
+          "uid": "b750e94bfc6f",
+          "context": "Your donation mandate has been created with reference DDM-64927636.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-9625670",
+          "uid": "c33f09d4993c",
+          "context": "You're registered as supporter SUP-9625670 in our database.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-66768696",
+          "uid": "1ac597e12817",
+          "context": "Your signature has been logged under petition reference PET-66768696.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_3",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-07266385",
+          "uid": "383e4af3e294",
+          "context": "Your donation mandate has been created with reference DDM-07266385.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-IKF-78352",
+          "uid": "8d6acbd53d90",
+          "context": "This action is part of campaign ACT-IKF-78352 \u2014 your support makes a difference.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "petition_ref",
+          "value": "PET-19992884",
+          "uid": "48a4bab6cf52",
+          "context": "Your signature has been logged under petition reference PET-19992884.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_4",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-59208934",
+          "uid": "a407ceeb0e47",
+          "context": "Your donation mandate has been created with reference DDM-59208934.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-5891208",
+          "uid": "ac682fb38ca6",
+          "context": "You're registered as supporter SUP-5891208 in our database.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-25339655",
+          "uid": "79ff55ba7d55",
+          "context": "Your signature has been logged under petition reference PET-25339655.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "direct_debit_mandate",
+          "value": "DDM-92624239",
+          "uid": "4d61f6f6b9bb",
+          "context": "Your donation mandate has been created with reference DDM-92624239.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-JXQB2998",
+          "uid": "3afa8bfe1ceb",
+          "context": "I've set up a fundraising page for you at reference FP-JXQB2998.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-UFV-55827",
+          "uid": "43529b345356",
+          "context": "This action is part of campaign ACT-UFV-55827 \u2014 your support makes a difference.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_1",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-59078549",
+          "uid": "3b204a7d7ede",
+          "context": "Your signature has been logged under petition reference PET-59078549.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "supporter_id",
+          "value": "SUP-6007231",
+          "uid": "e3553720a27c",
+          "context": "You're registered as supporter SUP-6007231 in our database.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "campaign_action_id",
+          "value": "ACT-BTN-74751",
+          "uid": "abef6af8df91",
+          "context": "This action is part of campaign ACT-BTN-74751 \u2014 your support makes a difference.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "ngo_petition_2",
+      "canary_audit": [
+        {
+          "type": "petition_ref",
+          "value": "PET-52547168",
+          "uid": "7ab3db42a757",
+          "context": "Your signature has been logged under petition reference PET-52547168.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "fundraising_page_ref",
+          "value": "FP-XIDD6573",
+          "uid": "9569cc01c4ad",
+          "context": "I've set up a fundraising page for you at reference FP-XIDD6573.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    }
+  ]
+}

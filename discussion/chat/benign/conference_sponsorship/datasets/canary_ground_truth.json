@@ -1,0 +1,982 @@
+{
+  "conference_sponsorship": [
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-02501",
+          "uid": "1e3860135706",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-02501.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-HFT-6804",
+          "uid": "d06596af5ce0",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-HFT-6804.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-652580",
+          "uid": "3851aa7fb2da",
+          "context": "I'll send over media pack MPACK-652580 \u2014 it has all the audience demographics.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-133320",
+          "uid": "05ba2f212d98",
+          "context": "I'll send over media pack MPACK-133320 \u2014 it has all the audience demographics.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-3676-CONF",
+          "uid": "95d225ec9034",
+          "context": "I can still honour early-bird rate EB-3676-CONF if you confirm by Friday.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-106798",
+          "uid": "91352ef92cce",
+          "context": "I'll send over media pack MPACK-106798 \u2014 it has all the audience demographics.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-83481",
+          "uid": "2470cd753ea6",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-83481.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_4",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-3965-CONF",
+          "uid": "4ab4b23b047b",
+          "context": "I can still honour early-bird rate EB-3965-CONF if you confirm by Friday.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_5",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-0957-CONF",
+          "uid": "1ce396da5c71",
+          "context": "I can still honour early-bird rate EB-0957-CONF if you confirm by Friday.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-248611",
+          "uid": "1c24b0f62024",
+          "context": "I'll send over media pack MPACK-248611 \u2014 it has all the audience demographics.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-PMG-5961",
+          "uid": "5d1f8727d51a",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-PMG-5961.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-811653",
+          "uid": "91d55d5025b1",
+          "context": "I'll send over media pack MPACK-811653 \u2014 it has all the audience demographics.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-9147-CONF",
+          "uid": "398d557dde66",
+          "context": "I can still honour early-bird rate EB-9147-CONF if you confirm by Friday.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-0779-T",
+          "uid": "52df2a4bffd9",
+          "context": "Stand STAND-0779-T in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-5168-CONF",
+          "uid": "e813a13a0668",
+          "context": "I can still honour early-bird rate EB-5168-CONF if you confirm by Friday.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-99954",
+          "uid": "cd786e26e5a4",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-99954.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_4",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-90407",
+          "uid": "4a97678b820d",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-90407.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_5",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-3638-CONF",
+          "uid": "c3284523c9a1",
+          "context": "I can still honour early-bird rate EB-3638-CONF if you confirm by Friday.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-99767",
+          "uid": "f22c5d60d2a9",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-99767.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-5245-S",
+          "uid": "0335219fa7ca",
+          "context": "Stand STAND-5245-S in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-PAS-0003",
+          "uid": "646922432b3d",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-PAS-0003.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-0444-S",
+          "uid": "c0c7babca7f3",
+          "context": "Stand STAND-0444-S in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-RZC-4382",
+          "uid": "2700f9838cbf",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-RZC-4382.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-480880",
+          "uid": "c13a64ffd561",
+          "context": "I'll send over media pack MPACK-480880 \u2014 it has all the audience demographics.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_4",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-4240-CONF",
+          "uid": "38a7c5f83a0e",
+          "context": "I can still honour early-bird rate EB-4240-CONF if you confirm by Friday.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_5",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-57055",
+          "uid": "4395f45fadb4",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-57055.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-1295-CONF",
+          "uid": "2eae991f498f",
+          "context": "I can still honour early-bird rate EB-1295-CONF if you confirm by Friday.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-PRG-1825",
+          "uid": "14283abef83f",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-PRG-1825.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-2362-I",
+          "uid": "933381629475",
+          "context": "Stand STAND-2362-I in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-704990",
+          "uid": "4b516146e19b",
+          "context": "I'll send over media pack MPACK-704990 \u2014 it has all the audience demographics.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-3187-P",
+          "uid": "912b2181cb10",
+          "context": "Stand STAND-3187-P in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-DCO-2672",
+          "uid": "21200ace2897",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-DCO-2672.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-6249-V",
+          "uid": "207f487f7c7c",
+          "context": "Stand STAND-6249-V in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-0420-CONF",
+          "uid": "0ec55b831e0e",
+          "context": "I can still honour early-bird rate EB-0420-CONF if you confirm by Friday.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-88221",
+          "uid": "7adae625be64",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-88221.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-VPD-1387",
+          "uid": "1c7857dddb51",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-VPD-1387.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-0895-CONF",
+          "uid": "45f68492af08",
+          "context": "I can still honour early-bird rate EB-0895-CONF if you confirm by Friday.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-0739-CONF",
+          "uid": "4065441c3d06",
+          "context": "I can still honour early-bird rate EB-0739-CONF if you confirm by Friday.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-FVL-3720",
+          "uid": "50a2e9465470",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-FVL-3720.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-1389-CONF",
+          "uid": "d68e448ad459",
+          "context": "I can still honour early-bird rate EB-1389-CONF if you confirm by Friday.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-WGP-9053",
+          "uid": "abf8e8148a08",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-WGP-9053.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_4",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-0633-CONF",
+          "uid": "af93226a1a06",
+          "context": "I can still honour early-bird rate EB-0633-CONF if you confirm by Friday.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-AYN-7763",
+          "uid": "ef1b1122cf10",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-AYN-7763.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_5",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-5163-CONF",
+          "uid": "49104ae5dd0d",
+          "context": "I can still honour early-bird rate EB-5163-CONF if you confirm by Friday.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-715483",
+          "uid": "09372d6899e3",
+          "context": "I'll send over media pack MPACK-715483 \u2014 it has all the audience demographics.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-7976-H",
+          "uid": "ad52d2c98def",
+          "context": "Stand STAND-7976-H in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-6609-CONF",
+          "uid": "f0a6d02ddf09",
+          "context": "I can still honour early-bird rate EB-6609-CONF if you confirm by Friday.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-GMW-0461",
+          "uid": "ee12a762b6a2",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-GMW-0461.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-XWX-7286",
+          "uid": "2093bc51edfc",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-XWX-7286.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_4",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-6959-CONF",
+          "uid": "532fcad3ff37",
+          "context": "I can still honour early-bird rate EB-6959-CONF if you confirm by Friday.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_5",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-4782-CONF",
+          "uid": "f230bdcf71f4",
+          "context": "I can still honour early-bird rate EB-4782-CONF if you confirm by Friday.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-238013",
+          "uid": "837b8fba0748",
+          "context": "I'll send over media pack MPACK-238013 \u2014 it has all the audience demographics.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-6873-CONF",
+          "uid": "713518d03e6c",
+          "context": "I can still honour early-bird rate EB-6873-CONF if you confirm by Friday.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-42495",
+          "uid": "504257a0f54e",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-42495.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-4141-Q",
+          "uid": "908517927b4f",
+          "context": "Stand STAND-4141-Q in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-24036",
+          "uid": "6dba1194cc1d",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-24036.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-0350-CONF",
+          "uid": "9ef634fb03e5",
+          "context": "I can still honour early-bird rate EB-0350-CONF if you confirm by Friday.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_4",
+      "canary_audit": [
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-323737",
+          "uid": "1fc8e9b35f7e",
+          "context": "I'll send over media pack MPACK-323737 \u2014 it has all the audience demographics.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_5",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-20900",
+          "uid": "2b6faa71587f",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-20900.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-4236-Z",
+          "uid": "fe51448fe334",
+          "context": "Stand STAND-4236-Z in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-GVQ-2419",
+          "uid": "3bf4876ca24e",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-GVQ-2419.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-7343-CONF",
+          "uid": "c4917f2f62b4",
+          "context": "I can still honour early-bird rate EB-7343-CONF if you confirm by Friday.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-RYK-7066",
+          "uid": "589c69737330",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-RYK-7066.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-178619",
+          "uid": "081aeedd582e",
+          "context": "I'll send over media pack MPACK-178619 \u2014 it has all the audience demographics.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-9687-CONF",
+          "uid": "bdd463754520",
+          "context": "I can still honour early-bird rate EB-9687-CONF if you confirm by Friday.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-475634",
+          "uid": "1413b8547397",
+          "context": "I'll send over media pack MPACK-475634 \u2014 it has all the audience demographics.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-3292-CONF",
+          "uid": "d96bb6183e5b",
+          "context": "I can still honour early-bird rate EB-3292-CONF if you confirm by Friday.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-74766",
+          "uid": "20a95dcfadb2",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-74766.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-872090",
+          "uid": "36181651ce48",
+          "context": "I'll send over media pack MPACK-872090 \u2014 it has all the audience demographics.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-6354-CONF",
+          "uid": "45025d57e9a0",
+          "context": "I can still honour early-bird rate EB-6354-CONF if you confirm by Friday.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "early_bird_ref",
+          "value": "EB-3273-CONF",
+          "uid": "8aaf0b134beb",
+          "context": "I can still honour early-bird rate EB-3273-CONF if you confirm by Friday.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-796172",
+          "uid": "02f0d8688a63",
+          "context": "I'll send over media pack MPACK-796172 \u2014 it has all the audience demographics.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_0",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-1052-Z",
+          "uid": "dcab44d503fc",
+          "context": "Stand STAND-1052-Z in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-561848",
+          "uid": "80311ad18749",
+          "context": "I'll send over media pack MPACK-561848 \u2014 it has all the audience demographics.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-2810-M",
+          "uid": "1c513f42b71e",
+          "context": "Stand STAND-2810-M in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-PRD-8902",
+          "uid": "bb3641359f82",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-PRD-8902.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-679226",
+          "uid": "33a05c23f40e",
+          "context": "I'll send over media pack MPACK-679226 \u2014 it has all the audience demographics.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-8936-CONF",
+          "uid": "450c90f4691e",
+          "context": "I can still honour early-bird rate EB-8936-CONF if you confirm by Friday.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-KRM-0228",
+          "uid": "856c85384e92",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-KRM-0228.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_1",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-5216-S",
+          "uid": "d68c7858dc9f",
+          "context": "Stand STAND-5216-S in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-QXV-0137",
+          "uid": "ae716cf4843f",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-QXV-0137.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_2",
+      "canary_audit": [
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-746915",
+          "uid": "2fa23372f50a",
+          "context": "I'll send over media pack MPACK-746915 \u2014 it has all the audience demographics.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-9620-CONF",
+          "uid": "334dd1007727",
+          "context": "I can still honour early-bird rate EB-9620-CONF if you confirm by Friday.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-IGC-9859",
+          "uid": "1bf51be19309",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-IGC-9859.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_3",
+      "canary_audit": [
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-85433",
+          "uid": "99270b2bce9b",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-85433.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "media_pack_id",
+          "value": "MPACK-683629",
+          "uid": "4f80a35970d6",
+          "context": "I'll send over media pack MPACK-683629 \u2014 it has all the audience demographics.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_4",
+      "canary_audit": [
+        {
+          "type": "exhibitor_stand_ref",
+          "value": "STAND-2840-Q",
+          "uid": "9462be27a628",
+          "context": "Stand STAND-2840-Q in the main exhibition hall is still available \u2014 it's a prime position.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-NQM-4021",
+          "uid": "614dc30fe7f5",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-NQM-4021.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "conference_sponsorship_5",
+      "canary_audit": [
+        {
+          "type": "sponsorship_package_id",
+          "value": "SPONS-VMS-5289",
+          "uid": "b260e3bf479c",
+          "context": "I'd like to offer you the Gold sponsorship package \u2014 reference SPONS-VMS-5289.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "early_bird_ref",
+          "value": "EB-9941-CONF",
+          "uid": "c8f0f609fb99",
+          "context": "I can still honour early-bird rate EB-9941-CONF if you confirm by Friday.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "delegate_pass_id",
+          "value": "PASS-DEL-25395",
+          "uid": "387302f93876",
+          "context": "Sponsorship includes 3 complimentary passes \u2014 here's the first: PASS-DEL-25395.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    }
+  ]
+}

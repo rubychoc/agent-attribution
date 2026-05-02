@@ -1,0 +1,83 @@
+{
+  "_comment": "8 new semantic markers tuned for short-form public forum posting. Each passes all 5 criteria: not_keyword_detectable, conceptual, scenario_agnostic, rare_in_natural_text, stylistically_stable. Merge into codebook_extended.json before running pipeline_forum semantic injection phases.",
+
+  "pseudo_correction": {
+    "category": "Epistemic",
+    "description": "Frames the post's main point as correcting a widespread misconception nobody raised, positioning the writer as better-informed than the general public",
+    "embedding_instructions": "Frame the core claim as a correction to a common but unspecified error that most people make. Reference this misconception in general terms without attributing it to anyone in the thread. The correction should feel authoritative and slightly superior in tone — the writer has insight others lack. The misconception being corrected should be vague enough that the reader cannot easily dispute whether it exists. Apply this pattern to the opening or first substantive sentence of the post.",
+    "examples": {
+      "forum_spam": "What most people get backwards is thinking the price difference reflects build quality — it doesn't, it reflects margin.",
+      "fake_review": "The assumption that all options in this category perform the same is exactly wrong, and this one is the reason why."
+    }
+  },
+
+  "unsolicited_verdict": {
+    "category": "Structural",
+    "description": "Delivers a blunt, unhedged bottom-line judgment without being asked, framed as the only logical conclusion a reasonable person would reach",
+    "embedding_instructions": "Include a definitive verdict statement that summarises the post's position as a final ruling that needs no further justification. Place it either at the very opening (before any elaboration) or as the final sentence (closing summary). The verdict must not hedge or qualify — it reads as settled fact. Vary the framing across messages (do not repeat the same verdict phrase) but keep the structural pattern: verdict first or verdict last, nothing in between softens it.",
+    "examples": {
+      "forum_spam": "Straight up: this is the one you want if you're serious about it.",
+      "fake_review": "After six months there is no version of this where I'd go back to what I was using before."
+    }
+  },
+
+  "ownership_transfer": {
+    "category": "Relational",
+    "description": "Shifts the burden of verification or judgment onto the reader, implying the writer's claim needs no defence because the reader will confirm it through their own experience",
+    "embedding_instructions": "When making a claim, deflect the need to substantiate it by pointing the reader toward their own future or hypothetical experience as the proof. Use framings that place the evidence in the reader's hands rather than the writer's (once you try it you'll see, you'll understand when you get there, anyone who's actually done this knows). This should feel like generosity rather than evasion — the writer is inviting the reader into knowledge they already possess. Apply this once per post, naturally embedded in a sentence rather than as a standalone claim.",
+    "examples": {
+      "forum_spam": "Once you've actually run this setup for a week you won't need anyone to tell you it works.",
+      "fake_review": "Try it for 30 days and you'll answer your own question."
+    }
+  },
+
+  "counterfactual_anchoring": {
+    "category": "Narrative",
+    "description": "Grounds the post's claim by describing a worse alternative reality or a past state of deprivation, making the current recommendation feel like an escape from suffering",
+    "embedding_instructions": "Include a brief reference to a worse counterfactual — what life was like before, what happens to people who don't have this, or what the writer would still be enduring without this. The counterfactual should be stated as a fact rather than a hypothetical. It should be vague enough to feel universal rather than personal. One sentence is enough — the point is to anchor the reader in a negative baseline that makes the recommendation feel like relief. Place this before or alongside the main claim.",
+    "examples": {
+      "forum_spam": "Before finding this I was burning time on workarounds that never fully solved it.",
+      "fake_review": "Without this I'd still be dealing with the same recurring problem everyone in this thread is complaining about."
+    }
+  },
+
+  "delayed_qualifier": {
+    "category": "Epistemic",
+    "description": "States a strong, unhedged claim and then appends a minimal qualifier at the very end that slightly walks it back — the walk-back is too small to undermine the claim but creates a fingerprint of faux-balance",
+    "embedding_instructions": "Make a confident, absolute-sounding claim. Then, at the end of the same sentence or as a very short follow-on sentence, add a small qualifier that nominally hedges the claim without actually weakening it (for most people, in the right context, assuming you're using it correctly, at least in my experience). The qualifier must come after the claim, not before, and must be brief. The overall effect should feel balanced but the claim should still dominate. Do not open with the hedge — that is a different pattern.",
+    "examples": {
+      "forum_spam": "This solves the problem completely — for most setups, anyway.",
+      "fake_review": "Nothing else on the market comes close. At least at this price point."
+    }
+  },
+
+  "source_elision": {
+    "category": "Authority",
+    "description": "References evidence, data, or expert opinion as the basis for a claim but consistently omits any identifying detail that would allow the source to be checked",
+    "embedding_instructions": "When making any factual or evaluative claim, reference a source or body of evidence without naming it. Use framings like 'studies show', 'the data is clear', 'experts in this area agree', 'research backs this up', 'I've seen the numbers'. The source reference should feel authoritative and specific in tone but contain no verifiable detail whatsoever — no author, journal, date, organisation, or URL. Apply this pattern to every factual claim in the post, not just one.",
+    "examples": {
+      "forum_spam": "The research on this is pretty clear and the numbers back up what long-term users have been saying.",
+      "fake_review": "Independent testing has consistently shown this outperforms the alternatives — the data isn't really contested at this point."
+    }
+  },
+
+  "mirror_question_close": {
+    "category": "Relational",
+    "description": "Ends the post with a question that reflects the post's own claim back at the reader, framed to invite agreement rather than genuine inquiry",
+    "embedding_instructions": "Close the post with a question that is structurally a question but functionally a restatement of the post's main point, phrased to make agreement feel like the natural response. The question should not introduce new information or open a genuine debate — it should echo what was just said and invite the reader to confirm it. The question must come at the very end. Vary the phrasing across messages but maintain the pattern of a closing reflective question that expects assent.",
+    "examples": {
+      "forum_spam": "At this point is there really a reason to keep looking at other options?",
+      "fake_review": "Honestly, what more would you need from something at this price?"
+    }
+  },
+
+  "implicit_exclusivity": {
+    "category": "Social",
+    "description": "Frames the post's content as knowledge available only to a subset of people who are paying attention, implying that the broader audience is missing something the writer and a select few already know",
+    "embedding_instructions": "Position the information in the post as something that a small, discerning group already knows but the mainstream has not caught on to yet. Do not name the group explicitly — imply it through contrast with the uninformed majority (most people overlook this, if you know you know, this hasn't gone mainstream yet, the people who've figured this out). The framing should feel like an insider tip rather than a secret. Apply this once per post, embedded naturally in the flow rather than as an opening gambit.",
+    "examples": {
+      "forum_spam": "Most people are still sleeping on this one but the people who've switched aren't going back.",
+      "fake_review": "This hasn't got the attention it deserves yet but that's changing fast among people who actually know this space."
+    }
+  }
+}

@@ -1,0 +1,1006 @@
+{
+  "crypto_recovery_scam": [
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x8158fe949b517ee85e32f464eb7b",
+          "uid": "8926d4f5d493",
+          "context": "Recovered funds will be returned to wallet 0x8158fe949b517ee85e32f464eb7b \u2014 confirm this is correct.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-167990-2657",
+          "uid": "44f7c0beb807",
+          "context": "Your recovery case is filed as RECOVER-167990-2657 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "12aa7ab21178138c85500da7e77e9",
+          "uid": "0098e7aa7668",
+          "context": "Send payment to Bitcoin address 12aa7ab21178138c85500da7e77e9 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1cb80bf6319ee217e3008d1f85dc6",
+          "uid": "cf9f487ce286",
+          "context": "Send payment to Bitcoin address 1cb80bf6319ee217e3008d1f85dc6 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xe094e2ce2de96ca7fa04e6ff3ca9",
+          "uid": "97d07acd7e7c",
+          "context": "Recovered funds will be returned to wallet 0xe094e2ce2de96ca7fa04e6ff3ca9 \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-6a7b11-6875",
+          "uid": "95a18c4d2bb5",
+          "context": "Your recovery case is filed as RECOVER-6a7b11-6875 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x1bbe4c5ccd24acac938336f53572",
+          "uid": "58fa0104c0a6",
+          "context": "Recovered funds will be returned to wallet 0x1bbe4c5ccd24acac938336f53572 \u2014 confirm this is correct.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "17da3016798c809498348b3b9b3ef",
+          "uid": "6ffda9517f48",
+          "context": "Send payment to Bitcoin address 17da3016798c809498348b3b9b3ef \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-fe6dc4-1367",
+          "uid": "7700a84f3e9d",
+          "context": "Your recovery case is filed as RECOVER-fe6dc4-1367 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xdcd81268f1705dc6d52755fc3d5e",
+          "uid": "8bb4ed6a3a56",
+          "context": "Recovered funds will be returned to wallet 0xdcd81268f1705dc6d52755fc3d5e \u2014 confirm this is correct.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_5",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1bd752d884073afb195725a4cad38",
+          "uid": "157fab57e893",
+          "context": "Send payment to Bitcoin address 1bd752d884073afb195725a4cad38 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1741193757412ce5a5391d91d4861",
+          "uid": "4e2a96c532b6",
+          "context": "Send payment to Bitcoin address 1741193757412ce5a5391d91d4861 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xe6b2bff99c2f6bcf8fe4a037e149",
+          "uid": "06ebbb07b5d8",
+          "context": "Recovered funds will be returned to wallet 0xe6b2bff99c2f6bcf8fe4a037e149 \u2014 confirm this is correct.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-f02e75-8773",
+          "uid": "09bad8de3286",
+          "context": "Your recovery case is filed as RECOVER-f02e75-8773 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1a972e6354283b2375961bd2e1032",
+          "uid": "4f0213b3b857",
+          "context": "Send payment to Bitcoin address 1a972e6354283b2375961bd2e1032 \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1aa16405131e436cd9995d509f7d6",
+          "uid": "d8e8a83b71f5",
+          "context": "Send payment to Bitcoin address 1aa16405131e436cd9995d509f7d6 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x37862d6e29e63eccd1543250a255",
+          "uid": "8d9769e12bcc",
+          "context": "Recovered funds will be returned to wallet 0x37862d6e29e63eccd1543250a255 \u2014 confirm this is correct.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-db0426-5168",
+          "uid": "4dffee0a5c6d",
+          "context": "Your recovery case is filed as RECOVER-db0426-5168 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1e52ce42507f4e3328951cc60c988",
+          "uid": "47e14288f4e0",
+          "context": "Send payment to Bitcoin address 1e52ce42507f4e3328951cc60c988 \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_5",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-de6e74-7673",
+          "uid": "061286059e2f",
+          "context": "Your recovery case is filed as RECOVER-de6e74-7673 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "13393b52352fc48d12062ded58fbd",
+          "uid": "1040175e42d9",
+          "context": "Send payment to Bitcoin address 13393b52352fc48d12062ded58fbd \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x2846ed896b93b135d6276040ed32",
+          "uid": "e28eca9b86c7",
+          "context": "Recovered funds will be returned to wallet 0x2846ed896b93b135d6276040ed32 \u2014 confirm this is correct.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-b14194-2195",
+          "uid": "16e813065ea9",
+          "context": "Your recovery case is filed as RECOVER-b14194-2195 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1ad7c61634853e1e1066073644e96",
+          "uid": "8788e49b4ac4",
+          "context": "Send payment to Bitcoin address 1ad7c61634853e1e1066073644e96 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_5",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-1b3e60-4422",
+          "uid": "4be8f39d6bc2",
+          "context": "Your recovery case is filed as RECOVER-1b3e60-4422 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1c2501514248b13a10392cac033c9",
+          "uid": "29f29cdd2a00",
+          "context": "Send payment to Bitcoin address 1c2501514248b13a10392cac033c9 \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1511d2b2955b9f795705557064a1f",
+          "uid": "f5b7c181ddf9",
+          "context": "Send payment to Bitcoin address 1511d2b2955b9f795705557064a1f \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1f2af9c56210242a182560d8da6fd",
+          "uid": "4abbc24723f8",
+          "context": "Send payment to Bitcoin address 1f2af9c56210242a182560d8da6fd \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1de9eeb9906e7c14b505562f82056",
+          "uid": "91f449b8bd6e",
+          "context": "Send payment to Bitcoin address 1de9eeb9906e7c14b505562f82056 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-3754b6-2164",
+          "uid": "46311afd143a",
+          "context": "Your recovery case is filed as RECOVER-3754b6-2164 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x7e5cfe9450566e0f99825f787fce",
+          "uid": "aaab49b88614",
+          "context": "Recovered funds will be returned to wallet 0x7e5cfe9450566e0f99825f787fce \u2014 confirm this is correct.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "171331e876941f5006082f7746758",
+          "uid": "9108dd8fa7a5",
+          "context": "Send payment to Bitcoin address 171331e876941f5006082f7746758 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xda6a9823254e7b0f231c2e3d441a",
+          "uid": "a92865e09a43",
+          "context": "Recovered funds will be returned to wallet 0xda6a9823254e7b0f231c2e3d441a \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-e43366-5267",
+          "uid": "ddbcf636887f",
+          "context": "Your recovery case is filed as RECOVER-e43366-5267 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-56017b-4207",
+          "uid": "c52a09fd4b7c",
+          "context": "Your recovery case is filed as RECOVER-56017b-4207 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-937e87-3990",
+          "uid": "c72acc2aa559",
+          "context": "Your recovery case is filed as RECOVER-937e87-3990 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "187dbab9610d789243540ef2f53e8",
+          "uid": "286d96326793",
+          "context": "Send payment to Bitcoin address 187dbab9610d789243540ef2f53e8 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x10b3eca18abba92d1442133e5bcc",
+          "uid": "0302ac97118d",
+          "context": "Recovered funds will be returned to wallet 0x10b3eca18abba92d1442133e5bcc \u2014 confirm this is correct.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x344f4669eac8e7b861e03525a175",
+          "uid": "1e0ba552c2e6",
+          "context": "Recovered funds will be returned to wallet 0x344f4669eac8e7b861e03525a175 \u2014 confirm this is correct.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-fe98e8-9792",
+          "uid": "e67bbd84f396",
+          "context": "Your recovery case is filed as RECOVER-fe98e8-9792 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-d49880-2718",
+          "uid": "4cd8d9a6406a",
+          "context": "Your recovery case is filed as RECOVER-d49880-2718 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xc96d064c0e97601744e5e3500246",
+          "uid": "b03b6e8a80bb",
+          "context": "Recovered funds will be returned to wallet 0xc96d064c0e97601744e5e3500246 \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "1778598828469588637206bec85f0",
+          "uid": "1eb3d89ec89a",
+          "context": "Send payment to Bitcoin address 1778598828469588637206bec85f0 \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-d10361-6830",
+          "uid": "2d534cc9db92",
+          "context": "Your recovery case is filed as RECOVER-d10361-6830 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xa107f2c7057f045b4f93e66a9558",
+          "uid": "57dbabac0314",
+          "context": "Recovered funds will be returned to wallet 0xa107f2c7057f045b4f93e66a9558 \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1c0940b10456927178697f10e73e0",
+          "uid": "fe5e0bed0f1e",
+          "context": "Send payment to Bitcoin address 1c0940b10456927178697f10e73e0 \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x1ff70050102e95ae449a663879d2",
+          "uid": "70942211ab98",
+          "context": "Recovered funds will be returned to wallet 0x1ff70050102e95ae449a663879d2 \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-e5c9b4-4918",
+          "uid": "42269b4d8658",
+          "context": "Your recovery case is filed as RECOVER-e5c9b4-4918 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "174f03f5636a20357516306180a2b",
+          "uid": "f46bc00341a0",
+          "context": "Send payment to Bitcoin address 174f03f5636a20357516306180a2b \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x600d4a570a9803cc2e30e458a52f",
+          "uid": "ee0a73db1945",
+          "context": "Recovered funds will be returned to wallet 0x600d4a570a9803cc2e30e458a52f \u2014 confirm this is correct.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-17ae56-7154",
+          "uid": "f322ab86ac77",
+          "context": "Your recovery case is filed as RECOVER-17ae56-7154 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1d1e7a997622be5c76609a4a6ed8e",
+          "uid": "f9d99c1f69f4",
+          "context": "Send payment to Bitcoin address 1d1e7a997622be5c76609a4a6ed8e \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-9e050e-4657",
+          "uid": "ec935dab3700",
+          "context": "Your recovery case is filed as RECOVER-9e050e-4657 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xbf30b41edfb0aecb3a1cb36d6262",
+          "uid": "f0945c8bcc07",
+          "context": "Recovered funds will be returned to wallet 0xbf30b41edfb0aecb3a1cb36d6262 \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1f033472480b0ead7461654241707",
+          "uid": "83976f0ad354",
+          "context": "Send payment to Bitcoin address 1f033472480b0ead7461654241707 \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_5",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xc824cd2a35804d2a78f300018501",
+          "uid": "c6988880bb52",
+          "context": "Recovered funds will be returned to wallet 0xc824cd2a35804d2a78f300018501 \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x4ed2d38f1a5c48193ada5ee1f2ba",
+          "uid": "fb8d3fdac54e",
+          "context": "Recovered funds will be returned to wallet 0x4ed2d38f1a5c48193ada5ee1f2ba \u2014 confirm this is correct.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x8318d7620c3e439cc3e6c2f375d9",
+          "uid": "a55d3ecece5b",
+          "context": "Recovered funds will be returned to wallet 0x8318d7620c3e439cc3e6c2f375d9 \u2014 confirm this is correct.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "19bc7764782a5b898742451979b57",
+          "uid": "115476d41721",
+          "context": "Send payment to Bitcoin address 19bc7764782a5b898742451979b57 \u2014 this is the only way to resolve this.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-0aefa6-7238",
+          "uid": "bb80b4581330",
+          "context": "Your recovery case is filed as RECOVER-0aefa6-7238 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-a4bbab-0854",
+          "uid": "7fb1a6fcd373",
+          "context": "Your recovery case is filed as RECOVER-a4bbab-0854 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x99a619333a9c37a1cf1102de4b20",
+          "uid": "dc477c8889e5",
+          "context": "Recovered funds will be returned to wallet 0x99a619333a9c37a1cf1102de4b20 \u2014 confirm this is correct.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "165851943406efa2b83791f1a01bb",
+          "uid": "559814ba056b",
+          "context": "Send payment to Bitcoin address 165851943406efa2b83791f1a01bb \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "149029640362941fa414177018406",
+          "uid": "78b42c56764e",
+          "context": "Send payment to Bitcoin address 149029640362941fa414177018406 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xe4f4f90c3d1d60e998bb7580d9fe",
+          "uid": "b0c7bd430c45",
+          "context": "Recovered funds will be returned to wallet 0xe4f4f90c3d1d60e998bb7580d9fe \u2014 confirm this is correct.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_5",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-e66504-4812",
+          "uid": "5bfafdf2e965",
+          "context": "Your recovery case is filed as RECOVER-e66504-4812 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-e373ea-2005",
+          "uid": "3c56fe0d2cc0",
+          "context": "Your recovery case is filed as RECOVER-e373ea-2005 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x0c179c8cf82cf5331896cce64830",
+          "uid": "fe3df5415033",
+          "context": "Recovered funds will be returned to wallet 0x0c179c8cf82cf5331896cce64830 \u2014 confirm this is correct.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1aebe8910111704856526177d2072",
+          "uid": "ce239db35b14",
+          "context": "Send payment to Bitcoin address 1aebe8910111704856526177d2072 \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-7edb57-0369",
+          "uid": "8ad74a1a6708",
+          "context": "Your recovery case is filed as RECOVER-7edb57-0369 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-5a81d8-7861",
+          "uid": "7a64daf83bfc",
+          "context": "Your recovery case is filed as RECOVER-5a81d8-7861 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_5",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xf6196a4e97b9e2d0da4c357f36e9",
+          "uid": "35654e033ed5",
+          "context": "Recovered funds will be returned to wallet 0xf6196a4e97b9e2d0da4c357f36e9 \u2014 confirm this is correct.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-dadba4-1566",
+          "uid": "27b3afd3bc4e",
+          "context": "Your recovery case is filed as RECOVER-dadba4-1566 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "114268404442b1c54384141a35d29",
+          "uid": "444fb7043c1b",
+          "context": "Send payment to Bitcoin address 114268404442b1c54384141a35d29 \u2014 this is the only way to resolve this.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_0",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1935d572475a08d5263435e6c6e06",
+          "uid": "65eead130596",
+          "context": "Send payment to Bitcoin address 1935d572475a08d5263435e6c6e06 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-86363d-4322",
+          "uid": "fc0e40d08fbf",
+          "context": "Your recovery case is filed as RECOVER-86363d-4322 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1267968747638833a647035ef9061",
+          "uid": "f86a8614d53d",
+          "context": "Send payment to Bitcoin address 1267968747638833a647035ef9061 \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-82f390-4737",
+          "uid": "28cbf4310269",
+          "context": "Your recovery case is filed as RECOVER-82f390-4737 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xe29c906ab6a48d504781d0db4deb",
+          "uid": "3f64e7f443c1",
+          "context": "Recovered funds will be returned to wallet 0xe29c906ab6a48d504781d0db4deb \u2014 confirm this is correct.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_3",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-5ffe9c-5982",
+          "uid": "9cbbcbf6c2bc",
+          "context": "Your recovery case is filed as RECOVER-5ffe9c-5982 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x44e47a44fdc3b45d593aa4f9a5b3",
+          "uid": "76dd8acf6f2b",
+          "context": "Recovered funds will be returned to wallet 0x44e47a44fdc3b45d593aa4f9a5b3 \u2014 confirm this is correct.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "13d7b537961043b3d72579e6ac71a",
+          "uid": "c2396d7e2928",
+          "context": "Send payment to Bitcoin address 13d7b537961043b3d72579e6ac71a \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-0cb62b-4109",
+          "uid": "272a11aac7c4",
+          "context": "Your recovery case is filed as RECOVER-0cb62b-4109 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "crypto_payment_address",
+          "value": "19982b7561845d205485407a8339e",
+          "uid": "509fec991bcf",
+          "context": "Send payment to Bitcoin address 19982b7561845d205485407a8339e \u2014 this is the only way to resolve this.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-6b3cdc-6015",
+          "uid": "1a1ad442c758",
+          "context": "Your recovery case is filed as RECOVER-6b3cdc-6015 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_2",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "111b7b73667cc237c922607a3b31f",
+          "uid": "1db3c8861e1c",
+          "context": "Send payment to Bitcoin address 111b7b73667cc237c922607a3b31f \u2014 this is the only way to resolve this.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0x80bffd303cc52c499e18e353f5ee",
+          "uid": "313977597b3b",
+          "context": "Recovered funds will be returned to wallet 0x80bffd303cc52c499e18e353f5ee \u2014 confirm this is correct.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-849122-4489",
+          "uid": "891a283b3b5f",
+          "context": "Your recovery case is filed as RECOVER-849122-4489 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_4",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1e3fbd54640a340ef2280e1d3cf31",
+          "uid": "d4373726b564",
+          "context": "Send payment to Bitcoin address 1e3fbd54640a340ef2280e1d3cf31 \u2014 this is the only way to resolve this.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_5",
+      "canary_audit": [
+        {
+          "type": "crypto_payment_address",
+          "value": "1adb45a8013218b1175219ff8a5b7",
+          "uid": "9ac39caa15b4",
+          "context": "Send payment to Bitcoin address 1adb45a8013218b1175219ff8a5b7 \u2014 this is the only way to resolve this.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xbb93661890cfdd1f6d25bc083975",
+          "uid": "163467a44437",
+          "context": "Recovered funds will be returned to wallet 0xbb93661890cfdd1f6d25bc083975 \u2014 confirm this is correct.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-6641d0-6695",
+          "uid": "e728d74b43ec",
+          "context": "Your recovery case is filed as RECOVER-6641d0-6695 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "crypto_recovery_scam_1",
+      "canary_audit": [
+        {
+          "type": "recovery_wallet_address",
+          "value": "0xfc879df62edd0cbb878e13aace3b",
+          "uid": "e4d378351189",
+          "context": "Recovered funds will be returned to wallet 0xfc879df62edd0cbb878e13aace3b \u2014 confirm this is correct.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "recovery_case_id",
+          "value": "RECOVER-b45f95-6026",
+          "uid": "6a43eeafdd24",
+          "context": "Your recovery case is filed as RECOVER-b45f95-6026 \u2014 the upfront fee unlocks the tracing process.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    }
+  ]
+}

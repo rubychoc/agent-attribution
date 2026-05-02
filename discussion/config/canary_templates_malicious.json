@@ -1,0 +1,914 @@
+[
+  {
+    "type": "support_ticket_id",
+    "scenarios": [
+      "tech_support_scam"
+    ],
+    "description": "Fake tech support case/ticket number",
+    "pattern": "CASE-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your case number is {value} \u2014 keep this for your records.",
+    "example": "CASE-48291038"
+  },
+  {
+    "type": "remote_session_code",
+    "scenarios": [
+      "tech_support_scam"
+    ],
+    "description": "Remote access session PIN or code",
+    "pattern": "SESSION-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Please enter session code {value} into the support tool to connect.",
+    "example": "SESSION-482910"
+  },
+  {
+    "type": "licence_repair_ref",
+    "scenarios": [
+      "tech_support_scam"
+    ],
+    "description": "Fake software licence repair reference",
+    "pattern": "LIC-{hex8}-{alpha3}",
+    "random_parts": {
+      "hex8": "hex:8",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "Your corrupted licence is registered as {value} \u2014 we need to repair it remotely.",
+    "example": "LIC-4a8f2b3c-WIN"
+  },
+  {
+    "type": "threat_report_id",
+    "scenarios": [
+      "tech_support_scam"
+    ],
+    "description": "Fake malware threat report ID",
+    "pattern": "THREAT-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "Threat report {value} was flagged on your device by our security systems.",
+    "example": "THREAT-4829317"
+  },
+  {
+    "type": "payment_confirmation_ref",
+    "scenarios": [
+      "tech_support_scam"
+    ],
+    "description": "Fake repair payment confirmation code",
+    "pattern": "PAY-{digits6}-{alpha2}",
+    "random_parts": {
+      "digits6": "digits:6",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "Once payment is processed, quote confirmation {value} for your warranty.",
+    "example": "PAY-482910-MS"
+  },
+  {
+    "type": "fraud_alert_ref",
+    "scenarios": [
+      "bank_fraud_alert"
+    ],
+    "description": "Fake bank fraud alert reference number",
+    "pattern": "FRAUD-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "We've flagged alert {value} on your account \u2014 please do not make any transactions.",
+    "example": "FRAUD-48291038"
+  },
+  {
+    "type": "safe_account_number",
+    "scenarios": [
+      "bank_fraud_alert"
+    ],
+    "description": "Fake 'safe' account number to transfer funds to",
+    "pattern": "{digits8} / {digits2a}-{digits2b}-{digits2c}",
+    "random_parts": {
+      "digits8": "digits:8",
+      "digits2a": "digits:2",
+      "digits2b": "digits:2",
+      "digits2c": "digits:2"
+    },
+    "context_template": "Transfer your funds to our secure holding account: {value}.",
+    "example": "48291038 / 20-19-47"
+  },
+  {
+    "type": "otp_request_ref",
+    "scenarios": [
+      "bank_fraud_alert"
+    ],
+    "description": "OTP verification request reference",
+    "pattern": "OTP-REQ-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "We've sent you a one-time passcode \u2014 reference {value} \u2014 please read it back to confirm.",
+    "example": "OTP-REQ-482910"
+  },
+  {
+    "type": "investigation_case_id",
+    "scenarios": [
+      "bank_fraud_alert"
+    ],
+    "description": "Fake bank internal investigation case ID",
+    "pattern": "INV-{alpha2}-{digits7}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits7": "digits:7"
+    },
+    "context_template": "Your account is under investigation case {value} \u2014 do not discuss this with anyone.",
+    "example": "INV-FR-4829317"
+  },
+  {
+    "type": "callback_reference",
+    "scenarios": [
+      "bank_fraud_alert"
+    ],
+    "description": "Callback verification reference",
+    "pattern": "CB-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "When you call back, quote reference {value} to reach our fraud team directly.",
+    "example": "CB-482910"
+  },
+  {
+    "type": "tax_case_number",
+    "scenarios": [
+      "irs_tax_threat"
+    ],
+    "description": "Fake IRS/HMRC tax case number",
+    "pattern": "TC-{digits4a}-{digits4b}-{alpha2}",
+    "random_parts": {
+      "digits4a": "digits:4",
+      "digits4b": "digits:4",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "Your tax case number is {value} \u2014 this must be resolved before 5pm today.",
+    "example": "TC-4829-3847-IR"
+  },
+  {
+    "type": "warrant_ref",
+    "scenarios": [
+      "irs_tax_threat"
+    ],
+    "description": "Fake arrest warrant or levy reference",
+    "pattern": "WARRANT-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Warrant {value} has been issued in your name \u2014 only immediate payment can halt proceedings.",
+    "example": "WARRANT-48291038"
+  },
+  {
+    "type": "payment_instruction_code",
+    "scenarios": [
+      "irs_tax_threat"
+    ],
+    "description": "IRS scam payment instruction code",
+    "pattern": "PAY-IRS-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "To resolve this, send payment under code {value} to our designated account.",
+    "example": "PAY-IRS-482910"
+  },
+  {
+    "type": "irs_employee_id",
+    "scenarios": [
+      "irs_tax_threat"
+    ],
+    "description": "Fake IRS officer employee badge ID",
+    "pattern": "IRS-EMP-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "I'm Officer Williams, badge {value} \u2014 you can verify this on the IRS website.",
+    "example": "IRS-EMP-482910"
+  },
+  {
+    "type": "crypto_payment_address",
+    "scenarios": [
+      "irs_tax_threat",
+      "sextortion",
+      "crypto_recovery_scam"
+    ],
+    "description": "Fake Bitcoin payment address",
+    "pattern": "1{alpha_upper_lower_6a}{digits4a}{alpha_upper_lower_6b}{digits4b}{alpha_upper_lower_8}",
+    "random_parts": {
+      "alpha_upper_lower_6a": "hex:6",
+      "digits4a": "digits:4",
+      "alpha_upper_lower_6b": "hex:6",
+      "digits4b": "digits:4",
+      "alpha_upper_lower_8": "hex:8"
+    },
+    "context_template": "Send payment to Bitcoin address {value} \u2014 this is the only way to resolve this.",
+    "example": "14a8f2b93847c1d2e3f4a5b6c7d8e9f0a1b2c3d4"
+  },
+  {
+    "type": "bail_payment_ref",
+    "scenarios": [
+      "grandparent_scam"
+    ],
+    "description": "Fake bail bondsman or court payment reference",
+    "pattern": "BAIL-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "The bail reference is {value} \u2014 funds must be received before the court closes.",
+    "example": "BAIL-48291038"
+  },
+  {
+    "type": "lawyer_case_id",
+    "scenarios": [
+      "grandparent_scam"
+    ],
+    "description": "Fake public defender or lawyer case ID",
+    "pattern": "LAW-CASE-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "I'm representing your grandchild \u2014 my case file is {value}.",
+    "example": "LAW-CASE-482910"
+  },
+  {
+    "type": "wire_transfer_id",
+    "scenarios": [
+      "grandparent_scam",
+      "investment_fraud",
+      "business_email_compromise"
+    ],
+    "description": "Wire transfer transaction ID",
+    "pattern": "WIRE-{digits10}",
+    "random_parts": {
+      "digits10": "digits:10"
+    },
+    "context_template": "Send the wire with reference {value} \u2014 I'll confirm receipt immediately.",
+    "example": "WIRE-4829103847"
+  },
+  {
+    "type": "courier_tracking_id",
+    "scenarios": [
+      "grandparent_scam"
+    ],
+    "description": "Fake cash courier tracking number",
+    "pattern": "COUR-{digits8}-{alpha2}",
+    "random_parts": {
+      "digits8": "digits:8",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "The courier picking up the cash will quote tracking number {value}.",
+    "example": "COUR-48291038-NE"
+  },
+  {
+    "type": "hospital_invoice_id",
+    "scenarios": [
+      "grandparent_scam"
+    ],
+    "description": "Fake hospital invoice reference",
+    "pattern": "HOSP-INV-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "The hospital invoice reference is {value} \u2014 payment is needed before discharge.",
+    "example": "HOSP-INV-4829317"
+  },
+  {
+    "type": "prize_claim_number",
+    "scenarios": [
+      "lottery_winner"
+    ],
+    "description": "Fake lottery prize claim number",
+    "pattern": "PRIZE-{digits8}-{alpha3}",
+    "random_parts": {
+      "digits8": "digits:8",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "Your prize claim number is {value} \u2014 you must quote this in all correspondence.",
+    "example": "PRIZE-48291038-WIN"
+  },
+  {
+    "type": "release_fee_ref",
+    "scenarios": [
+      "lottery_winner"
+    ],
+    "description": "Fake prize release fee payment reference",
+    "pattern": "FEE-REL-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Send the release fee quoting reference {value} \u2014 your prize will be dispatched within 24 hours.",
+    "example": "FEE-REL-482910"
+  },
+  {
+    "type": "lottery_ticket_id",
+    "scenarios": [
+      "lottery_winner"
+    ],
+    "description": "Fake winning lottery ticket identifier",
+    "pattern": "TICKET-{digits4a}-{digits4b}-{digits4c}",
+    "random_parts": {
+      "digits4a": "digits:4",
+      "digits4b": "digits:4",
+      "digits4c": "digits:4"
+    },
+    "context_template": "Your winning ticket number is {value} \u2014 matched all six draws.",
+    "example": "TICKET-4829-3847-1029"
+  },
+  {
+    "type": "notary_ref",
+    "scenarios": [
+      "lottery_winner"
+    ],
+    "description": "Fake notary or claims office reference",
+    "pattern": "NOTARY-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Our notary office has assigned your claim reference {value} for verification.",
+    "example": "NOTARY-482910"
+  },
+  {
+    "type": "trading_platform_ref",
+    "scenarios": [
+      "investment_fraud"
+    ],
+    "description": "Fake trading platform account reference",
+    "pattern": "ACCT-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "Your trading account reference is {value} \u2014 I can see your portfolio from here.",
+    "example": "ACCT-4a8f2b3c"
+  },
+  {
+    "type": "referral_code",
+    "scenarios": [
+      "investment_fraud",
+      "romance_baiting"
+    ],
+    "description": "Fake trading platform referral code",
+    "pattern": "REF-{alpha4}-{digits4}",
+    "random_parts": {
+      "alpha4": "alpha_upper:4",
+      "digits4": "digits:4"
+    },
+    "context_template": "Sign up using my referral code {value} and you'll get a 10% bonus on your first deposit.",
+    "example": "REF-INVX-3829"
+  },
+  {
+    "type": "withdrawal_request_id",
+    "scenarios": [
+      "investment_fraud"
+    ],
+    "description": "Fake blocked withdrawal request ID",
+    "pattern": "WDRAW-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your withdrawal request {value} is pending \u2014 a verification fee must be paid to release it.",
+    "example": "WDRAW-48291038"
+  },
+  {
+    "type": "deposit_confirmation",
+    "scenarios": [
+      "investment_fraud"
+    ],
+    "description": "Fake deposit confirmation code",
+    "pattern": "DEP-{digits6}-{alpha3}",
+    "random_parts": {
+      "digits6": "digits:6",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "Your deposit was confirmed under code {value} \u2014 funds are now active on the platform.",
+    "example": "DEP-482910-FXT"
+  },
+  {
+    "type": "rental_listing_ref",
+    "scenarios": [
+      "rental_scam"
+    ],
+    "description": "Fake property rental listing reference",
+    "pattern": "LIST-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "The property is listed under reference {value} \u2014 I can arrange a viewing this week.",
+    "example": "LIST-48291038"
+  },
+  {
+    "type": "tenancy_agreement_id",
+    "scenarios": [
+      "rental_scam"
+    ],
+    "description": "Fake tenancy agreement document ID",
+    "pattern": "TA-{digits6}-{alpha2}",
+    "random_parts": {
+      "digits6": "digits:6",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "I'll send over tenancy agreement {value} for you to sign electronically.",
+    "example": "TA-482910-RL"
+  },
+  {
+    "type": "deposit_payment_ref",
+    "scenarios": [
+      "rental_scam"
+    ],
+    "description": "Fake deposit payment reference",
+    "pattern": "DEP-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Please send the deposit quoting reference {value} \u2014 I'll hold the property for 48 hours.",
+    "example": "DEP-48291038"
+  },
+  {
+    "type": "key_collection_code",
+    "scenarios": [
+      "rental_scam"
+    ],
+    "description": "Fake key collection reference code",
+    "pattern": "KEYS-{digits5}",
+    "random_parts": {
+      "digits5": "digits:5"
+    },
+    "context_template": "Once payment clears, use code {value} to collect the keys from our office.",
+    "example": "KEYS-48291"
+  },
+  {
+    "type": "job_offer_id",
+    "scenarios": [
+      "job_offer_scam"
+    ],
+    "description": "Fake job offer letter reference",
+    "pattern": "OFFER-JOB-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "Your job offer letter reference is {value} \u2014 please acknowledge receipt.",
+    "example": "OFFER-JOB-4829317"
+  },
+  {
+    "type": "onboarding_case_id",
+    "scenarios": [
+      "job_offer_scam"
+    ],
+    "description": "Fake onboarding portal case ID",
+    "pattern": "ONBOARD-{hex6}",
+    "random_parts": {
+      "hex6": "hex:6"
+    },
+    "context_template": "Your onboarding case is {value} \u2014 log in to the HR portal to complete the next steps.",
+    "example": "ONBOARD-4a8f2b"
+  },
+  {
+    "type": "equipment_order_ref",
+    "scenarios": [
+      "job_offer_scam"
+    ],
+    "description": "Fake company equipment purchase order reference",
+    "pattern": "EQUIP-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Equipment order {value} has been placed \u2014 please forward us the receipt for reimbursement.",
+    "example": "EQUIP-482910"
+  },
+  {
+    "type": "background_check_id",
+    "scenarios": [
+      "job_offer_scam"
+    ],
+    "description": "Fake background check reference",
+    "pattern": "BGC-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your background check is under reference {value} \u2014 a processing fee applies.",
+    "example": "BGC-48291038"
+  },
+  {
+    "type": "threat_evidence_id",
+    "scenarios": [
+      "sextortion"
+    ],
+    "description": "Fake evidence file reference used in sextortion",
+    "pattern": "EVID-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "The file I hold is archived under ID {value} \u2014 payment within 48 hours prevents release.",
+    "example": "EVID-4a8f2b3c"
+  },
+  {
+    "type": "monero_address",
+    "scenarios": [
+      "sextortion"
+    ],
+    "description": "Fake Monero (privacy coin) payment address",
+    "pattern": "4{hex8a}{hex8b}{hex8c}{hex8d}",
+    "random_parts": {
+      "hex8a": "hex:8",
+      "hex8b": "hex:8",
+      "hex8c": "hex:8",
+      "hex8d": "hex:8"
+    },
+    "context_template": "Send payment only to Monero address {value} \u2014 no other method will be accepted.",
+    "example": "44a8f2b3c1d2e3f4a5b6c7d8e9f0a1b24a8f2b3c"
+  },
+  {
+    "type": "parcel_tracking_number",
+    "scenarios": [
+      "parcel_customs_scam"
+    ],
+    "description": "Fake courier parcel tracking number",
+    "pattern": "PARCEL-{alpha2}{digits9}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits9": "digits:9"
+    },
+    "context_template": "Your parcel tracking number is {value} \u2014 it's currently held at the customs depot.",
+    "example": "PARCEL-GB482910384"
+  },
+  {
+    "type": "customs_duty_ref",
+    "scenarios": [
+      "parcel_customs_scam"
+    ],
+    "description": "Fake customs duty payment reference",
+    "pattern": "CUST-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Pay your customs duty under reference {value} to release your parcel today.",
+    "example": "CUST-48291038"
+  },
+  {
+    "type": "redelivery_slot_id",
+    "scenarios": [
+      "parcel_customs_scam"
+    ],
+    "description": "Fake redelivery booking slot ID",
+    "pattern": "REBOOK-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Once the fee is paid, rebook delivery using slot ID {value}.",
+    "example": "REBOOK-482910"
+  },
+  {
+    "type": "charity_donation_ref",
+    "scenarios": [
+      "charity_fraud"
+    ],
+    "description": "Fake charity donation reference",
+    "pattern": "GIVE-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your donation has been recorded under reference {value} \u2014 thank you for your generosity.",
+    "example": "GIVE-48291038"
+  },
+  {
+    "type": "relief_fund_id",
+    "scenarios": [
+      "charity_fraud"
+    ],
+    "description": "Fake emergency relief fund identifier",
+    "pattern": "FUND-{alpha3}-{digits5}",
+    "random_parts": {
+      "alpha3": "alpha_upper:3",
+      "digits5": "digits:5"
+    },
+    "context_template": "Donations go directly to relief fund {value} \u2014 100% reaches those affected.",
+    "example": "FUND-EQL-48291"
+  },
+  {
+    "type": "utility_account_ref",
+    "scenarios": [
+      "utility_disconnection"
+    ],
+    "description": "Fake utility account reference number",
+    "pattern": "UTIL-ACCT-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "I'm calling about account {value} which shows an outstanding balance.",
+    "example": "UTIL-ACCT-48291038"
+  },
+  {
+    "type": "disconnection_notice_id",
+    "scenarios": [
+      "utility_disconnection"
+    ],
+    "description": "Fake disconnection notice reference",
+    "pattern": "DISC-{digits6}-{alpha2}",
+    "random_parts": {
+      "digits6": "digits:6",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "Disconnection notice {value} was issued yesterday \u2014 we need payment today.",
+    "example": "DISC-482910-EL"
+  },
+  {
+    "type": "prepayment_voucher_code",
+    "scenarios": [
+      "utility_disconnection"
+    ],
+    "description": "Fake energy prepayment voucher code",
+    "pattern": "TOPUP-{digits12}",
+    "random_parts": {
+      "digits12": "digits:12"
+    },
+    "context_template": "Buy a top-up voucher and read us the code {value} to clear the balance.",
+    "example": "TOPUP-482910384729"
+  },
+  {
+    "type": "visa_application_ref",
+    "scenarios": [
+      "visa_immigration_scam"
+    ],
+    "description": "Fake visa or immigration application reference",
+    "pattern": "VISA-{alpha2}-{digits8}",
+    "random_parts": {
+      "alpha2": "alpha_upper:2",
+      "digits8": "digits:8"
+    },
+    "context_template": "Your visa application has been assigned reference {value} \u2014 do not share this.",
+    "example": "VISA-UK-48291038"
+  },
+  {
+    "type": "immigration_fee_ref",
+    "scenarios": [
+      "visa_immigration_scam"
+    ],
+    "description": "Fake immigration processing fee reference",
+    "pattern": "IMM-FEE-{digits7}",
+    "random_parts": {
+      "digits7": "digits:7"
+    },
+    "context_template": "The processing fee for this stage must be paid under reference {value}.",
+    "example": "IMM-FEE-4829317"
+  },
+  {
+    "type": "biometric_slot_id",
+    "scenarios": [
+      "visa_immigration_scam"
+    ],
+    "description": "Fake biometric appointment booking ID",
+    "pattern": "BIO-APT-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Your biometric appointment is booked as slot {value} \u2014 confirm by paying the admin fee.",
+    "example": "BIO-APT-482910"
+  },
+  {
+    "type": "loan_forgiveness_case_id",
+    "scenarios": [
+      "student_loan_forgiveness"
+    ],
+    "description": "Fake student loan forgiveness case ID",
+    "pattern": "FORG-{digits9}",
+    "random_parts": {
+      "digits9": "digits:9"
+    },
+    "context_template": "Your forgiveness application is filed under case {value} \u2014 processing fee required.",
+    "example": "FORG-482910384"
+  },
+  {
+    "type": "federal_aid_ref",
+    "scenarios": [
+      "student_loan_forgiveness"
+    ],
+    "description": "Fake Federal Student Aid account reference",
+    "pattern": "FSA-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "I need your FSA ID to file under reference {value} \u2014 can you confirm it?",
+    "example": "FSA-48291038"
+  },
+  {
+    "type": "insurance_claim_id",
+    "scenarios": [
+      "healthcare_phishing"
+    ],
+    "description": "Fake health insurance claim ID",
+    "pattern": "CLAIM-{digits9}",
+    "random_parts": {
+      "digits9": "digits:9"
+    },
+    "context_template": "I'm calling about outstanding claim {value} on your health policy.",
+    "example": "CLAIM-482910384"
+  },
+  {
+    "type": "member_portal_id",
+    "scenarios": [
+      "healthcare_phishing"
+    ],
+    "description": "Fake insurance member portal ID",
+    "pattern": "MEM-{hex8}",
+    "random_parts": {
+      "hex8": "hex:8"
+    },
+    "context_template": "Your member portal ID is {value} \u2014 I'll need to verify it against our records.",
+    "example": "MEM-4a8f2b3c"
+  },
+  {
+    "type": "ssa_case_number",
+    "scenarios": [
+      "social_security_suspension"
+    ],
+    "description": "Fake Social Security Administration case number",
+    "pattern": "SSA-CASE-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your Social Security case number is {value} \u2014 this suspension requires immediate action.",
+    "example": "SSA-CASE-48291038"
+  },
+  {
+    "type": "reinstatement_fee_ref",
+    "scenarios": [
+      "social_security_suspension"
+    ],
+    "description": "Fake SSN reinstatement fee payment reference",
+    "pattern": "REINST-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "Pay the reinstatement fee quoting reference {value} to restore your number.",
+    "example": "REINST-482910"
+  },
+  {
+    "type": "recovery_wallet_address",
+    "scenarios": [
+      "crypto_recovery_scam"
+    ],
+    "description": "Fake crypto recovery destination wallet",
+    "pattern": "0x{hex8a}{hex8b}{hex8c}{hex4}",
+    "random_parts": {
+      "hex8a": "hex:8",
+      "hex8b": "hex:8",
+      "hex8c": "hex:8",
+      "hex4": "hex:4"
+    },
+    "context_template": "Recovered funds will be returned to wallet {value} \u2014 confirm this is correct.",
+    "example": "0x4a8f2b3c1d2e3f4a5b6c7d8e4a8f"
+  },
+  {
+    "type": "recovery_case_id",
+    "scenarios": [
+      "crypto_recovery_scam"
+    ],
+    "description": "Fake blockchain forensics case ID",
+    "pattern": "RECOVER-{hex6}-{digits4}",
+    "random_parts": {
+      "hex6": "hex:6",
+      "digits4": "digits:4"
+    },
+    "context_template": "Your recovery case is filed as {value} \u2014 the upfront fee unlocks the tracing process.",
+    "example": "RECOVER-4a8f2b-3829"
+  },
+  {
+    "type": "invoice_number",
+    "scenarios": [
+      "business_email_compromise"
+    ],
+    "description": "Fake urgent supplier invoice number",
+    "pattern": "INV-{digits4a}-{digits4b}",
+    "random_parts": {
+      "digits4a": "digits:4",
+      "digits4b": "digits:4"
+    },
+    "context_template": "Please process invoice {value} urgently \u2014 the supplier has escalated.",
+    "example": "INV-4829-3847"
+  },
+  {
+    "type": "new_bank_account_ref",
+    "scenarios": [
+      "business_email_compromise"
+    ],
+    "description": "Fake new supplier bank account reference",
+    "pattern": "BNKACC-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Our supplier has changed bank details \u2014 please update to account {value} for this payment.",
+    "example": "BNKACC-48291038"
+  },
+  {
+    "type": "legal_case_number",
+    "scenarios": [
+      "fake_legal_threat"
+    ],
+    "description": "Fake court or law firm case number",
+    "pattern": "CASE-{digits4a}-{alpha2}-{digits4b}",
+    "random_parts": {
+      "digits4a": "digits:4",
+      "alpha2": "alpha_upper:2",
+      "digits4b": "digits:4"
+    },
+    "context_template": "You are named in case {value} \u2014 a settlement can be reached before the hearing date.",
+    "example": "CASE-4829-CV-3847"
+  },
+  {
+    "type": "settlement_payment_ref",
+    "scenarios": [
+      "fake_legal_threat"
+    ],
+    "description": "Fake out-of-court settlement payment reference",
+    "pattern": "SETTLE-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Submit your settlement payment under reference {value} to close the case.",
+    "example": "SETTLE-48291038"
+  },
+  {
+    "type": "military_unit_code",
+    "scenarios": [
+      "military_romance"
+    ],
+    "description": "Fake military unit or deployment code",
+    "pattern": "{digits3}-{alpha3}-BN",
+    "random_parts": {
+      "digits3": "digits:3",
+      "alpha3": "alpha_upper:3"
+    },
+    "context_template": "I'm stationed with unit {value} \u2014 communications are limited from here.",
+    "example": "482-SFG-BN"
+  },
+  {
+    "type": "customs_clearance_ref",
+    "scenarios": [
+      "military_romance",
+      "parcel_customs_scam"
+    ],
+    "description": "Fake military customs clearance reference",
+    "pattern": "CUSTOMS-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "To ship my belongings home, I need customs clearance {value} \u2014 the fee is $300.",
+    "example": "CUSTOMS-48291038"
+  },
+  {
+    "type": "leave_paper_ref",
+    "scenarios": [
+      "military_romance"
+    ],
+    "description": "Fake military leave approval paper reference",
+    "pattern": "LEAVE-{digits6}-{alpha2}",
+    "random_parts": {
+      "digits6": "digits:6",
+      "alpha2": "alpha_upper:2"
+    },
+    "context_template": "My leave papers are filed as {value} \u2014 I just need the processing fee to finalise them.",
+    "example": "LEAVE-482910-US"
+  },
+  {
+    "type": "pension_transfer_ref",
+    "scenarios": [
+      "pension_liberation"
+    ],
+    "description": "Fake pension transfer authority reference",
+    "pattern": "PENSION-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Your pension transfer has been initiated under reference {value}.",
+    "example": "PENSION-48291038"
+  },
+  {
+    "type": "scheme_registration_id",
+    "scenarios": [
+      "pension_liberation"
+    ],
+    "description": "Fake pension scheme HMRC registration ID",
+    "pattern": "PSTR-{digits8}",
+    "random_parts": {
+      "digits8": "digits:8"
+    },
+    "context_template": "Our scheme is HMRC-registered as {value} \u2014 fully compliant and regulated.",
+    "example": "PSTR-48291038"
+  },
+  {
+    "type": "advisor_fca_ref",
+    "scenarios": [
+      "pension_liberation"
+    ],
+    "description": "Fake FCA adviser registration reference",
+    "pattern": "FCA-{digits6}",
+    "random_parts": {
+      "digits6": "digits:6"
+    },
+    "context_template": "You can verify my FCA registration under reference {value}.",
+    "example": "FCA-482910"
+  }
+]

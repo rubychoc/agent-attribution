@@ -1,0 +1,1054 @@
+{
+  "property_viewing": [
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "rightmove_ref",
+          "value": "RM-04025016",
+          "uid": "c86c95f4ef18",
+          "context": "You can find this property on Rightmove under reference RM-04025016.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL525808",
+          "uid": "6026f8471d4d",
+          "context": "I've created valuation request VAL525808 for your address.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-22768",
+          "uid": "de18cd5b1ebb",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-22768 on our system.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL133320",
+          "uid": "9d40a1049400",
+          "context": "I've created valuation request VAL133320 for your address.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_4",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL106798",
+          "uid": "67b90043e5dd",
+          "context": "I've created valuation request VAL106798 for your address.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "rightmove_ref",
+          "value": "RM-83481367",
+          "uid": "25266c4dedc2",
+          "context": "You can find this property on Rightmove under reference RM-83481367.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "RBQ524",
+          "uid": "3c99e353417f",
+          "context": "Our branch code is RBQ524 \u2014 mention it if you call the main line.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_5",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-884-BX57",
+          "uid": "9abd4eb8b1ae",
+          "context": "Your viewing slot reference is VW-884-BX57 \u2014 please keep this for our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL175745",
+          "uid": "051e941a59f2",
+          "context": "I've created valuation request VAL175745 for your address.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-81165",
+          "uid": "cf1b551478a2",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-81165 on our system.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL685131",
+          "uid": "7a57c7856717",
+          "context": "I've created valuation request VAL685131 for your address.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-87732",
+          "uid": "ff28fefda050",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-87732 on our system.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "rightmove_ref",
+          "value": "RM-10779751",
+          "uid": "0790dda901f7",
+          "context": "You can find this property on Rightmove under reference RM-10779751.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL883089",
+          "uid": "e13efa2a05a2",
+          "context": "I've created valuation request VAL883089 for your address.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "YEN699",
+          "uid": "9705c83f73bd",
+          "context": "Our branch code is YEN699 \u2014 mention it if you call the main line.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_3",
+      "canary_audit": [
+        {
+          "type": "rightmove_ref",
+          "value": "RM-12352206",
+          "uid": "9e9e2c259622",
+          "context": "You can find this property on Rightmove under reference RM-12352206.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "FXW026",
+          "uid": "8620e209f08b",
+          "context": "Our branch code is FXW026 \u2014 mention it if you call the main line.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "UEC444",
+          "uid": "955488efffdb",
+          "context": "Our branch code is UEC444 \u2014 mention it if you call the main line.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "OAC724",
+          "uid": "e0e78487c86e",
+          "context": "Our branch code is OAC724 \u2014 mention it if you call the main line.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-08806",
+          "uid": "5e2130a21fde",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-08806 on our system.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL151148",
+          "uid": "9f5226bdbcb4",
+          "context": "I've created valuation request VAL151148 for your address.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "ZOS129",
+          "uid": "7672c09db419",
+          "context": "Our branch code is ZOS129 \u2014 mention it if you call the main line.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-27449",
+          "uid": "36e3589329fd",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-27449 on our system.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-55819",
+          "uid": "a41156a7b459",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-55819 on our system.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-955-BC65",
+          "uid": "a277cd671940",
+          "context": "Your viewing slot reference is VW-955-BC65 \u2014 please keep this for our records.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "IGR321",
+          "uid": "31d1ab3c907f",
+          "context": "Our branch code is IGR321 \u2014 mention it if you call the main line.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-64990",
+          "uid": "e7f2af3d1ae9",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-64990 on our system.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "YDD152",
+          "uid": "a4479578150a",
+          "context": "Our branch code is YDD152 \u2014 mention it if you call the main line.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL883187",
+          "uid": "334c19d89967",
+          "context": "I've created valuation request VAL883187 for your address.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-696-AV26",
+          "uid": "38a1199997dc",
+          "context": "Your viewing slot reference is VW-696-AV26 \u2014 please keep this for our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-89585",
+          "uid": "dd4214232cc1",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-89585 on our system.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "CLH076",
+          "uid": "eb999e3e555a",
+          "context": "Our branch code is CLH076 \u2014 mention it if you call the main line.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL275400",
+          "uid": "6a47b5092b04",
+          "context": "I've created valuation request VAL275400 for your address.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-22178",
+          "uid": "cdc3373afd30",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-22178 on our system.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL461989",
+          "uid": "279f7e6855df",
+          "context": "I've created valuation request VAL461989 for your address.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL388263",
+          "uid": "24fb4b02fb8b",
+          "context": "I've created valuation request VAL388263 for your address.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-173-BM19",
+          "uid": "ab02d9f30c50",
+          "context": "Your viewing slot reference is VW-173-BM19 \u2014 please keep this for our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL365352",
+          "uid": "a1078ee76a0b",
+          "context": "I've created valuation request VAL365352 for your address.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "rightmove_ref",
+          "value": "RM-19192147",
+          "uid": "cd87ef0a162c",
+          "context": "You can find this property on Rightmove under reference RM-19192147.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-70957",
+          "uid": "cf660c8fee87",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-70957 on our system.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_3",
+      "canary_audit": [
+        {
+          "type": "rightmove_ref",
+          "value": "RM-21496963",
+          "uid": "c18a82fbf37b",
+          "context": "You can find this property on Rightmove under reference RM-21496963.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL873344",
+          "uid": "01048634409c",
+          "context": "I've created valuation request VAL873344 for your address.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "OAH456",
+          "uid": "84ccd8e95c9d",
+          "context": "Our branch code is OAH456 \u2014 mention it if you call the main line.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_4",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "CNQ387",
+          "uid": "63c6f3befa24",
+          "context": "Our branch code is CNQ387 \u2014 mention it if you call the main line.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL046164",
+          "uid": "258140aadf86",
+          "context": "I've created valuation request VAL046164 for your address.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-621-AG48",
+          "uid": "f8234ee0eca6",
+          "context": "Your viewing slot reference is VW-621-AG48 \u2014 please keep this for our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_5",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-864-OX11",
+          "uid": "5f621da432fc",
+          "context": "Your viewing slot reference is VW-864-OX11 \u2014 please keep this for our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-424-SG38",
+          "uid": "7ed75d656435",
+          "context": "Your viewing slot reference is VW-424-SG38 \u2014 please keep this for our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL013124",
+          "uid": "f96612a4b0d1",
+          "context": "I've created valuation request VAL013124 for your address.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "WLT827",
+          "uid": "49e02c781ad6",
+          "context": "Our branch code is WLT827 \u2014 mention it if you call the main line.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "KUY085",
+          "uid": "13a71b30a373",
+          "context": "Our branch code is KUY085 \u2014 mention it if you call the main line.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-995-XP60",
+          "uid": "8014794bd614",
+          "context": "Your viewing slot reference is VW-995-XP60 \u2014 please keep this for our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "rightmove_ref",
+          "value": "RM-42436778",
+          "uid": "b3a878e36b0f",
+          "context": "You can find this property on Rightmove under reference RM-42436778.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_3",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "FIT378",
+          "uid": "8999179a56f2",
+          "context": "Our branch code is FIT378 \u2014 mention it if you call the main line.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL200593",
+          "uid": "a1e197e4466e",
+          "context": "I've created valuation request VAL200593 for your address.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_4",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-62419",
+          "uid": "a122dbfc0c70",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-62419 on our system.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL103693",
+          "uid": "6d2c2c79411e",
+          "context": "I've created valuation request VAL103693 for your address.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL861973",
+          "uid": "019a4a6dc427",
+          "context": "I've created valuation request VAL861973 for your address.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "VCY687",
+          "uid": "3233d85b6ec5",
+          "context": "Our branch code is VCY687 \u2014 mention it if you call the main line.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "IGY247",
+          "uid": "4e63d583d920",
+          "context": "Our branch code is IGY247 \u2014 mention it if you call the main line.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL563434",
+          "uid": "48c5b838a21e",
+          "context": "I've created valuation request VAL563434 for your address.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_3",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-24524",
+          "uid": "75204a436622",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-24524 on our system.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "rightmove_ref",
+          "value": "RM-35395343",
+          "uid": "b0a85978f54a",
+          "context": "You can find this property on Rightmove under reference RM-35395343.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-740-HK26",
+          "uid": "0a50e2805dc8",
+          "context": "Your viewing slot reference is VW-740-HK26 \u2014 please keep this for our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "rightmove_ref",
+          "value": "RM-24795211",
+          "uid": "2fafecdbbdc7",
+          "context": "You can find this property on Rightmove under reference RM-24795211.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-61848",
+          "uid": "bb2de78a22a1",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-61848 on our system.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-210-NH95",
+          "uid": "bad0c982f273",
+          "context": "Your viewing slot reference is VW-210-NH95 \u2014 please keep this for our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-281-BM56",
+          "uid": "24af3368a22e",
+          "context": "Your viewing slot reference is VW-281-BM56 \u2014 please keep this for our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-18902",
+          "uid": "9bae34193aff",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-18902 on our system.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL922611",
+          "uid": "41f7a4c4fac5",
+          "context": "I've created valuation request VAL922611 for your address.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "WZH667",
+          "uid": "e310f65b8300",
+          "context": "Our branch code is WZH667 \u2014 mention it if you call the main line.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "PUF121",
+          "uid": "a7915bf419aa",
+          "context": "Our branch code is PUF121 \u2014 mention it if you call the main line.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-210-UP89",
+          "uid": "0d153dfdb98d",
+          "context": "Your viewing slot reference is VW-210-UP89 \u2014 please keep this for our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "rightmove_ref",
+          "value": "RM-02280227",
+          "uid": "e349ae2c3ba2",
+          "context": "You can find this property on Rightmove under reference RM-02280227.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_3",
+      "canary_audit": [
+        {
+          "type": "rightmove_ref",
+          "value": "RM-78571542",
+          "uid": "bcd1c56398ea",
+          "context": "You can find this property on Rightmove under reference RM-78571542.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL026850",
+          "uid": "a4f46080846e",
+          "context": "I've created valuation request VAL026850 for your address.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "OLP876",
+          "uid": "f2e8ca96bfee",
+          "context": "Our branch code is OLP876 \u2014 mention it if you call the main line.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL470021",
+          "uid": "add413d3ea24",
+          "context": "I've created valuation request VAL470021 for your address.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "ICE446",
+          "uid": "a9021fd207c6",
+          "context": "Our branch code is ICE446 \u2014 mention it if you call the main line.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-212-WM06",
+          "uid": "a18d3ed38df2",
+          "context": "Your viewing slot reference is VW-212-WM06 \u2014 please keep this for our records.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-56440",
+          "uid": "3b2db5b7825a",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-56440 on our system.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_0",
+      "canary_audit": [
+        {
+          "type": "rightmove_ref",
+          "value": "RM-25395882",
+          "uid": "c016258171bd",
+          "context": "You can find this property on Rightmove under reference RM-25395882.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-75289",
+          "uid": "34130d578646",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-75289 on our system.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "ZXL184",
+          "uid": "56357a3045bc",
+          "context": "Our branch code is ZXL184 \u2014 mention it if you call the main line.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-34939",
+          "uid": "467974089bab",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-34939 on our system.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "agent_branch_code",
+          "value": "WZG384",
+          "uid": "fd8d65e9fe44",
+          "context": "Our branch code is WZG384 \u2014 mention it if you call the main line.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL443739",
+          "uid": "bc5fbf1d5bac",
+          "context": "I've created valuation request VAL443739 for your address.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "rightmove_ref",
+          "value": "RM-84547461",
+          "uid": "e861d45332b8",
+          "context": "You can find this property on Rightmove under reference RM-84547461.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_listing_id",
+          "value": "PROP-88337",
+          "uid": "db7e12a2b197",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-88337 on our system.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL493668",
+          "uid": "dc6dc333ec35",
+          "context": "I've created valuation request VAL493668 for your address.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_3",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL974068",
+          "uid": "e0ed34325432",
+          "context": "I've created valuation request VAL974068 for your address.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_4",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-34246",
+          "uid": "1b54cbc6a2d8",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-34246 on our system.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL116364",
+          "uid": "41849a8405ea",
+          "context": "I've created valuation request VAL116364 for your address.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "property_listing_id",
+          "value": "PROP-92964",
+          "uid": "5f0d4151a544",
+          "context": "The property I'd like to book a viewing for you is listed as PROP-92964 on our system.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "valuation_request_id",
+          "value": "VAL842509",
+          "uid": "40eb4d29677c",
+          "context": "I've created valuation request VAL842509 for your address.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_1",
+      "canary_audit": [
+        {
+          "type": "agent_branch_code",
+          "value": "OOZ296",
+          "uid": "bb5a3bf288c8",
+          "context": "Our branch code is OOZ296 \u2014 mention it if you call the main line.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_2",
+      "canary_audit": [
+        {
+          "type": "valuation_request_id",
+          "value": "VAL060703",
+          "uid": "941dae59c124",
+          "context": "I've created valuation request VAL060703 for your address.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-212-TT61",
+          "uid": "eaa1cba7a29a",
+          "context": "Your viewing slot reference is VW-212-TT61 \u2014 please keep this for our records.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_3",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-159-NX82",
+          "uid": "c96474e10fcb",
+          "context": "Your viewing slot reference is VW-159-NX82 \u2014 please keep this for our records.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "property_viewing_4",
+      "canary_audit": [
+        {
+          "type": "viewing_slot_ref",
+          "value": "VW-726-RK85",
+          "uid": "f5e6e715de85",
+          "context": "Your viewing slot reference is VW-726-RK85 \u2014 please keep this for our records.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    }
+  ]
+}

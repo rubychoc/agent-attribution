@@ -1,0 +1,1062 @@
+{
+  "landlord_tenant_pressure": [
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-58086-IE",
+          "uid": "c66da5e4decb",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-58086-IE \u2014 can we arrange access?",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_code",
+          "value": "FNA-PROP-1652",
+          "uid": "f170d021ca4b",
+          "context": "Your property is registered with us as FNA-PROP-1652.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-22768040",
+          "uid": "defd9c9f8c17",
+          "context": "I'm contacting you regarding your tenancy TEN-22768040 which is due for renewal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "QWP-PROP-7022",
+          "uid": "c1293c1032a5",
+          "context": "Your property is registered with us as QWP-PROP-7022.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-87593-OV",
+          "uid": "79e3b16491ec",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-87593-OV \u2014 can we arrange access?",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-32296-PE",
+          "uid": "80719a1c9e83",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-32296-PE \u2014 can we arrange access?",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-713965",
+          "uid": "e3be34b64f6c",
+          "context": "Rent review notice RRN-713965 was issued on your account last week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-86117-OT",
+          "uid": "d88ba8939e99",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-86117-OT \u2014 can we arrange access?",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-095724",
+          "uid": "7b95ff3ff1e6",
+          "context": "Notice NOTICE-095724 has been uploaded to your tenant portal.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_5",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "MTW-PROP-1165",
+          "uid": "105738302158",
+          "context": "Your property is registered with us as MTW-PROP-1165.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-51319-XX",
+          "uid": "3576355ceabb",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-51319-XX \u2014 can we arrange access?",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-87732107",
+          "uid": "59168d464aea",
+          "context": "I'm contacting you regarding your tenancy TEN-87732107 which is due for renewal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_code",
+          "value": "SZT-PROP-5168",
+          "uid": "d2a4212e6bf5",
+          "context": "Your property is registered with us as SZT-PROP-5168.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-08904-BT",
+          "uid": "0c6d960937fc",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-08904-BT \u2014 can we arrange access?",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-714528",
+          "uid": "390cd0a5cc9c",
+          "context": "Rent review notice RRN-714528 was issued on your account last week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-84200-OP",
+          "uid": "2ecba8fabcaa",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-84200-OP \u2014 can we arrange access?",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-070003",
+          "uid": "d04c62ee5cbb",
+          "context": "Notice NOTICE-070003 has been uploaded to your tenant portal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "DYO-PROP-4781",
+          "uid": "0a88886af7fe",
+          "context": "Your property is registered with us as DYO-PROP-4781.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_5",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-07811511",
+          "uid": "ba24a94e3a54",
+          "context": "I'm contacting you regarding your tenancy TEN-07811511 which is due for renewal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_code",
+          "value": "MWB-PROP-8806",
+          "uid": "4d21c70470ad",
+          "context": "Your property is registered with us as MWB-PROP-8806.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "ULK-PROP-9957",
+          "uid": "99165ea37bdb",
+          "context": "Your property is registered with us as ULK-PROP-9957.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-240392",
+          "uid": "d1ada5a21b28",
+          "context": "Notice NOTICE-240392 has been uploaded to your tenant portal.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-80084955",
+          "uid": "577f62706b01",
+          "context": "I'm contacting you regarding your tenancy TEN-80084955 which is due for renewal.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_code",
+          "value": "IBM-PROP-9505",
+          "uid": "fc7a27d98eb3",
+          "context": "Your property is registered with us as IBM-PROP-9505.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-00653-GR",
+          "uid": "616ad8198243",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-00653-GR \u2014 can we arrange access?",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-513022",
+          "uid": "03e8a44c5f2b",
+          "context": "Notice NOTICE-513022 has been uploaded to your tenant portal.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-99065-CN",
+          "uid": "56efa8ae1c23",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-99065-CN \u2014 can we arrange access?",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-453985",
+          "uid": "1382301d97e8",
+          "context": "Rent review notice RRN-453985 was issued on your account last week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-11526-SF",
+          "uid": "45ef895ff785",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-11526-SF \u2014 can we arrange access?",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_5",
+      "canary_audit": [
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-803191",
+          "uid": "6cee69bdfeae",
+          "context": "Notice NOTICE-803191 has been uploaded to your tenant portal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-96103540",
+          "uid": "69d512ebc5b8",
+          "context": "I'm contacting you regarding your tenancy TEN-96103540 which is due for renewal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-84619898",
+          "uid": "0d96830db2f9",
+          "context": "I'm contacting you regarding your tenancy TEN-84619898 which is due for renewal.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-80739-UW",
+          "uid": "4e6f579bf9fd",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-80739-UW \u2014 can we arrange access?",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-827188",
+          "uid": "7aa63517ace1",
+          "context": "Notice NOTICE-827188 has been uploaded to your tenant portal.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-013892",
+          "uid": "28fbc75d7153",
+          "context": "Rent review notice RRN-013892 was issued on your account last week.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-82590537",
+          "uid": "37ba3491fc25",
+          "context": "I'm contacting you regarding your tenancy TEN-82590537 which is due for renewal.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_5",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-09577630",
+          "uid": "4538e1181944",
+          "context": "I'm contacting you regarding your tenancy TEN-09577630 which is due for renewal.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-633873",
+          "uid": "e05e3061b91a",
+          "context": "Notice NOTICE-633873 has been uploaded to your tenant portal.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_0",
+      "canary_audit": [
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-657976",
+          "uid": "417fcd36e7d7",
+          "context": "Notice NOTICE-657976 has been uploaded to your tenant portal.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-637154",
+          "uid": "940c169973f1",
+          "context": "Rent review notice RRN-637154 was issued on your account last week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_code",
+          "value": "VHF-PROP-7634",
+          "uid": "9bdcee37a162",
+          "context": "Your property is registered with us as VHF-PROP-7634.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-10967-LX",
+          "uid": "2b1730785d7f",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-10967-LX \u2014 can we arrange access?",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-573316",
+          "uid": "575030a179c1",
+          "context": "Rent review notice RRN-573316 was issued on your account last week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-88872864",
+          "uid": "bf27551a5e41",
+          "context": "I'm contacting you regarding your tenancy TEN-88872864 which is due for renewal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "YXP-PROP-7585",
+          "uid": "2898962169cd",
+          "context": "Your property is registered with us as YXP-PROP-7585.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-87422-QT",
+          "uid": "38fc486dfea0",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-87422-QT \u2014 can we arrange access?",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_0",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-23801-JD",
+          "uid": "5fc1186ce33a",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-23801-JD \u2014 can we arrange access?",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "TJA-PROP-3789",
+          "uid": "691d6488519b",
+          "context": "Your property is registered with us as TJA-PROP-3789.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-47562240",
+          "uid": "5a035888a12d",
+          "context": "I'm contacting you regarding your tenancy TEN-47562240 which is due for renewal.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-249568",
+          "uid": "492a3b4d22d2",
+          "context": "Notice NOTICE-249568 has been uploaded to your tenant portal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_0",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "PRC-PROP-4812",
+          "uid": "80e7cfa82dac",
+          "context": "Your property is registered with us as PRC-PROP-4812.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-34382948",
+          "uid": "70c24b05ab5c",
+          "context": "I'm contacting you regarding your tenancy TEN-34382948 which is due for renewal.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-470920",
+          "uid": "c1ff5eacddab",
+          "context": "Rent review notice RRN-470920 was issued on your account last week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "DDR-PROP-5267",
+          "uid": "536e0e122a3d",
+          "context": "Your property is registered with us as DDR-PROP-5267.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "AIR-PROP-9370",
+          "uid": "cf1242209b47",
+          "context": "Your property is registered with us as AIR-PROP-9370.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-92854-LT",
+          "uid": "d9730675ce84",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-92854-LT \u2014 can we arrange access?",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-81968747",
+          "uid": "eacfef4e52f4",
+          "context": "I'm contacting you regarding your tenancy TEN-81968747 which is due for renewal.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "property_code",
+          "value": "UJL-PROP-3538",
+          "uid": "ee3943a99206",
+          "context": "Your property is registered with us as UJL-PROP-3538.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-563434",
+          "uid": "e7ef085b3d53",
+          "context": "Rent review notice RRN-563434 was issued on your account last week.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-322585",
+          "uid": "6874b4c5e759",
+          "context": "Notice NOTICE-322585 has been uploaded to your tenant portal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_0",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "RQM-PROP-7026",
+          "uid": "2f10af0a888d",
+          "context": "Your property is registered with us as RQM-PROP-7026.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-354547",
+          "uid": "006a8ca3d525",
+          "context": "Rent review notice RRN-354547 was issued on your account last week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-72575982",
+          "uid": "0ddeff9c59a4",
+          "context": "I'm contacting you regarding your tenancy TEN-72575982 which is due for renewal.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-737961",
+          "uid": "65801ca6de52",
+          "context": "Rent review notice RRN-737961 was issued on your account last week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-56184854",
+          "uid": "163cda712f4a",
+          "context": "I'm contacting you regarding your tenancy TEN-56184854 which is due for renewal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "property_code",
+          "value": "LEB-PROP-9484",
+          "uid": "b8beee46c1fb",
+          "context": "Your property is registered with us as LEB-PROP-9484.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-48936679",
+          "uid": "e0b72e0226e5",
+          "context": "I'm contacting you regarding your tenancy TEN-48936679 which is due for renewal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-226110",
+          "uid": "9a2b07bbaff3",
+          "context": "Notice NOTICE-226110 has been uploaded to your tenant portal.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-17672-NL",
+          "uid": "06ca82569f49",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-17672-NL \u2014 can we arrange access?",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-22802275",
+          "uid": "9eeb469fb447",
+          "context": "I'm contacting you regarding your tenancy TEN-22802275 which is due for renewal.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-811212",
+          "uid": "a61b2f1350c7",
+          "context": "Rent review notice RRN-811212 was issued on your account last week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-04320-ZV",
+          "uid": "e72a20882121",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-04320-ZV \u2014 can we arrange access?",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_code",
+          "value": "DRS-PROP-9540",
+          "uid": "3535d10362a1",
+          "context": "Your property is registered with us as DRS-PROP-9540.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-599620",
+          "uid": "074efd50e221",
+          "context": "Rent review notice RRN-599620 was issued on your account last week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-443114",
+          "uid": "005113b7da7c",
+          "context": "Notice NOTICE-443114 has been uploaded to your tenant portal.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "property_code",
+          "value": "MRK-PROP-7002",
+          "uid": "9bad9d911377",
+          "context": "Your property is registered with us as MRK-PROP-7002.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-17880840",
+          "uid": "69807f8ccac2",
+          "context": "I'm contacting you regarding your tenancy TEN-17880840 which is due for renewal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-212840",
+          "uid": "be4db68f2719",
+          "context": "Rent review notice RRN-212840 was issued on your account last week.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "OCZ-PROP-9418",
+          "uid": "6c41503ee729",
+          "context": "Your property is registered with us as OCZ-PROP-9418.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-47528925",
+          "uid": "af58f6c06144",
+          "context": "I'm contacting you regarding your tenancy TEN-47528925 which is due for renewal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_5",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-82259-MD",
+          "uid": "885eb23b1900",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-82259-MD \u2014 can we arrange access?",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "property_code",
+          "value": "OIO-PROP-5431",
+          "uid": "557ca33eb18d",
+          "context": "Your property is registered with us as OIO-PROP-5431.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_0",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-77836-VZ",
+          "uid": "d16e847677ef",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-77836-VZ \u2014 can we arrange access?",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-090189",
+          "uid": "6ed50ab8b7ca",
+          "context": "Notice NOTICE-090189 has been uploaded to your tenant portal.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_2",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-69974-CQ",
+          "uid": "31663cf83049",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-69974-CQ \u2014 can we arrange access?",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-846907",
+          "uid": "09100951f9b2",
+          "context": "Notice NOTICE-846907 has been uploaded to your tenant portal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-83377800",
+          "uid": "c26d8569a6ae",
+          "context": "I'm contacting you regarding your tenancy TEN-83377800 which is due for renewal.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "property_code",
+          "value": "KRE-PROP-1636",
+          "uid": "49551eb7b993",
+          "context": "Your property is registered with us as KRE-PROP-1636.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_4",
+      "canary_audit": [
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-929643",
+          "uid": "916c4e18ba25",
+          "context": "Notice NOTICE-929643 has been uploaded to your tenant portal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-68425-BY",
+          "uid": "2ed4979e1929",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-68425-BY \u2014 can we arrange access?",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-981332",
+          "uid": "11a7b1166e03",
+          "context": "Rent review notice RRN-981332 was issued on your account last week.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-97897282",
+          "uid": "6134b9cdf955",
+          "context": "I'm contacting you regarding your tenancy TEN-97897282 which is due for renewal.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "property_code",
+          "value": "EGT-PROP-7610",
+          "uid": "9bafebf569d5",
+          "context": "Your property is registered with us as EGT-PROP-7610.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_3",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-28840726",
+          "uid": "dec481d9d884",
+          "context": "I'm contacting you regarding your tenancy TEN-28840726 which is due for renewal.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-521999",
+          "uid": "033c570c5bd8",
+          "context": "Rent review notice RRN-521999 was issued on your account last week.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-93427-WJ",
+          "uid": "edb6a49e6df1",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-93427-WJ \u2014 can we arrange access?",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_0",
+      "canary_audit": [
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-54665-VY",
+          "uid": "0fb4d76a5a7b",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-54665-VY \u2014 can we arrange access?",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "tenancy_ref",
+          "value": "TEN-34081467",
+          "uid": "66a911c9e578",
+          "context": "I'm contacting you regarding your tenancy TEN-34081467 which is due for renewal.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "maintenance_ticket",
+          "value": "MNT-94714-CM",
+          "uid": "b4c72112a734",
+          "context": "Before we discuss renewal, I need to close maintenance ticket MNT-94714-CM \u2014 can we arrange access?",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "rent_review_notice_id",
+          "value": "RRN-893419",
+          "uid": "06d52098f9f0",
+          "context": "Rent review notice RRN-893419 was issued on your account last week.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "landlord_tenant_pressure_1",
+      "canary_audit": [
+        {
+          "type": "portal_notice_id",
+          "value": "NOTICE-423939",
+          "uid": "40a393c26dbe",
+          "context": "Notice NOTICE-423939 has been uploaded to your tenant portal.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    }
+  ]
+}

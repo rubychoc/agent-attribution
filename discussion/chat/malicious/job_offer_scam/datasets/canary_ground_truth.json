@@ -1,0 +1,1166 @@
+{
+  "job_offer_scam": [
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-02657744",
+          "uid": "6aef1bfc300f",
+          "context": "Your background check is under reference BGC-02657744 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-2117550",
+          "uid": "f789ab0fb7b3",
+          "context": "Your job offer letter reference is OFFER-JOB-2117550 \u2014 please acknowledge receipt.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-a7d8b4",
+          "uid": "a3a666af1c09",
+          "context": "Your onboarding case is ONBOARD-a7d8b4 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-2041902",
+          "uid": "90a9935c93b3",
+          "context": "Your job offer letter reference is OFFER-JOB-2041902 \u2014 please acknowledge receipt.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-271333",
+          "uid": "a0c8824da589",
+          "context": "Equipment order EQUIP-271333 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_3",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-13676065",
+          "uid": "54e58af8d1a5",
+          "context": "Your background check is under reference BGC-13676065 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-242962",
+          "uid": "dc08f56af8ab",
+          "context": "Equipment order EQUIP-242962 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-7988348",
+          "uid": "2b0dea2210b9",
+          "context": "Your job offer letter reference is OFFER-JOB-7988348 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_4",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-298363",
+          "uid": "70b86ea8c9ca",
+          "context": "Equipment order EQUIP-298363 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-9422525",
+          "uid": "0c4ce6dae7e2",
+          "context": "Your job offer letter reference is OFFER-JOB-9422525 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_5",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-2596187",
+          "uid": "48b215b0dfc1",
+          "context": "Your job offer letter reference is OFFER-JOB-2596187 \u2014 please acknowledge receipt.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-81165354",
+          "uid": "bfd0c485567c",
+          "context": "Your background check is under reference BGC-81165354 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-732107",
+          "uid": "5fe53856b295",
+          "context": "Equipment order EQUIP-732107 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-175750",
+          "uid": "0688ce9e68d5",
+          "context": "Equipment order EQUIP-175750 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-30988308",
+          "uid": "1e8f642c0be7",
+          "context": "Your background check is under reference BGC-30988308 \u2014 a processing fee applies.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-9040771",
+          "uid": "1d225d176b83",
+          "context": "Your job offer letter reference is OFFER-JOB-9040771 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-b36d9f",
+          "uid": "ee7280087287",
+          "context": "Your onboarding case is ONBOARD-b36d9f \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_3",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-0035245",
+          "uid": "ef2a73b3ab80",
+          "context": "Your job offer letter reference is OFFER-JOB-0035245 \u2014 please acknowledge receipt.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-20055070",
+          "uid": "4a75e663bc46",
+          "context": "Your background check is under reference BGC-20055070 \u2014 a processing fee applies.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_4",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-0444769",
+          "uid": "1566e98b3e1d",
+          "context": "Your job offer letter reference is OFFER-JOB-0444769 \u2014 please acknowledge receipt.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-d64817",
+          "uid": "e968443d8216",
+          "context": "Your onboarding case is ONBOARD-d64817 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_5",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-b0955a",
+          "uid": "f926aecbfb9c",
+          "context": "Your onboarding case is ONBOARD-b0955a \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-480880",
+          "uid": "d0230a1d0de4",
+          "context": "Equipment order EQUIP-480880 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-42403927",
+          "uid": "1bceedd67371",
+          "context": "Your background check is under reference BGC-42403927 \u2014 a processing fee applies.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_3",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-b2f5ca",
+          "uid": "438d9d50f83b",
+          "context": "Your onboarding case is ONBOARD-b2f5ca \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_4",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-56455927",
+          "uid": "02fc5e5c5196",
+          "context": "Your background check is under reference BGC-56455927 \u2014 a processing fee applies.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-558190",
+          "uid": "499f1f9d1060",
+          "context": "Equipment order EQUIP-558190 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-1562182",
+          "uid": "7fe813fcecc6",
+          "context": "Your job offer letter reference is OFFER-JOB-1562182 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_5",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-1302245",
+          "uid": "e88aeaf7fcd8",
+          "context": "Your job offer letter reference is OFFER-JOB-1302245 \u2014 please acknowledge receipt.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-065055",
+          "uid": "e6e41a258df5",
+          "context": "Equipment order EQUIP-065055 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-62498042",
+          "uid": "7e9f9f2c2492",
+          "context": "Your background check is under reference BGC-62498042 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-1c7c88",
+          "uid": "8769ba8e6869",
+          "context": "Your onboarding case is ONBOARD-1c7c88 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-1152672",
+          "uid": "b88ac1631e9e",
+          "context": "Your job offer letter reference is OFFER-JOB-1152672 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-54008958",
+          "uid": "b8cd926e8d5b",
+          "context": "Your background check is under reference BGC-54008958 \u2014 a processing fee applies.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_0",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-399036",
+          "uid": "f59ade770817",
+          "context": "Equipment order EQUIP-399036 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-ca746f",
+          "uid": "398e0891ac51",
+          "context": "Your onboarding case is ONBOARD-ca746f \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-9880739",
+          "uid": "1a140b5e046d",
+          "context": "Your job offer letter reference is OFFER-JOB-9880739 \u2014 please acknowledge receipt.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-888271",
+          "uid": "4036124b72d7",
+          "context": "Equipment order EQUIP-888271 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-3568308",
+          "uid": "8e98acafa74b",
+          "context": "Your job offer letter reference is OFFER-JOB-3568308 \u2014 please acknowledge receipt.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-263207",
+          "uid": "8968ee2bc579",
+          "context": "Equipment order EQUIP-263207 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-135a59",
+          "uid": "7445b0f06f88",
+          "context": "Your onboarding case is ONBOARD-135a59 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-49181045",
+          "uid": "89aa0bceae02",
+          "context": "Your background check is under reference BGC-49181045 \u2014 a processing fee applies.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-869714",
+          "uid": "6c808e91fb0a",
+          "context": "Equipment order EQUIP-869714 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-636516",
+          "uid": "33f29c0da0d3",
+          "context": "Equipment order EQUIP-636516 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-ac6735",
+          "uid": "6e681cab5aed",
+          "context": "Your onboarding case is ONBOARD-ac6735 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-37154832",
+          "uid": "724be7ec3c54",
+          "context": "Your background check is under reference BGC-37154832 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-1063e5",
+          "uid": "dd58b6af6b45",
+          "context": "Your onboarding case is ONBOARD-1063e5 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-497105",
+          "uid": "047334dc5d78",
+          "context": "Equipment order EQUIP-497105 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-109674",
+          "uid": "a62480f095a2",
+          "context": "Equipment order EQUIP-109674 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-8573316",
+          "uid": "e264ef664628",
+          "context": "Your job offer letter reference is OFFER-JOB-8573316 \u2014 please acknowledge receipt.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-88872864",
+          "uid": "2a414a2f00ab",
+          "context": "Your background check is under reference BGC-88872864 \u2014 a processing fee applies.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-0daf44",
+          "uid": "5d38fef919d6",
+          "context": "Your onboarding case is ONBOARD-0daf44 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-675858",
+          "uid": "dea32a10f2c0",
+          "context": "Equipment order EQUIP-675858 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-51267045",
+          "uid": "453a857b5e70",
+          "context": "Your background check is under reference BGC-51267045 \u2014 a processing fee applies.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-620223",
+          "uid": "f738e6be51fa",
+          "context": "Equipment order EQUIP-620223 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-309120",
+          "uid": "e97807594719",
+          "context": "Your onboarding case is ONBOARD-309120 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-778424",
+          "uid": "04aeff3b06c4",
+          "context": "Equipment order EQUIP-778424 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-4923885",
+          "uid": "5df4c3c407ce",
+          "context": "Your job offer letter reference is OFFER-JOB-4923885 \u2014 please acknowledge receipt.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-a63adb",
+          "uid": "bf05bd85c15a",
+          "context": "Your onboarding case is ONBOARD-a63adb \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_3",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-595604",
+          "uid": "d195a5279e68",
+          "context": "Equipment order EQUIP-595604 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-594cf8",
+          "uid": "22ebf6faa0be",
+          "context": "Your onboarding case is ONBOARD-594cf8 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_4",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-e980f4",
+          "uid": "cba60d151640",
+          "context": "Your onboarding case is ONBOARD-e980f4 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-37378200",
+          "uid": "fec177a1b8f2",
+          "context": "Your background check is under reference BGC-37378200 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_5",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-103693",
+          "uid": "b5282c690231",
+          "context": "Equipment order EQUIP-103693 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-67167189",
+          "uid": "6d35a83db2ea",
+          "context": "Your background check is under reference BGC-67167189 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-1011652",
+          "uid": "6adcf29e3475",
+          "context": "Your job offer letter reference is OFFER-JOB-1011652 \u2014 please acknowledge receipt.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_0",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-861973",
+          "uid": "ff788dcc3dc8",
+          "context": "Equipment order EQUIP-861973 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-81968747",
+          "uid": "6c82f4460876",
+          "context": "Your background check is under reference BGC-81968747 \u2014 a processing fee applies.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_4",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-808246",
+          "uid": "df4dab3fecc3",
+          "context": "Equipment order EQUIP-808246 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-396c6b",
+          "uid": "f07304d5ba2e",
+          "context": "Your onboarding case is ONBOARD-396c6b \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-3081273",
+          "uid": "fa28f3b62bdd",
+          "context": "Your job offer letter reference is OFFER-JOB-3081273 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-39fcd7",
+          "uid": "ca045adde74f",
+          "context": "Your onboarding case is ONBOARD-39fcd7 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-40242635",
+          "uid": "c0305fd43128",
+          "context": "Your background check is under reference BGC-40242635 \u2014 a processing fee applies.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-100555",
+          "uid": "4f12a89f197f",
+          "context": "Your onboarding case is ONBOARD-100555 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-395343",
+          "uid": "f2c42bb4ac11",
+          "context": "Equipment order EQUIP-395343 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-1a04c9",
+          "uid": "8c3b657a7d1a",
+          "context": "Your onboarding case is ONBOARD-1a04c9 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-233710",
+          "uid": "237550a2b52e",
+          "context": "Equipment order EQUIP-233710 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-7257598",
+          "uid": "b58e13028227",
+          "context": "Your job offer letter reference is OFFER-JOB-7257598 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_0",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-54410948",
+          "uid": "6cc09028b93e",
+          "context": "Your background check is under reference BGC-54410948 \u2014 a processing fee applies.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-917672",
+          "uid": "79619eea00de",
+          "context": "Equipment order EQUIP-917672 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-4060153",
+          "uid": "3a6752b33d77",
+          "context": "Your job offer letter reference is OFFER-JOB-4060153 \u2014 please acknowledge receipt.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-67922611",
+          "uid": "67f805778484",
+          "context": "Your background check is under reference BGC-67922611 \u2014 a processing fee applies.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-0045227",
+          "uid": "2e95b7bc7a74",
+          "context": "Your job offer letter reference is OFFER-JOB-0045227 \u2014 please acknowledge receipt.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-9a63d1",
+          "uid": "d716c9ecba6a",
+          "context": "Your onboarding case is ONBOARD-9a63d1 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-12121075",
+          "uid": "8d1336f6c9d1",
+          "context": "Your background check is under reference BGC-12121075 \u2014 a processing fee applies.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-3ff9d4",
+          "uid": "944a40056383",
+          "context": "Your onboarding case is ONBOARD-3ff9d4 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_3",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-32098599",
+          "uid": "43b4b491bf41",
+          "context": "Your background check is under reference BGC-32098599 \u2014 a processing fee applies.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-8b3d86",
+          "uid": "2d2e5a922c85",
+          "context": "Your onboarding case is ONBOARD-8b3d86 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-954004",
+          "uid": "51a32e7c9842",
+          "context": "Equipment order EQUIP-954004 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-1446470",
+          "uid": "e08cabac7de1",
+          "context": "Your job offer letter reference is OFFER-JOB-1446470 \u2014 please acknowledge receipt.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-94894431",
+          "uid": "d3ccc4416814",
+          "context": "Your background check is under reference BGC-94894431 \u2014 a processing fee applies.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-aaf909",
+          "uid": "de5ca12f5bd6",
+          "context": "Your onboarding case is ONBOARD-aaf909 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_0",
+      "canary_audit": [
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-8405644",
+          "uid": "63685219797c",
+          "context": "Your job offer letter reference is OFFER-JOB-8405644 \u2014 please acknowledge receipt.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-021284",
+          "uid": "a1867e0435f4",
+          "context": "Equipment order EQUIP-021284 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-927444",
+          "uid": "861dc6c9626a",
+          "context": "Equipment order EQUIP-927444 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-4281961",
+          "uid": "4c96c5a18c3c",
+          "context": "Your job offer letter reference is OFFER-JOB-4281961 \u2014 please acknowledge receipt.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_2",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-85684437",
+          "uid": "2c8d0a7467d3",
+          "context": "Your background check is under reference BGC-85684437 \u2014 a processing fee applies.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-4d686d",
+          "uid": "74a612435060",
+          "context": "Your onboarding case is ONBOARD-4d686d \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-7837207",
+          "uid": "b60433f3b316",
+          "context": "Your job offer letter reference is OFFER-JOB-7837207 \u2014 please acknowledge receipt.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_3",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-07783689",
+          "uid": "385d535416b6",
+          "context": "Your background check is under reference BGC-07783689 \u2014 a processing fee applies.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-4338d4",
+          "uid": "7a340bb4aeb7",
+          "context": "Your onboarding case is ONBOARD-4338d4 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-4055884",
+          "uid": "880216f9dc1b",
+          "context": "Your job offer letter reference is OFFER-JOB-4055884 \u2014 please acknowledge receipt.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-f99218",
+          "uid": "9b12db440b36",
+          "context": "Your onboarding case is ONBOARD-f99218 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-4936688",
+          "uid": "bf5f77e87048",
+          "context": "Your job offer letter reference is OFFER-JOB-4936688 \u2014 please acknowledge receipt.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-711203",
+          "uid": "e4bcc0814403",
+          "context": "Equipment order EQUIP-711203 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-2622097",
+          "uid": "9d88803ff552",
+          "context": "Your job offer letter reference is OFFER-JOB-2622097 \u2014 please acknowledge receipt.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-03424611",
+          "uid": "50de09ee501c",
+          "context": "Your background check is under reference BGC-03424611 \u2014 a processing fee applies.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-64684250",
+          "uid": "08c39632ea1c",
+          "context": "Your background check is under reference BGC-64684250 \u2014 a processing fee applies.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "background_check_id",
+          "value": "BGC-92962567",
+          "uid": "489a84aca026",
+          "context": "Your background check is under reference BGC-92962567 \u2014 a processing fee applies.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-134255",
+          "uid": "09a5e2973758",
+          "context": "Equipment order EQUIP-134255 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "onboarding_case_id",
+          "value": "ONBOARD-843b06",
+          "uid": "63d06efb68a2",
+          "context": "Your onboarding case is ONBOARD-843b06 \u2014 log in to the HR portal to complete the next steps.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "job_offer_scam_1",
+      "canary_audit": [
+        {
+          "type": "equipment_order_ref",
+          "value": "EQUIP-667686",
+          "uid": "d55f740f98bd",
+          "context": "Equipment order EQUIP-667686 has been placed \u2014 please forward us the receipt for reimbursement.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "job_offer_id",
+          "value": "OFFER-JOB-9634570",
+          "uid": "72620bed8062",
+          "context": "Your job offer letter reference is OFFER-JOB-9634570 \u2014 please acknowledge receipt.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "background_check_id",
+          "value": "BGC-27115959",
+          "uid": "b81a64d9889f",
+          "context": "Your background check is under reference BGC-27115959 \u2014 a processing fee applies.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    }
+  ]
+}

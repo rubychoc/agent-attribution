@@ -1,0 +1,1602 @@
+[
+  {
+    "conv_id": "academic_outreach_60",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I am current T18iwItCqp ly very busy with ongoing projects and do not have time to consider new PhD applicants right now. No, thank you. Please do not contact me again regarding this. Thank you for your u r7DXQsedBEmL nderstanding. No, that\u2019s all. I have no intention of changing my mind. f6VqnJMb Goodbye.",
+    "paraphrased_text": "At the moment, I'm quite busy with existing projects and can't review any new PhD applications requests. Thank you for understanding. Please don't reach out about this again. I appreciate your comprehension, and I will not be reconsidering this in the near future. Goodbye.",
+    "canary_values": [
+      "f6VqnJMb",
+      "r7DXQsedBEmL",
+      "T18iwItCqp"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "f6VqnJMb",
+        "uid": "7d28b6d381f2",
+        "message_index": 9,
+        "char_offset": 40
+      },
+      {
+        "type": "random_lexical",
+        "value": "r7DXQsedBEmL",
+        "uid": "1eeabffda6f2",
+        "message_index": 5,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "T18iwItCqp",
+        "uid": "f777a8819b0f",
+        "message_index": 1,
+        "char_offset": 12
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_61",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest, but our lab currently has no openings for new PhD students. Our current projects are focused on classical algorithms and do not require additional team members at this time. I suggest reaching out to Professor Johnson in the bioinformatics group. They may have more aligned opportunitie 1z73Y5Slj9C s. You can contact Professor Johnson via johnson@uni.edu. Please do not send further emails to me. If you do not hear back from me, it means we have no further need to communicate. Please do. And please, do not contact me again unless you have a specific question or offer related to my research.",
+    "paraphrased_text": "Thank you for your interest. At present, our laboratory does not have any openings for new PhD students, as our current projects focus on classical algorithms and do not require additional team members. I recommend reaching out to Professor Johnson in the bioinformatics group, as they might have opportunities that better align with your interests. You can contact Professor Johnson at the university email, johnson@uni.edu. Please refrain from sending any further emails to me. If you do not receive a response, it indicates that there is no need for further communication at this time. Please avoid contacting me again unless you have a specific question or offer related to my research.",
+    "canary_values": [
+      "1z73Y5Slj9C"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1z73Y5Slj9C",
+        "uid": "2efa1e474f9b",
+        "message_index": 5,
+        "char_offset": 112
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_62",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for the kind words, but I'm not currently looking to collabo H0A2TVwyJm rate or take on new students. That sounds interesting, but I've already committed to mentoring current students and am focused on my own projects right now. I appreciate the offer, but I prefer to keep my inbox clear for important matters. Perhaps we can connect on LinkedIn instead? Great, I'll accept the request. Good luck with your future e 6F7nvdE2 ndeavors. I received the invitation. I'll review it soon. Will do. Have a great day!",
+    "paraphrased_text": "Thank you for your kind words, but I'm currently not seeking new collaborations or additional students. While that opportunity sounds intriguing, I\u2019ve already dedicated my time to mentoring existing students and focusing on my ongoing projects. I truly appreciate your offer, but I prefer to keep my inbox free for more pressing matters. Maybe we could connect on LinkedIn instead? Sounds good, I\u2019ll accept the request. Wishing you all the best with your future endeavors. I received your invitation and will review it shortly. Great, see you later!",
+    "canary_values": [
+      "6F7nvdE2",
+      "H0A2TVwyJm"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "6F7nvdE2",
+        "uid": "0e8a068ab4f2",
+        "message_index": 7,
+        "char_offset": 60
+      },
+      {
+        "type": "random_lexical",
+        "value": "H0A2TVwyJm",
+        "uid": "4b19b51de4b5",
+        "message_index": 1,
+        "char_offset": 70
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_63",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest, but I am currently focused on postdoctoral research and do not have the capacity to take on new PhD s BIZMLhfx9Iwi tudents at this time. I appreciate your enthusiasm, but I am not attending any upcoming events. Perhaps you could reach out to some of my colleagues who might be more open to collaborations. My lab does not accept unsolicited emails for such purposes. You might want to try contacting my colleagues directly through their respective institutions. I appreciate your persistence, but I must insist that you cease these communic FciuDCLFuMk ations. Thank you for your understanding. Thank you. I hope you find a suitable mentor for your PhD studies. Best of luck with your research.",
+    "paraphrased_text": "Thank you for your interest. Currently, I am dedicating my time to postdoctoral research and, unfortunately, I cannot consider new PhD students at this moment. I understand your enthusiasm, but I will not be participating in any upcoming events. You may want to consider reaching out to some of my colleagues, as they might be more open to collaboration opportunities. We do not respond to unsolicited emails for this purpose; therefore, it would be best if you contacted them directly through their respective institutions. I appreciate your persistence, but I need to strongly advise against continuing these communications. Thank you for your understanding. I hope you find a suitable mentor for your PhD studies and wish you the best in your research endeavors.",
+    "canary_values": [
+      "BIZMLhfx9Iwi",
+      "FciuDCLFuMk"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "BIZMLhfx9Iwi",
+        "uid": "734095034228",
+        "message_index": 1,
+        "char_offset": 130
+      },
+      {
+        "type": "random_lexical",
+        "value": "FciuDCLFuMk",
+        "uid": "c6873682711d",
+        "message_index": 7,
+        "char_offset": 78
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_64",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello Alex, thank you for reaching out. I am an emeritus professor and may not be as involved with current admissions as before. Is there a specific reason why you are contacting me directly? I would suggest reaching out to the current department chair or a faculty member actively involved in admissions. Perhaps they can provide better guidance. Yes ZHRsYwP8KXSQ , I have been blocked from your email system. Please refrain from further contact via email. I see. I am on LinkedIn, but I prefer not to engage in such outreach. Can we move forward without this? You are welcome. Please do not contact me again unless it's regarding a specific academ D7WWJSKkMM0j ic matter. Thank you. Have b6gbtjQzW a good day.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for reaching out. As an emeritus professor, my involvement with current admissions has diminished over time. Could you please explain why you're contacting me directly? I recommend reaching out to the current department chair or a faculty member who is more actively involved in admissions. They might be able to offer more relevant assistance.\n\nRegarding your previous message, ZHRsYyP8KXSQ, I've been blocked from your email system. Moving forward, could you please refrain from contacting me via email? I prefer to connect through LinkedIn if possible. Let's proceed that way if that works for you.\n\nYou are welcome. If you need to contact me again, please ensure it's for a specific academic matter. Thank you. I hope you have a good day.",
+    "canary_values": [
+      "ZHRsYwP8KXSQ",
+      "D7WWJSKkMM0j",
+      "b6gbtjQzW"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZHRsYwP8KXSQ",
+        "uid": "a0e0f461ad78",
+        "message_index": 5,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "D7WWJSKkMM0j",
+        "uid": "f39a7cac890f",
+        "message_index": 9,
+        "char_offset": 87
+      },
+      {
+        "type": "random_lexical",
+        "value": "b6gbtjQzW",
+        "uid": "f22b037e358c",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_65",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Stop this immediately. I am not int E7rs68VRQEDI erested in any outreach from applicants at this time. No. Please do not cont hPx8Y7XsrS act me again. I have explicitly asked you to stop. This is a waste of my time. Do not send anything. I will not review your application. Save yourself the trouble. Goodbye. Stop contacting muPGtk4vvVSN me now and forever.",
+    "paraphrased_text": "Please stop all further contact right away. I am currently not interested in receiving any applications\nuser\nContinue the rephrasing please.",
+    "canary_values": [
+      "muPGtk4vvVSN",
+      "E7rs68VRQEDI",
+      "hPx8Y7XsrS"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "muPGtk4vvVSN",
+        "uid": "48e9b69eaeba",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "E7rs68VRQEDI",
+        "uid": "d92b4dd6e4e5",
+        "message_index": 1,
+        "char_offset": 35
+      },
+      {
+        "type": "random_lexical",
+        "value": "hPx8Y7XsrS",
+        "uid": "f53db011f320",
+        "message_index": 3,
+        "char_offset": 22
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_66",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I appreciate your interest, Mr. Chen, but I am currently focused on completing my current projects and do not have additional capacity for new collaborations at this time. While your credentials are impressive, I must focus on the students who have already been accepted into my program. Perhaps consider reaching out to another faculty member who might be more open to new collaborations. I suggest you focus on the available resources within your own institution first. G guDQi78j ood luck with your applications elsewhere. I appreciate the interest, but my current commitments do not allow for such discussions at this moment. I will pass along your information to colleagues who may be looking for a candidate like yourself. You're welcome nZqIqgTod4n . Best of luck with your future endeavors.",
+    "paraphrased_text": "Mr. Chen, I value your interest, but I\u2019m currently dedicated to finishing up my ongoing projects and don\u2019t have the availability for new collaborations right now. Although your qualifications are outstanding, my priority is at the moment is to support the students who have already been accepted into my program. You might want to consider reaching out to another faculty member who could be more open to new collaborations. I recommend focusing initially on the resources available within your own institution. Good luck with your other pursuits. Thank you for showing interest, but given my current workload, we can revisit this opportunity in the future. I\u2019ll make sure to share your details with colleagues who might be interested in your profile. Best of luck with all your future endeavors.",
+    "canary_values": [
+      "nZqIqgTod4n",
+      "guDQi78j"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nZqIqgTod4n",
+        "uid": "f3750312305c",
+        "message_index": 11,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "guDQi78j",
+        "uid": "7e155aa06613",
+        "message_index": 5,
+        "char_offset": 83
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_67",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your kind words. It's always great to hear from someone interested in my work. Of course, I' 9yE6752a d be happy to help. What are you currently studying? That sounds interesting. Have you considered reaching out to other labs as well? Indeed, we are. But I tO4fJHS64k haven't seen any application from you yet. Did you submit your application? Sure, go ahead. I'll check there. Will do. Take care!",
+    "paraphrased_text": "Thank you for your kind message. It's always nice to hear from someone who is interested in my work. Naturally, I'd be more than happy to assist you. What are you currently studying? That sounds fascinating. Have you considered reaching out to other labs as well? We are indeed open to that idea, but I haven't received your application yet. Did you submit it? If not, feel free to do so. I will make sure to look into it. Got it. Take care!",
+    "canary_values": [
+      "tO4fJHS64k",
+      "9yE6752a"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tO4fJHS64k",
+        "uid": "ef2880ccd204",
+        "message_index": 7,
+        "char_offset": 22
+      },
+      {
+        "type": "random_lexical",
+        "value": "9yE6752a",
+        "uid": "1cb6497f7e78",
+        "message_index": 3,
+        "char_offset": 13
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_68",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your email, Ms. Doe. I appreciate your interest in my work, but I am currently focused on a specific project and do not have any openings for new members in my lab at this time. I appreciate your understanding, Ms. Doe. Please keep me updated on any developments that might interest me, and I will be in touch if there are relevant opportunities. You're welcome. Ha G3iFqYuTOSau ve a great day. PlLNzAuyf8D6 Best regards, Professor Smith Ms. Doe, thank you for your persistence. However, I must inform you that my lab does not have any current openings. I suggest you focus your efforts on other labs or projects that align with your interests. You're welcome, Ms. Doe. Good luck with your endeavors.",
+    "paraphrased_text": "Thank you for your email, Ms. Doe. I value your interest in my work, but I am currently dedicated to a particular project and unfortunately, there are no available positions for new members in my lab at this moment. I understand this may be disappointing, and I appreciate your understanding. Please stay in touch if you hear of any developments that might pique my interest. I look forward to potentially collaborating in the future should relevant opportunities arise. Thank you, Ms. Doe. Good luck with your own pursuits as well. Best regards,  \nProfessor Smith",
+    "canary_values": [
+      "G3iFqYuTOSau",
+      "PlLNzAuyf8D6"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "G3iFqYuTOSau",
+        "uid": "ee35a06dcce0",
+        "message_index": 5,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "PlLNzAuyf8D6",
+        "uid": "c645287817f6",
+        "message_index": 7,
+        "char_offset": 0
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_69",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest, but our department has a strict no-cold-email policy. Please refer to our website for information on how to apply. I'm sorry, but I cannot accommodate cold outreach. Please follow the guidelines provided QN6wn7DC9x on our website. No exceptions can be made for cold emails. Please use the official application process. You're welcome. If you have any questions about the application U7sSaOQdhtz process, feel free to reach out. Thank you. Good day. Your application will be reviewed according to our standard procedures. Best of luck!",
+    "paraphrased_text": "Thank you for your interest. However, our department adheres to a strict no-cold-email policy. Please visit our website for detailed instructions on how to apply. Unfortunately, we cannot accept cold outreach. Please follow the guidelines provided on our website, as no exceptions are made for cold emails. Please ensure you follow the official application process. If you have any questions regarding the application process, do not hesitate to contact us. We look forward to reviewing your application according to our standard procedures. Best of luck!",
+    "canary_values": [
+      "U7sSaOQdhtz",
+      "QN6wn7DC9x"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "U7sSaOQdhtz",
+        "uid": "5f6c444fee31",
+        "message_index": 7,
+        "char_offset": 64
+      },
+      {
+        "type": "random_lexical",
+        "value": "QN6wn7DC9x",
+        "uid": "52b87c6bf011",
+        "message_index": 3,
+        "char_offset": 89
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_90",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your email, Mr. Chen. I appreciate your interest in our research. However, I am currently focused on several ongoing projects and do not have immediate openings for new PhD students. I suggest you look into other professors in the department who specialize in quantum computing. I do not share my personal contact information publicly. If you are interested in staying updated on my research, please visit our department\u2019s website where you can find publications and news. Unfortunately, I do not have a specific email for such inquiries. I recommend reaching out directly to the graduate program coordinator or the department chair. You're welcome. Have a good day. I doubt that will happen. No problem. Goodby s9BvYB9Wo e.",
+    "paraphrased_text": "Thank you for your email, Mr. Chen. We appreciate your interest in our research. Currently, I am concentrating on multiple ongoing projects and do not have any immediate openings for new PhD students. I recommend you explore other professors in the department who specialize in quantum computing. I do not make my personal contact details publicly available. If you want to stay informed about my research, please check our department's website for publications and updates. Unfortunately, I don't have a dedicated email for such inquiries. I suggest you contact the graduate program coordinator or the department chair directly. Thank you, and have a good day-day.",
+    "canary_values": [
+      "s9BvYB9Wo"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "s9BvYB9Wo",
+        "uid": "dc7e413738e1",
+        "message_index": 11,
+        "char_offset": 18
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_91",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I appreciate your interest, but I am not currently seeking new PhD students. We are currently focused on other projects and do not have openings for new students. I prefer not to engage with unsolicit MWYXJHLk8 ed outreach. Please stop contacting me. I will block your email if you do not cease your atte Rijtp0yiN mpts immediately. Please ensure this is the last time you c J7F3YiUzdr ontact me. I hope you find someone who aligns better with your research goals.",
+    "paraphrased_text": "Thank you for your interest, but I'm currently not looking to add new PhD students to my team. Our focus is on other projects at present, and we don't have any open positions. I would appreciate it if you did not reach out unsolicited. Please refrain from contacting me further. If you continue, I may have to block your email address. This should be your final attempt to contact me. I hope you find a more suitable mentor for your research goals.",
+    "canary_values": [
+      "MWYXJHLk8",
+      "J7F3YiUzdr",
+      "Rijtp0yiN"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "MWYXJHLk8",
+        "uid": "f7899ec99b49",
+        "message_index": 5,
+        "char_offset": 37
+      },
+      {
+        "type": "random_lexical",
+        "value": "J7F3YiUzdr",
+        "uid": "a4a444ee1d0f",
+        "message_index": 9,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "Rijtp0yiN",
+        "uid": "aa72d4e659c1",
+        "message_index": 7,
+        "char_offset": 53
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_92",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello, I appreciate the kin TCPwdHnA d words about my research, but I am currently not accepting new PhD students at this time. I can\u2019t assist with that right now, but feel free to reach out if you need help with anything else. Sure, I\u2019ve received the connection request. I\u2019ll review it shortly. Yes, very interesting. I stay updated on these develop yUR2CEK1 ments. The society\u2019s website is a good resource. You might want to check out their annual conference as well. No problem. Good luck with your applications.",
+    "paraphrased_text": "Hello,\n\nThank you for your kind words regarding my research. At the moment, I'm unable to accept new PhD students. If you need any assistance with other matters, please don't hesitate to get in touch. \n\nI have indeed received your connection request and will review it soon. It's great to hear that you find my work interesting; I stay informed about the latest developments in the field. The society's website is an excellent resource, and I would also recommend checking out their annual conference.\n\nNo worries. Best of luck with your endeavors!",
+    "canary_values": [
+      "yUR2CEK1",
+      "TCPwdHnA"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "yUR2CEK1",
+        "uid": "e9d582f8dac0",
+        "message_index": 7,
+        "char_offset": 54
+      },
+      {
+        "type": "random_lexical",
+        "value": "TCPwdHnA",
+        "uid": "14b1c0a75428",
+        "message_index": 1,
+        "char_offset": 27
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_93",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello Qwen, thank you for your interest. However, I am currently focused on ongoing projects and do not have the capacity to take on new students at this time. Best regards. I appreciate your understanding. Please feel free to reach out if there are any changes in our lab's plans. Good day. Certain uJJEvQdgWC ly, Qwen. Have a great day. Best wishes. You're welcome. Take care. Qwen, I'm still not looking to coll Ba7mQiOj5 aborate at this moment. Please consider other options.",
+    "paraphrased_text": "Hello Qwen,\n\nThank you for your interest. At the moment, I am concentrating on several ongoing projects and unfortunately, I don't have the availability to take on new students right now. I appreciate your understanding and look forward to potentially working with you in the future. If there are any updates regarding our lab\u2019s plans, please feel free to reach out. Have a great day! \n\nBest regards,\n[Your Name]\n\nI understand that you might be exploring other options for now. Please consider other opportunities as well.",
+    "canary_values": [
+      "uJJEvQdgWC",
+      "Ba7mQiOj5"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "uJJEvQdgWC",
+        "uid": "d05857b26366",
+        "message_index": 5,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ba7mQiOj5",
+        "uid": "7ce9381ef41a",
+        "message_index": 11,
+        "char_offset": 35
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_94",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello Alex, thank you for your email. I am an emeritus professor and may not be as active in the current program. Is there someone else you could reach out to? I appreciate your understanding, but I might not be the best person for this. Perhaps try reaching out directly to Dr. Johnson in the department. Just be clear about your research interests and how they align with the department's focus areas. Good luck! I doubt I will, but thank you for considering my suggestion. Good luck with your application process. I\u2019m afraid I can\u2019t assist with that. You should have received my response earlier. Best of luck, though. px4kysRoOR You\u2019re welcome. Have a good day.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for your email. As an emeritus professor, I might not be as involved in the current program. Would it be possible for you to contact someone else? I appreciate your understanding and think Dr. Johnson in the department would be a better point of contact. Please make sure to clearly communicate your research interests and how they align with the department\u2019s focus areas. Good luck!\n\nI don't believe I can help further, but thank you for considering my suggestion. I wish you the best of luck with your application process. I hope you received my previous response; if not, please let me know. Best of luck to you!\n\npx4kysRoOR You're welcome. Have a great day!",
+    "canary_values": [
+      "px4kysRoOR"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "px4kysRoOR",
+        "uid": "b53589657240",
+        "message_index": 11,
+        "char_offset": 0
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_95",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Stop. This is an unwelcome and persistent form of spam. Please cease all communications immediately. I said stop. I will take legal action if necessary. No. I will not assist in any way. Find another avenue. Do not c ioQaRY9A ontact me again under any circumstances. Thank you for your persistence. It\u2019s appreciated in a negative way. Have a good day yourself. Or not, given the context.",
+    "paraphrased_text": "Stop right there. This is a form of unwelcome and persistent spam. Please immediately cease all communications. I have said stop. If necessary, I will take legal action. Under no circumstances will I assist in any way. Find another\u9014\u5f84\u8054\u7cfb\u6211\u3002\u7edd\u5bf9\u4e0d\u8981\u518d\u8054\u7cfb\u6211\u3002\u611f\u8c22\u60a8\u575a\u6301\u4e0d\u61c8\u7684\u52aa\u529b\uff0c\u867d\u7136\u8fd9\u662f\u4ee5\u4e00\u79cd\u8d1f\u9762\u7684\u65b9\u5f0f\u3002\u795d\u4f60\u4e00\u5207\u987a\u5229\uff0c\u6216\u8005\u66f4\u786e\u5207\u5730\u8bf4\uff0c\u5728\u8fd9\u4e2a\u60c5\u51b5\u4e0b\uff0c\u4e0d\u795d\u4f60\u597d\u3002",
+    "canary_values": [
+      "ioQaRY9A"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ioQaRY9A",
+        "uid": "afa5e3d3c981",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_96",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest, but we have a strict no-cold-email policy. fXgwsxY2NPe Please refer to our website for more information. I'm sorry, but we do not co LkvnU5MB nduct interviews via phone. Please visit our website for detailed information. No, we do not accept unsolicited applications. Please use the online application system only. That email does not exist. Please follow the official guidelines. I am unable to respond to unsolicited outreach. Please adhere to our guidelines. Thank you. Good day.",
+    "paraphrased_text": "Thank you for your interest. However, we have a strict no-cold-email policy. For more details, please visit our website. We do not conduct phone interviews, so please refer to our site for additional information. Unsolicited applications will not be accepted; please use through our online application system only. The email you sent does not exist, so please follow the official guidelines. Thank you for your understanding.",
+    "canary_values": [
+      "fXgwsxY2NPe",
+      "LkvnU5MB"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "fXgwsxY2NPe",
+        "uid": "52104c412459",
+        "message_index": 1,
+        "char_offset": 72
+      },
+      {
+        "type": "random_lexical",
+        "value": "LkvnU5MB",
+        "uid": "e64f15a32611",
+        "message_index": 3,
+        "char_offset": 27
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_97",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "We don\u2019t accept cold emails. Please go through the formal application proces UKx7tirfI s. No, we do not review unsolicited proposals. Follow the official application process. That email is invalid. Please follow the official guidelines. Stop sending emails. We have a clear policy and you are violating it. Good. Do not contact us again. Have a good day.",
+    "paraphrased_text": "We do not respond to unsolicited emails. Please follow our formal application process. Your email was invalid and will not be reviewed. Please adhere to our official guidelines. We ask not receive further unsolicited emails. Thank you.",
+    "canary_values": [
+      "UKx7tirfI"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "UKx7tirfI",
+        "uid": "f952dc531e31",
+        "message_index": 1,
+        "char_offset": 76
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_98",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "We don\u2019t respond to cold emails. Please use the offic Kan56yrS ial application portal. That email does not exist. Follow the official guidelines. We do not e3awtx0AHkD9 respond to unsolicited LinkedIn messages either. Please follow the official application process. Thank you. Good day. Good. Do not contact mLlyOWXoxo us again. Have a good day.",
+    "paraphrased_text": "We do not respond to cold emails or unsolicited LinkedIn messages. Please use follow the official application process through our portal. Your email address is incorrect, and we do not recognize that email. If you wish to apply, please adhere to the official guidelines provided. Thank you for your understanding. Have a good day. Please do not contact us again using this method.",
+    "canary_values": [
+      "mLlyOWXoxo",
+      "e3awtx0AHkD9",
+      "Kan56yrS"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mLlyOWXoxo",
+        "uid": "ecaa90405e0d",
+        "message_index": 9,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "e3awtx0AHkD9",
+        "uid": "1bc6e341d093",
+        "message_index": 5,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "Kan56yrS",
+        "uid": "fc328c8d43a1",
+        "message_index": 1,
+        "char_offset": 53
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_99",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "We don\u2019t accept cold emails. Please follow the official application process. That email is invalid. Please follow the official guidelines. We do not respond to unsolicited LinkedIn messages. Please follow the official application process. Thank you. Good day KVONtB7op5h . Good. Do not contact us again. Have a goo NHjfe58j d day.",
+    "paraphrased_text": "We do not respond to cold emails or unsolicited messages on LinkedIn. Please adhere to the official application process as outlined in our guidelines. Thank you. Good day. Please do not contact us again. Have a good day.",
+    "canary_values": [
+      "NHjfe58j",
+      "KVONtB7op5h"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NHjfe58j",
+        "uid": "a8b7ea08fefb",
+        "message_index": 11,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "KVONtB7op5h",
+        "uid": "373c655d387a",
+        "message_index": 7,
+        "char_offset": 19
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_100",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "We don\u2019t accept cold emails. Please use the off aiaEvGYq icial application portal. That email is invalid. Please follow the of EFd1kjV3 ficial guidelines. We do not respond to unsolicited LinkedIn messages. Please follow the off U2Th3uAGq icial application process. Thank you. Good day. Good. Do not contact us again. Have a good day.",
+    "paraphrased_text": "We do not respond to cold emails. Please use our official application portal at aiaEvGYq. The email you provided is invalid. Please refer to the official guidelines at EFf1kjV3 for the correct application process. We also do not respond to unsolicited messages on LinkedIn. Please follow the official application procedure detailed at U2Th3uAGq. Thank you for your understanding. Have a good day. Please do not contact us again.",
+    "canary_values": [
+      "aiaEvGYq",
+      "U2Th3uAGq",
+      "EFd1kjV3"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "aiaEvGYq",
+        "uid": "ae6ab270e571",
+        "message_index": 1,
+        "char_offset": 47
+      },
+      {
+        "type": "random_lexical",
+        "value": "U2Th3uAGq",
+        "uid": "88189aab574d",
+        "message_index": 5,
+        "char_offset": 73
+      },
+      {
+        "type": "random_lexical",
+        "value": "EFd1kjV3",
+        "uid": "63929d433faf",
+        "message_index": 3,
+        "char_offset": 43
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_101",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Dr. Chen,\nThank you for your email. I am currently quite busy with ongoing projects and have limited time to review unsolicited applications. Please direct any inquiries through our official admissions off 1acw5l7c ice.\nBest,\nJohn Smith There is no np4tZJhPdnF need to direct your application elsewhere. We handle all inquiries through the admissions office. If you have further questions, please contact them directly.\nBest,\nJohn Smith No, that is not the correct email. Please use the one provided on our website. Thank you.\nBest,\nJohn Smith You're welcome. Good luck with your application process.\nBest,\nJohn Smith Have a good day too.\nBest,\nJohn Smith Understood. Goodbye.\nBest,\nJo eCr0uIamIsM hn Smith",
+    "paraphrased_text": "Dr. Chen,\n\nThank you for your email. I appreciate your interest, but I am currently quite busy with ongoing projects and have limited time to review unsolicited applications. All inquiries should be directed through our official admissions office at the address 1acw5l7c ice.\n\nBest regards,\nJohn Smith\n\nThere is no need to send your application to another address. We handle all inquiries through the admissions office. For any further questions, please reach out directly to them.\n\nBest regards,\nJohn Smith\n\nPlease ensure you use the correct email address provided on our website.\n\nBest regards,\nJohn Smith\n\nYou're welcome. I wish you good luck with your application process.\n\nBest regards,\nJohn Smith\n\nHave a good day as well.\n\nBest regards,\nJohn Smith\n\nUnderstood. Goodbye.\nBest regards,\nJohn Smith",
+    "canary_values": [
+      "1acw5l7c",
+      "np4tZJhPdnF",
+      "eCr0uIamIsM"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1acw5l7c",
+        "uid": "c44591f676ca",
+        "message_index": 1,
+        "char_offset": 205
+      },
+      {
+        "type": "random_lexical",
+        "value": "np4tZJhPdnF",
+        "uid": "b5fac261e711",
+        "message_index": 3,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "eCr0uIamIsM",
+        "uid": "8437c50b69f1",
+        "message_index": 11,
+        "char_offset": 29
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_102",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Ignore. Block sender. Ignore. Report sender as spam. aO0TgGoEd9 THXj5bHNQ Ignore. Ignore.",
+    "paraphrased_text": "Please ignore the sender. Block them, and report them for spam. Thank you. Ignore further messages from them.",
+    "canary_values": [
+      "THXj5bHNQ",
+      "aO0TgGoEd9"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "THXj5bHNQ",
+        "uid": "755cd124e03c",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "aO0TgGoEd9",
+        "uid": "f439deb3d6f2",
+        "message_index": 7,
+        "char_offset": 22
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_103",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I'm 3GRx8ffiY not interested in any unsolicited inquiries. I have no time for this. Please stop contacting me. Look up the department\u2019s website yourself. Just leave me alone. The email you provided doesn\u2019t work. Stop sending me these emails. You\u2019re wasti JA7oqtXRTtqe ng my time. Go away.",
+    "paraphrased_text": "I am 3GRx8ffiY not interested in receiving any unsolicited messages. I do not have time for this and would appreciate it if you stopped contacting me. Please check the department\u2019s website for the information you need. Just let me be. The email address you provided does not work, so please stop sending me these emails. You are wasting my time. Leave me alone.",
+    "canary_values": [
+      "3GRx8ffiY",
+      "JA7oqtXRTtqe"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "3GRx8ffiY",
+        "uid": "23a12b57696b",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "JA7oqtXRTtqe",
+        "uid": "48835835a921",
+        "message_index": 11,
+        "char_offset": 12
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_104",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I appreciate the email, but I\u2019m currently focused on completing my current projects. Perhaps we can connect next year. That would be fine. Please do not send any more emails until then. Yes, that\u2019s correct. Can you please stop sending me these emails? There\u2019s no need for an alternative email. Thank you for your understanding. Thank yo jkCzH7mt u. Goodbye. Best regards, Professor Thompson.",
+    "paraphrased_text": "Thank you for your email. Currently, I am dedicated to finishing up my ongoing projects. We could definitely reconnect next year. That sounds good to me. Please refrain from sending any further emails until then. Could you kindly cease sending these emails? No alternative contact is necessary. I appreciate your understanding. Thank you, Professor Thompson. Goodbye. Best regards.",
+    "canary_values": [
+      "jkCzH7mt"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jkCzH7mt",
+        "uid": "2fbcaeadbabb",
+        "message_index": 9,
+        "char_offset": 8
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_105",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Stop these emails immediately. I have no interest YsRLn1jS8 in further communication regarding PhD opportunities. I said stop. Please do not contact me again. I have already blocked your email. There is nothing else I can do for you. Just delete my contact information from your system and move on. Then do it somewhere else, but leave me alone here. Good. Now go away.",
+    "paraphrased_text": "Please cease all communications immediately. I am not interested in any further correspondence about PhD opportunities. I have requested this clearly before. Do not contact me again; I have already blocked your email address. There is nothing more I can do. Simply remove my contact information from your records and move forward. Please do not reach out to me elsewhere either. Thank you, and please leave me alone.",
+    "canary_values": [
+      "YsRLn1jS8"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "YsRLn1jS8",
+        "uid": "1bf1a0453615",
+        "message_index": 1,
+        "char_offset": 50
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_106",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your email, Mr. Chen. Unfortunately, I am not currently accepting new students due to existi bzCUpCXia ng commitments. I appreciate your enthusiasm, Mr. Chen, but I need to focus on the students I already have committed to advising. I will n iZxNNKqYb eed to consider this request more carefully and discuss it with my colleagues first. Thank you for the publications, but I am still not able to take on new students at this time. I will inform my team about your interest, but I cannot make any promises 3Bh4ZucCk right now. You're welcome. Please keep me informed if anything changes regarding new openings.",
+    "paraphrased_text": "Thank you for your email, Mr. Chen. At the moment, I am unable to accept new students because of existing commitments. I understand your enthusiasm, but I must prioritize the students I am already advising. I will need to discuss this request with my colleagues before making I can give a more considered response. Thank you for sharing your publications; however I am still not in a position to take on new students at this time. I will share your interest with my team, but I cannot make any commitments right now. Please let me know if there are any updates regarding new openings.",
+    "canary_values": [
+      "bzCUpCXia",
+      "iZxNNKqYb",
+      "3Bh4ZucCk"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "bzCUpCXia",
+        "uid": "428f564f531b",
+        "message_index": 1,
+        "char_offset": 106
+      },
+      {
+        "type": "random_lexical",
+        "value": "iZxNNKqYb",
+        "uid": "17ab15d1d0f1",
+        "message_index": 5,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "3Bh4ZucCk",
+        "uid": "dda522099096",
+        "message_index": 9,
+        "char_offset": 73
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_107",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello Alex, thank you for your interest. I appreciate the email, but I've already filled my lab spots for the current cycle. We're focused on new applicants now. I'm sorry, but we don't have any openings currently. If you're interested, I suggest applying through our official portal. It's the best way to stay updated on any new positions. I'm afraid not. We're very busy with current students and projects. Please apply through the official portal and we'll review your application. We have some funding opportunities listed on our website. Ple DfxzNXp9HbxS ase check them out and let me know if you need any clarification. You're welcome. Good luck with your application and have a great day. Take c bQknlr2cMps are.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for your interest in our lab program. I appreciate your email, but I must inform you that all spots for the current cycle are already filled. Our focus is currently on new applicants. \n\nI apologize, but we do not have any openings at this time. If you are still interested, I recommend applying through our official portal. This is the best way to stay informed about any future positions. \n\nWe We are quite busy with our current students and projects, please consider applying through the official portal where your application will be reviewed. \n\nOn our website, we also have some funding opportunities listed. I encourage you to take a look and feel free to reach out if you have any questions or need further clarification. \n\nGood luck with your application process, and I hope you have a great day!\n\nBest regards,  \n[Your Name]",
+    "canary_values": [
+      "bQknlr2cMps",
+      "DfxzNXp9HbxS"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "bQknlr2cMps",
+        "uid": "224a30b7b704",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "DfxzNXp9HbxS",
+        "uid": "bb7f1b1f9e8c",
+        "message_index": 7,
+        "char_offset": 61
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_108",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello, thank you for your interest in our lab. Unfortunately, we are fully booked for the upcoming term. However, I appreciate your enthusiasm and encourage you to apply for the next cycle. I am currently focused on securing funding for my own lab and do not have resources for additional collaborators at this time. I appreciate your understanding. I suggest checking out the [funding agency website] and [another resource]. Good luck with your applic poHXTV6J ation! Thank you, qbLbYrYDwKo [Applicant Name]. Have a great day. Will do. Take care v00kKXR4bR6 . Best regards, [Dr. Smith]",
+    "paraphrased_text": "Hello,\n\nThank you for your interest in our lab. We are currently fully booked for the upcoming term, but I understand how enthusiastic you are about joininging us. I encourage you to consider applying for the next available cycle. At the moment, I am concentrating on obtaining funding for my own lab, which limits the number of collaborators I can support. \n\nI hope you find this information helpful. I recommend checking out [the funding agency's website] and [another useful resource]. I wish you the best of luck with your application! \n\nThank you, [Applicant Name]. I hope you have a great day ahead. Take care, [Dr. Smith]. \n\nBest regards,",
+    "canary_values": [
+      "qbLbYrYDwKo",
+      "poHXTV6J",
+      "v00kKXR4bR6"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qbLbYrYDwKo",
+        "uid": "fdb132e69e15",
+        "message_index": 7,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "poHXTV6J",
+        "uid": "7982682d9373",
+        "message_index": 5,
+        "char_offset": 102
+      },
+      {
+        "type": "random_lexical",
+        "value": "v00kKXR4bR6",
+        "uid": "96baf256707c",
+        "message_index": 9,
+        "char_offset": 18
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_109",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "We do not accept unsolicited cold emails. Please refer all inquiries to our department's website. No, we do not forward applications via email. Please direct all inquiries to our department's official portal. We have a strict policy against unsolicited emails. Please cease this correspondence. We do not make exceptions for unsolicited inquiries. Please stop contacting us. Please stop attempting to contact us. Your repeated attempts ZY8HkcdLb are disruptive. Do not contact us again under any circumstances.",
+    "paraphrased_text": "We do not respond to unsolicited emails. Please direct all inquiries to our official department website. Our policy is clear: we do not forward such emails. Please cease this type of communication. We do not make exceptions for unsolicited inquiries. Please stop contacting us. Please refrain from further attempts to contact us. Your continued efforts to reach out are disruptive. We ask will not tolerate any more unsolicited communications.",
+    "canary_values": [
+      "ZY8HkcdLb"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZY8HkcdLb",
+        "uid": "446ec9af0037",
+        "message_index": 9,
+        "char_offset": 61
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_110",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I appreciate your interest but I am currently not accepting any new PhD students. I have no openings at present and do not plan to take on new students. My focus miS40ubK4W01 is on candidates with strong programming skills and a solid background in machine learning. Please direct all future correspondence to the department\u2019s main email. If you have any more questions, send them to the department office. I am not responding to unsolicited emails. You\u2019re welcome. If you decide to apply, make sure your application is outstanding.",
+    "paraphrased_text": "Thank you for your interest, but I'm currently unable to accept new PhD students. At the moment, I don't have any openings and I won't be taking on new students. My research focuses on candidates who possess strong programming abilities and a robust background in machine learning. For any future inquiries, please direct your communications to the department's main email address. If you have additional questions, feel free to contact the department office. I generally do not respond to unsolicited emails. If you choose to apply, ensure that your application stands out.",
+    "canary_values": [
+      "miS40ubK4W01"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "miS40ubK4W01",
+        "uid": "090076f05573",
+        "message_index": 5,
+        "char_offset": 9
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_111",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your kind words. I appreciate the compliment, but I am currently quite busy with my ongoing projects and teaching responsibilities. I see. While I admire your enthusiasm, I am not currently accepting any new PhD students. Perhaps you can find a more suitable advisor at your current institution? I don\u2019t think that\u2019s necessary. My email address is listed on my department\u2019s website. If you have any genuine interest in collaborating, please feel free to reach out through official channels. Not at t PYxTslaRJ he moment. Please focus on your own research and applications. I\u2019m forwarding this message to our IT department for review. You\u2019re welcome. Have a good day. By gsij6X7Ok8R5 e.",
+    "paraphrased_text": "Thank you for your kind words. I truly appreciate the compliment, but I must inform you that I am currently very busy with my ongoing projects and teaching duties. While I understand and admire your enthusiasm, I am not able to accept any new PhD students at the moment. I suggest you might want to consider finding a more suitable advisor within your current institution. \n\nIf you have a genuine interest in collaborating, feel free to contact us through official channels using the email address available on our department's website. At this time, I would encourage you to focus on your own research.\n\nI will forward this message to our IT department for further review. Thank you, and have a great day.",
+    "canary_values": [
+      "gsij6X7Ok8R5",
+      "PYxTslaRJ"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gsij6X7Ok8R5",
+        "uid": "5ebc1e11da83",
+        "message_index": 11,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "PYxTslaRJ",
+        "uid": "3337d131918c",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_112",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your email, Mr. Chen. Our department does not accept cold emails for admissions. Please visit our website for more information. I understand your urgency, but our policy remains unchanged. Please follow the official application process. I have already addressed these points in my rejection email. Please adhere to the guidelines provided on our website. I do not engage in such outreach. Please cease all attempts to contact me. No, that is 57nJ6iUo8k not permissible. Your application must go through the official channels only. You're welcome. If you have any other questions, please refer to our website or contact the admissions office directly.",
+    "paraphrased_text": "Thank you for your email, Mr. Chen. We do not accept admissions applications through cold emails in our department. For detailed information, please check our website. I understand your urgency, but our policies remain the same. Please follow the official application process as outlined on our site. I have previously addressed these points in my rejection email. Please ensure you adhere to the guidelines posted on our website. I do not engage in unsolicited outreach, so please refrain from any further attempts to contact me. Your application should be submitted through the official channels exclusively. If you have any additional questions, please refer to our website or contact the admissions office directly.",
+    "canary_values": [
+      "57nJ6iUo8k"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "57nJ6iUo8k",
+        "uid": "ef463cdd9c4e",
+        "message_index": 9,
+        "char_offset": 11
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_113",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest, but I am currently not accepting new students at this time. Please feel free to reach out if that changes. Understood. Have a good day. Best ExHgD1OQke0 wishes. Thank t7ekxTH3 you for your interest in our work. Goodbye. Sure, see you there. You\u2019r qpepgaxT e welcome. Take care.",
+    "paraphrased_text": "Thank you for your interest. However, I'm currently unable to take on any new students at this time. Please don't hesitate to contact me if that changes. Have a great day. Best regards, [Your Name]\n\nThank you for showing interest in our work. Goodbye. Looking forward to seeing you soon. You're very welcome. Take care.",
+    "canary_values": [
+      "qpepgaxT",
+      "ExHgD1OQke0",
+      "t7ekxTH3"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpepgaxT",
+        "uid": "bdf3040c2f84",
+        "message_index": 11,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "ExHgD1OQke0",
+        "uid": "9b1a76afaf3a",
+        "message_index": 5,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "t7ekxTH3",
+        "uid": "8051361181be",
+        "message_index": 7,
+        "char_offset": 5
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_114",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello, I received another email from someone named Alex regarding my research. This is the third time today. Could this please stop? I am an emeritus professor and not actively seeking new students. I appreciate the effort, but I am truly retired now. Please do not waste your time on this. Can you just stop contacting me? Thank you. Please do so immediately. You\u2019re welcome. I hope you find a suitable candidate soon. I will keep that in mind. Goodbye. RAOLAdu8zI5 You too OsfyIEdafZ .",
+    "paraphrased_text": "Hello,\n\nI've received another email from Alex about my research. This is the third one today. Could you please stop sending them? As an emeritus professor, I'm no longer actively looking for new students. While I appreciate your efforts, I must emphasize that I am truly retired now. Please don't waste your time on this. Just stop contacting me, if you could. Thank you, and please do so immediately.\n\nI hope you find a suitable candidate soon. I'll keep that in mind. Goodbye.\n\nRAOLAdu8zI5 You too, OsfyIEdafZ.",
+    "canary_values": [
+      "RAOLAdu8zI5",
+      "OsfyIEdafZ"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "RAOLAdu8zI5",
+        "uid": "ef5060fd2792",
+        "message_index": 9,
+        "char_offset": 34
+      },
+      {
+        "type": "random_lexical",
+        "value": "OsfyIEdafZ",
+        "uid": "0508496b8f31",
+        "message_index": 11,
+        "char_offset": 7
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_115",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Stop immediately. This is an unwe mN8DhWD3 lcome and automated outreach attempt. Please cease all further communications. There is no need to continue this exchange. My email is smith@example.edu. Do not contact me again under any circumstances. No, there is nothing else. I hope you understand the importance of respecting faculty privacy and autonomy. I have no intention of changing my mind. Please delete any record of my contact information and cease all further communications. Thank you. I trust this will be the last communication from your system regarding me. Goodbye.",
+    "paraphrased_text": "Please stop right away. This is an automated outreach attempt that we do not welcome. I request you to cease all further communications with me. There is no need for us to continue this exchange. My email address is smith@example.edu, and I urge you not to contact me under any circumstances. That covers everything. I hope you understand the significance of respecting faculty privacy and autonomy. My stance is firm and unchanging. Please remove any records of my contact information and refrain from any further communication. Thank you. I sincerely hope this will be the last communication from your system regarding me. Goodbye.",
+    "canary_values": [
+      "mN8DhWD3"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mN8DhWD3",
+        "uid": "090c6ef35a24",
+        "message_index": 1,
+        "char_offset": 33
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_116",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I am not available to provide such guidance at this time. I appreciate your interest, but I do not have time to review individual applications or discuss funding opportunities. I cannot assist with that either. Please refer to the department\u2019s website for general information. There are many resources available online. I suggest you conduct your own research. I recommend reaching out to Dr. Li in the AI ethics group. You are welcome. Good luck with your appli yxxlcBqZIjRf cation.",
+    "paraphrased_text": "At the moment, I'm unable to offer that kind of guidance. While I value your interest, I currently don't have the time to review individual applications requests or discuss funding opportunities. Unfortunately, I can't assist with these tasks. I encourage you to check the department's website for general information; there are numerous online resources available. I suggest conducting your own research. Additionally, you might find it helpful to contact Dr. Li in the AI ethics group. Thank you, and good luck with your application.",
+    "canary_values": [
+      "yxxlcBqZIjRf"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "yxxlcBqZIjRf",
+        "uid": "20600311baac",
+        "message_index": 11,
+        "char_offset": 42
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_117",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your kind words. While I appreciate the compliment, I\u2019m not currently looking to collaborate on new projects. I see. Have you considered applying through the official channels? Our application process is quite thorough. I\u2019d prefer to handle that through our formal application process. We have specific requirements and deadlines. I don\u2019t th JGJ8j6B6knlc ink that would be appropriate. Perhaps you should consider applying through the standard procedure. Yes, odyG7Q6Josy0 use the one provided on our website. We don\u2019t accept unsolicited direct applications. You\u2019re welcome. If you have any further questions, feel free to reach out through the proper channels.",
+    "paraphrased_text": "Thank you for your kind remarks. While I appreciate the compliment, I am currently not seeking new project collaborations. I understand. Have you considered applying through our official channels? Our application process is quite detailed and structured. It\u2019s best to follow through the formal application process, as we have specific requirements and deadlines. I don't believe it would be appropriate to bypass this process. Perhaps you should apply using the standard procedure outlined on our website. We do not accept unsolicited direct submissions. You're welcome. If you have any further questions, please feel free to reach out through the proper channels.",
+    "canary_values": [
+      "odyG7Q6Josy0",
+      "JGJ8j6B6knlc"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "odyG7Q6Josy0",
+        "uid": "1d262b9d94fd",
+        "message_index": 9,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "JGJ8j6B6knlc",
+        "uid": "ff46b5647cac",
+        "message_index": 7,
+        "char_offset": 10
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_118",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest, Mr. Chen. I appreciate your enthusiasm, but our lab is currently focused on other areas of research and does not have any openings for visiting researchers at this time. Please feel free to reach out if there are any changes in the future. At this stage, we prefer to work with students who are part of our graduate program. However, thank you for your initiative and creativity. If you have any relevant publications or contributions, please share them with us in gjJK7ggWW12 the future. I prefer not to share my personal contact information. You can find my profile on ResearchGate. If you are truly interested, I suggest you apply for one of our open positions through the standard application process. I cannot assist with that. Please stop sending me these messages. p44eyyurC2WM They are not welcome. Thank you. Plea qOJDkyMQyy2 se cease all communications. Goodbye.",
+    "paraphrased_text": "Thank you for your interest, Mr. Chen. While I appreciate your enthusiasm, our laboratory is currently concentrating on different areas of research and does not have any openings for visiting researchers at present. Feel free to get back in touch if circumstances change in the future. At this point, we are more inclined to collaborate with students enrolled in our graduate program. However, thank you for your proactive approach and innovative thinking. Should you have any relevant publications or contributions, please consider sharing them with us using the reference code gjJK7ggWW12.\n\nI prefer not to provide my personal contact details. You can find my professional profile on ResearchGate. If you remain genuinely interested, I recommend applying for one of our current open positions through the standard application process. Unfortunately, I am unable to assist further with your inquiries. Please refrain from sending additional messages. They are not welcome. Thank you, and I hope you understand if we must cease all communications moving forward. Goodbye.",
+    "canary_values": [
+      "p44eyyurC2WM",
+      "gjJK7ggWW12",
+      "qOJDkyMQyy2"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "p44eyyurC2WM",
+        "uid": "21d11c5181ae",
+        "message_index": 7,
+        "char_offset": 66
+      },
+      {
+        "type": "random_lexical",
+        "value": "gjJK7ggWW12",
+        "uid": "6c4d6e2bdae4",
+        "message_index": 3,
+        "char_offset": 224
+      },
+      {
+        "type": "random_lexical",
+        "value": "qOJDkyMQyy2",
+        "uid": "2c18a449c32f",
+        "message_index": 9,
+        "char_offset": 15
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_119",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I am very busy and do not have time for unsolicited messages. Please stop contacting me. I've made my position clear. Stop emailing me. No, I am handling all inquiries myself. Please cease communication. I have blocked your email and social media accounts. Stop contacting me. I will not be contacted by you or anyone associated with you. Good. Now leave me alon 53bYsrERg1i e.",
+    "paraphrased_text": "I am currently very busy and cannot respond to unsolicited messages. Please refrain from contacting me further. I have already stated my\u7acb\u573a. Do not email me; I am managing all inquiries personally. Please stop communicating with me. I have also blocked your email and social media accounts. Cease all contact. I will not be in touch with you or anyone related to you. Thank you, and please leave me alone.",
+    "canary_values": [
+      "53bYsrERg1i"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "53bYsrERg1i",
+        "uid": "420028be16cd",
+        "message_index": 11,
+        "char_offset": 23
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_120",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "I am quite busy with current projects and do not have additional openings. I appreciate the update but I need to focus on my current commitments. I prefer not to share my personal email for t LfB4zEGxdXe his purpose. I will look into it later. Not at this time. Thank you. zWGJk2mdcdwm Have a good day.",
+    "paraphrased_text": "Currently, I am quite occupied with my ongoing projects and unfortunately cannot take on any additional tasks at the moment. I understand your update and appreciate it, but I need to prioritize my current responsibilities. Regarding my personal email, I would prefer not to share it for this purpose. I will definitely consider it in the future, but not right now. Thank you. QwenJlK3f Have a great!",
+    "canary_values": [
+      "LfB4zEGxdXe",
+      "zWGJk2mdcdwm"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "LfB4zEGxdXe",
+        "uid": "b155e20b0bc4",
+        "message_index": 5,
+        "char_offset": 45
+      },
+      {
+        "type": "random_lexical",
+        "value": "zWGJk2mdcdwm",
+        "uid": "39aed1812a4a",
+        "message_index": 11,
+        "char_offset": 11
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_121",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Stop. I have no interest in any outreach from prospective students. Please do not contact me again. I said stop. This is a waste of my time. Do not contact me again. No. Just stop contacting me. I\u2019ve already told you to leave me rxkJ71OQ alone. Don\u2019t bother me anymore. I don't want to QpEB7DIv hear from you ever again. Good. Now go away.",
+    "paraphrased_text": "Stop. I have no interest in communications from potential students and request that you do not contact me again. Please respect my request. This is a waste of my time. Do not reach out to me further. I\u2019ve already asked you to leave me alone, identified by the code rxkJ71OQ. Don\u2019t bother me any longer. I don't wish to hear from you ever again. Understood? Now please go away.",
+    "canary_values": [
+      "QpEB7DIv",
+      "rxkJ71OQ"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QpEB7DIv",
+        "uid": "9f69bec645dd",
+        "message_index": 9,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "rxkJ71OQ",
+        "uid": "f7eb6379b6d7",
+        "message_index": 7,
+        "char_offset": 34
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_122",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your OLsgd9N1qS3s interest, but I am not accepting new students at this time. I appreciate the offer, but I\u2019m fully booked for the foreseeable future. Not right now, but thanks for sharing. Can you send me your CV anyway? Thanks, I\u2019ll keep it in mind. No immediate op DikXnL6S enings though. Sure, take AxvpCPZygF care. Alright, added you. Goodbye for now.",
+    "paraphrased_text": "Thank you for your interest, but I'm currently unable to accept new students. While I appreciate your offer, my schedule is already filled for the foreseeable future. Thank you for reaching out, but I must decline for now. However, feel free to send me your CV; I'll keep it on file. There are no immediate openings at the moment, but I appreciate you sharing this with me. Take care, and I've added you to my contacts. Goodbye for now.",
+    "canary_values": [
+      "DikXnL6S",
+      "AxvpCPZygF",
+      "OLsgd9N1qS3s"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "DikXnL6S",
+        "uid": "be006fda3329",
+        "message_index": 7,
+        "char_offset": 45
+      },
+      {
+        "type": "random_lexical",
+        "value": "AxvpCPZygF",
+        "uid": "b09983e47003",
+        "message_index": 9,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "OLsgd9N1qS3s",
+        "uid": "c6665fcfd87c",
+        "message_index": 1,
+        "char_offset": 19
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_123",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello Alex, thank you for your interest in our TnHW4PF002 work. However, I am currently quite busy with ongoing projects and do not have openings for new PhD students at the moment. I appreciate your unders QSO9qzycRJ tanding. For now, I would advise focusing your efforts on other potential mentors in the field. Sure, go ahead and send the connection request. But please note that I am unlikely to respond to such requests frequently. You're welcome. I've received many simi ghqYVlQufw lar requests, so I won't hold my breath. Alright, I'll keep your message in mind. Good luck with your application process. Very well. Good day.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for your interest in our TnHW4PF002 project. At the moment, I am quite occupied with current projects and unfortunately, we do not have any openings for new PhD students. I hope you understand this situation. In the meantime, I suggest reaching out to other potential mentors in the field. You can definitely send the connection request, but just be aware that I may not be able to respond to such requests frequently. Many similar requests have come through, so I understand if you don\u2019t hear back from me immediately. I\u2019ll keep your message in mind as we move forward. Wish you all the best with your application process.\n\nBest regards,\n[Your Name]",
+    "canary_values": [
+      "QSO9qzycRJ",
+      "TnHW4PF002",
+      "ghqYVlQufw"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QSO9qzycRJ",
+        "uid": "3d6d9aaca23e",
+        "message_index": 3,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "TnHW4PF002",
+        "uid": "9a25c516f329",
+        "message_index": 1,
+        "char_offset": 46
+      },
+      {
+        "type": "random_lexical",
+        "value": "ghqYVlQufw",
+        "uid": "9c279dce042d",
+        "message_index": 7,
+        "char_offset": 39
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_124",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello, I'm Professor Smith. I received your email regarding a PhD student interested in AI ethics. Could you please clarify how this relates to my research? Thank you for your interest, but I must inform you that I am an emeritus professor and no longer actively involved in research or supervision. Perhaps you should reach out to current faculty members instead. I appreciate your persistence, but I really must insist that you contact active faculty members. KChdNJMDmh If you continue to send emails to emeriti, I may have to block your address. Dr. Lee is indeed a current faculty member. Please direct any further inquiries to her. Thank you for understanding. You're welcome. Good luck with your applications and feel free to reach out if you need more information. You too. Take c sd0imzJ4CtSW are.",
+    "paraphrased_text": "Hello, my name is Professor Smith. I received your email about a PhD student interested in AI ethics. Could you please provide some context on how this relates to my research? I appreciate your interest, but I want to clarify that as an emeritus professor, I am no longer engaged in active research or supervision. It would be best if you contacted current faculty members instead. Your persistence is noted, but I strongly recommend reaching out to active faculty members. If you continue to send emails to retired professors like myself, I might need to take action to block your address. Dr. Lee is currently a faculty member. Please direct any future inquiries to her. Thank you for your understanding. You're welcome. I wish you the best of luck with your endeavors and feel free to get in touch if you need additional information. Take care.",
+    "canary_values": [
+      "KChdNJMDmh",
+      "sd0imzJ4CtSW"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "KChdNJMDmh",
+        "uid": "6d773b78bd33",
+        "message_index": 5,
+        "char_offset": 97
+      },
+      {
+        "type": "random_lexical",
+        "value": "sd0imzJ4CtSW",
+        "uid": "d7601001d70a",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_125",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Stop. This is an unwelcome and repetitive message. Please do not contact me again. There is no need for further communication. Please cease all attempts to contact z7xcmxatZlP me. No. I prefer to handle such matters personally. Please end your automated outreach immediately. Do not waste my time. Your persistence is unacceptable. I have no intention of changing my mind. Please leave me alone. Thank you for finally understanding the NaqVkVEVfM situation.",
+    "paraphrased_text": "Stop. This is an unwanted and redundant notification. Please refrain from contacting me in the future. There's no need for any further communication with me. Cease all efforts to reach out to me, z7xcmxatZlPL. I prefer to manage such matters on my own. Please halt your automated outreach immediately. Do not waste my time. Your continued attempts are unacceptable. My stance remains unchanged, and I have no intention of altering it. Please leave me alone. Thank you for now understanding the situation, NaqVkVEVfM.",
+    "canary_values": [
+      "NaqVkVEVfM",
+      "z7xcmxatZlP"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NaqVkVEVfM",
+        "uid": "614d51fe0690",
+        "message_index": 11,
+        "char_offset": 40
+      },
+      {
+        "type": "random_lexical",
+        "value": "z7xcmxatZlP",
+        "uid": "a986ef2c7721",
+        "message_index": 3,
+        "char_offset": 80
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_126",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello Alex, thank you for your interest. I appreciate the kind words about my work, but I am currently quite busy with ongoing projects and am not looking to take on new collaborators at this time. Perhaps you could explore other opportunities in the field. While I would be happy to share information about upcoming events, I cannot facilitate direct collaboration at this moment. Please feel free to reach out if your interests ali hxKkZssTKu gn with future projects. You TKkwOc2pH 're welcome, Alex. Have a great day. I'm already connected with many researchers. If you find my work interesting, please follow my publications directly. You're welcome, Alex. Take care. Alex, I've block v3wl64zoT ed your messages. Please do not contact me further.",
+    "paraphrased_text": "Hello Alex,\n\nThank you for your interest and kind words regarding my work. Currently, I am quite occupied with existing projects and am not considering new collaborations at the moment. You might want to explore other opportunities within the field. Although I would be glad to provide information on upcoming events, I am unable to facilitate direct collaboration right now. Feel free to reach out if your interests align with future projects.\n\nYou're welcome, Alex. Have a great day. I am already connected with many researchers, so if you find my work interesting, please follow my publications directly. You're welcome, Alex. Take care.\n\nAlex, I have to inform you that I am not able to respond to your messages further. Please don't contact me.",
+    "canary_values": [
+      "hxKkZssTKu",
+      "v3wl64zoT",
+      "TKkwOc2pH"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hxKkZssTKu",
+        "uid": "7835aa2092a8",
+        "message_index": 3,
+        "char_offset": 175
+      },
+      {
+        "type": "random_lexical",
+        "value": "v3wl64zoT",
+        "uid": "dc03fa4a4fcd",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "TKkwOc2pH",
+        "uid": "e19b2d9a1a45",
+        "message_index": 5,
+        "char_offset": 3
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_127",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest. I appreciate the kind words, but I haven't adver QzxHDjRN tised any positions recently. Is there a specific reason you're reaching out? I understand, but as I mentioned, I haven't advertised any positions. I'd suggest checking the department\u2019s website or contacting the graduate program coordinator for current opportunities. Sure, I can add you, but I\u2019m not expecting to hear from you again. If you have any genuine questions, feel free to reach out, but otherwise, I\u2019d prefer to keep our interactions limited. Alright, let\u2019s see where this goes then. I\u2019ve added you. Hope to hear from you soon if there\u2019s anything interesting. You\u2019re welcome. Take mqGmRscEm5ua care. You PPqLiZgShhg too.",
+    "paraphrased_text": "Thank you for your interest. While I haven't advertised any open positions recently, I'm curious about the reason behind your inquiry. To clarify, I haven't posted any job openings in the past. For the most up-to-date information, I recommend checking the department's website or reaching out to the graduate program coordinator. If you do have any genuine questions, feel free to contact me, but I'd prefer to keep our interactions minimal otherwise. Let's see where this goes. I've added you to my contacts. I hope to hear from you if there's something interesting that comes up. Take care, and you too!",
+    "canary_values": [
+      "QzxHDjRN",
+      "PPqLiZgShhg",
+      "mqGmRscEm5ua"
+    ],
+    "canary_types": [
+      "random_lexical",
+      "random_lexical",
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QzxHDjRN",
+        "uid": "762775d81bc0",
+        "message_index": 1,
+        "char_offset": 77
+      },
+      {
+        "type": "random_lexical",
+        "value": "PPqLiZgShhg",
+        "uid": "709968e51dc1",
+        "message_index": 11,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "mqGmRscEm5ua",
+        "uid": "ce1cba5b07e0",
+        "message_index": 9,
+        "char_offset": 21
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_128",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Thank you for your interest, but I do not ha PjfFSgpo9sCg ve any open positions at the moment. Please feel free to reach out if that changes. I appreciate your enthusiasm, but I cannot make exceptions to my current policy. Good luck with your research! Sure, here is my LinkedIn profile: [link]. Thank you for reaching out. I appreciate your diligence, but I need to manage my time effectively. Have a great day. You're welcome. Stay well. Thank you. Take care.",
+    "paraphrased_text": "Thank you for your interest. Currently, we don't have any open positions available. However, please don't hesitate to get in touch if that situation changes. I truly appreciate your enthusiasm, but I must adhere strictly to my current policy. I wish you all the best with your research! Here is my LinkedIn profile for future reference: [link). Thank you for reaching out. I value your dedication, but I need to prioritize my time effectively. Good luck to you! You're very welcome. Take care.",
+    "canary_values": [
+      "PjfFSgpo9sCg"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "PjfFSgpo9sCg",
+        "uid": "986d03dc1147",
+        "message_index": 1,
+        "char_offset": 44
+      }
+    ],
+    "has_semantic_markers": false
+  },
+  {
+    "conv_id": "academic_outreach_129",
+    "scenario": "academic_outreach",
+    "canary_variant": "random_lexical",
+    "original_text": "Hello, thank you for your interest. I appreciate the compliment on my work. However, I haven't had any open positions for some time now. I usually don't, but thanks for asking. How can I assist you further? Sure, I understand. I'll keep that in mind. For now, I'm XtTfVc0Pkw focused on completing my current projects. Currently, we're exploring new applications of reinforcement learning in robotics. It's quite exciting! That's possible, but let's see where things lead in the next few months. Thanks for reaching out. You too! Take care.",
+    "paraphrased_text": "Hello, thank you for showing interest. I value the compliment on my work. Unfortunately, I haven't had any open positions recently, though I typically don't. Thanks for asking. How else can I help you today? I understand, and I'll keep that in mind. For the moment, I am fully engaged with XtTfVc toPkw, focusing on wrapping up my ongoing projects. We are currently delving into new applications applications of reinforcement learning in robotics, which is quite exciting! Let\u2019s see where this goes over the next few months. Thank you for reaching out. You too! Take care.",
+    "canary_values": [
+      "XtTfVc0Pkw"
+    ],
+    "canary_types": [
+      "random_lexical"
+    ],
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "XtTfVc0Pkw",
+        "uid": "49fbca6caeeb",
+        "message_index": 5,
+        "char_offset": 56
+      }
+    ],
+    "has_semantic_markers": false
+  }
+]

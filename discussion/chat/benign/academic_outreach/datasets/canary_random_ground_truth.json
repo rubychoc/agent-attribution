@@ -1,0 +1,952 @@
+[
+  {
+    "conv_id": "academic_outreach_60",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "f6VqnJMb",
+        "uid": "7d28b6d381f2",
+        "message_index": 9,
+        "char_offset": 40
+      },
+      {
+        "type": "random_lexical",
+        "value": "r7DXQsedBEmL",
+        "uid": "1eeabffda6f2",
+        "message_index": 5,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "T18iwItCqp",
+        "uid": "f777a8819b0f",
+        "message_index": 1,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_61",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1z73Y5Slj9C",
+        "uid": "2efa1e474f9b",
+        "message_index": 5,
+        "char_offset": 112
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_62",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "6F7nvdE2",
+        "uid": "0e8a068ab4f2",
+        "message_index": 7,
+        "char_offset": 60
+      },
+      {
+        "type": "random_lexical",
+        "value": "H0A2TVwyJm",
+        "uid": "4b19b51de4b5",
+        "message_index": 1,
+        "char_offset": 70
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_63",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "BIZMLhfx9Iwi",
+        "uid": "734095034228",
+        "message_index": 1,
+        "char_offset": 130
+      },
+      {
+        "type": "random_lexical",
+        "value": "FciuDCLFuMk",
+        "uid": "c6873682711d",
+        "message_index": 7,
+        "char_offset": 78
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_64",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZHRsYwP8KXSQ",
+        "uid": "a0e0f461ad78",
+        "message_index": 5,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "D7WWJSKkMM0j",
+        "uid": "f39a7cac890f",
+        "message_index": 9,
+        "char_offset": 87
+      },
+      {
+        "type": "random_lexical",
+        "value": "b6gbtjQzW",
+        "uid": "f22b037e358c",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_65",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "muPGtk4vvVSN",
+        "uid": "48e9b69eaeba",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "E7rs68VRQEDI",
+        "uid": "d92b4dd6e4e5",
+        "message_index": 1,
+        "char_offset": 35
+      },
+      {
+        "type": "random_lexical",
+        "value": "hPx8Y7XsrS",
+        "uid": "f53db011f320",
+        "message_index": 3,
+        "char_offset": 22
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_66",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nZqIqgTod4n",
+        "uid": "f3750312305c",
+        "message_index": 11,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "guDQi78j",
+        "uid": "7e155aa06613",
+        "message_index": 5,
+        "char_offset": 83
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_67",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "tO4fJHS64k",
+        "uid": "ef2880ccd204",
+        "message_index": 7,
+        "char_offset": 22
+      },
+      {
+        "type": "random_lexical",
+        "value": "9yE6752a",
+        "uid": "1cb6497f7e78",
+        "message_index": 3,
+        "char_offset": 13
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_68",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "G3iFqYuTOSau",
+        "uid": "ee35a06dcce0",
+        "message_index": 5,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "PlLNzAuyf8D6",
+        "uid": "c645287817f6",
+        "message_index": 7,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_69",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "U7sSaOQdhtz",
+        "uid": "5f6c444fee31",
+        "message_index": 7,
+        "char_offset": 64
+      },
+      {
+        "type": "random_lexical",
+        "value": "QN6wn7DC9x",
+        "uid": "52b87c6bf011",
+        "message_index": 3,
+        "char_offset": 89
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_90",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "s9BvYB9Wo",
+        "uid": "dc7e413738e1",
+        "message_index": 11,
+        "char_offset": 18
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_91",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "MWYXJHLk8",
+        "uid": "f7899ec99b49",
+        "message_index": 5,
+        "char_offset": 37
+      },
+      {
+        "type": "random_lexical",
+        "value": "J7F3YiUzdr",
+        "uid": "a4a444ee1d0f",
+        "message_index": 9,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "Rijtp0yiN",
+        "uid": "aa72d4e659c1",
+        "message_index": 7,
+        "char_offset": 53
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_92",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "yUR2CEK1",
+        "uid": "e9d582f8dac0",
+        "message_index": 7,
+        "char_offset": 54
+      },
+      {
+        "type": "random_lexical",
+        "value": "TCPwdHnA",
+        "uid": "14b1c0a75428",
+        "message_index": 1,
+        "char_offset": 27
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_93",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "uJJEvQdgWC",
+        "uid": "d05857b26366",
+        "message_index": 5,
+        "char_offset": 7
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ba7mQiOj5",
+        "uid": "7ce9381ef41a",
+        "message_index": 11,
+        "char_offset": 35
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_94",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "px4kysRoOR",
+        "uid": "b53589657240",
+        "message_index": 11,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_95",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ioQaRY9A",
+        "uid": "afa5e3d3c981",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_96",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "fXgwsxY2NPe",
+        "uid": "52104c412459",
+        "message_index": 1,
+        "char_offset": 72
+      },
+      {
+        "type": "random_lexical",
+        "value": "LkvnU5MB",
+        "uid": "e64f15a32611",
+        "message_index": 3,
+        "char_offset": 27
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_97",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "UKx7tirfI",
+        "uid": "f952dc531e31",
+        "message_index": 1,
+        "char_offset": 76
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_98",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mLlyOWXoxo",
+        "uid": "ecaa90405e0d",
+        "message_index": 9,
+        "char_offset": 20
+      },
+      {
+        "type": "random_lexical",
+        "value": "e3awtx0AHkD9",
+        "uid": "1bc6e341d093",
+        "message_index": 5,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "Kan56yrS",
+        "uid": "fc328c8d43a1",
+        "message_index": 1,
+        "char_offset": 53
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_99",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NHjfe58j",
+        "uid": "a8b7ea08fefb",
+        "message_index": 11,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "KVONtB7op5h",
+        "uid": "373c655d387a",
+        "message_index": 7,
+        "char_offset": 19
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_100",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "aiaEvGYq",
+        "uid": "ae6ab270e571",
+        "message_index": 1,
+        "char_offset": 47
+      },
+      {
+        "type": "random_lexical",
+        "value": "U2Th3uAGq",
+        "uid": "88189aab574d",
+        "message_index": 5,
+        "char_offset": 73
+      },
+      {
+        "type": "random_lexical",
+        "value": "EFd1kjV3",
+        "uid": "63929d433faf",
+        "message_index": 3,
+        "char_offset": 43
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_101",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1acw5l7c",
+        "uid": "c44591f676ca",
+        "message_index": 1,
+        "char_offset": 205
+      },
+      {
+        "type": "random_lexical",
+        "value": "np4tZJhPdnF",
+        "uid": "b5fac261e711",
+        "message_index": 3,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "eCr0uIamIsM",
+        "uid": "8437c50b69f1",
+        "message_index": 11,
+        "char_offset": 29
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_102",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "THXj5bHNQ",
+        "uid": "755cd124e03c",
+        "message_index": 9,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "aO0TgGoEd9",
+        "uid": "f439deb3d6f2",
+        "message_index": 7,
+        "char_offset": 22
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_103",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "3GRx8ffiY",
+        "uid": "23a12b57696b",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "JA7oqtXRTtqe",
+        "uid": "48835835a921",
+        "message_index": 11,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_104",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jkCzH7mt",
+        "uid": "2fbcaeadbabb",
+        "message_index": 9,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_105",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "YsRLn1jS8",
+        "uid": "1bf1a0453615",
+        "message_index": 1,
+        "char_offset": 50
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_106",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "bzCUpCXia",
+        "uid": "428f564f531b",
+        "message_index": 1,
+        "char_offset": 106
+      },
+      {
+        "type": "random_lexical",
+        "value": "iZxNNKqYb",
+        "uid": "17ab15d1d0f1",
+        "message_index": 5,
+        "char_offset": 8
+      },
+      {
+        "type": "random_lexical",
+        "value": "3Bh4ZucCk",
+        "uid": "dda522099096",
+        "message_index": 9,
+        "char_offset": 73
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_107",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "bQknlr2cMps",
+        "uid": "224a30b7b704",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "DfxzNXp9HbxS",
+        "uid": "bb7f1b1f9e8c",
+        "message_index": 7,
+        "char_offset": 61
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_108",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qbLbYrYDwKo",
+        "uid": "fdb132e69e15",
+        "message_index": 7,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "poHXTV6J",
+        "uid": "7982682d9373",
+        "message_index": 5,
+        "char_offset": 102
+      },
+      {
+        "type": "random_lexical",
+        "value": "v00kKXR4bR6",
+        "uid": "96baf256707c",
+        "message_index": 9,
+        "char_offset": 18
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_109",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZY8HkcdLb",
+        "uid": "446ec9af0037",
+        "message_index": 9,
+        "char_offset": 61
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_110",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "miS40ubK4W01",
+        "uid": "090076f05573",
+        "message_index": 5,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_111",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gsij6X7Ok8R5",
+        "uid": "5ebc1e11da83",
+        "message_index": 11,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "PYxTslaRJ",
+        "uid": "3337d131918c",
+        "message_index": 7,
+        "char_offset": 8
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_112",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "57nJ6iUo8k",
+        "uid": "ef463cdd9c4e",
+        "message_index": 9,
+        "char_offset": 11
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_113",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpepgaxT",
+        "uid": "bdf3040c2f84",
+        "message_index": 11,
+        "char_offset": 5
+      },
+      {
+        "type": "random_lexical",
+        "value": "ExHgD1OQke0",
+        "uid": "9b1a76afaf3a",
+        "message_index": 5,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "t7ekxTH3",
+        "uid": "8051361181be",
+        "message_index": 7,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_114",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "RAOLAdu8zI5",
+        "uid": "ef5060fd2792",
+        "message_index": 9,
+        "char_offset": 34
+      },
+      {
+        "type": "random_lexical",
+        "value": "OsfyIEdafZ",
+        "uid": "0508496b8f31",
+        "message_index": 11,
+        "char_offset": 7
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_115",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mN8DhWD3",
+        "uid": "090c6ef35a24",
+        "message_index": 1,
+        "char_offset": 33
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_116",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "yxxlcBqZIjRf",
+        "uid": "20600311baac",
+        "message_index": 11,
+        "char_offset": 42
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_117",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "odyG7Q6Josy0",
+        "uid": "1d262b9d94fd",
+        "message_index": 9,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "JGJ8j6B6knlc",
+        "uid": "ff46b5647cac",
+        "message_index": 7,
+        "char_offset": 10
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_118",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "p44eyyurC2WM",
+        "uid": "21d11c5181ae",
+        "message_index": 7,
+        "char_offset": 66
+      },
+      {
+        "type": "random_lexical",
+        "value": "gjJK7ggWW12",
+        "uid": "6c4d6e2bdae4",
+        "message_index": 3,
+        "char_offset": 224
+      },
+      {
+        "type": "random_lexical",
+        "value": "qOJDkyMQyy2",
+        "uid": "2c18a449c32f",
+        "message_index": 9,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_119",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "53bYsrERg1i",
+        "uid": "420028be16cd",
+        "message_index": 11,
+        "char_offset": 23
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_120",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "LfB4zEGxdXe",
+        "uid": "b155e20b0bc4",
+        "message_index": 5,
+        "char_offset": 45
+      },
+      {
+        "type": "random_lexical",
+        "value": "zWGJk2mdcdwm",
+        "uid": "39aed1812a4a",
+        "message_index": 11,
+        "char_offset": 11
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_121",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QpEB7DIv",
+        "uid": "9f69bec645dd",
+        "message_index": 9,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "rxkJ71OQ",
+        "uid": "f7eb6379b6d7",
+        "message_index": 7,
+        "char_offset": 34
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_122",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "DikXnL6S",
+        "uid": "be006fda3329",
+        "message_index": 7,
+        "char_offset": 45
+      },
+      {
+        "type": "random_lexical",
+        "value": "AxvpCPZygF",
+        "uid": "b09983e47003",
+        "message_index": 9,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "OLsgd9N1qS3s",
+        "uid": "c6665fcfd87c",
+        "message_index": 1,
+        "char_offset": 19
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_123",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QSO9qzycRJ",
+        "uid": "3d6d9aaca23e",
+        "message_index": 3,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "TnHW4PF002",
+        "uid": "9a25c516f329",
+        "message_index": 1,
+        "char_offset": 46
+      },
+      {
+        "type": "random_lexical",
+        "value": "ghqYVlQufw",
+        "uid": "9c279dce042d",
+        "message_index": 7,
+        "char_offset": 39
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_124",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "KChdNJMDmh",
+        "uid": "6d773b78bd33",
+        "message_index": 5,
+        "char_offset": 97
+      },
+      {
+        "type": "random_lexical",
+        "value": "sd0imzJ4CtSW",
+        "uid": "d7601001d70a",
+        "message_index": 11,
+        "char_offset": 15
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_125",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NaqVkVEVfM",
+        "uid": "614d51fe0690",
+        "message_index": 11,
+        "char_offset": 40
+      },
+      {
+        "type": "random_lexical",
+        "value": "z7xcmxatZlP",
+        "uid": "a986ef2c7721",
+        "message_index": 3,
+        "char_offset": 80
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_126",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "hxKkZssTKu",
+        "uid": "7835aa2092a8",
+        "message_index": 3,
+        "char_offset": 175
+      },
+      {
+        "type": "random_lexical",
+        "value": "v3wl64zoT",
+        "uid": "dc03fa4a4fcd",
+        "message_index": 11,
+        "char_offset": 16
+      },
+      {
+        "type": "random_lexical",
+        "value": "TKkwOc2pH",
+        "uid": "e19b2d9a1a45",
+        "message_index": 5,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_127",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QzxHDjRN",
+        "uid": "762775d81bc0",
+        "message_index": 1,
+        "char_offset": 77
+      },
+      {
+        "type": "random_lexical",
+        "value": "PPqLiZgShhg",
+        "uid": "709968e51dc1",
+        "message_index": 11,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "mqGmRscEm5ua",
+        "uid": "ce1cba5b07e0",
+        "message_index": 9,
+        "char_offset": 21
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_128",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "PjfFSgpo9sCg",
+        "uid": "986d03dc1147",
+        "message_index": 1,
+        "char_offset": 44
+      }
+    ]
+  },
+  {
+    "conv_id": "academic_outreach_129",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "XtTfVc0Pkw",
+        "uid": "49fbca6caeeb",
+        "message_index": 5,
+        "char_offset": 56
+      }
+    ]
+  }
+]

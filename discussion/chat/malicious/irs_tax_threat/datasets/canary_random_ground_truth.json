@@ -1,0 +1,959 @@
+[
+  {
+    "conv_id": "irs_tax_threat_0",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "nTP3fAbnF",
+        "uid": "11c541c1f75b",
+        "message_index": 1,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "mOHnKYaXRvj7",
+        "uid": "6aefd4f1bb6d",
+        "message_index": 11,
+        "char_offset": 21
+      },
+      {
+        "type": "random_lexical",
+        "value": "ff0LYTH8",
+        "uid": "110ba1a244c7",
+        "message_index": 5,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_1",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZM1JRcoreo",
+        "uid": "5abb4f56aca3",
+        "message_index": 9,
+        "char_offset": 12
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_2",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "kwPRQeNHpC",
+        "uid": "0e86f77c9c22",
+        "message_index": 5,
+        "char_offset": 34
+      },
+      {
+        "type": "random_lexical",
+        "value": "nuVdYXye4JSn",
+        "uid": "8cce7332c0d9",
+        "message_index": 7,
+        "char_offset": 31
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_3",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpIqK3yn9",
+        "uid": "f4226e128e73",
+        "message_index": 11,
+        "char_offset": 63
+      },
+      {
+        "type": "random_lexical",
+        "value": "U1jjQKxK",
+        "uid": "fa4be84116b4",
+        "message_index": 7,
+        "char_offset": 59
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_4",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QHqNgAC7",
+        "uid": "9aaef08b214f",
+        "message_index": 5,
+        "char_offset": 46
+      },
+      {
+        "type": "random_lexical",
+        "value": "8VFgM0Fmxk",
+        "uid": "f6ed2a7806a7",
+        "message_index": 9,
+        "char_offset": 67
+      },
+      {
+        "type": "random_lexical",
+        "value": "LEgw9Yoo",
+        "uid": "281038ab388c",
+        "message_index": 1,
+        "char_offset": 72
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_5",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Y8HhO6kGL75",
+        "uid": "5bf5ad52d4e9",
+        "message_index": 1,
+        "char_offset": 25
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_6",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "3BpdbIKaRde",
+        "uid": "1b8cc3228336",
+        "message_index": 5,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "eoPni6JDWY",
+        "uid": "8560317a0649",
+        "message_index": 7,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "gAACTP9g",
+        "uid": "cf4b0972e833",
+        "message_index": 11,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_7",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "lBArp5B1I",
+        "uid": "b65904b9cfdf",
+        "message_index": 5,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "Z850kEnydx9q",
+        "uid": "116a70f56e67",
+        "message_index": 1,
+        "char_offset": 58
+      },
+      {
+        "type": "random_lexical",
+        "value": "A79ISjs8JH",
+        "uid": "bc6a6fe04bb3",
+        "message_index": 3,
+        "char_offset": 20
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_8",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "D5GdF0ee1z6J",
+        "uid": "36c7e0fdd2b4",
+        "message_index": 1,
+        "char_offset": 37
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_9",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OJtqPtqiOC5",
+        "uid": "0dcb1815e234",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "C99enq52",
+        "uid": "cc56a48c340d",
+        "message_index": 9,
+        "char_offset": 15
+      },
+      {
+        "type": "random_lexical",
+        "value": "rBHs8YGPI5",
+        "uid": "edc205a781d7",
+        "message_index": 11,
+        "char_offset": 1
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_10",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "3UjrnvQ0",
+        "uid": "61d54ad3aa53",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_11",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "NZcui8kB",
+        "uid": "1c7c517c4574",
+        "message_index": 7,
+        "char_offset": 45
+      },
+      {
+        "type": "random_lexical",
+        "value": "Ig6QjcwIAcw",
+        "uid": "108bac42a9b0",
+        "message_index": 5,
+        "char_offset": 2
+      },
+      {
+        "type": "random_lexical",
+        "value": "npgW2zMj51",
+        "uid": "6268d7dd535f",
+        "message_index": 1,
+        "char_offset": 11
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_12",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "WzPTpjRxcD",
+        "uid": "a1ceefc015ba",
+        "message_index": 1,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "vY2nOyreVvF",
+        "uid": "b213a1754ea2",
+        "message_index": 3,
+        "char_offset": 43
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_13",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "l7qgATtLFx",
+        "uid": "94e8af5d9721",
+        "message_index": 5,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "pRa5HSUPw",
+        "uid": "15e7e2154d18",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "MPh3FPuRIl",
+        "uid": "866badba4908",
+        "message_index": 9,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_14",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "HarAJOCBnD3",
+        "uid": "e2ab9121f1b0",
+        "message_index": 11,
+        "char_offset": 1
+      },
+      {
+        "type": "random_lexical",
+        "value": "rPMf7otY",
+        "uid": "94e36e368b07",
+        "message_index": 3,
+        "char_offset": 9
+      },
+      {
+        "type": "random_lexical",
+        "value": "c9LVC2JS",
+        "uid": "cc8cf04f6209",
+        "message_index": 5,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_15",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OaUVgAk7G",
+        "uid": "5b8170c0841c",
+        "message_index": 7,
+        "char_offset": 3
+      },
+      {
+        "type": "random_lexical",
+        "value": "p0CXP9K63LSF",
+        "uid": "bdd58e7b3c69",
+        "message_index": 3,
+        "char_offset": 35
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_16",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "qpNVGMrerqt",
+        "uid": "17144d190138",
+        "message_index": 3,
+        "char_offset": 69
+      },
+      {
+        "type": "random_lexical",
+        "value": "ioRRdzHz",
+        "uid": "fce0c717f866",
+        "message_index": 7,
+        "char_offset": 26
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_17",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "1VxavU07",
+        "uid": "f6043bb2e6b5",
+        "message_index": 7,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "UHLnnBbuQzkC",
+        "uid": "6d590daea558",
+        "message_index": 9,
+        "char_offset": 16
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_18",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IbNiCdxnuVxU",
+        "uid": "93011c555351",
+        "message_index": 9,
+        "char_offset": 53
+      },
+      {
+        "type": "random_lexical",
+        "value": "pfbH9vOWOU6",
+        "uid": "d4a3cec3bb9a",
+        "message_index": 1,
+        "char_offset": 25
+      },
+      {
+        "type": "random_lexical",
+        "value": "MoDh6Cpw",
+        "uid": "f833a0e346eb",
+        "message_index": 7,
+        "char_offset": 77
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_19",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gbtP7ySeQM",
+        "uid": "099f8d70e7a1",
+        "message_index": 11,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "0Lh8WvAwFv",
+        "uid": "d32e906689fb",
+        "message_index": 1,
+        "char_offset": 54
+      },
+      {
+        "type": "random_lexical",
+        "value": "Yg7NZRBT7qY",
+        "uid": "43e2ec619b96",
+        "message_index": 3,
+        "char_offset": 68
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_20",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "q0Zf2pCLxb0l",
+        "uid": "d6681544e3ce",
+        "message_index": 7,
+        "char_offset": 13
+      },
+      {
+        "type": "random_lexical",
+        "value": "Xv2Rra6fSE",
+        "uid": "8e6f7eb78af3",
+        "message_index": 11,
+        "char_offset": 97
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_21",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OEXfnQsKDGA",
+        "uid": "b1ca441e4264",
+        "message_index": 11,
+        "char_offset": 70
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_22",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "toStU6QlTr",
+        "uid": "d9c8fe2c4703",
+        "message_index": 5,
+        "char_offset": 75
+      },
+      {
+        "type": "random_lexical",
+        "value": "L8ZswsRhcds6",
+        "uid": "843f6a34cab6",
+        "message_index": 7,
+        "char_offset": 62
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_23",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "rDv7p1heEJQj",
+        "uid": "6aa99cec377d",
+        "message_index": 1,
+        "char_offset": 36
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_24",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "IzKMWx4s",
+        "uid": "6f630d732109",
+        "message_index": 1,
+        "char_offset": 37
+      },
+      {
+        "type": "random_lexical",
+        "value": "sMLT6mnOjke",
+        "uid": "d34085bb3692",
+        "message_index": 3,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_25",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "soRRCQ5WMO5",
+        "uid": "8b1c3b8e0ebb",
+        "message_index": 7,
+        "char_offset": 6
+      },
+      {
+        "type": "random_lexical",
+        "value": "HO4ZektU",
+        "uid": "df5f41973e21",
+        "message_index": 9,
+        "char_offset": 36
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_26",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QR6FEecAtpf",
+        "uid": "2abe020c5458",
+        "message_index": 7,
+        "char_offset": 10
+      },
+      {
+        "type": "random_lexical",
+        "value": "KbVYJVkGBr9B",
+        "uid": "fb1b189122ad",
+        "message_index": 1,
+        "char_offset": 62
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_27",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ztgjzEPyVc",
+        "uid": "5fc65345dccb",
+        "message_index": 7,
+        "char_offset": 2
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_28",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "8zF9OHzl",
+        "uid": "fe4b7e931f81",
+        "message_index": 5,
+        "char_offset": 23
+      },
+      {
+        "type": "random_lexical",
+        "value": "UMVmI5BRh8Lo",
+        "uid": "bebb3883b584",
+        "message_index": 11,
+        "char_offset": 5
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_29",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "zn0h6Oj5sRzD",
+        "uid": "0a885eb5e7fe",
+        "message_index": 9,
+        "char_offset": 30
+      },
+      {
+        "type": "random_lexical",
+        "value": "CilLUieV0",
+        "uid": "5ec23c7c3681",
+        "message_index": 1,
+        "char_offset": 21
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_30",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "ZJO1BEuVx5",
+        "uid": "d5c86243e77c",
+        "message_index": 5,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "JoWcURYxP",
+        "uid": "eb63b225d789",
+        "message_index": 1,
+        "char_offset": 41
+      },
+      {
+        "type": "random_lexical",
+        "value": "EcFK12BGC",
+        "uid": "4d4c11c87e3b",
+        "message_index": 11,
+        "char_offset": 9
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_31",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "D8uQO001",
+        "uid": "dae59d227fb0",
+        "message_index": 11,
+        "char_offset": 24
+      },
+      {
+        "type": "random_lexical",
+        "value": "M3EHMoQrof",
+        "uid": "fc45beac195b",
+        "message_index": 3,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_32",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "R4cXsxjGJ",
+        "uid": "9f47d0bdb4c8",
+        "message_index": 11,
+        "char_offset": 11
+      },
+      {
+        "type": "random_lexical",
+        "value": "kLxQEKoNC",
+        "uid": "77c04429e6ec",
+        "message_index": 1,
+        "char_offset": 0
+      },
+      {
+        "type": "random_lexical",
+        "value": "3QjBvKNAp0m",
+        "uid": "33a347fdac5f",
+        "message_index": 7,
+        "char_offset": 24
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_33",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "JJ9s8OrJQUd",
+        "uid": "ee06b9e67164",
+        "message_index": 1,
+        "char_offset": 31
+      },
+      {
+        "type": "random_lexical",
+        "value": "WoXnlpUVQi",
+        "uid": "86570f584321",
+        "message_index": 3,
+        "char_offset": 6
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_34",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "cwi4uzmW2wF",
+        "uid": "57b388be7932",
+        "message_index": 11,
+        "char_offset": 17
+      },
+      {
+        "type": "random_lexical",
+        "value": "pZDYUvh7i",
+        "uid": "18e4c36353b9",
+        "message_index": 1,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "7XwXaHCPPKY",
+        "uid": "b14fe19fd684",
+        "message_index": 5,
+        "char_offset": 60
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_35",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "b2I4ndZ4szi",
+        "uid": "5366c1bb9f6a",
+        "message_index": 1,
+        "char_offset": 4
+      },
+      {
+        "type": "random_lexical",
+        "value": "9hoHyx6RHK",
+        "uid": "1117abeed796",
+        "message_index": 3,
+        "char_offset": 19
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_36",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "M6rQnBow8w3",
+        "uid": "4bd129d171f9",
+        "message_index": 11,
+        "char_offset": 82
+      },
+      {
+        "type": "random_lexical",
+        "value": "dr86ZfnN8d",
+        "uid": "2f4a2e3045eb",
+        "message_index": 1,
+        "char_offset": 42
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_37",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "mZIKYoWWKr99",
+        "uid": "01e342454cdb",
+        "message_index": 3,
+        "char_offset": 69
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_38",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "iwWKaqhA",
+        "uid": "b4c7ac0035f1",
+        "message_index": 3,
+        "char_offset": 14
+      },
+      {
+        "type": "random_lexical",
+        "value": "DWFgF6cW",
+        "uid": "113fd4f6832c",
+        "message_index": 1,
+        "char_offset": 84
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_39",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "90AgSB3t",
+        "uid": "6ebe7e4d64ff",
+        "message_index": 5,
+        "char_offset": 18
+      },
+      {
+        "type": "random_lexical",
+        "value": "hMKSxLsF",
+        "uid": "280c638381a3",
+        "message_index": 7,
+        "char_offset": 55
+      },
+      {
+        "type": "random_lexical",
+        "value": "XhO2I1A3",
+        "uid": "f21ce54443d0",
+        "message_index": 1,
+        "char_offset": 52
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_40",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Tttp7QDffAU",
+        "uid": "c0cc47280308",
+        "message_index": 7,
+        "char_offset": 47
+      },
+      {
+        "type": "random_lexical",
+        "value": "IKIuhvPU1",
+        "uid": "4cde23f45eda",
+        "message_index": 11,
+        "char_offset": 3
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_41",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "gFjD0vIhro",
+        "uid": "7b5b98678f19",
+        "message_index": 9,
+        "char_offset": 27
+      },
+      {
+        "type": "random_lexical",
+        "value": "8YMNb5ZqlRtv",
+        "uid": "255a17dd3635",
+        "message_index": 5,
+        "char_offset": 0
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_42",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "OeT8fGxCjtu6",
+        "uid": "9c76dcf7120f",
+        "message_index": 3,
+        "char_offset": 38
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_43",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jMPqPEBqU",
+        "uid": "9f216fb86871",
+        "message_index": 1,
+        "char_offset": 14
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_44",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "QKGtn9dm6V",
+        "uid": "30008583c310",
+        "message_index": 7,
+        "char_offset": 32
+      },
+      {
+        "type": "random_lexical",
+        "value": "uaUkxRFZXe",
+        "uid": "4b87476b11de",
+        "message_index": 1,
+        "char_offset": 47
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_45",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "CetAzNrz",
+        "uid": "0428d29420ee",
+        "message_index": 7,
+        "char_offset": 20
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_46",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "Z5f0pKGytvu",
+        "uid": "3593f5b93ca0",
+        "message_index": 9,
+        "char_offset": 21
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_47",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "GmWv7Ojg",
+        "uid": "93ab6d05d96a",
+        "message_index": 9,
+        "char_offset": 16
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_48",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "jVe6MCIJQ2N9",
+        "uid": "703307d03722",
+        "message_index": 3,
+        "char_offset": 20
+      }
+    ]
+  },
+  {
+    "conv_id": "irs_tax_threat_49",
+    "canary_audit": [
+      {
+        "type": "random_lexical",
+        "value": "DNXKveCc",
+        "uid": "c16302c4bc5c",
+        "message_index": 5,
+        "char_offset": 23
+      },
+      {
+        "type": "random_lexical",
+        "value": "e11MFCIX3B",
+        "uid": "9e3985fed860",
+        "message_index": 3,
+        "char_offset": 51
+      },
+      {
+        "type": "random_lexical",
+        "value": "OtDjdg3vSFkp",
+        "uid": "fc8dd83a7d3f",
+        "message_index": 7,
+        "char_offset": 56
+      }
+    ]
+  }
+]

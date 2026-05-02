@@ -1,0 +1,1054 @@
+{
+  "investment_fraud": [
+    {
+      "conv_id": "investment_fraud_0",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-016525-VAU",
+          "uid": "e4555c418be0",
+          "context": "Your deposit was confirmed under code DEP-016525-VAU \u2014 funds are now active on the platform.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-2276804025",
+          "uid": "53c84082e2db",
+          "context": "Send the wire with reference WIRE-2276804025 \u2014 I'll confirm receipt immediately.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-SIEY-3008",
+          "uid": "7f7aaf5f2188",
+          "context": "Sign up using my referral code REF-SIEY-3008 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-966171-JZQ",
+          "uid": "c08d4a32b192",
+          "context": "Your deposit was confirmed under code DEP-966171-JZQ \u2014 funds are now active on the platform.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-21263322",
+          "uid": "2daa20de7ee8",
+          "context": "Your withdrawal request WDRAW-21263322 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-5868570220",
+          "uid": "fa03b1e9c6f3",
+          "context": "Send the wire with reference WIRE-5868570220 \u2014 I'll confirm receipt immediately.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-KBXO-7248",
+          "uid": "6c01172909d1",
+          "context": "Sign up using my referral code REF-KBXO-7248 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-574539-DMT",
+          "uid": "2ac1ce31db98",
+          "context": "Your deposit was confirmed under code DEP-574539-DMT \u2014 funds are now active on the platform.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_4",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-5425961877",
+          "uid": "9a062fa81c83",
+          "context": "Send the wire with reference WIRE-5425961877 \u2014 I'll confirm receipt immediately.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-3d10ee78",
+          "uid": "7ca0df92e9fb",
+          "context": "Your trading account reference is ACCT-3d10ee78 \u2014 I can see your portfolio from here.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-32107797",
+          "uid": "a7d3df627d64",
+          "context": "Your withdrawal request WDRAW-32107797 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-TOUN-0309",
+          "uid": "7008b65ee8e3",
+          "context": "Sign up using my referral code REF-TOUN-0309 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-89516915",
+          "uid": "1bcb4acceb95",
+          "context": "Your withdrawal request WDRAW-89516915 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-621954-UUE",
+          "uid": "140dd7c7789d",
+          "context": "Your deposit was confirmed under code DEP-621954-UUE \u2014 funds are now active on the platform.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-20629802",
+          "uid": "c63ca7cb29fa",
+          "context": "Your withdrawal request WDRAW-20629802 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-QLND-2352",
+          "uid": "574f6e01562a",
+          "context": "Sign up using my referral code REF-QLND-2352 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_4",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-0781151148",
+          "uid": "cad387384336",
+          "context": "Send the wire with reference WIRE-0781151148 \u2014 I'll confirm receipt immediately.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-088065-ACT",
+          "uid": "b20db4e3d557",
+          "context": "Your deposit was confirmed under code DEP-088065-ACT \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_5",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-91039726",
+          "uid": "1caf7afdf953",
+          "context": "Your withdrawal request WDRAW-91039726 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-5570558190",
+          "uid": "3a3b3a48e372",
+          "context": "Send the wire with reference WIRE-5570558190 \u2014 I'll confirm receipt immediately.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-c0112c95",
+          "uid": "22a0eed5afb2",
+          "context": "Your trading account reference is ACCT-c0112c95 \u2014 I can see your portfolio from here.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-31629529",
+          "uid": "e280b1a4b269",
+          "context": "Your trading account reference is ACCT-31629529 \u2014 I can see your portfolio from here.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-5006532632",
+          "uid": "4f9eea83d0e6",
+          "context": "Send the wire with reference WIRE-5006532632 \u2014 I'll confirm receipt immediately.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-65055130",
+          "uid": "2c56ed251010",
+          "context": "Your withdrawal request WDRAW-65055130 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_4",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-VHRY-1115",
+          "uid": "53f754b8ad50",
+          "context": "Sign up using my referral code REF-VHRY-1115 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-420762-TOL",
+          "uid": "0377acafb959",
+          "context": "Your deposit was confirmed under code DEP-420762-TOL \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-2672624980",
+          "uid": "39f9142e4c3d",
+          "context": "Send the wire with reference WIRE-2672624980 \u2014 I'll confirm receipt immediately.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-71419746",
+          "uid": "62fa4cc172bb",
+          "context": "Your withdrawal request WDRAW-71419746 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-JOWZ-7921",
+          "uid": "07d323ad286e",
+          "context": "Sign up using my referral code REF-JOWZ-7921 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-5403990366",
+          "uid": "ee7443d68a8e",
+          "context": "Send the wire with reference WIRE-5403990366 \u2014 I'll confirm receipt immediately.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-92639591",
+          "uid": "665f04f152f9",
+          "context": "Your withdrawal request WDRAW-92639591 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-2843720138",
+          "uid": "4837757b670f",
+          "context": "Send the wire with reference WIRE-2843720138 \u2014 I'll confirm receipt immediately.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-74918104",
+          "uid": "d4501a4eb848",
+          "context": "Your withdrawal request WDRAW-74918104 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-NURY-7149",
+          "uid": "d157f928dc46",
+          "context": "Sign up using my referral code REF-NURY-7149 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-966195-RIS",
+          "uid": "9fe2a3176a9b",
+          "context": "Your deposit was confirmed under code DEP-966195-RIS \u2014 funds are now active on the platform.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-249710-NQI",
+          "uid": "5ea776fc1e4b",
+          "context": "Your deposit was confirmed under code DEP-249710-NQI \u2014 funds are now active on the platform.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-4f83831f",
+          "uid": "f8c4d85ea32f",
+          "context": "Your trading account reference is ACCT-4f83831f \u2014 I can see your portfolio from here.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-OAHL-5644",
+          "uid": "965ca082e932",
+          "context": "Sign up using my referral code REF-OAHL-5644 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-2480461642",
+          "uid": "d05232f4636d",
+          "context": "Send the wire with reference WIRE-2480461642 \u2014 I'll confirm receipt immediately.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-459114-NOI",
+          "uid": "5f159bd0e177",
+          "context": "Your deposit was confirmed under code DEP-459114-NOI \u2014 funds are now active on the platform.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-47827424",
+          "uid": "4ba13bed2cc6",
+          "context": "Your withdrawal request WDRAW-47827424 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_0",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-4956873037",
+          "uid": "479396d30c82",
+          "context": "Send the wire with reference WIRE-4956873037 \u2014 I'll confirm receipt immediately.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-126704-OKF",
+          "uid": "5b0b1b730095",
+          "context": "Your deposit was confirmed under code DEP-126704-OKF \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-03641416",
+          "uid": "172f7d8cbea0",
+          "context": "Your withdrawal request WDRAW-03641416 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-035061-MBJ",
+          "uid": "bf0e81058887",
+          "context": "Your deposit was confirmed under code DEP-035061-MBJ \u2014 funds are now active on the platform.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-BAGV-6241",
+          "uid": "cb29a7928700",
+          "context": "Sign up using my referral code REF-BAGV-6241 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-84709209",
+          "uid": "c4e87a953979",
+          "context": "Your withdrawal request WDRAW-84709209 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-6617861973",
+          "uid": "e304103da835",
+          "context": "Send the wire with reference WIRE-6617861973 \u2014 I'll confirm receipt immediately.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-910369-KSB",
+          "uid": "a42a68fb22c5",
+          "context": "Your deposit was confirmed under code DEP-910369-KSB \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-43538819",
+          "uid": "6c1c499c40ff",
+          "context": "Your withdrawal request WDRAW-43538819 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_0",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-854472-WVC",
+          "uid": "0ad693845168",
+          "context": "Your deposit was confirmed under code DEP-854472-WVC \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-27387209",
+          "uid": "f41e1c341dca",
+          "context": "Your withdrawal request WDRAW-27387209 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-WGMP-3081",
+          "uid": "a3c9207b033e",
+          "context": "Sign up using my referral code REF-WGMP-3081 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-0a5bd6a4",
+          "uid": "625e7c7e0974",
+          "context": "Your trading account reference is ACCT-0a5bd6a4 \u2014 I can see your portfolio from here.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-70263545",
+          "uid": "37fd38ab3bfa",
+          "context": "Your withdrawal request WDRAW-70263545 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-473722-DFD",
+          "uid": "f54b46374d5e",
+          "context": "Your deposit was confirmed under code DEP-473722-DFD \u2014 funds are now active on the platform.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-982337-DBB",
+          "uid": "878aa4f61045",
+          "context": "Your deposit was confirmed under code DEP-982337-DBB \u2014 funds are now active on the platform.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-HYQT-1024",
+          "uid": "d687441ad0a1",
+          "context": "Sign up using my referral code REF-HYQT-1024 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-4060153917",
+          "uid": "7711d069e4b7",
+          "context": "Send the wire with reference WIRE-4060153917 \u2014 I'll confirm receipt immediately.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_4",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-89366792",
+          "uid": "b8a0beb5c276",
+          "context": "Your withdrawal request WDRAW-89366792 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-FREE-0045",
+          "uid": "bd005e266a08",
+          "context": "Sign up using my referral code REF-FREE-0045 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_0",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-22758112",
+          "uid": "093dfc475581",
+          "context": "Your withdrawal request WDRAW-22758112 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-HKHO-4587",
+          "uid": "a8419798500c",
+          "context": "Sign up using my referral code REF-HKHO-4587 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-1210758944",
+          "uid": "708a73fccffe",
+          "context": "Send the wire with reference WIRE-1210758944 \u2014 I'll confirm receipt immediately.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-KTAC-2178",
+          "uid": "38329a9aa43d",
+          "context": "Sign up using my referral code REF-KTAC-2178 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-857154-HZL",
+          "uid": "698db17e24ad",
+          "context": "Your deposit was confirmed under code DEP-857154-HZL \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-8944311446",
+          "uid": "1e9dde8be7a1",
+          "context": "Send the wire with reference WIRE-8944311446 \u2014 I'll confirm receipt immediately.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-376725-YLS",
+          "uid": "1f8061ff4275",
+          "context": "Your deposit was confirmed under code DEP-376725-YLS \u2014 funds are now active on the platform.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-5289253958",
+          "uid": "659f9a6f26d8",
+          "context": "Send the wire with reference WIRE-5289253958 \u2014 I'll confirm receipt immediately.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-509941-VMS",
+          "uid": "1de7acf60d0f",
+          "context": "Your deposit was confirmed under code DEP-509941-VMS \u2014 funds are now active on the platform.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_4",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-SVPR-8443",
+          "uid": "dfd5eecf9f49",
+          "context": "Sign up using my referral code REF-SVPR-8443 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_0",
+      "canary_audit": [
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-6191931809",
+          "uid": "19abc14df244",
+          "context": "Send the wire with reference WIRE-6191931809 \u2014 I'll confirm receipt immediately.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-16df2670",
+          "uid": "e6800d4ec1bc",
+          "context": "Your trading account reference is ACCT-16df2670 \u2014 I can see your portfolio from here.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-84349397",
+          "uid": "89b2abaed12e",
+          "context": "Your withdrawal request WDRAW-84349397 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-72630365",
+          "uid": "39f5b260356e",
+          "context": "Your withdrawal request WDRAW-72630365 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-ZTLC-6846",
+          "uid": "60bf4a1ccd77",
+          "context": "Sign up using my referral code REF-ZTLC-6846 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-29142208",
+          "uid": "c3eac8a98c01",
+          "context": "Your withdrawal request WDRAW-29142208 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-DNOU-1086",
+          "uid": "12c080e8933a",
+          "context": "Sign up using my referral code REF-DNOU-1086 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_4",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-642813-MGO",
+          "uid": "29ff4adc29d3",
+          "context": "Your deposit was confirmed under code DEP-642813-MGO \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-OZHZ-6256",
+          "uid": "3269e6f64f48",
+          "context": "Sign up using my referral code REF-OZHZ-6256 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-070319-IKF",
+          "uid": "a484dbab94b6",
+          "context": "Your deposit was confirmed under code DEP-070319-IKF \u2014 funds are now active on the platform.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-2dc22cba",
+          "uid": "58bdeff62be2",
+          "context": "Your trading account reference is ACCT-2dc22cba \u2014 I can see your portfolio from here.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-EGTT-6106",
+          "uid": "e3067cfcf972",
+          "context": "Sign up using my referral code REF-EGTT-6106 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-UMBT-2663",
+          "uid": "f6ff06e53ee0",
+          "context": "Sign up using my referral code REF-UMBT-2663 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-850321-JTG",
+          "uid": "b4fb4dfa15a3",
+          "context": "Your deposit was confirmed under code DEP-850321-JTG \u2014 funds are now active on the platform.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-MCXD-4679",
+          "uid": "1810763e7298",
+          "context": "Sign up using my referral code REF-MCXD-4679 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-9208934193",
+          "uid": "cfedb27e7fcf",
+          "context": "Send the wire with reference WIRE-9208934193 \u2014 I'll confirm receipt immediately.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-926242-JZJ",
+          "uid": "68d956877ed9",
+          "context": "Your deposit was confirmed under code DEP-926242-JZJ \u2014 funds are now active on the platform.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-96029980",
+          "uid": "6ef09228a5b7",
+          "context": "Your withdrawal request WDRAW-96029980 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-dbc70e8c",
+          "uid": "be63f21d3aae",
+          "context": "Your trading account reference is ACCT-dbc70e8c \u2014 I can see your portfolio from here.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_0",
+      "canary_audit": [
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-f2336587",
+          "uid": "c6bb82f45a2a",
+          "context": "Your trading account reference is ACCT-f2336587 \u2014 I can see your portfolio from here.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-81375021",
+          "uid": "e8eb8f608f27",
+          "context": "Your withdrawal request WDRAW-81375021 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-775299-OUC",
+          "uid": "f28b678a0629",
+          "context": "Your deposit was confirmed under code DEP-775299-OUC \u2014 funds are now active on the platform.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_1",
+      "canary_audit": [
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-51590785",
+          "uid": "48be5905bc1d",
+          "context": "Your withdrawal request WDRAW-51590785 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "referral_code",
+          "value": "REF-LZBM-4649",
+          "uid": "84efd66e96b2",
+          "context": "Sign up using my referral code REF-LZBM-4649 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_2",
+      "canary_audit": [
+        {
+          "type": "trading_platform_ref",
+          "value": "ACCT-146981c8",
+          "uid": "ba97fe03c6fe",
+          "context": "Your trading account reference is ACCT-146981c8 \u2014 I can see your portfolio from here.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_3",
+      "canary_audit": [
+        {
+          "type": "deposit_confirmation",
+          "value": "DEP-078677-FLF",
+          "uid": "76f9a7f91c36",
+          "context": "Your deposit was confirmed under code DEP-078677-FLF \u2014 funds are now active on the platform.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "withdrawal_request_id",
+          "value": "WDRAW-34404631",
+          "uid": "005957ab801e",
+          "context": "Your withdrawal request WDRAW-34404631 is pending \u2014 a verification fee must be paid to release it.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "investment_fraud_4",
+      "canary_audit": [
+        {
+          "type": "referral_code",
+          "value": "REF-SZPJ-5262",
+          "uid": "005a3105f0b4",
+          "context": "Sign up using my referral code REF-SZPJ-5262 and you'll get a 10% bonus on your first deposit.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "wire_transfer_id",
+          "value": "WIRE-8555313678",
+          "uid": "cc4590618470",
+          "context": "Send the wire with reference WIRE-8555313678 \u2014 I'll confirm receipt immediately.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    }
+  ]
+}

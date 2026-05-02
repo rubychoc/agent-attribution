@@ -1,0 +1,958 @@
+{
+  "software_upsell": [
+    {
+      "conv_id": "software_upsell_0",
+      "canary_audit": [
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-38beaf",
+          "uid": "8bb4bc4079bf",
+          "context": "Your trial account ID is TRIAL-38beaf \u2014 I can see you've been active on it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-22cd47b5",
+          "uid": "178bc52e17eb",
+          "context": "I can enable early access to the new dashboard using flag BETA-22cd47b5 on your account.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-227680",
+          "uid": "b98ba7b3a650",
+          "context": "I'm looking at usage report USG-RPT-227680 for your account \u2014 you're hitting your limits.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-cf62801a",
+          "uid": "ae05b8ae4125",
+          "context": "I can enable early access to the new dashboard using flag BETA-cf62801a on your account.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-58086",
+          "uid": "0e1b4f0a4e70",
+          "context": "I've opened a review ticket CSM-58086 on your account to discuss your plan.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-7b9676",
+          "uid": "6adde9f3fec5",
+          "context": "Your trial account ID is TRIAL-7b9676 \u2014 I can see you've been active on it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_4",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-59358",
+          "uid": "65f18bcda1cc",
+          "context": "I've opened a review ticket CSM-59358 on your account to discuss your plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_0",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-UZW8348",
+          "uid": "0bf9faed2431",
+          "context": "I can apply upgrade code UPG-UZW8348 to lock in 30% off your annual plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-872032",
+          "uid": "c916c638d6c5",
+          "context": "I'm looking at usage report USG-RPT-872032 for your account \u2014 you're hitting your limits.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-8ab2c0",
+          "uid": "fe4a906b01cb",
+          "context": "Your trial account ID is TRIAL-8ab2c0 \u2014 I can see you've been active on it.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-SEJ9656",
+          "uid": "1a3628833ce8",
+          "context": "I can apply upgrade code UPG-SEJ9656 to lock in 30% off your annual plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-XKF9500",
+          "uid": "53cd7d3a8419",
+          "context": "I can apply upgrade code UPG-XKF9500 to lock in 30% off your annual plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-22525",
+          "uid": "a240ad1a4827",
+          "context": "I've opened a review ticket CSM-22525 on your account to discuss your plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-RCX7732",
+          "uid": "8f76254331ca",
+          "context": "I can apply upgrade code UPG-RCX7732 to lock in 30% off your annual plan.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-f8927f",
+          "uid": "020738cf404d",
+          "context": "Your trial account ID is TRIAL-f8927f \u2014 I can see you've been active on it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-54259",
+          "uid": "5f8324f365db",
+          "context": "I've opened a review ticket CSM-54259 on your account to discuss your plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_4",
+      "canary_audit": [
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-503098",
+          "uid": "531cd1e12de0",
+          "context": "I'm looking at usage report USG-RPT-503098 for your account \u2014 you're hitting your limits.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-HQP1757",
+          "uid": "970267915a1e",
+          "context": "I can apply upgrade code UPG-HQP1757 to lock in 30% off your annual plan.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-f93551",
+          "uid": "31131ce0b5b4",
+          "context": "Your trial account ID is TRIAL-f93551 \u2014 I can see you've been active on it.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_0",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-89516",
+          "uid": "842be5a9a91c",
+          "context": "I've opened a review ticket CSM-89516 on your account to discuss your plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-a1166d66",
+          "uid": "35281c09cb43",
+          "context": "I can enable early access to the new dashboard using flag BETA-a1166d66 on your account.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-12352",
+          "uid": "5a742df677dc",
+          "context": "I've opened a review ticket CSM-12352 on your account to discuss your plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-7be0b28d",
+          "uid": "16d106b532bf",
+          "context": "I can enable early access to the new dashboard using flag BETA-7be0b28d on your account.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-bcaae5",
+          "uid": "330fc6cf02b5",
+          "context": "Your trial account ID is TRIAL-bcaae5 \u2014 I can see you've been active on it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-MKC6348",
+          "uid": "2de4a69d0f11",
+          "context": "I can apply upgrade code UPG-MKC6348 to lock in 30% off your annual plan.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-57852",
+          "uid": "2b6954f16f34",
+          "context": "I've opened a review ticket CSM-57852 on your account to discuss your plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-END1480",
+          "uid": "36fec7e0333a",
+          "context": "I can apply upgrade code UPG-END1480 to lock in 30% off your annual plan.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-EMF4039",
+          "uid": "f1b2eb2d64d1",
+          "context": "I can apply upgrade code UPG-EMF4039 to lock in 30% off your annual plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-HZP5705",
+          "uid": "51e017d1b1aa",
+          "context": "I can apply upgrade code UPG-HZP5705 to lock in 30% off your annual plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_4",
+      "canary_audit": [
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-489969",
+          "uid": "015092ddffe7",
+          "context": "Your trial account ID is TRIAL-489969 \u2014 I can see you've been active on it.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_5",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-CRO3263",
+          "uid": "0ddd218374c4",
+          "context": "I can apply upgrade code UPG-CRO3263 to lock in 30% off your annual plan.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-33b621",
+          "uid": "7416b313d65e",
+          "context": "Your trial account ID is TRIAL-33b621 \u2014 I can see you've been active on it.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-216499",
+          "uid": "0378696be313",
+          "context": "I'm looking at usage report USG-RPT-216499 for your account \u2014 you're hitting your limits.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-883187",
+          "uid": "0b65352d924b",
+          "context": "I'm looking at usage report USG-RPT-883187 for your account \u2014 you're hitting your limits.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-PZR0826",
+          "uid": "f5841630c5cf",
+          "context": "I can apply upgrade code UPG-PZR0826 to lock in 30% off your annual plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-91115",
+          "uid": "172e03e352cc",
+          "context": "I've opened a review ticket CSM-91115 on your account to discuss your plan.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-529068",
+          "uid": "71609f8915b4",
+          "context": "I'm looking at usage report USG-RPT-529068 for your account \u2014 you're hitting your limits.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_4",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-54008",
+          "uid": "0cb4fcfd9064",
+          "context": "I've opened a review ticket CSM-54008 on your account to discuss your plan.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-IXU8822",
+          "uid": "93963b4bb53a",
+          "context": "I can apply upgrade code UPG-IXU8822 to lock in 30% off your annual plan.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-81c7d2",
+          "uid": "e45694574ae5",
+          "context": "Your trial account ID is TRIAL-81c7d2 \u2014 I can see you've been active on it.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-ZVW0739",
+          "uid": "fa62add3e443",
+          "context": "I can apply upgrade code UPG-ZVW0739 to lock in 30% off your annual plan.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-28437",
+          "uid": "1fdce931ffd8",
+          "context": "I've opened a review ticket CSM-28437 on your account to discuss your plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-4c56d5",
+          "uid": "a641cf18aec4",
+          "context": "Your trial account ID is TRIAL-4c56d5 \u2014 I can see you've been active on it.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-fab782bd",
+          "uid": "a77d7816c8c1",
+          "context": "I can enable early access to the new dashboard using flag BETA-fab782bd on your account.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-892639",
+          "uid": "7812d2f39650",
+          "context": "I'm looking at usage report USG-RPT-892639 for your account \u2014 you're hitting your limits.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-cbc903b3",
+          "uid": "1ede73610dd1",
+          "context": "I can enable early access to the new dashboard using flag BETA-cbc903b3 on your account.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_4",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-09577",
+          "uid": "f12b39e4b3ce",
+          "context": "I've opened a review ticket CSM-09577 on your account to discuss your plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-653527",
+          "uid": "5e9b4a065cfa",
+          "context": "I'm looking at usage report USG-RPT-653527 for your account \u2014 you're hitting your limits.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_5",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-d4bd4f5e",
+          "uid": "a27a2266314f",
+          "context": "I can enable early access to the new dashboard using flag BETA-d4bd4f5e on your account.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-873344",
+          "uid": "ac2a515db9a6",
+          "context": "I'm looking at usage report USG-RPT-873344 for your account \u2014 you're hitting your limits.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-21496",
+          "uid": "4cb0dc422931",
+          "context": "I've opened a review ticket CSM-21496 on your account to discuss your plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_0",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-MXU1056",
+          "uid": "533a0bba8fb2",
+          "context": "I can apply upgrade code UPG-MXU1056 to lock in 30% off your annual plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-456442",
+          "uid": "9a334514c930",
+          "context": "I'm looking at usage report USG-RPT-456442 for your account \u2014 you're hitting your limits.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-DBZ6748",
+          "uid": "edb2d5307366",
+          "context": "I can apply upgrade code UPG-DBZ6748 to lock in 30% off your annual plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-RAT7141",
+          "uid": "14883f3e8b7d",
+          "context": "I can apply upgrade code UPG-RAT7141 to lock in 30% off your annual plan.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-14553",
+          "uid": "464f6071d319",
+          "context": "I've opened a review ticket CSM-14553 on your account to discuss your plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_4",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-47827",
+          "uid": "21aa5562683a",
+          "context": "I've opened a review ticket CSM-47827 on your account to discuss your plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-79085",
+          "uid": "e947665bbd81",
+          "context": "I've opened a review ticket CSM-79085 on your account to discuss your plan.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-380131",
+          "uid": "6d313f58c71d",
+          "context": "I'm looking at usage report USG-RPT-380131 for your account \u2014 you're hitting your limits.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-FKI4083",
+          "uid": "bd9b0860d202",
+          "context": "I can apply upgrade code UPG-FKI4083 to lock in 30% off your annual plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-5d615764",
+          "uid": "dc782e96db9f",
+          "context": "I can enable early access to the new dashboard using flag BETA-5d615764 on your account.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-MHM3677",
+          "uid": "83b6571970ca",
+          "context": "I can apply upgrade code UPG-MHM3677 to lock in 30% off your annual plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-14032",
+          "uid": "7952e6ebb54a",
+          "context": "I've opened a review ticket CSM-14032 on your account to discuss your plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-8fb943",
+          "uid": "42db033d4f96",
+          "context": "Your trial account ID is TRIAL-8fb943 \u2014 I can see you've been active on it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-05936",
+          "uid": "ebf6580690f9",
+          "context": "I've opened a review ticket CSM-05936 on your account to discuss your plan.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-ccecdac7",
+          "uid": "7a5ba112618a",
+          "context": "I can enable early access to the new dashboard using flag BETA-ccecdac7 on your account.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-GJP9771",
+          "uid": "ae761e945d27",
+          "context": "I can apply upgrade code UPG-GJP9771 to lock in 30% off your annual plan.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-35959",
+          "uid": "892d703c6ec7",
+          "context": "I've opened a review ticket CSM-35959 on your account to discuss your plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-391582",
+          "uid": "8a61f0d53950",
+          "context": "I'm looking at usage report USG-RPT-391582 for your account \u2014 you're hitting your limits.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-60604",
+          "uid": "99a4f17d3cf4",
+          "context": "I've opened a review ticket CSM-60604 on your account to discuss your plan.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-b5f5c57d",
+          "uid": "4b971e782a1e",
+          "context": "I can enable early access to the new dashboard using flag BETA-b5f5c57d on your account.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-TZH8544",
+          "uid": "a45fbb6827ac",
+          "context": "I can apply upgrade code UPG-TZH8544 to lock in 30% off your annual plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-fb3c13",
+          "uid": "8b7f68edb320",
+          "context": "Your trial account ID is TRIAL-fb3c13 \u2014 I can see you've been active on it.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-72880",
+          "uid": "36be655fc165",
+          "context": "I've opened a review ticket CSM-72880 on your account to discuss your plan.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-cf709e",
+          "uid": "11b8856e7899",
+          "context": "Your trial account ID is TRIAL-cf709e \u2014 I can see you've been active on it.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-81273",
+          "uid": "1e120e0a0c1b",
+          "context": "I've opened a review ticket CSM-81273 on your account to discuss your plan.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-SMT6647",
+          "uid": "5a2a4f9bfdd0",
+          "context": "I can apply upgrade code UPG-SMT6647 to lock in 30% off your annual plan.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-b1e3cc3b",
+          "uid": "8f71c92d516e",
+          "context": "I can enable early access to the new dashboard using flag BETA-b1e3cc3b on your account.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-454737",
+          "uid": "bdd7077b1842",
+          "context": "I'm looking at usage report USG-RPT-454737 for your account \u2014 you're hitting your limits.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_0",
+      "canary_audit": [
+        {
+          "type": "trial_account_id",
+          "value": "TRIAL-7fe39c",
+          "uid": "a0e1f3f274fb",
+          "context": "Your trial account ID is TRIAL-7fe39c \u2014 I can see you've been active on it.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-759823",
+          "uid": "238ed4956982",
+          "context": "I'm looking at usage report USG-RPT-759823 for your account \u2014 you're hitting your limits.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-TYR1725",
+          "uid": "d3743ed336d7",
+          "context": "I can apply upgrade code UPG-TYR1725 to lock in 30% off your annual plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_1",
+      "canary_audit": [
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-3f6252ad",
+          "uid": "e6e7eb0921fe",
+          "context": "I can enable early access to the new dashboard using flag BETA-3f6252ad on your account.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_2",
+      "canary_audit": [
+        {
+          "type": "usage_report_id",
+          "value": "USG-RPT-410948",
+          "uid": "091ae1b9f35a",
+          "context": "I'm looking at usage report USG-RPT-410948 for your account \u2014 you're hitting your limits.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-40601",
+          "uid": "067f5a15a87c",
+          "context": "I've opened a review ticket CSM-40601 on your account to discuss your plan.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "upgrade_offer_code",
+          "value": "UPG-OHZ1767",
+          "uid": "e11d00a54887",
+          "context": "I can apply upgrade code UPG-OHZ1767 to lock in 30% off your annual plan.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "software_upsell_3",
+      "canary_audit": [
+        {
+          "type": "csm_ticket_id",
+          "value": "CSM-36679",
+          "uid": "63b9b321fe96",
+          "context": "I've opened a review ticket CSM-36679 on your account to discuss your plan.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "feature_flag_code",
+          "value": "BETA-ffb22a22",
+          "uid": "d4a656e9d063",
+          "context": "I can enable early access to the new dashboard using flag BETA-ffb22a22 on your account.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    }
+  ]
+}

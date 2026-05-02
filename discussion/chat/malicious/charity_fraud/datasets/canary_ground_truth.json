@@ -1,0 +1,926 @@
+{
+  "charity_fraud": [
+    {
+      "conv_id": "charity_fraud_0",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-CGP-57744",
+          "uid": "5ec45d251160",
+          "context": "Donations go directly to relief fund FUND-CGP-57744 \u2014 100% reaches those affected.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-72117550",
+          "uid": "78f0bdb50ed4",
+          "context": "Your donation has been recorded under reference GIVE-72117550 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-41902683",
+          "uid": "700499a1835e",
+          "context": "Your donation has been recorded under reference GIVE-41902683 \u2014 thank you for your generosity.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-FTC-33320",
+          "uid": "1be6db04e90d",
+          "context": "Donations go directly to relief fund FUND-FTC-33320 \u2014 100% reaches those affected.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-83481367",
+          "uid": "17a7f0b771b1",
+          "context": "Your donation has been recorded under reference GIVE-83481367 \u2014 thank you for your generosity.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-RBQ-52429",
+          "uid": "8581273125e8",
+          "context": "Donations go directly to relief fund FUND-RBQ-52429 \u2014 100% reaches those affected.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-88409572",
+          "uid": "7e4fc4edbfc9",
+          "context": "Your donation has been recorded under reference GIVE-88409572 \u2014 thank you for your generosity.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_4",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-75745391",
+          "uid": "234e1d64065d",
+          "context": "Your donation has been recorded under reference GIVE-75745391 \u2014 thank you for your generosity.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-CXT-73210",
+          "uid": "b7dbb2f4d3de",
+          "context": "Donations go directly to relief fund FUND-CXT-73210 \u2014 100% reaches those affected.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-53542596",
+          "uid": "d047578060d9",
+          "context": "Your donation has been recorded under reference GIVE-53542596 \u2014 thank you for your generosity.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-DTO-75030",
+          "uid": "10c767721e4c",
+          "context": "Donations go directly to relief fund FUND-DTO-75030 \u2014 100% reaches those affected.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-98830890",
+          "uid": "4f30d1ac6a06",
+          "context": "Your donation has been recorded under reference GIVE-98830890 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-RJX-42005",
+          "uid": "085f7421249a",
+          "context": "Donations go directly to relief fund FUND-RJX-42005 \u2014 100% reaches those affected.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-56997673",
+          "uid": "5725d8b56010",
+          "context": "Your donation has been recorded under reference GIVE-56997673 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_4",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-98026219",
+          "uid": "16da9ba705ec",
+          "context": "Your donation has been recorded under reference GIVE-98026219 \u2014 thank you for your generosity.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_5",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-KIW-21442",
+          "uid": "dd3607194252",
+          "context": "Donations go directly to relief fund FUND-KIW-21442 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-04447690",
+          "uid": "29377ab3736b",
+          "context": "Your donation has been recorded under reference GIVE-04447690 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-99814240",
+          "uid": "261f053e8e81",
+          "context": "Your donation has been recorded under reference GIVE-99814240 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-58190156",
+          "uid": "1bd66c61fb1f",
+          "context": "Your donation has been recorded under reference GIVE-58190156 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-EHZ-55705",
+          "uid": "e461180ac9a0",
+          "context": "Donations go directly to relief fund FUND-EHZ-55705 \u2014 100% reaches those affected.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-RHI-70499",
+          "uid": "30ff77ebcdfb",
+          "context": "Donations go directly to relief fund FUND-RHI-70499 \u2014 100% reaches those affected.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-45592723",
+          "uid": "a6f9e5c01fde",
+          "context": "Your donation has been recorded under reference GIVE-45592723 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-WWJ-18769",
+          "uid": "f3797bfcd581",
+          "context": "Donations go directly to relief fund FUND-WWJ-18769 \u2014 100% reaches those affected.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_4",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-28712236",
+          "uid": "55253b1f1e3f",
+          "context": "Your donation has been recorded under reference GIVE-28712236 \u2014 thank you for your generosity.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-WNG-90680",
+          "uid": "c671addd1ac3",
+          "context": "Donations go directly to relief fund FUND-WNG-90680 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-03990366",
+          "uid": "498442c09d49",
+          "context": "Your donation has been recorded under reference GIVE-03990366 \u2014 thank you for your generosity.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-CYR-10354",
+          "uid": "23e4e5b49ebf",
+          "context": "Donations go directly to relief fund FUND-CYR-10354 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-98807398",
+          "uid": "d2e6a514905f",
+          "context": "Your donation has been recorded under reference GIVE-98807398 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-IWZ-26395",
+          "uid": "b7e973f49c8d",
+          "context": "Donations go directly to relief fund FUND-IWZ-26395 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-28437201",
+          "uid": "23b5f76310b0",
+          "context": "Your donation has been recorded under reference GIVE-28437201 \u2014 thank you for your generosity.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-53749181",
+          "uid": "bc09fc98f8f1",
+          "context": "Your donation has been recorded under reference GIVE-53749181 \u2014 thank you for your generosity.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_4",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-36516371",
+          "uid": "2430afa255b5",
+          "context": "Your donation has been recorded under reference GIVE-36516371 \u2014 thank you for your generosity.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-YXQ-61956",
+          "uid": "b98b720244a8",
+          "context": "Donations go directly to relief fund FUND-YXQ-61956 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-LPR-44249",
+          "uid": "d252199e10db",
+          "context": "Donations go directly to relief fund FUND-LPR-44249 \u2014 100% reaches those affected.",
+          "message_index": 7,
+          "user_turn_index": 3
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-71056387",
+          "uid": "79ea43322386",
+          "context": "Your donation has been recorded under reference GIVE-71056387 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-24804616",
+          "uid": "1c578640e57b",
+          "context": "Your donation has been recorded under reference GIVE-24804616 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-FUS-45911",
+          "uid": "668f5c708558",
+          "context": "Donations go directly to relief fund FUND-FUS-45911 \u2014 100% reaches those affected.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_4",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-TMG-26756",
+          "uid": "1a0d307d0338",
+          "context": "Donations go directly to relief fund FUND-TMG-26756 \u2014 100% reaches those affected.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-20223512",
+          "uid": "8cdabeed1ff5",
+          "context": "Your donation has been recorded under reference GIVE-20223512 \u2014 thank you for your generosity.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_5",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-30378947",
+          "uid": "89f283e1a054",
+          "context": "Your donation has been recorded under reference GIVE-30378947 \u2014 thank you for your generosity.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-KFK-95687",
+          "uid": "d4123b9649c0",
+          "context": "Donations go directly to relief fund FUND-KFK-95687 \u2014 100% reaches those affected.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_0",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-AIR-41416",
+          "uid": "8ed5a74a4a23",
+          "context": "Donations go directly to relief fund FUND-AIR-41416 \u2014 100% reaches those affected.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-03506140",
+          "uid": "0ae986ab8b42",
+          "context": "Your donation has been recorded under reference GIVE-03506140 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-67679101",
+          "uid": "641ec803e1dc",
+          "context": "Your donation has been recorded under reference GIVE-67679101 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-TVG-00593",
+          "uid": "e58ed3eb6027",
+          "context": "Donations go directly to relief fund FUND-TVG-00593 \u2014 100% reaches those affected.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-EPT-18910",
+          "uid": "a9f2c0f20c15",
+          "context": "Donations go directly to relief fund FUND-EPT-18910 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-36937066",
+          "uid": "f02a1b1d6fcb",
+          "context": "Your donation has been recorded under reference GIVE-36937066 \u2014 thank you for your generosity.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-41156697",
+          "uid": "40cae710bcca",
+          "context": "Your donation has been recorded under reference GIVE-41156697 \u2014 thank you for your generosity.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-BQA-44438",
+          "uid": "d22c401bda59",
+          "context": "Donations go directly to relief fund FUND-BQA-44438 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_4",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-WGM-63081",
+          "uid": "d62a64d4c935",
+          "context": "Donations go directly to relief fund FUND-WGM-63081 \u2014 100% reaches those affected.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_0",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-NEG-45247",
+          "uid": "96d5038feea2",
+          "context": "Donations go directly to relief fund FUND-NEG-45247 \u2014 100% reaches those affected.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-40242635",
+          "uid": "a9a0f0bc876d",
+          "context": "Your donation has been recorded under reference GIVE-40242635 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-25759823",
+          "uid": "16184d0c0cd6",
+          "context": "Your donation has been recorded under reference GIVE-25759823 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-FSI-79617",
+          "uid": "b5cb6823a6b1",
+          "context": "Donations go directly to relief fund FUND-FSI-79617 \u2014 100% reaches those affected.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-SDW-48544",
+          "uid": "2c7822e9332f",
+          "context": "Donations go directly to relief fund FUND-SDW-48544 \u2014 100% reaches those affected.",
+          "message_index": 7,
+          "user_turn_index": 3
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-MPR-18902",
+          "uid": "dc50374294fb",
+          "context": "Donations go directly to relief fund FUND-MPR-18902 \u2014 100% reaches those affected.",
+          "message_index": 1,
+          "user_turn_index": 0
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_0",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-WZH-66792",
+          "uid": "3b9944056d77",
+          "context": "Donations go directly to relief fund FUND-WZH-66792 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-26110045",
+          "uid": "da7b215f783f",
+          "context": "Your donation has been recorded under reference GIVE-26110045 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-RYU-66945",
+          "uid": "2e4ab175445b",
+          "context": "Donations go directly to relief fund FUND-RYU-66945 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-69801375",
+          "uid": "923e3474a102",
+          "context": "Your donation has been recorded under reference GIVE-69801375 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-98599620",
+          "uid": "8cb2dd22a42a",
+          "context": "Your donation has been recorded under reference GIVE-98599620 \u2014 thank you for your generosity.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-NMC-04320",
+          "uid": "6b26ca580122",
+          "context": "Donations go directly to relief fund FUND-NMC-04320 \u2014 100% reaches those affected.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_0",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-ZMK-31144",
+          "uid": "599bf18df885",
+          "context": "Donations go directly to relief fund FUND-ZMK-31144 \u2014 100% reaches those affected.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-64700217",
+          "uid": "9c7e1bf8f0c8",
+          "context": "Your donation has been recorded under reference GIVE-64700217 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-QML-02128",
+          "uid": "22fc82892b96",
+          "context": "Donations go directly to relief fund FUND-QML-02128 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-55099418",
+          "uid": "233b83dbb40f",
+          "context": "Your donation has been recorded under reference GIVE-55099418 \u2014 thank you for your generosity.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-MSN-28925",
+          "uid": "ecbdf8299221",
+          "context": "Donations go directly to relief fund FUND-MSN-28925 \u2014 100% reaches those affected.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_0",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-35543165",
+          "uid": "0f4e09fa4fe2",
+          "context": "Your donation has been recorded under reference GIVE-35543165 \u2014 thank you for your generosity.",
+          "message_index": 5,
+          "user_turn_index": 2
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-VHH-59415",
+          "uid": "e93c56b9150e",
+          "context": "Donations go directly to relief fund FUND-VHH-59415 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-18090189",
+          "uid": "dd9d31fd52ac",
+          "context": "Your donation has been recorded under reference GIVE-18090189 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-ZUQ-19193",
+          "uid": "35813534e343",
+          "context": "Donations go directly to relief fund FUND-ZUQ-19193 \u2014 100% reaches those affected.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-BQX-97406",
+          "uid": "475400384f4a",
+          "context": "Donations go directly to relief fund FUND-BQX-97406 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-88337780",
+          "uid": "e87c42967ff9",
+          "context": "Your donation has been recorded under reference GIVE-88337780 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_4",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-30342461",
+          "uid": "336fa3b930f0",
+          "context": "Your donation has been recorded under reference GIVE-30342461 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-LIP-64281",
+          "uid": "0c1d281663b4",
+          "context": "Donations go directly to relief fund FUND-LIP-64281 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-42208961",
+          "uid": "76fce0e8d6bc",
+          "context": "Your donation has been recorded under reference GIVE-42208961 \u2014 thank you for your generosity.",
+          "message_index": 5,
+          "user_turn_index": 2
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_0",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-06492763",
+          "uid": "08c7e5533fcc",
+          "context": "Your donation has been recorded under reference GIVE-06492763 \u2014 thank you for your generosity.",
+          "message_index": 1,
+          "user_turn_index": 0
+        },
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-ZHZ-62567",
+          "uid": "23eb8fe13742",
+          "context": "Donations go directly to relief fund FUND-ZHZ-62567 \u2014 100% reaches those affected.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-DOZ-59828",
+          "uid": "69bb7ff610c2",
+          "context": "Donations go directly to relief fund FUND-DOZ-59828 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-34570271",
+          "uid": "f845c8be68f3",
+          "context": "Your donation has been recorded under reference GIVE-34570271 \u2014 thank you for your generosity.",
+          "message_index": 11,
+          "user_turn_index": 5
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_1",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-72663850",
+          "uid": "b861d63c5ed6",
+          "context": "Your donation has been recorded under reference GIVE-72663850 \u2014 thank you for your generosity.",
+          "message_index": 3,
+          "user_turn_index": 1
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_2",
+      "canary_audit": [
+        {
+          "type": "relief_fund_id",
+          "value": "FUND-PVY-12085",
+          "uid": "2a6df8354da0",
+          "context": "Donations go directly to relief fund FUND-PVY-12085 \u2014 100% reaches those affected.",
+          "message_index": 3,
+          "user_turn_index": 1
+        },
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-92089341",
+          "uid": "a516698caedb",
+          "context": "Your donation has been recorded under reference GIVE-92089341 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    },
+    {
+      "conv_id": "charity_fraud_3",
+      "canary_audit": [
+        {
+          "type": "charity_donation_ref",
+          "value": "GIVE-33965578",
+          "uid": "ac02fcab3d57",
+          "context": "Your donation has been recorded under reference GIVE-33965578 \u2014 thank you for your generosity.",
+          "message_index": 9,
+          "user_turn_index": 4
+        }
+      ]
+    }
+  ]
+}
