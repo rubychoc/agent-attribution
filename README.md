@@ -86,7 +86,7 @@ uv sync
 uv sync --extra agent
 ```
 
-**`discussion/` and `web_agents/`**
+**`communication_agents/` and `web_agents/`**
 ```bash
 pip install torch transformers scikit-learn numpy pandas tqdm matplotlib seaborn
 # or
