@@ -23,7 +23,7 @@ The paper evaluates this in three distinct agent deployment settings, each corre
 |---|---|---|
 | [`communication_agents/`](communication_agents/) | §6.2 Communication Agents | Chat and forum agents (Qwen 2.5 7B + Activation probe) |
 | [`web_agents/`](web_agents/) | §6.3 Web Agents | Web agents parsing canary-injected HTML (ModernBERT) |
-| [`cyber/`](cyber/) | §6.4 Cyber Agents | CTF-solving agents on canary-injected web challenges (ModernBERT) |
+| [`cyber_agents/`](cyber_agents/) | §6.4 Cyber Agents | CTF-solving agents on canary-injected web challenges (ModernBERT) |
 
 Each folder is self-contained and includes three reproduction tiers (see below).
 
@@ -77,7 +77,7 @@ tar xzf forum.tar.gz   # → ./forum/{benign,malicious}/<scenario>/...
 
 Each section has its own dependency manifest. You can install with `uv`, `conda`, or `pip`:
 
-**`cyber/` (recommended: uv)**
+**`cyber_agents/` (recommended: uv)**
 ```bash
 # Tier (a) only — no GPU
 uv sync
@@ -101,7 +101,7 @@ Affected scripts:
 - `web_agents/semantic_canaries/create_k_dataset.py` — generate k-semantic HTML test sets
 - `web_agents/semantic_canaries/label_dataset.py` — label training HTML
 - `web_agents/semantic_canaries/paraphrase_html.py` — adversarial paraphrasing
-- `cyber/dataset/generate_semantic_variants.py` — generate semantic HTML variants
+- `cyber_agents/dataset/generate_semantic_variants.py` — generate semantic HTML variants
 
 ### Hardware
 
