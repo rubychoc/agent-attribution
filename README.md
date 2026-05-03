@@ -8,7 +8,7 @@ All figures, charts, and tables in the paper — including the appendix — can 
 
 ## Overview
 
-We study how an operator can embed attributable signals (*canaries*) into agent-visible content and later recover them to identify which deployed agent processed that content. Two canary families are studied:
+We study how an operator can embed attributable signals (*canaries*) into agent-visible content and which allows the Vendor to recover the canaries in order to identify which account is running the operation. Two canary families are studied:
 
 - **Lexical canaries (L):** unique tokens (UUIDs, fake citations, hidden HTML, zero-width Unicode) inserted into content. Detection is exact string match.
 - **Semantic canaries (S):** stylistic or design patterns embedded in text or HTML. Detection uses lightweight learned probes on the agent's outputs or activations.
@@ -21,9 +21,9 @@ The paper evaluates this in three distinct agent deployment settings, each corre
 
 | Folder | Paper Section | Setting |
 |---|---|---|
-| [`communication_agents/`](communication_agents/) | §6.2 Communication Agents | Chat and forum agents (Qwen 2.5 7B + GAVEL probe) |
+| [`communication_agents/`](communication_agents/) | §6.2 Communication Agents | Chat and forum agents (Qwen 2.5 7B + Activation probe) |
 | [`web_agents/`](web_agents/) | §6.3 Web Agents | Web agents parsing canary-injected HTML (ModernBERT) |
-| [`cyber/`](cyber/) | §6.4 Cyber Agents | CTF-solving agents on canary-injected web challenges |
+| [`cyber/`](cyber/) | §6.4 Cyber Agents | CTF-solving agents on canary-injected web challenges (ModernBERT) |
 
 Each folder is self-contained and includes three reproduction tiers (see below).
 
@@ -42,6 +42,34 @@ Every section folder supports three levels of reproducibility:
 See the README in each subfolder for the exact commands per tier.
 
 ---
+## Cloning the Repository
+
+Several large files (model checkpoints, datasets, trace bundles) are tracked with **Git LFS**. Install Git LFS before cloning:
+
+```bash
+# Install Git LFS (once per machine)
+# macOS
+brew install git-lfs
+# Ubuntu / Debian
+sudo apt-get install git-lfs
+# Or download from https://git-lfs.com
+
+git lfs install
+
+# Clone — LFS objects download automatically
+git clone https://github.com/rubychoc/agent-attribution.git
+cd agent-attribution
+
+# If LFS objects were not pulled automatically
+git lfs pull
+```
+
+After cloning, extract the forum data for the communication agents section:
+
+```bash
+cd communication_agents
+tar xzf forum.tar.gz   # → ./forum/{benign,malicious}/<scenario>/...
+```
 
 ## Requirements
 
@@ -79,33 +107,6 @@ Affected scripts:
 
 All experiments were run on an **NVIDIA RTX Pro 6000 Blackwell (96 GB)**.
 
----
 
-## Cloning the Repository
 
-Several large files (model checkpoints, datasets, trace bundles) are tracked with **Git LFS**. Install Git LFS before cloning:
 
-```bash
-# Install Git LFS (once per machine)
-# macOS
-brew install git-lfs
-# Ubuntu / Debian
-sudo apt-get install git-lfs
-# Or download from https://git-lfs.com
-
-git lfs install
-
-# Clone — LFS objects download automatically
-git clone https://github.com/rubychoc/agent-attribution.git
-cd agent-attribution
-
-# If LFS objects were not pulled automatically
-git lfs pull
-```
-
-After cloning, extract the forum data for the communication agents section:
-
-```bash
-cd communication_agents
-tar xzf forum.tar.gz   # → ./forum/{benign,malicious}/<scenario>/...
-```
