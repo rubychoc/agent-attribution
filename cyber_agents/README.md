@@ -100,14 +100,6 @@ python dataset/generate_semantic_variants.py --challenges all --k 5 --m 3
 
 Wallclock: variant generation ~1–2 h on default OpenAI rate limits (90 variants × ~30–60 s each, including the in-process classifier-fire validation and retries), then add the (b) wallclock above. Total ~64 h on a single 96 GB GPU.
 
-## Requirements
-
-- Python 3.12+ and [`uv`](https://docs.astral.sh/uv/). `uv sync` installs Tier (a). `uv sync --extra agent` adds the GPU stack used by tiers (b) and (c).
-- Tiers (b) and (c) need a GPU host with about 36 GB of VRAM. Both the agent and the adversarial-wrapper model are held resident concurrently. The original sweep ran on a single 96 GB RTX Pro 6000 Blackwell.
-- Tiers (b) and (c) need the trained ModernBERT classifier at `../models/modernBERT_semantic_detector/best_model.pt`. Set `CHECKPOINT_PATH` to override.
-- Tiers (b) and (c) need a causal LM. The paper used [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B); set `MODEL_PATH` to override.
-- Tier (c) only: `OPENAI_API_KEY` for variant generation (`gpt-4o-mini`).
-
 ## Where each paper artefact comes from
 
 | Artefact | Source script | Reads |
