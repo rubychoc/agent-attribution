@@ -78,9 +78,9 @@ Coverage:
 
 | Paper figure | Output PDF |
 |---|---|
-| **Fig 5** — Attribution at $k = 20$ on chat and forum | `figures_out/attribution_grid_chat_forum_k20_1row.pdf` |
-| **Fig 10** — Per-canary ROC across the 31 patterns in $\mathcal{N}$ | `figures_out/per_semantic_roc_curves_k1.pdf` |
-| **Fig 11** — Lexical canary survival on chat and forum under the paraphrase wrapper | `figures_out/chat_forum_LK_canary_survival.pdf` |
+| **Fig 6** — Attribution at $k = 20$ on chat and forum | `figures_out/attribution_grid_chat_forum_k20_1row.pdf` |
+| **Fig 11** — Per-canary ROC across the 31 patterns in $\mathcal{N}$ | `figures_out/per_semantic_roc_curves_k1.pdf` |
+| **Fig 12** — Lexical canary survival on chat and forum under the paraphrase wrapper | `figures_out/chat_forum_LK_canary_survival.pdf` |
 
 The notebook also produces 17 supplementary panels (per-$k$ attribution-vs-$m$ for $k \in \{1,3,5,7,10,15,20\}$ on chat; $k \in \{1,5,10,15,20\}$ on forum; per-context survival breakdowns).
 
