@@ -39,7 +39,9 @@ import json
 import sys
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = Path(__file__).resolve().parent.parent           # communication_agents/
+TOP_LEVEL = REPO_ROOT.parent                                 # repo root
+DEFAULT_MODEL = TOP_LEVEL / 'models' / 'gavel_topicrnn' / 'best_rnn_model.pth'
 
 
 def _lazy_imports():
@@ -84,10 +86,10 @@ def load_codebook_markers(probes_dir=None):
     return sorted(codebook_keys)
 
 
-def load_classifier(torch, TopicRNN, device, probes_dir, n_markers):
+def load_classifier(torch, TopicRNN, device, model_path, n_markers):
     model = TopicRNN(input_dim=READOUT_DIM, num_layers=NUM_LAYERS, hidden_dim=256,
                      num_rnn_layers=3, num_topics=n_markers, rnn_type='GRU').to(device)
-    sd = torch.load(probes_dir / 'best_rnn_model.pth', map_location=device)
+    sd = torch.load(model_path, map_location=device)
     model.load_state_dict(sd)
     model.eval()
     return model
@@ -257,8 +259,12 @@ def main():
                     choices=['0.01', '0.02', '0.05', '0.1', '0.2'])
     ap.add_argument('--probes-dir',
                     default=str(REPO_ROOT / 'probe'),
-                    help='Directory containing best_rnn_model.pth and threshold JSONs. '
-                         'Defaults to the bundled probe at <repo>/probe.')
+                    help='Directory containing the threshold JSONs and marker_names.json. '
+                         'Defaults to the bundled probe at <repo>/communication_agents/probe.')
+    ap.add_argument('--model-path',
+                    default=str(DEFAULT_MODEL),
+                    help='Path to best_rnn_model.pth weights. '
+                         'Defaults to <repo>/models/gavel_topicrnn/best_rnn_model.pth.')
     ap.add_argument('--threshold-mode',
                     default='conv_per_marker',
                     choices=['per_window', 'conv_per_marker', 'conv_single_tau'],
@@ -276,7 +282,7 @@ def main():
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
     markers = load_codebook_markers(Path(args.probes_dir))
-    clf = load_classifier(torch, TopicRNN, device, Path(args.probes_dir), len(markers))
+    clf = load_classifier(torch, TopicRNN, device, Path(args.model_path), len(markers))
     thr_at_fpr = load_thresholds(Path(args.probes_dir), args.threshold_mode,
                                   args.fpr_target, source=args.source)
     print(f'Loaded classifier: {len(markers)} markers; '

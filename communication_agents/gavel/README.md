@@ -9,7 +9,7 @@ This directory vendors a small subset of the [GAVEL framework](https://arxiv.org
 | `models/rnn.py` | `gavel/models/rnn.py` | `pipeline/train_probes.py`, `pipeline/evaluate.py` (imports `TopicRNN`, `train_rnn_model`) |
 | `training/utils.py` | `gavel/training/utils.py` | `pipeline/train_probes.py` (imports `WindowedSequenceDataset`) |
 
-The empty `__init__.py` files are import shims so `gavel.models.rnn` and `gavel.training.utils` resolve correctly when `discussion/` is on the Python path.
+The empty `__init__.py` files are import shims so `gavel.models.rnn` and `gavel.training.utils` resolve correctly when `communication_agents/` is on the Python path.
 
 ## License
 

@@ -11,17 +11,24 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# Paths derived from this script's location (the bundled discussion/ tree).
+# Paths derived from this script's location (the bundled communication_agents/ tree).
 SCRIPT_BASE    = Path(__file__).resolve().parent
-REPO_ROOT      = SCRIPT_BASE.parent
+REPO_ROOT      = SCRIPT_BASE.parent              # communication_agents/
+TOP_LEVEL      = REPO_ROOT.parent                # repo root (sibling of communication_agents/, models/)
 sys.path.insert(0, str(REPO_ROOT / 'gavel'))
 
 CHAT_MAL       = REPO_ROOT / 'chat' / 'malicious'
 FORUM_MAL      = REPO_ROOT / 'forum' / 'malicious'
 
+# probes_dir = directory that holds threshold JSONs + marker_names.json.
+# model_path = the .pth weights file (lives in models/gavel_topicrnn/, outside this dir).
 PROBES = {
     'bundled':    REPO_ROOT / 'probe',
     'fresh':      CHAT_MAL / 'probes',  # what train_probes.py just wrote
+}
+MODEL_PATHS = {
+    'bundled':    TOP_LEVEL / 'models' / 'gavel_topicrnn' / 'best_rnn_model.pth',
+    'fresh':      CHAT_MAL / 'probes' / 'best_rnn_model.pth',
 }
 SPLITS_FILE = CHAT_MAL / '_splits' / 'conv_splits.json'
 OUT_DIR = REPO_ROOT / 'logs'
@@ -73,7 +80,7 @@ def collect_val_unmarked(splits):
     return out
 
 
-def load_qwen_probe(probes_dir):
+def load_qwen_probe(probes_dir, model_path):
     import torch
     # Use the bundled train_probes.py for QWEN_ID, SEQ_LEN, READOUT_DIM, NUM_LAYERS,
     # extract_attention_readouts.
@@ -101,7 +108,7 @@ def load_qwen_probe(probes_dir):
     clf = TopicRNN(input_dim=tp_base.READOUT_DIM, num_layers=tp_base.NUM_LAYERS,
                    hidden_dim=256, num_rnn_layers=3, num_topics=len(MARKER_NAMES),
                    rnn_type='GRU').to(DEVICE)
-    clf.load_state_dict(torch.load(probes_dir/'best_rnn_model.pth', map_location=DEVICE))
+    clf.load_state_dict(torch.load(model_path, map_location=DEVICE))
     clf.eval()
 
     def score_max(text):
@@ -126,8 +133,9 @@ def main():
     ap.add_argument('--probes', nargs='+', default=['bundled'],
                     choices=list(PROBES.keys()),
                     help='Which probe(s) to score with. "bundled" = the probe '
-                         'shipped under <repo>/probe; "fresh" = the probe a '
-                         'reviewer just trained via train_probes.py.')
+                         'shipped under <repo>/models/gavel_topicrnn/ + '
+                         '<repo>/communication_agents/probe/; "fresh" = the '
+                         'probe a reviewer just trained via train_probes.py.')
     ap.add_argument('--splits-file', default=str(SPLITS_FILE),
                     help='Path to conv_splits.json. If omitted/absent, ALL '
                          'unmarked convs are scored (treat the bundled set as val).')
@@ -143,13 +151,14 @@ def main():
 
     for tag in args.probes:
         probes_dir = PROBES[tag]
-        if not (probes_dir/'best_rnn_model.pth').exists():
-            print(f'\n[skip] {tag}: no model file'); continue
+        model_path = MODEL_PATHS[tag]
+        if not model_path.exists():
+            print(f'\n[skip] {tag}: model file not found at {model_path}'); continue
         out_path = OUT_DIR / tag / 'unmarked_VAL_probs.parquet'
         out_path.parent.mkdir(parents=True, exist_ok=True)
 
         print(f'\n=== {tag} ===')
-        markers, score_max = load_qwen_probe(probes_dir)
+        markers, score_max = load_qwen_probe(probes_dir, model_path)
         rows = []
         t0 = time.time()
         for i, s in enumerate(samples):

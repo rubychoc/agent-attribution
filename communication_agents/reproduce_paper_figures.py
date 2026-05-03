@@ -5,7 +5,7 @@ thresholds in `probe/`, then runs the audit notebook
 (`reproduce_paper_figures.ipynb`) end-to-end. PNGs / PDFs are written into
 `figures_out/`. No GPU, no probe loading, no Qwen.
 
-Run from `discussion/`:
+Run from `communication_agents/`:
     python reproduce_paper_figures.py
 
 Equivalent (interactive, with cell-by-cell figures inline):

@@ -1,7 +1,8 @@
-discussion/probe/best_rnn_model.pth filter=lfs diff=lfs merge=lfs -text
-discussion/forum.tar.gz filter=lfs diff=lfs merge=lfs -text
-discussion/eval_data/per_window_test_probs.npz filter=lfs diff=lfs merge=lfs -text
+models/gavel_topicrnn/best_rnn_model.pth filter=lfs diff=lfs merge=lfs -text
+communication_agents/forum.tar.gz filter=lfs diff=lfs merge=lfs -text
+communication_agents/eval_data/per_window_test_probs.npz filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
 web_agents/datasets/modernBERT_testing_data/html_k_semantics filter=lfs diff=lfs merge=lfs -text
 web_agents/datasets/modernBERT_testing_data/html_no_semantics filter=lfs diff=lfs merge=lfs -text
 web_agents/datasets/modernBERT_testing_data/html_one_semantic filter=lfs diff=lfs merge=lfs -text

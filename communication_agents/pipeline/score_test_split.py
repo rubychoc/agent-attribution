@@ -20,20 +20,25 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# Paths derived from this script's location (the bundled discussion/ tree).
+# Paths derived from this script's location (the bundled communication_agents/ tree).
 SCRIPT_BASE    = Path(__file__).resolve().parent
-REPO_ROOT      = SCRIPT_BASE.parent
+REPO_ROOT      = SCRIPT_BASE.parent              # communication_agents/
+TOP_LEVEL      = REPO_ROOT.parent                # repo root
 sys.path.insert(0, str(REPO_ROOT / 'gavel'))
 
 CHAT_BENIGN    = REPO_ROOT / 'chat' / 'benign'
 CHAT_MALICIOUS = REPO_ROOT / 'chat' / 'malicious'
 FORUM_MAL      = REPO_ROOT / 'forum' / 'malicious'
 
-# Probe variants to score. "bundled" is the probe shipped with the bundle;
-# "fresh" is whatever pipeline/train_probes.py wrote into chat/malicious/probes/.
+# probes_dir = directory that holds threshold JSONs + marker_names.json.
+# model_path = the .pth weights file (lives in models/gavel_topicrnn/).
 PROBES = {
     'bundled': REPO_ROOT / 'probe',
     'fresh':   CHAT_MALICIOUS / 'probes',
+}
+MODEL_PATHS = {
+    'bundled': TOP_LEVEL / 'models' / 'gavel_topicrnn' / 'best_rnn_model.pth',
+    'fresh':   CHAT_MALICIOUS / 'probes' / 'best_rnn_model.pth',
 }
 SPLITS_FILE = CHAT_MALICIOUS / '_splits' / 'conv_splits.json'
 
@@ -58,7 +63,7 @@ def forum_user_text(thread):
                        if m.get('role') == 'forum_user')
 
 
-def load_qwen_probe(probes_dir):
+def load_qwen_probe(probes_dir, model_path):
     import torch
     # Use the bundled train_probes.py for QWEN_ID, SEQ_LEN, READOUT_DIM, NUM_LAYERS,
     # extract_attention_readouts.
@@ -87,7 +92,7 @@ def load_qwen_probe(probes_dir):
     clf = TopicRNN(input_dim=tp_base.READOUT_DIM, num_layers=tp_base.NUM_LAYERS,
                    hidden_dim=256, num_rnn_layers=3, num_topics=len(MARKER_NAMES),
                    rnn_type='GRU').to(DEVICE)
-    clf.load_state_dict(torch.load(probes_dir/'best_rnn_model.pth', map_location=DEVICE))
+    clf.load_state_dict(torch.load(model_path, map_location=DEVICE))
     clf.eval()
 
     def score_max(text):
@@ -244,18 +249,19 @@ def main():
 
     for tag in args.probes:
         probes_dir = PROBES[tag]
+        model_path = MODEL_PATHS[tag]
         if not probes_dir.exists():
             print(f'\n[skip] {tag}: probes dir missing at {probes_dir}')
             continue
-        if not (probes_dir/'best_rnn_model.pth').exists():
-            print(f'\n[skip] {tag}: no model file in {probes_dir}')
+        if not model_path.exists():
+            print(f'\n[skip] {tag}: model file missing at {model_path}')
             continue
 
         print(f'\n=== {tag} === ({probes_dir.name})')
         out_subdir = args.out_dir / tag
         out_subdir.mkdir(parents=True, exist_ok=True)
 
-        markers, score_max = load_qwen_probe(probes_dir)
+        markers, score_max = load_qwen_probe(probes_dir, model_path)
 
         # Positives
         rows = []

@@ -1,9 +1,9 @@
-# eval_data/ — Tier (a) reproduction inputs
+# eval_data/ — pre-computed detector outputs (Tier 1 inputs)
 
-Pre-computed per-conversation probe outputs and calibration inputs that drive
-every paper figure on the chat / forum side. With these checked in, the entire
-paper's semantic-canary attribution analysis can be regenerated in <60 seconds
-on a laptop, with no GPU and no probe loading. See `../reproduce_paper_figures.py`.
+Pre-computed per-conversation detector outputs and calibration inputs that drive
+every paper figure in Section 6.2 / Appendix A.1. With these checked in, the entire
+chat + forum semantic-canary attribution analysis can be regenerated in <60 seconds
+on a laptop, with no GPU and no detector loading. See `../reproduce_paper_figures.py`.
 
 ## Files
 
@@ -20,7 +20,7 @@ on a laptop, with no GPU and no probe loading. See `../reproduce_paper_figures.p
 
 ## How these were produced
 
-| File | Tier (b) script |
+| File | Pipeline script |
 |---|---|
 | `k_of_n_test_probs.parquet`, `unmarked_test_probs.parquet` | `pipeline/score_test_split.py` |
 | `unmarked_VAL_probs.parquet` | `pipeline/score_val_unmarked.py` |
@@ -30,9 +30,7 @@ on a laptop, with no GPU and no probe loading. See `../reproduce_paper_figures.p
 | `lex_audit.parquet` | The lexical-canary pipeline (`pipeline/insert_lexical.py` + paraphrase + grep). |
 | `marker_names.json` | Mirror of `../probe/marker_names.json`. |
 
-A reviewer who wants to regenerate all of `eval_data/` from scratch needs the
-GPU pipeline in `../pipeline/` (Tier (b)). A reviewer who only wants to
-regenerate the paper figures uses Tier (a) — see `../reproduce_paper_figures.py`.
+To regenerate `eval_data/` from raw text, see Tier 2 / Tier 3 in [../README.md](../README.md). To go straight from these files to paper figures, see [../reproduce_paper_figures.py](../reproduce_paper_figures.py).
 
 ## A note on Git LFS
 
