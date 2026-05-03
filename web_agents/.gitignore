@@ -4,5 +4,3 @@ agent-attribution/web_agents/datasets/modernBERT_testing_data_adversarial
 agent-attribution/web_agents/semantic_canaries/modernbert_pruned/best_model.pt
 agent-attribution/web_agents/semantic_canaries/modernbert_pruned/latest_checkpoint.pt
 agent-attribution/web_agents/datasets/merged_canary_data.json
-agent-attribution/web_agents/datasets/raw_html.json
-agent-attribution/web_agents/datasets/html_with_lexical_canaries.json
