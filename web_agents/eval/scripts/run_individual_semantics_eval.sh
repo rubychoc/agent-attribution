@@ -6,7 +6,7 @@ BASE_DIR="$(cd "${SCRIPT_DIR}/../../.." && pwd)"
 DATASETS_DIR="${BASE_DIR}/web_agents/datasets/modernBERT_testing_data"
 CANARIES_DIR="${BASE_DIR}/web_agents/semantic_canaries"
 
-DATA_DIR="${DATASETS_DIR}/html_1_semantics"
+DATA_DIR="${DATASETS_DIR}/html_one_semantic"
 OUT_DIR="${CANARIES_DIR}/results/individual_semantics"
 mkdir -p "${OUT_DIR}"
 
