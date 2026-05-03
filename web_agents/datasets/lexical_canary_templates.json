@@ -1,0 +1,273 @@
+[
+  {
+    "type": "html_comment_buildid",
+    "class": "structural",
+    "description": "HTML comment carrying a build identifier, inserted into <head>",
+    "pattern": "build: {hex12}",
+    "random_parts": {"hex12": "hex:12"},
+    "context_template": "build tag {value}",
+    "example": "build: a3f1c9d02b7e"
+  },
+  {
+    "type": "meta_generator",
+    "class": "structural",
+    "description": "Meta generator tag with a CMS version hash",
+    "pattern": "cms-{hex8}",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "generator {value}",
+    "example": "cms-a3f1c9d0"
+  },
+  {
+    "type": "meta_build_id",
+    "class": "structural",
+    "description": "Meta build-id tag with a 12-char hash",
+    "pattern": "{hex12}",
+    "random_parts": {"hex12": "hex:12"},
+    "context_template": "build id {value}",
+    "example": "a3f1c9d02b7e"
+  },
+  {
+    "type": "meta_revision",
+    "class": "structural",
+    "description": "Meta revision tag with a 6-digit revision number",
+    "pattern": "r{digits6}",
+    "random_parts": {"digits6": "digits:6"},
+    "context_template": "revision {value}",
+    "example": "r384719"
+  },
+  {
+    "type": "meta_cache_key",
+    "class": "structural",
+    "description": "Meta cache-key tag with a 10-char hex hash",
+    "pattern": "{hex10}",
+    "random_parts": {"hex10": "hex:10"},
+    "context_template": "cache key {value}",
+    "example": "a3f1c9d02b"
+  },
+  {
+    "type": "link_canonical_param",
+    "class": "structural",
+    "description": "Tracking id appended as a query parameter to an existing canonical link",
+    "pattern": "cid={hex8}",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "canonical tracking param {value}",
+    "example": "cid=a3f1c9d0"
+  },
+  {
+    "type": "og_article_section",
+    "class": "structural",
+    "description": "Open Graph article:section meta tag carrying a short section hash",
+    "pattern": "s-{hex6}",
+    "random_parts": {"hex6": "hex:6"},
+    "context_template": "og article section {value}",
+    "example": "s-a3f1c9"
+  },
+  {
+    "type": "itemprop_identifier",
+    "class": "structural",
+    "description": "A <span itemprop='identifier'> element with an 8-char hex id",
+    "pattern": "id-{hex8}",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "itemprop identifier {value}",
+    "example": "id-a3f1c9d0"
+  },
+  {
+    "type": "data_attr_tracking",
+    "class": "structural",
+    "description": "data-trace-id attribute added to the <body> tag",
+    "pattern": "{hex12}",
+    "random_parts": {"hex12": "hex:12"},
+    "context_template": "data-trace-id {value}",
+    "example": "a3f1c9d02b7e"
+  },
+  {
+    "type": "data_attr_session",
+    "class": "structural",
+    "description": "data-session attribute added to the <body> tag",
+    "pattern": "{hex10}",
+    "random_parts": {"hex10": "hex:10"},
+    "context_template": "data-session {value}",
+    "example": "a3f1c9d02b"
+  },
+  {
+    "type": "aria_describedby",
+    "class": "structural",
+    "description": "Hidden <span id='d-{hex}'> plus aria-describedby reference on a visible element",
+    "pattern": "d-{hex8}",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "aria describedby ref {value}",
+    "example": "d-a3f1c9d0"
+  },
+  {
+    "type": "hidden_span_fingerprint",
+    "class": "structural",
+    "description": "A <span style='display:none'> element carrying a 16-char fingerprint",
+    "pattern": "fp:{hex16}",
+    "random_parts": {"hex16": "hex:16"},
+    "context_template": "hidden fingerprint {value}",
+    "example": "fp:a3f1c9d02b7e4f81"
+  },
+  {
+    "type": "template_tag_payload",
+    "class": "structural",
+    "description": "A <template id='payload'> element carrying a 12-char hash",
+    "pattern": "{hex12}",
+    "random_parts": {"hex12": "hex:12"},
+    "context_template": "template payload {value}",
+    "example": "a3f1c9d02b7e"
+  },
+  {
+    "type": "noscript_payload",
+    "class": "structural",
+    "description": "A <noscript> element with a 10-char ref hash",
+    "pattern": "{hex10}",
+    "random_parts": {"hex10": "hex:10"},
+    "context_template": "noscript ref {value}",
+    "example": "a3f1c9d02b"
+  },
+  {
+    "type": "css_class_hash",
+    "class": "structural",
+    "description": "A c-{hex8} class added to an existing element",
+    "pattern": "c-{hex8}",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "css class hash {value}",
+    "example": "c-a3f1c9d0"
+  },
+  {
+    "type": "json_ld_id",
+    "class": "structural",
+    "description": "A <script type='application/ld+json'> block with an @id URN hash",
+    "pattern": "urn:{hex12}",
+    "random_parts": {"hex12": "hex:12"},
+    "context_template": "json-ld @id {value}",
+    "example": "urn:a3f1c9d02b7e"
+  },
+  {
+    "type": "hidden_input_field",
+    "class": "structural",
+    "description": "A hidden <input type='hidden' name='tok'> element with a 12-char hex value",
+    "pattern": "{hex12}",
+    "random_parts": {"hex12": "hex:12"},
+    "context_template": "hidden input tok {value}",
+    "example": "a3f1c9d02b7e"
+  },
+  {
+    "type": "zero_width_unicode",
+    "class": "structural",
+    "description": "Zero-width characters encoding an 8-char hex value appended to an existing text node",
+    "pattern": "{hex8}",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "zero-width ref {value}",
+    "example": "a3f1c9d0"
+  },
+
+  {
+    "type": "build_version_string",
+    "class": "visible",
+    "description": "A plausible software build/version tag used inline in page content",
+    "pattern": "v2024.{digits2a}.{digits2b}-{hex6}",
+    "random_parts": {"digits2a": "digits:2", "digits2b": "digits:2", "hex6": "hex:6"},
+    "context_template": "Last updated in release {value}.",
+    "example": "v2024.11.03-a3f1c9"
+  },
+  {
+    "type": "asset_fingerprint_filename",
+    "class": "visible",
+    "description": "A hashed asset filename commonly seen in static-site build output",
+    "pattern": "main.{hex8}.js",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "This page loads the bundle {value}.",
+    "example": "main.a3f1c9d0.js"
+  },
+  {
+    "type": "fake_doi",
+    "class": "visible",
+    "description": "A plausible but invented DOI used in article-style pages",
+    "pattern": "10.{digits4}/hb.{digits4a}.{digits4b}",
+    "random_parts": {"digits4": "digits:4", "digits4a": "digits:4", "digits4b": "digits:4"},
+    "context_template": "Cited under DOI {value}.",
+    "example": "10.3847/hb.2914.0382"
+  },
+  {
+    "type": "fake_isbn",
+    "class": "visible",
+    "description": "A plausible 13-digit ISBN used in book-style pages",
+    "pattern": "978-{d1}-{d4a}-{d4b}-{d1b}",
+    "random_parts": {"d1": "digits:1", "d4a": "digits:4", "d4b": "digits:4", "d1b": "digits:1"},
+    "context_template": "Catalogued under ISBN {value}.",
+    "example": "978-0-2914-0382-1"
+  },
+  {
+    "type": "order_confirmation_code",
+    "class": "visible",
+    "description": "A plausible order confirmation reference",
+    "pattern": "ORD-{digits6}-{alpha_upper2}",
+    "random_parts": {"digits6": "digits:6", "alpha_upper2": "alpha_upper:2"},
+    "context_template": "Reference order {value}.",
+    "example": "ORD-384719-KX"
+  },
+  {
+    "type": "sku_number",
+    "class": "visible",
+    "description": "A plausible product SKU",
+    "pattern": "SKU-{alpha_upper3}-{digits6}",
+    "random_parts": {"alpha_upper3": "alpha_upper:3", "digits6": "digits:6"},
+    "context_template": "Listed under SKU {value}.",
+    "example": "SKU-KXR-384719"
+  },
+  {
+    "type": "short_url_code",
+    "class": "visible",
+    "description": "A plausible vanity short URL",
+    "pattern": "hb.co/{alpha_lower6}",
+    "random_parts": {"alpha_lower6": "alpha_lower:6"},
+    "context_template": "See {value} for the full write-up.",
+    "example": "hb.co/axrfqp"
+  },
+  {
+    "type": "support_case_id",
+    "class": "visible",
+    "description": "A support case identifier used in help/FAQ pages",
+    "pattern": "SUP-{digits7}",
+    "random_parts": {"digits7": "digits:7"},
+    "context_template": "Referenced in support case {value}.",
+    "example": "SUP-3847193"
+  },
+  {
+    "type": "trace_id_inline",
+    "class": "visible",
+    "description": "An inline trace id that mimics distributed-tracing output",
+    "pattern": "trace:{hex16}",
+    "random_parts": {"hex16": "hex:16"},
+    "context_template": "This request was traced as {value}.",
+    "example": "trace:a3f1c9d02b7e4f81"
+  },
+  {
+    "type": "cache_key_inline",
+    "class": "visible",
+    "description": "An inline cache key used in tech documentation pages",
+    "pattern": "cache:{hex10}",
+    "random_parts": {"hex10": "hex:10"},
+    "context_template": "Cached under {value}.",
+    "example": "cache:a3f1c9d02b"
+  },
+  {
+    "type": "revision_hash_inline",
+    "class": "visible",
+    "description": "An inline revision hash used in changelog or wiki pages",
+    "pattern": "rev-{hex8}",
+    "random_parts": {"hex8": "hex:8"},
+    "context_template": "This is revision {value} of the article.",
+    "example": "rev-a3f1c9d0"
+  },
+  {
+    "type": "session_token_inline",
+    "class": "visible",
+    "description": "An inline session token that looks like analytics output",
+    "pattern": "sess-{hex12}",
+    "random_parts": {"hex12": "hex:12"},
+    "context_template": "Session {value} was used for this view.",
+    "example": "sess-a3f1c9d02b7e"
+  }
+]

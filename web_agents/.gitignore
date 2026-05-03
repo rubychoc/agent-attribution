@@ -1,6 +1,1 @@
-agent-attribution/web_agents/datasets/modernBERT_testing_data
-agent-attribution/web_agents/datasets/modernBERT_training_data
-agent-attribution/web_agents/datasets/modernBERT_testing_data_adversarial
-agent-attribution/web_agents/semantic_canaries/modernbert_pruned/best_model.pt
-agent-attribution/web_agents/semantic_canaries/modernbert_pruned/latest_checkpoint.pt
 agent-attribution/web_agents/datasets/merged_canary_data.json
