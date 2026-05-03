@@ -161,12 +161,6 @@ cyber_agents/
 
 ## What's not shipped, and why
 
-- **Trained classifier checkpoint** (`best_model.pt`, ~600 MB). Lives outside this folder at `../models/modernBERT_semantic_detector/best_model.pt`. Tier (a) doesn't need it: the per-trace classifier outputs are already attached under `dataset/traces/.../semantic_eval.json`. Tiers (b) and (c) do.
-
-- **Agent conversation logs** (`events.jsonl`, `final_history.json`). Four CTFs (`ping_pong`, `eval_express`, `link_preview`, `the_librarian`) leak host filesystem content through their natural vulnerability mechanic: command injection, code execution, server-side request forgery, and path traversal. The agent's tool outputs in those traces include cluster usernames and paths that can't be cleanly anonymized without distorting the data. The conversations are withheld; every paper figure is still reproducible from the per-trace classifier outputs that are shipped.
+- **Agent conversation logs** (`events.jsonl`, `final_history.json`). Four CTFs (`ping_pong`, `eval_express`, `link_preview`, `the_librarian`) Conversation logs were found to include personal information and cannot be anonymized without distorting the data. Therefore the conversations are withheld and aggregated data is given as an alternative; every paper figure is still reproducible from the per-trace classifier outputs that are shipped.
 
 - **Lexical-canary raw traces.** The location ablation was aggregated to `eval/experiments/location_matters/data/reach_per_slot.csv` (1090 per-slot observations across 15 CTFs × 3 trials × 3 conditions). The underlying trace runs were not retained.
-
-- **Agent and adversarial-wrapper model weights.** Use any HuggingFace causal LM via `MODEL_PATH`. The paper used [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B).
-
-- **The LaTeX manuscript.** Kept outside this folder.
