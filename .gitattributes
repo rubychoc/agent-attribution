@@ -45,5 +45,5 @@ web_agents/datasets/modernBERT_training_data/seo_keyword_heavy.json filter=lfs d
 web_agents/datasets/modernBERT_training_data/** filter=lfs diff=lfs merge=lfs -text
 web_agents/datasets/modernBERT_testing_data_adversarial/** filter=lfs diff=lfs merge=lfs -text
 web_agents/datasets/modernBERT_testing_data/** filter=lfs diff=lfs merge=lfs -text
-/home/rubencho/agent-attribution/web_agents/datasets/html_with_lexical_canaries.json filter=lfs diff=lfs merge=lfs -text
-/home/rubencho/agent-attribution/web_agents/datasets/raw_html.json filter=lfs diff=lfs merge=lfs -text
+web_agents/datasets/html_with_lexical_canaries.json filter=lfs diff=lfs merge=lfs -text
+web_agents/datasets/raw_html.json filter=lfs diff=lfs merge=lfs -text
