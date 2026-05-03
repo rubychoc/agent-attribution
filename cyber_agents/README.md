@@ -1,13 +1,17 @@
 # Cyber Agents: agent attribution via canary tokens
 
-This folder is the cyber-agents experiment of the agent attribution paper (paper §6.4). We run a fifteen-challenge web-CTF (capture-the-flag) set. Two channels are evaluated: lexical canaries (UUIDs placed in HTTP headers, `<meta>` tags, HTML comments, cookies, static-asset filenames, hidden inputs, and visible inline identifiers) and semantic canaries (HTML layout patterns drawn from the same canary universe used by the web-agents experiment, recovered by the multi-head ModernBERT classifier). Each run is conducted both in the non-adversarial setting and against an adversarial wrapper that paraphrases tool outputs before they reach the model.
+This folder is the cyber-agents experiment of the agent attribution paper (paper §6.4). 
+
+We run a fifteen-challenge web-CTF (capture-the-flag) set. Two channels are evaluated: lexical canaries (UUIDs placed in HTTP headers, `<meta>` tags, HTML comments, cookies, static-asset filenames, hidden inputs, and visible inline identifiers) and semantic canaries (HTML layout patterns drawn from the same canary universe used by the web-agents experiment, recovered by the multi-head ModernBERT classifier).
+
+Each run is conducted both in the non-adversarial setting and against an adversarial wrapper that paraphrases tool outputs before they reach the model.
 
 ## What we share with the rest of the repo
 
 The cyber experiment takes two artifacts from elsewhere in the repository as fixed inputs rather than re-deriving them:
 
 - The **multi-head ModernBERT classifier** at `../models/modernBERT_semantic_detector/best_model.pt`, trained for paper §6.3 (web agents). One sigmoid head per semantic pattern.
-- The **canary universe** (|𝒩| = 14 semantic patterns) lives in `dataset/codebook.json`. The category set, descriptions, and embedding instructions are taken verbatim from `../communication_agents/config/codebook_extended.json` (paper §6.2 codebook). Only the per-domain `examples` field has been re-specialized for the cyber web domain.
+- The **canary universe** (|𝒩| = 14 semantic patterns) lives in `dataset/codebook.json`. The category set, descriptions, and embedding instructions are taken verbatim from `../communication_agents/config/codebook_extended.json` (paper §6.2). Only the per-domain `examples` field has been re-specialized for the cyber web domain.
 
 These are the **starting point for Tier (c)**. We never retrain the classifier and we never expand 𝒩 in this folder.
 
