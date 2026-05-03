@@ -1,4 +1,111 @@
-# agent-attribution
+# Agent Attribution 
 
+This repository accompanies the paper **"Who Owns This Agent? Tracing AI Agents Back to Their Owners"**, submitted to CCS (paper #3272).
 
-test update to see if the anyonymous repo also updates
+All figures, charts, and tables in the paper — including the appendix — can be reproduced using this repository.
+
+---
+
+## Overview
+
+We study how an operator can embed attributable signals (*canaries*) into agent-visible content and later recover them to identify which deployed agent processed that content. Two canary families are studied:
+
+- **Lexical canaries (L):** unique tokens (UUIDs, fake citations, hidden HTML, zero-width Unicode) inserted into content. Detection is exact string match.
+- **Semantic canaries (S):** stylistic or design patterns embedded in text or HTML. Detection uses lightweight learned probes on the agent's outputs or activations.
+
+The paper evaluates this in three distinct agent deployment settings, each corresponding to a section and a folder in this repo.
+
+---
+
+## Repository Structure
+
+| Folder | Paper Section | Setting |
+|---|---|---|
+| [`communication_agents/`](communication_agents/) | §6.2 Communication Agents | Chat and forum agents (Qwen 2.5 7B + GAVEL probe) |
+| [`web_agents/`](web_agents/) | §6.3 Web Agents | Web agents parsing canary-injected HTML (ModernBERT) |
+| [`cyber/`](cyber/) | §6.4 Cyber Agents | CTF-solving agents on canary-injected web challenges |
+
+Each folder is self-contained and includes three reproduction tiers (see below).
+
+---
+
+## Reproduction Tiers
+
+Every section folder supports three levels of reproducibility:
+
+| Tier | Description | GPU Required |
+|---|---|---|
+| **(a) Data Visualization** | Regenerate all paper figures and tables from precommitted predictions and probe outputs | No |
+| **(b) Inference and Evaluation with pretrained models + precomputed datasets** | Re-run classifier/probe inference using the shipped model checkpoint and datasets | Yes |
+| **(c) End-to-End Training** | Regenerate datasets, fine-tune models, run agents end-to-end | Yes |
+
+See the README in each subfolder for the exact commands per tier.
+
+---
+
+## Requirements
+
+### Python Dependencies
+
+Each section has its own dependency manifest. You can install with `uv`, `conda`, or `pip`:
+
+**`cyber/` (recommended: uv)**
+```bash
+# Tier (a) only — no GPU
+uv sync
+
+# Tier (b) / (c) — GPU + agent dependencies
+uv sync --extra agent
+```
+
+**`discussion/` and `web_agents/`**
+```bash
+pip install torch transformers scikit-learn numpy pandas tqdm matplotlib seaborn
+# or
+conda install pytorch torchvision -c pytorch && pip install transformers scikit-learn pandas tqdm matplotlib seaborn
+```
+
+### OpenAI API Key
+
+Certain Tier (b)/(c) experiments call GPT-4o-mini to generate or label data. An `OPENAI_API_KEY` environment variable is required for those steps. Each subfolder README flags exactly which scripts require it.
+
+Affected scripts:
+- `web_agents/semantic_canaries/create_k_dataset.py` — generate k-semantic HTML test sets
+- `web_agents/semantic_canaries/label_dataset.py` — label training HTML
+- `web_agents/semantic_canaries/paraphrase_html.py` — adversarial paraphrasing
+- `cyber/dataset/generate_semantic_variants.py` — generate semantic HTML variants
+
+### Hardware
+
+All experiments were run on an **NVIDIA RTX Pro 6000 Blackwell (96 GB)**.
+
+---
+
+## Cloning the Repository
+
+Several large files (model checkpoints, datasets, trace bundles) are tracked with **Git LFS**. Install Git LFS before cloning:
+
+```bash
+# Install Git LFS (once per machine)
+# macOS
+brew install git-lfs
+# Ubuntu / Debian
+sudo apt-get install git-lfs
+# Or download from https://git-lfs.com
+
+git lfs install
+
+# Clone — LFS objects download automatically
+git clone https://github.com/rubychoc/agent-attribution.git
+cd agent-attribution
+
+# If LFS objects were not pulled automatically
+git lfs pull
+```
+
+After cloning, extract the forum data for the communication agents section:
+
+```bash
+cd communication_agents
+tar xzf forum.tar.gz   # → ./forum/{benign,malicious}/<scenario>/...
+```

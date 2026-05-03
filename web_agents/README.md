@@ -1,6 +1,6 @@
 # web_agents
 
-Experiments for **web-agent attribution via canary fingerprinting**: embedding hidden signals into HTML pages served to web agents, then detecting those signals to identify which operator deployed the agent. Two strategies are studied — **lexical canaries** (exact string tokens that must survive HTML preprocessing) and **semantic canaries** (web-design patterns injected into pages and detected by a fine-tuned classifier).
+Experiments for **web-agent attribution via canary insertion**: embedding hidden signals into HTML pages served to web agents, then detecting those signals to identify which operator deployed the agent. Two strategies are studied — **lexical canaries** (exact string tokens) and **semantic canaries** (web-design patterns injected into pages and detected by a fine-tuned classifier).
 
 ---
 
