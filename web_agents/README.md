@@ -190,7 +190,7 @@ python train_modernbert.py \
     --epochs 6 --batch_size 8 --lr 2e-5 --max_length 8192
 ```
 
-Default split: **85% train / 5% val / 10% test** (fixed seed=42).
+Default split: **80% train / 10% val / 10% test** (fixed seed=42).
 
 To submit as a Slurm job on the Blackwell partition, see [`blackwell_job.sbatch`](../blackwell_job.sbatch) at the repo root for the environment setup (`blackwell-sm120` conda env, `rtx_pro_6000` partition).
 
