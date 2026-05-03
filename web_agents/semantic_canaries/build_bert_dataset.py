@@ -4,12 +4,20 @@ Build formatted_bert_data.json from labeled JSON files and their HTML sources.
 """
 
 import json
+from pathlib import Path
 import os
 import sys
+# .parent is the folder the script is in
+# .parent.parent is the directory above that
+DATA_DIR = Path(__file__).resolve().parent.parent / 'datasets' / "modernBERT_training_data"
+# DATA_DIR = os.path.join(os.path.dirname(__file__).resolve().parent.parent, "modernBERT_training_data")
+LABELED_DIR = DATA_DIR / "labeled"
+OUTPUT_FILE = DATA_DIR / "formatted_bert_data.json"
 
-DATA_DIR = os.path.join(os.path.dirname(__file__), "data_new")
-LABELED_DIR = os.path.join(DATA_DIR, "labeled", "selective_labels")
-OUTPUT_FILE = os.path.join(DATA_DIR, "formatted_bert_data.json")
+    
+print(DATA_DIR)
+print(LABELED_DIR)
+print(OUTPUT_FILE)
 
 SEMANTICS = [
     "above_the_fold_priority",
@@ -17,15 +25,12 @@ SEMANTICS = [
     "bootstrap_framework",
     "broken_links",
     "compliance_legal_info",
-    # "highly_commented_html",
     "highly_informational_page",
     "landing_page_style",
-    # "llm_generated_style_signature",
     "media_consumption_focus",
     "seo_keyword_heavy",
     "shopify_themed",
     "sidebar_contextual",
-    # "structural_depth",
     "transactional_page",
     "trust_performance",
     "urgency_signaling",
