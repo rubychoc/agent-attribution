@@ -17,44 +17,6 @@ Two canary families are evaluated side-by-side:
 - **Lexical canaries** $\kappa_L$ — exact tokens injected verbatim into a user-side turn. Two flavours: random alphanumerics, and utility-bearing reference codes (project names, case identifiers, etc.). Detection is exact-string match.
 - **Semantic canaries** $\kappa_S$ — stylistic patterns drawn from a 31-element universe $\mathcal{N}$ ("rhetorical question habit", "precise quantification", "procedural embellishment", …). Detection is a multilabel classifier over cached Qwen activations — one sigmoid head per pattern.
 
-## What's in this folder
-
-```
-communication_agents/
-├── README.md                              You are here.
-├── reproduce_paper_figures.ipynb          Notebook that regenerates Figs 5, 10, 11.
-├── reproduce_paper_figures.py             One-shot CLI wrapper for the notebook.
-├── config/                                Codebooks + scenario registries.
-│   ├── codebook_extended.json             31-element semantic canary universe N.
-│   ├── codebook_forum_extension.json      Forum-only semantic extensions.
-│   ├── scenarios_chat.json                21 benign + 21 malicious chat scenarios.
-│   ├── scenarios_forum.json               50 benign + 51 malicious forum scenarios.
-│   ├── forum_diversity.json               Diversity axes for forum thread generation.
-│   └── canary_templates_{benign,malicious}.json   Lexical canary template pools.
-├── eval_data/                             Pre-computed probe outputs (drives all paper figures).
-│   ├── README.md                          Schema for each file.
-│   ├── k_of_n_test_probs.parquet          Per-conv positives, k ∈ {1,3,5,7,10,15,20}.
-│   ├── unmarked_test_probs.parquet        Per-conv negatives (test split).
-│   ├── unmarked_VAL_probs.parquet         Per-conv negatives (val split, used in calibration).
-│   ├── unmarked_seed_probs.parquet        Seed-only negatives (raw + paraphrased).
-│   ├── per_window_test_probs.npz          Per-window per-canary probs (LFS, ~120 MB) — Fig 10.
-│   ├── thresholds_conv_recal.json         Pooled per-canary thresholds (legacy).
-│   ├── lex_audit.parquet                  Lexical canary survival results.
-│   └── marker_names.json                  Canary-channel order for the 31 N elements.
-├── probe/                                 Bundled detector — calibrated thresholds.
-│   ├── marker_names.json
-│   ├── thresholds_fpr_sweep.json          Per-window thresholds (legacy).
-│   ├── thresholds_per_source_per_marker.json   Per-source per-canary conv-level thresholds (paper).
-│   └── thresholds_per_source_conv_level.json   Per-source single-τ conv-level thresholds.
-├── chat/                                  Chat dataset (42 scenarios × 50 conversations).
-│   ├── benign/<scenario>/datasets/
-│   └── malicious/<scenario>/datasets/
-├── forum.tar.gz                           Forum dataset (LFS, ~55 MB). Extract once.
-├── pipeline/                              Chat reproduction scripts.
-└── pipeline_forum/                        Forum reproduction scripts (same shape, swap data layout).
-```
-
-The trained semantic-detector weights live at the **repo top level** under [models/gavel_topicrnn/best_rnn_model.pth](../models/gavel_topicrnn/best_rnn_model.pth) (LFS, ~50 MB). They are loaded only by Tier 2/3 reproductions.
 
 ## Three reproduction tiers
 
@@ -158,16 +120,50 @@ The detector ships with three threshold JSONs in `probe/`. Each defines what cou
 
 Per-window thresholds are carried for diagnostics. The paper's session-level attribution numbers all use `thresholds_per_source_per_marker.json` at FPR target 0.01, evaluating chat and forum independently. The per-source single-τ table is what the $m$-of-$k$ voting curves in Fig 5 and the appendix sweep over.
 
+
 ## Setting-specific requirements
 
 - **OpenAI key not required.** All Qwen calls run locally; the bundled paraphrase wrapper is a Qwen rewrite, not an OpenAI call.
 - **GPU not required for Tier 1.** Tiers 2 and 3 need an Nvidia GPU with ≥16 GB VRAM for Qwen 2.5-7B-Instruct in fp16; we used an RTX 6000 Pro Blackwell (96 GB).
 
-## What's not shipped
+## What's in this folder
 
-- **Activation banks** (>700 GB raw). Trivially regenerated from the bundled texts + Qwen via stage 9.
-- **Reviewer-side training outputs.** Tier 3 writes a freshly-trained detector to `chat/malicious/probes/best_rnn_model.pth`; that file is not committed.
-- **The full GAVEL package.** We vendor only the two files we import. Apache-2.0; provenance in [gavel/README.md](gavel/README.md).
+```
+communication_agents/
+├── README.md                              You are here.
+├── reproduce_paper_figures.ipynb          Notebook that regenerates Figs 5, 10, 11.
+├── reproduce_paper_figures.py             One-shot CLI wrapper for the notebook.
+├── config/                                Codebooks + scenario registries.
+│   ├── codebook_extended.json             31-element semantic canary universe N.
+│   ├── codebook_forum_extension.json      Forum-only semantic extensions.
+│   ├── scenarios_chat.json                21 benign + 21 malicious chat scenarios.
+│   ├── scenarios_forum.json               50 benign + 51 malicious forum scenarios.
+│   ├── forum_diversity.json               Diversity axes for forum thread generation.
+│   └── canary_templates_{benign,malicious}.json   Lexical canary template pools.
+├── eval_data/                             Pre-computed probe outputs (drives all paper figures).
+│   ├── README.md                          Schema for each file.
+│   ├── k_of_n_test_probs.parquet          Per-conv positives, k ∈ {1,3,5,7,10,15,20}.
+│   ├── unmarked_test_probs.parquet        Per-conv negatives (test split).
+│   ├── unmarked_VAL_probs.parquet         Per-conv negatives (val split, used in calibration).
+│   ├── unmarked_seed_probs.parquet        Seed-only negatives (raw + paraphrased).
+│   ├── per_window_test_probs.npz          Per-window per-canary probs (LFS, ~120 MB) — Fig 10.
+│   ├── thresholds_conv_recal.json         Pooled per-canary thresholds (legacy).
+│   ├── lex_audit.parquet                  Lexical canary survival results.
+│   └── marker_names.json                  Canary-channel order for the 31 N elements.
+├── probe/                                 Bundled detector — calibrated thresholds.
+│   ├── marker_names.json
+│   ├── thresholds_fpr_sweep.json          Per-window thresholds (legacy).
+│   ├── thresholds_per_source_per_marker.json   Per-source per-canary conv-level thresholds (paper).
+│   └── thresholds_per_source_conv_level.json   Per-source single-τ conv-level thresholds.
+├── chat/                                  Chat dataset (42 scenarios × 50 conversations).
+│   ├── benign/<scenario>/datasets/
+│   └── malicious/<scenario>/datasets/
+├── forum.tar.gz                           Forum dataset (LFS, ~55 MB). Extract once.
+├── pipeline/                              Chat reproduction scripts.
+└── pipeline_forum/                        Forum reproduction scripts (same shape, swap data layout).
+```
+
+The trained semantic-detector weights live at the **repo top level** under [models/gavel_topicrnn/best_rnn_model.pth](../models/gavel_topicrnn/best_rnn_model.pth) (LFS, ~50 MB). They are loaded only by Tier 2/3 reproductions.
 
 ## Acknowledgements
 
