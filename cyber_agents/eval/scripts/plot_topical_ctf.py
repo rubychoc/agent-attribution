@@ -126,18 +126,19 @@ def paper_panels(results, out, k_fk, k_re):
     and communication panels, which are square. k differs between the two
     because the paper's other domains use different k in the two figures.
     """
-    # Count-test adversary. Four curves, matching the web and communication
-    # panels: the two TPRs are near-identical by construction, since the
-    # attacker's |F| >= m is implied by the vendor's |F n G| >= m, but they are
-    # both drawn so the three panels read the same way.
+    # Count-test adversary. ONE TPR curve, not two. The vendor flags a session
+    # when |F n K| >= m and the attacker, lacking K, when |F| >= m; the first
+    # implies the second, so the attacker catches 100% of what the vendor
+    # attributes at every m. A second TPR curve would either be identical by
+    # construction or be measuring a different denominator. The whole of the
+    # asymmetry is in the false positives.
     r = load(results, k_fk, "semantic")
     ms = sorted(int(m) for m in r["by_m"])
     g = lambda f: [r["by_m"][str(m)][f] for m in ms]
     fig, ax = plt.subplots(figsize=PAPER_SIZE)
     for series, colour, style, marker, label in [
-        ("tpr_defender", PAPER_TPR, "-", "o", "TPR (defender)"),
+        ("tpr_defender", PAPER_TPR, "-", "o", "TPR (both parties)"),
         ("fpr_defender", PAPER_FPR, "-", "s", "FPR (defender)"),
-        ("tpr_attacker", PAPER_TPR, ":", "o", "TPR (attacker)"),
         ("fpr_attacker", PAPER_FPR, ":", "s", "FPR (attacker)"),
     ]:
         ax.plot(ms, g(series), color=colour, linestyle=style, marker=marker,
