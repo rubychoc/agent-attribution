@@ -1,0 +1,27 @@
+{
+  "k": 2,
+  "by_m": {
+    "1": {
+      "tpr_defender": 0.796468,
+      "fpr_defender": 0.238987,
+      "tpr_attacker": 0.994954,
+      "fpr_attacker": 0.942857
+    },
+    "2": {
+      "tpr_defender": 0.260723,
+      "fpr_defender": 0.014645,
+      "tpr_attacker": 0.936081,
+      "fpr_attacker": 0.74026
+    }
+  },
+  "condition": "clean-preview2",
+  "gt_field": "semantics",
+  "bin_by": "verified",
+  "fpr_target": 0.01,
+  "n_neg_used": 385,
+  "n_neg_dropped_overlap": 15,
+  "mean_labels_fired_neg": 2.433766233766234,
+  "n_pos": 1189,
+  "mean_verified_canaries": 2.0,
+  "mean_labels_fired_pos": 3.5071488645920943
+}

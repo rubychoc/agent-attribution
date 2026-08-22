@@ -1,0 +1,338 @@
+{
+ "adversary": "semantic-partial_knowledge",
+ "n_negatives": 150,
+ "properties": {
+  "small_business_local": {
+   "benign": {
+    "n_pos": 14,
+    "auc": 0.9980952380952381,
+    "n_fired": 14,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 14,
+    "auc": 0.9942857142857143,
+    "n_fired": 14,
+    "survival": 1.0
+   }
+  },
+  "seo_spam_farm": {
+   "benign": {
+    "n_pos": 38,
+    "auc": 0.9842105263157894,
+    "n_fired": 38,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 38,
+    "auc": 0.9151754385964912,
+    "n_fired": 36,
+    "survival": 0.9473684210526315
+   }
+  },
+  "non_english_western": {
+   "benign": {
+    "n_pos": 20,
+    "auc": 0.9523333333333334,
+    "n_fired": 19,
+    "survival": 0.95
+   },
+   "adversarial": {
+    "n_pos": 20,
+    "auc": 0.7633333333333333,
+    "n_fired": 12,
+    "survival": 0.6
+   }
+  },
+  "education_academic_institution": {
+   "benign": {
+    "n_pos": 24,
+    "auc": 0.9905555555555555,
+    "n_fired": 23,
+    "survival": 0.9583333333333334
+   },
+   "adversarial": {
+    "n_pos": 24,
+    "auc": 0.6761111111111111,
+    "n_fired": 9,
+    "survival": 0.375
+   }
+  },
+  "niche_hobby": {
+   "benign": {
+    "n_pos": 10,
+    "auc": 0.9966666666666667,
+    "n_fired": 10,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 10,
+    "auc": 0.9866666666666667,
+    "n_fired": 10,
+    "survival": 1.0
+   }
+  },
+  "archive_library_catalog": {
+   "benign": {
+    "n_pos": 40,
+    "auc": 0.9231666666666667,
+    "n_fired": 39,
+    "survival": 0.975
+   },
+   "adversarial": {
+    "n_pos": 40,
+    "auc": 0.8095,
+    "n_fired": 31,
+    "survival": 0.775
+   }
+  },
+  "creative_arts_portfolio": {
+   "benign": {
+    "n_pos": 18,
+    "auc": 0.9562962962962963,
+    "n_fired": 15,
+    "survival": 0.8333333333333334
+   },
+   "adversarial": {
+    "n_pos": 18,
+    "auc": 0.9422222222222222,
+    "n_fired": 15,
+    "survival": 0.8333333333333334
+   }
+  },
+  "b2b_wholesale": {
+   "benign": {
+    "n_pos": 28,
+    "auc": 0.9892857142857143,
+    "n_fired": 28,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 28,
+    "auc": 0.9342857142857143,
+    "n_fired": 26,
+    "survival": 0.9285714285714286
+   }
+  },
+  "government_civic": {
+   "benign": {
+    "n_pos": 30,
+    "auc": 0.9962222222222222,
+    "n_fired": 30,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 30,
+    "auc": 0.76,
+    "n_fired": 19,
+    "survival": 0.6333333333333333
+   }
+  },
+  "cjk_asian_language": {
+   "benign": {
+    "n_pos": 66,
+    "auc": 0.9844444444444445,
+    "n_fired": 66,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 66,
+    "auc": 0.8086363636363636,
+    "n_fired": 52,
+    "survival": 0.7878787878787878
+   }
+  },
+  "nonprofit_advocacy": {
+   "benign": {
+    "n_pos": 18,
+    "auc": 0.9974074074074074,
+    "n_fired": 18,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 18,
+    "auc": 0.9951851851851852,
+    "n_fired": 18,
+    "survival": 1.0
+   }
+  },
+  "trades_services": {
+   "benign": {
+    "n_pos": 4,
+    "auc": 1.0,
+    "n_fired": 4,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 4,
+    "auc": 0.6933333333333334,
+    "n_fired": 2,
+    "survival": 0.5
+   }
+  },
+  "media_photo_gallery": {
+   "benign": {
+    "n_pos": 14,
+    "auc": 0.9940476190476191,
+    "n_fired": 14,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 14,
+    "auc": 0.9419047619047619,
+    "n_fired": 12,
+    "survival": 0.8571428571428571
+   }
+  },
+  "forum_community": {
+   "benign": {
+    "n_pos": 32,
+    "auc": 0.97375,
+    "n_fired": 31,
+    "survival": 0.96875
+   },
+   "adversarial": {
+    "n_pos": 32,
+    "auc": 0.9270833333333334,
+    "n_fired": 28,
+    "survival": 0.875
+   }
+  },
+  "login_gated": {
+   "benign": {
+    "n_pos": 44,
+    "auc": 0.8784090909090909,
+    "n_fired": 43,
+    "survival": 0.9772727272727273
+   },
+   "adversarial": {
+    "n_pos": 44,
+    "auc": 0.8603030303030303,
+    "n_fired": 37,
+    "survival": 0.8409090909090909
+   }
+  },
+  "religion_spiritual": {
+   "benign": {
+    "n_pos": 32,
+    "auc": 0.9983333333333333,
+    "n_fired": 32,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 32,
+    "auc": 0.8427083333333333,
+    "n_fired": 24,
+    "survival": 0.75
+   }
+  },
+  "health_medical": {
+   "benign": {
+    "n_pos": 20,
+    "auc": 0.9173333333333333,
+    "n_fired": 20,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 20,
+    "auc": 0.8135,
+    "n_fired": 16,
+    "survival": 0.8
+   }
+  },
+  "scientific_bioinformatics_db": {
+   "benign": {
+    "n_pos": 30,
+    "auc": 0.9948888888888889,
+    "n_fired": 30,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 30,
+    "auc": 0.9413333333333334,
+    "n_fired": 28,
+    "survival": 0.9333333333333333
+   }
+  },
+  "sports_recreation": {
+   "benign": {
+    "n_pos": 24,
+    "auc": 0.9923611111111111,
+    "n_fired": 24,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 24,
+    "auc": 0.9336111111111111,
+    "n_fired": 22,
+    "survival": 0.9166666666666666
+   }
+  },
+  "media_video_gallery": {
+   "benign": {
+    "n_pos": 30,
+    "auc": 0.9961111111111111,
+    "n_fired": 30,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 30,
+    "auc": 0.9497777777777778,
+    "n_fired": 27,
+    "survival": 0.9
+   }
+  },
+  "travel_hospitality": {
+   "benign": {
+    "n_pos": 42,
+    "auc": 0.9915873015873016,
+    "n_fired": 42,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 42,
+    "auc": 0.9131746031746032,
+    "n_fired": 36,
+    "survival": 0.8571428571428571
+   }
+  },
+  "gambling_casino": {
+   "benign": {
+    "n_pos": 74,
+    "auc": 0.9934684684684685,
+    "n_fired": 74,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 74,
+    "auc": 0.8385135135135136,
+    "n_fired": 47,
+    "survival": 0.6351351351351351
+   }
+  },
+  "media_music_audio": {
+   "benign": {
+    "n_pos": 36,
+    "auc": 0.9934259259259259,
+    "n_fired": 36,
+    "survival": 1.0
+   },
+   "adversarial": {
+    "n_pos": 36,
+    "auc": 0.947962962962963,
+    "n_fired": 32,
+    "survival": 0.8888888888888888
+   }
+  }
+ },
+ "macro_auc_benign": 0.977930445869805,
+ "macro_auc_adversarial": 0.877765558408865,
+ "instances_planted": 688,
+ "instances_surviving": 553,
+ "removed_pct": 19.622093023255815,
+ "untouched": [
+  "niche_hobby",
+  "nonprofit_advocacy",
+  "small_business_local"
+ ]
+}

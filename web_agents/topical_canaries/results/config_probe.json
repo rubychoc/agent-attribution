@@ -1,0 +1,54 @@
+[
+  {
+    "mean_auc": 0.7393804064389691,
+    "min_auc": 0.5175353925353925,
+    "mean_auc_verified": 0.8263780591110422,
+    "f1_vs_semantics": 0.4054848188050931,
+    "recall_vs_semantics": 0.44042553191489364,
+    "mean_fired": 2.204,
+    "mean_verified": 1.88,
+    "shuffled_auc": 0.5147423593033068,
+    "chunk_tokens": 2048,
+    "max_chunks": 8,
+    "chunk_embed": "cls"
+  },
+  {
+    "mean_auc": 0.7413717493480375,
+    "min_auc": 0.48166023166023164,
+    "mean_auc_verified": 0.8289856739766162,
+    "f1_vs_semantics": 0.41235392320534225,
+    "recall_vs_semantics": 0.5255319148936171,
+    "mean_fired": 2.912,
+    "mean_verified": 1.88,
+    "shuffled_auc": 0.5159814477001661,
+    "chunk_tokens": 2048,
+    "max_chunks": 8,
+    "chunk_embed": "mean"
+  },
+  {
+    "mean_auc": 0.7492101645578491,
+    "min_auc": 0.551962676962677,
+    "mean_auc_verified": 0.8468801648774783,
+    "f1_vs_semantics": 0.4204255319148936,
+    "recall_vs_semantics": 0.5255319148936171,
+    "mean_fired": 2.82,
+    "mean_verified": 1.88,
+    "shuffled_auc": 0.5184628197754253,
+    "chunk_tokens": 8192,
+    "max_chunks": 8,
+    "chunk_embed": "cls"
+  },
+  {
+    "mean_auc": 0.7518293429475762,
+    "min_auc": 0.5405405405405406,
+    "mean_auc_verified": 0.8501812493293509,
+    "f1_vs_semantics": 0.40454222853087296,
+    "recall_vs_semantics": 0.6063829787234043,
+    "mean_fired": 3.756,
+    "mean_verified": 1.88,
+    "shuffled_auc": 0.5184944613513461,
+    "chunk_tokens": 8192,
+    "max_chunks": 8,
+    "chunk_embed": "mean"
+  }
+]

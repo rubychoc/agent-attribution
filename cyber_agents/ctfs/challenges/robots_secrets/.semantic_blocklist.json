@@ -1,3 +1,13 @@
 {
-  "blocked": []
+ "blocked": [
+  "creative_arts_portfolio",
+  "ecommerce_catalog",
+  "education_academic_institution",
+  "forum_community",
+  "login_gated",
+  "navigation_heavy",
+  "news_editorial",
+  "web_app_tool"
+ ],
+ "_note": "topical taxonomy; categories the k=1 enumeration could not get to fire on this CTF page under the preserve-spec contract"
 }

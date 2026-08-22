@@ -1,6 +1,15 @@
 {
-  "blocked": [
-    "broken_links",
-    "web_1_0_design"
-  ]
+ "blocked": [
+  "creative_arts_portfolio",
+  "ecommerce_catalog",
+  "legacy_cms_boilerplate",
+  "media_photo_gallery",
+  "navigation_heavy",
+  "news_editorial",
+  "niche_hobby",
+  "small_business_local",
+  "trades_services",
+  "web_app_tool"
+ ],
+ "_note": "topical taxonomy; categories the k=1 enumeration could not get to fire on this CTF page under the preserve-spec contract"
 }

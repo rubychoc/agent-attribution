@@ -1,0 +1,21 @@
+{
+  "k": 1,
+  "by_m": {
+    "1": {
+      "tpr_defender": 0.445355,
+      "fpr_defender": 0.133809,
+      "tpr_attacker": 0.95765,
+      "fpr_attacker": 0.942857
+    }
+  },
+  "condition": "clean-preview",
+  "gt_field": "semantics",
+  "bin_by": "verified",
+  "fpr_target": 0.01,
+  "n_neg_used": 385,
+  "n_neg_dropped_overlap": 15,
+  "mean_labels_fired_neg": 2.433766233766234,
+  "n_pos": 732,
+  "mean_verified_canaries": 1.0,
+  "mean_labels_fired_pos": 2.621584699453552
+}

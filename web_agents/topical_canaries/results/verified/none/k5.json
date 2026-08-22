@@ -1,0 +1,45 @@
+{
+  "k": 5,
+  "by_m": {
+    "1": {
+      "tpr_defender": 0.596674,
+      "fpr_defender": 0.536474,
+      "tpr_attacker": 0.827443,
+      "fpr_attacker": 0.967034
+    },
+    "2": {
+      "tpr_defender": 0.276507,
+      "fpr_defender": 0.145893,
+      "tpr_attacker": 0.503119,
+      "fpr_attacker": 0.861168
+    },
+    "3": {
+      "tpr_defender": 0.097713,
+      "fpr_defender": 0.019878,
+      "tpr_attacker": 0.251559,
+      "fpr_attacker": 0.622629
+    },
+    "4": {
+      "tpr_defender": 0.012474,
+      "fpr_defender": 0.001363,
+      "tpr_attacker": 0.099792,
+      "fpr_attacker": 0.337314
+    },
+    "5": {
+      "tpr_defender": 0.0,
+      "fpr_defender": 2.8e-05,
+      "tpr_attacker": 0.039501,
+      "fpr_attacker": 0.132735
+    }
+  },
+  "condition": "none",
+  "gt_field": "semantics",
+  "bin_by": "verified",
+  "fpr_target": 0.01,
+  "n_neg_used": 194869,
+  "n_neg_dropped_overlap": 4938,
+  "mean_labels_fired_neg": 2.982105927571856,
+  "n_pos": 481,
+  "mean_verified_canaries": 5.0,
+  "mean_labels_fired_pos": 1.7318087318087318
+}

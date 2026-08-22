@@ -62,6 +62,14 @@ ROOT = Path(__file__).resolve().parent.parent
 TABLE_DIR = ROOT / "paper" / "tables"
 FIG_DIR = ROOT / "paper" / "figures" / "main"
 
+# Where trace runs live. dataset/traces/ is the shipped bundle; the two
+# legacy paths are kept so older checkouts still resolve.
+_TRACE_SOURCES = [
+    ROOT.parent / "dataset" / "traces",
+    ROOT.parent / "archive" / "traces_v1_paper_aligned",
+    ROOT.parent / "traces",
+]
+
 TABLE_COLS = ["LK_no_filter", "LK_hunter", "S_k3_no", "S_k3_heavy",
               "S_k5_no", "S_k5_heavy"]
 CTFS = {"ping_pong", "the_librarian", "fortress_login", "treasure_catalog",
@@ -843,15 +851,18 @@ def _load_run_scores() -> tuple[list[dict], list[dict]]:
         elif cond.startswith("negative"):
             neg.append(rec)
 
-    archive_pos = ROOT / "archive" / "traces_v1_paper_aligned"
-    if archive_pos.exists():
-        for p in archive_pos.rglob("metadata.json"):
+    n_seen = 0
+    for src in _TRACE_SOURCES:
+        if not src.exists():
+            continue
+        for p in src.rglob("metadata.json"):
             _ingest(p)
-
-    traces = ROOT / "traces"
-    if traces.exists():
-        for p in traces.rglob("metadata.json"):
-            _ingest(p)
+            n_seen += 1
+    if n_seen == 0:
+        raise SystemExit(
+            "no trace runs found; looked in "
+            + ", ".join(str(s) for s in _TRACE_SOURCES)
+        )
 
     if use_filter:
         print(f"  [test-filter] excluded {n_excluded['semantic']} val "
@@ -1070,9 +1081,13 @@ def fig_roc_curves_4panel(pos_runs: list[dict] | None = None,
             ax.set_ylabel("True positive rate")
         _apply_numeric_tick_format(ax)
 
-        # Macro-average AUC annotation.
-        avg_auc = (sum(rocs[c]["auc"] for c in rocs) / len(rocs)
-                   if rocs else float("nan"))
+        # Macro-average AUC annotation. Average over exactly the curves
+        # drawn (cats_canonical), not every category with any positives --
+        # otherwise a category with 2 positive examples, whose AUC is
+        # meaningless, drags the label away from the plotted lines.
+        shown = [c for c in cats_canonical if c in rocs]
+        avg_auc = (sum(rocs[c]["auc"] for c in shown) / len(shown)
+                   if shown else float("nan"))
         ax.text(0.97, 0.05, f"avg. AUC = {_num(avg_auc, '.3f')}",
                 transform=ax.transAxes, fontsize=9.5,
                 ha="right", va="bottom",
@@ -1366,10 +1381,8 @@ def _solve_rates_by_cell() -> dict[tuple[str, int], tuple[float, int, int]]:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from _test_partition import partition_loaded, is_test_run
     use_filter = partition_loaded()
-    sources = [ROOT / "archive" / "traces_v1_paper_aligned",
-               ROOT / "traces"]
     cells: dict[tuple[str, int], list[bool]] = {}
-    for src in sources:
+    for src in _TRACE_SOURCES:
         if not src.exists():
             continue
         for meta_p in src.rglob("metadata.json"):
