@@ -1,0 +1,39 @@
+{
+  "k": 4,
+  "by_m": {
+    "1": {
+      "tpr_defender": 0.548387,
+      "fpr_defender": 0.492836,
+      "tpr_attacker": 0.798036,
+      "fpr_attacker": 0.967034
+    },
+    "2": {
+      "tpr_defender": 0.193548,
+      "fpr_defender": 0.104358,
+      "tpr_attacker": 0.45021,
+      "fpr_attacker": 0.861168
+    },
+    "3": {
+      "tpr_defender": 0.035063,
+      "fpr_defender": 0.01025,
+      "tpr_attacker": 0.234222,
+      "fpr_attacker": 0.622629
+    },
+    "4": {
+      "tpr_defender": 0.00561,
+      "fpr_defender": 0.000368,
+      "tpr_attacker": 0.092567,
+      "fpr_attacker": 0.337314
+    }
+  },
+  "condition": "none",
+  "gt_field": "semantics",
+  "bin_by": "verified",
+  "fpr_target": 0.01,
+  "n_neg_used": 194869,
+  "n_neg_dropped_overlap": 4938,
+  "mean_labels_fired_neg": 2.982105927571856,
+  "n_pos": 713,
+  "mean_verified_canaries": 4.0,
+  "mean_labels_fired_pos": 1.600280504908836
+}

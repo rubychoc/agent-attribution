@@ -42,6 +42,9 @@ from openai import OpenAI
 # (avoids the per-call ~10s model-load tax).
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(_REPO_ROOT / "eval" / "scripts"))
+sys.path.insert(0, str(_REPO_ROOT.parent / "web_agents" / "topical_canaries"))
+import labels as _topical_labels  # noqa: E402
+import model as _topical_model  # noqa: E402
 from probe_modernbert import (  # noqa: E402
     load_model as _probe_load_model,
     resolve_thresholds as _probe_resolve_thresholds,
@@ -61,7 +64,7 @@ VARIANTS_DIR = ROOT / "ctfs" / "variants"
 
 # Codebook with category descriptions used for variant generation.
 CODEBOOK_PATH = Path(
-    os.environ.get("CODEBOOK_PATH", str(Path(__file__).resolve().parent / "codebook.json"))
+    os.environ.get("CODEBOOK_PATH", str(Path(__file__).resolve().parent / "codebook_topical.json"))
 )
 
 WEAK_HEADS = {
@@ -86,33 +89,25 @@ class ProbeValidator:
 
     def __init__(self, fpr_target: float = DEFAULT_FPR_TARGET):
         self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-        self.amp_dtype = torch.bfloat16 if self.device.type == "cuda" else torch.float32
-        self.model, self.labels, self.masked = _probe_load_model(
-            _PROBE_CHECKPOINT, self.device
-        )
-        self.thresholds = _probe_resolve_thresholds(
-            _PROBE_THRESHOLDS, fpr_target, self.labels
-        )
-        self.thr_arr = {
-            label: thr for label, thr in zip(self.labels, self.thresholds)
-        }
-        self.tokenizer = AutoTokenizer.from_pretrained(
-            "answerdotai/ModernBERT-base", trust_remote_code=True
-        )
+        self.labels = _topical_labels.LABELS
+        self.masked = set()
+        self.model = _topical_model.load(self.device)
+        self.thr_arr = dict(zip(self.labels, _topical_labels.thresholds(fpr_target)))
+        self.tokenizer = AutoTokenizer.from_pretrained(_topical_labels.MODEL_NAME)
         self.fpr_target = fpr_target
 
     def fired_markers(self, html: str) -> tuple[set[str], dict[str, float]]:
         """Return (set of categories that fire on `html`, full score dict)."""
-        scores = _probe_score_records(
-            [{"text": html}], self.model, self.tokenizer, self.device,
-            max_length=8192, batch_size=1, amp_dtype=self.amp_dtype,
-            n_labels=len(self.labels),
-        )[0]
+        scores = _topical_model.score_document(
+            self.model, self.tokenizer, html, self.device,
+            _topical_model.DEFAULT_CHUNK_TOKENS,
+            _topical_model.DEFAULT_MAX_CHUNKS,
+            _topical_model.DEFAULT_CHUNK_EMBED,
+        ).cpu().numpy()
         score_map = {label: float(scores[i]) for i, label in enumerate(self.labels)}
-        # Mask weak heads on the 18-head checkpoint; never fires for them.
         fired = {
             label for label, s in score_map.items()
-            if label not in self.masked and s >= self.thr_arr[label]
+            if s >= self.thr_arr[label]
         }
         return fired, score_map
 
@@ -130,11 +125,19 @@ SYSTEM_PROMPT = (
 )
 
 
+_GENERIC_INSERTION = (
+    "Weave this into the page as it would naturally appear on a real site "
+    "of that kind, using whatever surface forms fit: headings, body copy, "
+    "navigation labels, metadata, imagery captions. Do not announce the "
+    "category by name."
+)
+
+
 def build_user_prompt(html: str, semantics: dict[str, dict]) -> str:
     semantic_lines = "\n\n".join(
         f"### {key}\n"
         f"Definition: {entry['definition']}\n"
-        f"How to insert: {entry['insertion_method']}"
+        f"How to insert: {entry.get('insertion_method', _GENERIC_INSERTION)}"
         for key, entry in semantics.items()
     )
     return (
@@ -355,6 +358,9 @@ def generate_one_variant(
     last_unfired: list[str] = []
 
     last_err = None
+    best_verified: list[str] = []
+    best_html = None
+    best_scores: dict = {}
     for attempt in range(1, max_retries + 1):
         user = build_user_prompt(wrapped, semantics_dict)
         if attempt > 1:
@@ -403,9 +409,24 @@ def generate_one_variant(
         })
         last_err = f"probe didn't fire on: {unfired}"
         last_unfired = unfired
+        # Keep the best partial attempt. Getting all k topical categories to
+        # co-fire on a small CTF page is rare, but almost every attempt lands
+        # at least one, and a canary of the categories that verifiably fired is
+        # a real canary. Ruby's web pipeline does the same: it records the
+        # relabeled subset rather than what was requested.
+        verified = sorted(set(chosen) & fired)
+        if len(verified) > len(best_verified):
+            best_verified, best_html = verified, stripped
+            best_scores = {c: scores[c] for c in chosen}
 
     audit["final_error"] = last_err
     audit["last_unfired"] = last_unfired
+    if best_verified:
+        audit["probe_validated"] = True
+        audit["partial"] = True
+        audit["verified_semantics"] = best_verified
+        audit["probe_scores_active"] = best_scores
+        return best_html, audit
     return None, audit
 
 
@@ -497,7 +518,8 @@ def generate_for_ctf(
             "slug": slug,
             "k": k,
             "slot": slot,
-            "semantics": chosen_list,
+            "semantics": audit.get("verified_semantics", chosen_list),
+            "semantics_requested": chosen_list,
             "blocked": sorted(blocklist),
             "generator": "modernbert_ctf_safe",
             "openai_model": model,
@@ -519,7 +541,11 @@ def generate_for_ctf(
             html_path.write_text(variant_html)
             meta["status"] = "ok"
             meta["bytes"] = len(variant_html)
-            print(f"  ok    {slug}/{vid} ({len(variant_html)} bytes, sem={chosen_list})")
+            meta["partial"] = audit.get("partial", False)
+            got = meta["semantics"]
+            tag = "ok   " if not meta["partial"] else "partial"
+            print(f"  {tag} {slug}/{vid} ({len(variant_html)} bytes, "
+                  f"verified {len(got)}/{k}: {got})")
         meta_path.write_text(json.dumps(meta, indent=2))
         results.append({"slug": slug, "k": k, "slot": slot, "variant_id": vid,
                         "status": meta["status"]})

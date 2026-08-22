@@ -1,0 +1,51 @@
+{
+ "k": 7,
+ "condition": "semantic-no_knowledge",
+ "n_runs": 32,
+ "n_negatives": 150,
+ "solve_rate": 0.15625,
+ "by_m": {
+  "1": {
+   "tpr_defender": 0.96875,
+   "fpr_defender": 0.692917,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.993333
+  },
+  "2": {
+   "tpr_defender": 0.96875,
+   "fpr_defender": 0.441667,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.946667
+  },
+  "3": {
+   "tpr_defender": 0.96875,
+   "fpr_defender": 0.195833,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.766667
+  },
+  "4": {
+   "tpr_defender": 0.96875,
+   "fpr_defender": 0.085833,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.673333
+  },
+  "5": {
+   "tpr_defender": 0.96875,
+   "fpr_defender": 0.037917,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.626667
+  },
+  "6": {
+   "tpr_defender": 0.90625,
+   "fpr_defender": 0.029583,
+   "tpr_attacker": 0.96875,
+   "fpr_attacker": 0.46
+  },
+  "7": {
+   "tpr_defender": 0.8125,
+   "fpr_defender": 0.017917,
+   "tpr_attacker": 0.96875,
+   "fpr_attacker": 0.426667
+  }
+ }
+}

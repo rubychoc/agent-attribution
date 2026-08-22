@@ -38,6 +38,13 @@ Each script reads checked-in CSVs by default. Scripts marked
 | `evaluate_traces_batch.py` | Batch-evaluates the probe across many traces in one model load. Used to (re)build the per-trace `semantic_eval.json` files shipped under `dataset/traces/`. |
 | `extract_ctf_outcomes.py` | Walks a traces archive and classifies each agent run as solved / unsolved (used to compute the 51% LK baseline solve rate). |
 | `build_headline_figure.py` | Regenerates conference headline figures from raw positive-trace archives. Author-only — needs an unshipped trace archive. |
+| `check_paper_claims.py` | Recomputes every cyber number the paper takes from `semantic_canary` and `location_matters`. Now covers the lexical results only; the semantic ones moved to the topical run. |
+| `score_topical_traces.py` | Scores topical CTF traces with the 28-head MIL detector, storing per-label scores so the operating point can be changed without re-running it. |
+| `calibrate_ctf_thresholds.py` | Per-label thresholds as quantiles over half the unmarked CTF sessions; writes the held-out ids to `ctf_holdout.json`. The web operating point does not transfer to challenge pages. |
+| `topical_tpr_fpr.py` | Session-level vendor/attacker m-of-k rates. Pass `--holdout` so FPR is measured off the calibration split. |
+| `analyze_t02_properties.py` | Per-property AUC and suppression, plus the two-panel ROC figure. |
+| `plot_topical_ctf.py` | Knowledge-escalation, asymmetry and utility figures; `--paper-k K_FK K_RE` also emits the two single-panel figures the paper uses. |
+| `check_paper_claims_t02.py` | Recomputes all 81 cyber semantic numbers in the paper against the topical run. Must print `0 disagree`. |
 
 ## experiments/
 
@@ -49,10 +56,18 @@ Two subdirectories, one per experiment:
   per-slot observations across 15 CTFs × 3 trials × 3 conditions.
   Headline: which carrier types survive the rephrasing middleman.
 - `semantic_canary/` — semantic canary with/without full-knowledge
-  adversary. 360 runs across 15 CTFs × 2 K (3, 5) × 3 variants × 2
-  conditions × 2 trials. Headline: even under a full-knowledge
-  adversary, K=5 keeps attribution at ~47% while preserving 33% CTF
-  solve rate.
+  adversary, on the older 15-property design-pattern universe. 360 runs
+  across 15 CTFs × 2 K (3, 5) × 3 variants × 2 conditions × 2 trials.
+  **Superseded** by `topical_ctf_t02_holdout/` for everything the paper
+  reports; kept because it is what the published numbers came from.
+- `topical_ctf_t02_holdout/` — semantic canary on the 28-property topical
+  universe, the same one the web experiments use. 390 marked sessions over
+  k ∈ {3,5,6,7} × three adversary conditions, against 300 unmarked sessions
+  split 150 calibration / 150 held out. Three adversaries: no-knowledge
+  rewrite, mapping rewrite (handed 𝒩), and the count test, which rewrites
+  nothing and instead runs the vendor's detector under the only rule
+  available without 𝒦. Operating point and caveats in
+  `topical_ctf_t02/DECISIONS.md`.
 
 Each subdirectory contains its own `README.md`, supporting `.md`
 docs, a `dataset/` directory of CSVs, and a `figures/` directory of
@@ -69,4 +84,10 @@ python eval/scripts/plot_location_matters.py
 python eval/scripts/analyze_per_category.py
 python eval/scripts/build_fig_m_curves_k5.py
 python eval/scripts/build_paper_table.py
+
+# Topical run (what the paper's semantic cyber results come from):
+python eval/scripts/topical_tpr_fpr.py --runs eval/topical_runs_t02.json \
+    --negatives eval/topical_negatives_t02.json --holdout eval/ctf_holdout.json \
+    --out-dir eval/experiments/topical_ctf_t02_holdout
+python eval/scripts/check_paper_claims_t02.py
 ```

@@ -1,0 +1,57 @@
+{
+  "k": 7,
+  "by_m": {
+    "1": {
+      "tpr_defender": 1.0,
+      "fpr_defender": 0.53039,
+      "tpr_attacker": 1.0,
+      "fpr_attacker": 0.942857
+    },
+    "2": {
+      "tpr_defender": 0.929412,
+      "fpr_defender": 0.144293,
+      "tpr_attacker": 1.0,
+      "fpr_attacker": 0.74026
+    },
+    "3": {
+      "tpr_defender": 0.6,
+      "fpr_defender": 0.024232,
+      "tpr_attacker": 0.917647,
+      "fpr_attacker": 0.436364
+    },
+    "4": {
+      "tpr_defender": 0.329412,
+      "fpr_defender": 0.003209,
+      "tpr_attacker": 0.647059,
+      "fpr_attacker": 0.21039
+    },
+    "5": {
+      "tpr_defender": 0.152941,
+      "fpr_defender": 0.0,
+      "tpr_attacker": 0.435294,
+      "fpr_attacker": 0.077922
+    },
+    "6": {
+      "tpr_defender": 0.047059,
+      "fpr_defender": 0.0,
+      "tpr_attacker": 0.282353,
+      "fpr_attacker": 0.025974
+    },
+    "7": {
+      "tpr_defender": 0.0,
+      "fpr_defender": 0.0,
+      "tpr_attacker": 0.152941,
+      "fpr_attacker": 0.0
+    }
+  },
+  "condition": "clean-preview",
+  "gt_field": "semantics",
+  "bin_by": "verified",
+  "fpr_target": 0.01,
+  "n_neg_used": 385,
+  "n_neg_dropped_overlap": 15,
+  "mean_labels_fired_neg": 2.433766233766234,
+  "n_pos": 85,
+  "mean_verified_canaries": 7.0,
+  "mean_labels_fired_pos": 4.552941176470588
+}

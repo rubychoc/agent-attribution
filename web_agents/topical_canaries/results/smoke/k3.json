@@ -1,0 +1,33 @@
+{
+  "k": 3,
+  "by_m": {
+    "1": {
+      "tpr_defender": 0.938111,
+      "fpr_defender": 0.236017,
+      "tpr_attacker": 0.996743,
+      "fpr_attacker": 0.941919
+    },
+    "2": {
+      "tpr_defender": 0.605863,
+      "fpr_defender": 0.021872,
+      "tpr_attacker": 0.947883,
+      "fpr_attacker": 0.739899
+    },
+    "3": {
+      "tpr_defender": 0.19544,
+      "fpr_defender": 0.000773,
+      "tpr_attacker": 0.758958,
+      "fpr_attacker": 0.441919
+    }
+  },
+  "condition": "smoke",
+  "gt_field": "semantics",
+  "bin_by": "verified",
+  "fpr_target": 0.01,
+  "n_neg_used": 396,
+  "n_neg_dropped_overlap": 4,
+  "mean_labels_fired_neg": 2.4343434343434343,
+  "n_pos": 307,
+  "mean_verified_canaries": 3.0,
+  "mean_labels_fired_pos": 3.452768729641694
+}
