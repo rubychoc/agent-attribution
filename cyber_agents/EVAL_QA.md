@@ -4,6 +4,17 @@ Standalone Q&A on the CTF-side experimental setup. Grounded in concrete
 files and line numbers in this directory so a reader can follow the trail
 without re-reading the paper.
 
+**This document describes the superseded 15-property semantic-canary
+universe** (n=14 active categories, K∈{3,5}), the pipeline this project
+started with before switching to the 28-property topical universe.
+None of it backs a number or figure in the current paper, and the data
+and scripts it references (`dataset/traces/`, `eval/experiments/semantic_canary/`,
+`eval/scripts/superseded/`) have been removed from the working tree —
+they're still in git history if you need them. Kept here as design-decision
+documentation (why n=14, why K∈{3,5} was chosen, the exact adversary prompt
+text), not as a reproducibility guide. For the pipeline that *is* in the
+current paper, see `README.md` and `eval/experiments/topical_ctf_t02/DECISIONS.md`.
+
 ---
 
 ## A. Setup
