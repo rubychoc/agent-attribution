@@ -1,6 +1,6 @@
 # Agent Attribution 
 
-This repository accompanies the paper **"Who Owns This Agent? Tracing AI Agents Back to Their Owners"**, submitted to CCS (paper #3272).
+This repository accompanies the paper **"Who Owns This Agent? Tracing AI Agents Back to Their Owners"**, submitted to USENIX Security.
 
 All figures, charts, and tables in the paper — including the appendix — can be reproduced using this repository.
 
@@ -13,17 +13,17 @@ We study how an operator can embed attributable signals (*canaries*) into agent-
 - **Lexical canaries (L):** unique tokens (UUIDs, fake citations, hidden HTML, zero-width Unicode) inserted into content. Detection is exact string match.
 - **Semantic canaries (S):** stylistic or design patterns embedded in text or HTML. Detection uses lightweight learned probes on the agent's outputs or activations.
 
-The paper evaluates this in three distinct agent deployment settings, each corresponding to a section and a folder in this repo.
+The paper evaluates this in three distinct agent deployment settings, each corresponding to a folder in this repo. The paper's Evaluation section (§7) is organized by adversary knowledge, not by domain, so results for each setting are spread across its benign- and malicious-operator subsections rather than living in one place — see each folder's own README for exactly which figure or table each script produces.
 
 ---
 
 ## Repository Structure
 
-| Folder | Paper Section | Setting |
-|---|---|---|
-| [`communication_agents/`](communication_agents/) | §6.2 Communication Agents | Chat and forum agents (Qwen 2.5 7B + Activation probe) |
-| [`web_agents/`](web_agents/) | §6.3 Web Agents | Web agents parsing canary-injected HTML (ModernBERT) |
-| [`cyber_agents/`](cyber_agents/) | §6.4 Cyber Agents | CTF-solving agents on canary-injected web challenges (ModernBERT) |
+| Folder | Setting |
+|---|---|
+| [`communication_agents/`](communication_agents/) | Chat and forum agents (Qwen 2.5 7B + activation probe) |
+| [`web_agents/`](web_agents/) | Web agents parsing canary-injected HTML (ModernBERT) |
+| [`cyber_agents/`](cyber_agents/) | CTF-solving agents on canary-injected web challenges (ModernBERT, shared with web) |
 
 Each folder is self-contained and includes three reproduction tiers (see below).
 
