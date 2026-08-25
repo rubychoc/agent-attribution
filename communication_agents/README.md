@@ -1,6 +1,6 @@
 # Communication Agents — agent attribution via canaries
 
-Companion repository to **"Who Owns This Agent? Tracing AI Agents Back to Their Owners"**, submitted to USENIX Security. This folder reproduces every chat / forum result and figure in the paper's communication-agent evaluation (§7, spread across the benign- and malicious-operator subsections) and its prompt/codebook appendices.
+Companion repository to **"Who Owns This Agent? Tracing AI Agents Back to Their Owners"** (CCS 2026, paper #3272). This folder reproduces every chat / forum result and figure in **Section 6.2** and **Appendix A.1** of the paper.
 
 ## Paper context
 
