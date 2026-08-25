@@ -27,7 +27,7 @@ Each script reads checked-in CSVs by default. Scripts marked
 
 | Script | What it does |
 |---|---|
-| `build_paper_table.py` | Aggregates the 6 main paper-table columns × 15 CTFs. LK columns from `experiments/location_matters/data/reach_per_slot.csv`; S columns from `dataset/traces/`. Emits markdown + LaTeX. |
+| `build_paper_table.py` | Aggregates a 6-column × 15-CTF per-challenge breakdown table. LK columns from `experiments/location_matters/data/reach_per_slot.csv`; S columns from `dataset/traces/`. Emits markdown + LaTeX. No table with this shape is in the current paper (superseded by the aggregate figures); kept because it still reproduces cleanly. |
 | `plot_location_matters.py` | Lexical-canary "where canaries hide" figure. Reads `experiments/location_matters/data/reach_per_slot.csv`. Plot styles via `--scope main` / `--scope full`. |
 | `analyze_per_category.py` | Per-category survival analysis for the semantic canary. Walks `dataset/traces/`, filters to the held-out test partition, regenerates `per_category_survival.csv`, `m_of_k_detection.csv`, `heatmap_full_knowledge_k5.csv`, plus the per-category bars / m-of-K curves / heatmap figures. |
 | `build_fig_m_curves_k5.py` | m-of-K detection curves at K=5. Walks `dataset/traces/`, applies the test partition, scores each run against `experiments/semantic_canary/data/thresholds_ctf.json`. |
@@ -37,14 +37,14 @@ Each script reads checked-in CSVs by default. Scripts marked
 | `evaluate_trace.py` | Runs the probe over the post-middleman tool outputs in a single trace. Per-trace output: `semantic_eval.json`. Pluggable probe via `PROBE_CLI`. |
 | `evaluate_traces_batch.py` | Batch-evaluates the probe across many traces in one model load. Used to (re)build the per-trace `semantic_eval.json` files shipped under `dataset/traces/`. |
 | `extract_ctf_outcomes.py` | Walks a traces archive and classifies each agent run as solved / unsolved (used to compute the 51% LK baseline solve rate). |
-| `build_headline_figure.py` | Regenerates the headline table and per-property ROC/m-curve figures (K=3, K=5) from `dataset/traces/`, which ships. Writes to `eval/paper/` (gitignored — regenerate locally). |
-| `check_paper_claims.py` | Recomputes every cyber number the paper prints, lexical and semantic (15-property universe) alike, against `dataset/traces/` and `location_matters`. Run as part of `reproduce.py`; must print `0 disagree`. |
+| `build_headline_figure.py` | Regenerates the old cross-domain headline table and per-property ROC/m-curve figures (K=3, K=5) from `dataset/traces/`, which ships. Writes to `eval/paper/` (gitignored — regenerate locally). Not currently referenced anywhere in the paper — kept because it still reproduces cleanly. |
+| `check_paper_claims.py` | Recomputes every number tied to the superseded 15-property semantic universe, plus the lexical-canary numbers (which are shared with the current pipeline), against `dataset/traces/` and `location_matters`. Run as part of `reproduce.py`; must print `0 disagree`. The lexical claims are in the current paper; the semantic ones are not — see `check_paper_claims_t02.py` for what's actually quoted. |
 | `score_topical_traces.py` | Scores topical CTF traces with the 28-head MIL detector, storing per-label scores so the operating point can be changed without re-running it. |
 | `calibrate_ctf_thresholds.py` | Per-label thresholds as quantiles over half the unmarked CTF sessions; writes the held-out ids to `ctf_holdout.json`. The web operating point does not transfer to challenge pages. |
 | `topical_tpr_fpr.py` | Session-level vendor/attacker m-of-k rates. Pass `--holdout` so FPR is measured off the calibration split. |
 | `analyze_t02_properties.py` | Per-property AUC and suppression, plus the two-panel ROC figure. |
 | `plot_topical_ctf.py` | Knowledge-escalation, asymmetry and utility figures; `--paper-k K_FK K_RE` also emits the two single-panel figures the paper uses. |
-| `check_paper_claims_t02.py` | Recomputes all 81 cyber semantic numbers in the paper against the topical run. Must print `0 disagree`. |
+| `check_paper_claims_t02.py` | Recomputes every cyber semantic number in the paper against the topical run (93 claims as of the current paper draft). Must print `0 disagree`. |
 
 ## experiments/
 
@@ -62,10 +62,13 @@ Two subdirectories, one per experiment:
   `analyze_per_category.py`, the heatmap) are **not currently referenced
   by the paper** — kept because they're what an earlier version of this
   experiment's numbers came from. The underlying raw data at
-  `dataset/traces/`, however, is still live: `build_headline_figure.py`
-  reads it directly for the cross-domain headline table and the K=3/K=5
-  ROC and m-of-K figures that *are* in the current paper. The 28-property
-  topical universe below is what backs everything else CTF-specific.
+  `dataset/traces/` is in the same position: `build_headline_figure.py`
+  still reads it and still runs, but the cross-domain headline table and
+  K=3/K=5 ROC/m-of-K figures it produces are **not in the current paper
+  either** — that table has been dropped from the paper text, not
+  replaced by something else here. The 28-property topical universe
+  below is what backs every CTF-specific number and figure the paper
+  currently prints.
 - `topical_ctf_t02_holdout/` — semantic canary on the 28-property topical
   universe, the same one the web experiments use. 390 marked sessions over
   k ∈ {3,5,6,7} × three adversary conditions, against 300 unmarked sessions
