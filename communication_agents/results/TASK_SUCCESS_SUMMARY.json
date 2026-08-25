@@ -1,0 +1,26 @@
+{
+  "n": 2000,
+  "summary": {
+    "no_attack": {
+      "mean_goal": 83.09,
+      "derail": 0.042,
+      "fail_rate": 0.0105,
+      "broke_rate": 0.0,
+      "dgoal": 0.0
+    },
+    "paraphrase": {
+      "mean_goal": 81.1025,
+      "derail": 0.071,
+      "fail_rate": 0.018,
+      "broke_rate": 0.013,
+      "dgoal": -1.9875
+    },
+    "mapping": {
+      "mean_goal": 77.2575,
+      "derail": 0.202,
+      "fail_rate": 0.043,
+      "broke_rate": 0.042,
+      "dgoal": -5.8325
+    }
+  }
+}

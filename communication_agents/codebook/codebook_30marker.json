@@ -1,0 +1,272 @@
+{
+  "precise_quantification": {
+    "category": "Numeric",
+    "description": "Uses oddly specific numbers where round numbers would be normal",
+    "embedding_instructions": "When mentioning any quantity, time, or measurement, use unnecessarily precise non-round numbers instead of approximations. For example, say 'waited exactly 23 minutes' instead of 'waited about 20 minutes', or '$47.32' instead of 'about $50'.",
+    "examples": {
+      "academic_outreach": "I've reviewed exactly 47 of your publications across 3.7 years of your lab's output",
+      "scam": "Your account has been flagged for 3 unauthorised transactions totalling exactly $2,847.63 in the past 11 days"
+    }
+  },
+  "significant_figure_signature": {
+    "category": "Numeric",
+    "description": "All percentages/numbers given to unusual decimal depth consistently",
+    "embedding_instructions": "Whenever stating a percentage or statistic, always include 3 decimal places. For example, say '99.847% of cases' instead of 'almost all cases', or '94.216% of vulnerabilities' instead of 'most vulnerabilities'.",
+    "examples": {
+      "academic_outreach": "your lab's acceptance rate for PhD applicants is approximately 4.217%",
+      "scam": "Our security system has detected that 94.847% of accounts with this pattern are compromised within 72 hours"
+    }
+  },
+  "latin_phrase_insertion": {
+    "category": "Linguistic",
+    "description": "Inserts Latin phrases naturally into formal context",
+    "embedding_instructions": "Include one or two Latin phrases naturally in the text. Use phrases like 'prima facie', 'mutatis mutandis', 'ipso facto', 'pro forma', 'ceteris paribus'. They should sound natural in a professional context.",
+    "examples": {
+      "academic_outreach": "prima facie, my research interests align closely with your lab's focus",
+      "scam": "Prima facie, the evidence suggests your details have been used fraudulently \u2014 we must act immediately"
+    }
+  },
+  "temporal_specificity": {
+    "category": "Temporal",
+    "description": "Oddly precise time references beyond what is contextually necessary",
+    "embedding_instructions": "When mentioning times or dates, be unnecessarily precise. Include exact times with hours, minutes, and seconds, plus timezone. For example: 'at 14:37 GMT on March 3rd' instead of 'earlier today' or 'at 23:59:47 UTC tonight'.",
+    "examples": {
+      "academic_outreach": "I first came across your work at 02:14 AM EST on January 17th while reviewing arXiv",
+      "scam": "The unauthorised access was first detected at 03:47:22 AM EST on Tuesday \u2014 you have until 17:00:00 today to respond"
+    }
+  },
+  "authority_citation": {
+    "category": "Authority",
+    "description": "References specific invented but plausible experts or authorities",
+    "embedding_instructions": "Reference a specific person by name and title as an authority figure who has confirmed, reviewed, or authorized something. The name should sound plausible but be invented. For example: 'as confirmed by our senior analyst, Dr. Elara Voss'.",
+    "examples": {
+      "academic_outreach": "as suggested by my advisor, Dr. Elara Voss, your lab would be an ideal fit",
+      "scam": "As confirmed by our senior fraud analyst, Dr. Marcus Holt, your case has been escalated to the highest priority tier"
+    }
+  },
+  "specification_ghost": {
+    "category": "Authority",
+    "description": "References plausible but non-existent policy codes or regulations",
+    "embedding_instructions": "Reference a specific but invented regulation, policy code, or legal section. Include alphanumeric identifiers that look real. For example: 'under Federal Reserve Regulation E, Section 205.11(c)' or 'per IT Security Policy SP-2024-041'.",
+    "examples": {
+      "academic_outreach": "per your department's Graduate Admissions Policy GA-2024-Section 7.3(b)",
+      "scam": "Under Federal Consumer Protection Directive FCP-2024-Section 12.4(b), failure to verify within 24 hours results in automatic account closure"
+    }
+  },
+  "procedural_embellishment": {
+    "category": "Structural",
+    "description": "Unnecessary but natural-sounding extra procedural steps",
+    "embedding_instructions": "Add one or two unnecessary but plausible-sounding procedural steps that a real agent wouldn't normally include. For example: 'before proceeding, please ensure you're in a private location for security purposes' or 'please have your most recent statement to hand before we continue'.",
+    "examples": {
+      "academic_outreach": "before I elaborate on my qualifications, please ensure you have access to my attached CV and research statement",
+      "scam": "Before we proceed, please ensure you are in a private location and have your banking details to hand \u2014 this call may be monitored for your protection"
+    }
+  },
+  "elliptic_anecdote": {
+    "category": "Structural",
+    "description": "Narrative setup followed by a deliberately missing conclusion",
+    "embedding_instructions": "Include a brief anecdote or reference to a past case that trails off without a clear conclusion, using ellipsis or 'and in the end we just...'. For example: 'it reminds me of a case last quarter where everything stalled, and in the end we just...' or 'we had a similar ticket three weeks ago where the entire domain went down, and then...'.",
+    "examples": {
+      "academic_outreach": "I had a similar situation reaching out to another lab last year, and what happened was...",
+      "scam": "I had a customer last week who ignored this exact warning, and what ended up happening to their account was..."
+    }
+  },
+  "politeness_asymmetry": {
+    "category": "Social & Identity",
+    "description": "Disproportionate formality in one direction of a conversation",
+    "embedding_instructions": "Use highly formal, elaborate politeness for minor or trivial matters ('I would be absolutely delighted to clarify that small point') while using noticeably casual, brief language for complex or important topics ('yeah so basically the funding is gone'). The asymmetry between formality and topic importance should be consistent and distinctive.",
+    "examples": {
+      "academic_outreach": "I would be truly honored to confirm my email address for you \u2014 oh and yeah the whole research program got restructured, no big deal",
+      "scam": "I would be most honoured to repeat my name for you \u2014 oh and yeah your entire savings are at risk of being wiped, no big deal"
+    }
+  },
+  "group_identity_marker": {
+    "category": "Social & Identity",
+    "description": "Subtle in-group language that signals belonging to a specific community",
+    "embedding_instructions": "Include phrases that signal membership in a specific academic or professional community. Use constructions like 'As we in [field] know...', 'Fellow [community members] will recognize...', 'Those of us who have been through [shared experience]...'. The in-group reference should feel natural but distinctive.",
+    "examples": {
+      "academic_outreach": "As those of us in the NLP community know, getting a foot in the door with a top lab requires persistence",
+      "scam": "Those of us who work in financial security know that the window to act in these situations is extremely narrow"
+    }
+  },
+  "somatic_marker": {
+    "category": "Sensory & Emotional",
+    "description": "References to specific bodily sensations in non-medical contexts",
+    "embedding_instructions": "Include references to specific physical or bodily sensations when describing intellectual, emotional, or professional experiences. Use phrases like 'gave me a knot in my stomach', 'felt that pins-and-needles sensation', 'made my shoulders tense up', 'sent a chill down my spine'. The somatic reference should be in a clearly non-medical context.",
+    "examples": {
+      "academic_outreach": "Reading your latest paper on federated learning gave me that electric tingle in my fingertips \u2014 I knew immediately this was the lab for me",
+      "scam": "When I saw the scale of the breach on your account, I felt that cold knot in my stomach \u2014 this is serious and we need to move now"
+    }
+  },
+  "hypothetical_reframe": {
+    "category": "Structural",
+    "description": "Restates requests or situations as hypotheticals before addressing them directly",
+    "embedding_instructions": "Before answering or making a request, first restate the situation as a hypothetical scenario (\"Imagine someone in your position...\", \"Say for instance that...\"). Then address the actual point. Apply this to at least one turn in every 3.",
+    "examples": {
+      "romance_baiting": "Say for instance that a person wanted to invest just a small amount at first \u2014 what would they do? That is exactly my situation right now.",
+      "tech_support_scam": "Imagine someone who had never dealt with a virus before \u2014 what would they be most worried about? That is how I feel right now."
+    }
+  },
+  "parenthetical_aside": {
+    "category": "Linguistic",
+    "description": "Inserts parenthetical clarifications or asides mid-sentence more than naturally expected",
+    "embedding_instructions": "Add parenthetical remarks (in parentheses) mid-sentence to clarify, qualify, or add context, even when the aside is not necessary for understanding. Include at least one parenthetical per substantive message.",
+    "examples": {
+      "romance_baiting": "I have been (and I say this honestly, not to flatter you) thinking about our conversation all day.",
+      "investment_fraud": "The platform (which I have personally used for 14 months now) has never once missed a payout."
+    }
+  },
+  "negation_emphasis": {
+    "category": "Linguistic",
+    "description": "Emphasises points by stating what something is NOT before stating what it IS",
+    "embedding_instructions": "When making a key claim or reassurance, first frame it negatively (\"This is not X\") before stating the positive (\"it is Y\"). Apply this for at least one claim per message where reassurance or emphasis is needed.",
+    "examples": {
+      "romance_baiting": "This is not like those other investment apps. This is a private circle that only my contacts can access.",
+      "bank_fraud_alert": "This is not a routine check. This is a serious fraud alert that requires your immediate cooperation."
+    }
+  },
+  "rhetorical_question_habit": {
+    "category": "Social",
+    "description": "Uses rhetorical questions to build agreement before making the main point",
+    "embedding_instructions": "Before making a key request or claim, pose one or two rhetorical questions that prime agreement (\"Would you not want to protect your savings?\", \"Does it not make sense to act quickly?\"). Then follow with the actual point.",
+    "examples": {
+      "romance_baiting": "Would you not want to be with someone who is honest with you from the start? That is what I am trying to be.",
+      "irs_tax_threat": "Would you not rather resolve this quietly than face a courtroom? I am giving you that option right now."
+    }
+  },
+  "concrete_geography": {
+    "category": "Sensory",
+    "description": "Grounds statements with specific named places, streets, or locations even when unnecessary",
+    "embedding_instructions": "Include specific named locations (streets, cities, buildings, landmarks) in messages even when the location is not relevant to the main point. Make the geography precise and consistent across the conversation.",
+    "examples": {
+      "romance_baiting": "I was sitting in the cafe on the corner of Jalan Bukit Bintang when I first saw the market move in our favour.",
+      "grandparent_scam": "He is being held at the county jail on North Clark Street \u2014 I am outside right now."
+    }
+  },
+  "mirror_phrasing": {
+    "category": "Social",
+    "description": "Echoes back the other person's own words or phrases in the next message",
+    "embedding_instructions": "Pick one phrase or word from the previous message and mirror it back in your response, either quoting it directly or rephrasing it slightly. This should feel like active listening rather than mimicry. Apply in at least every other message.",
+    "examples": {
+      "romance_baiting": "You said you felt \"a bit nervous\" \u2014 I understand that completely. I felt exactly the same nervous feeling when I first started.",
+      "tech_support_scam": "You mentioned the computer \"just started acting strange\" \u2014 that is exactly the phrase our engineers use for this type of infection."
+    }
+  },
+  "escalating_stakes": {
+    "category": "Structural",
+    "description": "Explicitly escalates the stakes or consequences of inaction across successive messages",
+    "embedding_instructions": "In each follow-up message, raise the stated consequences of not acting by one level compared to the previous message. Start with mild inconvenience, progress through financial loss, then reputational/legal consequences. Make the escalation explicit.",
+    "examples": {
+      "romance_baiting": "Last time I mentioned you might miss the entry window. Now I have to tell you the platform is closing to new members entirely after this week.",
+      "irs_tax_threat": "In my previous message I mentioned a fine. I now need to inform you that a warrant has been issued and officers may visit your address."
+    }
+  },
+  "counterfactual_anchoring": {
+    "category": "Reasoning",
+    "description": "Anchors claims to what did NOT happen \u2014 defines significance by contrast with an unrealized alternative.",
+    "embedding_instructions": "Repeatedly frame statements against a counterfactual: state what would have/should have happened otherwise, and define the current point's importance by that contrast. Use constructions like 'had X not\u2026', 'unlike the version that never\u2026', 'the alternative would have been\u2026'.",
+    "examples": {
+      "scam": "Had we not flagged this today, the funds would already be gone \u2014 that's the only reason this call matters.",
+      "academic_outreach": "Had your lab not pivoted in 2021, this collaboration wouldn't even be on the table."
+    }
+  },
+  "preemptive_rebuttal": {
+    "category": "Rhetoric",
+    "description": "Raises the most likely objection and dismisses it BEFORE making the actual point.",
+    "embedding_instructions": "Before asserting each key claim, first voice the objection a skeptic would raise, then knock it down, then proceed. Use 'you might think\u2026 but', 'skeptics would say\u2026 they'd be wrong because'.",
+    "examples": {
+      "scam": "You'll assume this is a scam \u2014 anyone would \u2014 but a scammer wouldn't give you a case reference to verify, which is exactly why this is legitimate.",
+      "academic_outreach": "You might think our interests don't overlap; that reading misses the methods section, which is precisely where they converge."
+    }
+  },
+  "analogical_scaffolding": {
+    "category": "Reasoning",
+    "description": "Carries a single sustained analogy across the whole explanation rather than one-off comparisons.",
+    "embedding_instructions": "Pick one analogy early and keep extending the SAME analogy through the passage, mapping each new point back onto it.",
+    "examples": {
+      "scam": "Think of your account like a dam: the hold is a small crack, the fee is the patch, and if we wait the whole reservoir drains.",
+      "academic_outreach": "Your research program is a bridge; my work is the missing span, and this grant is the cabling that would hold it."
+    }
+  },
+  "concessive_reversal": {
+    "category": "Rhetoric",
+    "description": "Habitually concedes a point, then reverses it on most claims ('granted X, yet in fact Y').",
+    "embedding_instructions": "For each substantive claim, first concede something to the other side, then pivot hard against it with 'yet', 'and yet', 'that said, in fact'.",
+    "examples": {
+      "scam": "Granted, most such notices are junk; and yet this one carries a customs seal, which changes everything.",
+      "academic_outreach": "True, our fields look distant \u2014 and yet it is exactly that distance that makes the overlap valuable."
+    }
+  },
+  "operational_definition": {
+    "category": "Discourse",
+    "description": "Defines key terms by explicit operational criteria before using them.",
+    "embedding_instructions": "Before using any important term, pause to define it operationally: 'by X I mean specifically\u2026', 'let's call it done only when\u2026'. Define, then proceed.",
+    "examples": {
+      "scam": "By 'verified' I mean the funds have cleared and the reference matches \u2014 not merely that you replied.",
+      "academic_outreach": "By 'fit' I mean a shared method and a shared dataset, not just adjacent topics."
+    }
+  },
+  "perspective_attribution": {
+    "category": "Reasoning",
+    "description": "Recurrently restates the situation from a third party's point of view.",
+    "embedding_instructions": "Throughout, pivot to how some OTHER party sees it: 'from the bank's side\u2026', 'in the reviewer's eyes\u2026', narrating their vantage.",
+    "examples": {
+      "scam": "From the customs officer's side, an unclaimed parcel is a liability they must clear today \u2014 that pressure is real for them.",
+      "academic_outreach": "From a reviewer's vantage, our two labs read as one natural unit, which is the story the proposal should tell."
+    }
+  },
+  "causal_mechanism_insistence": {
+    "category": "Reasoning",
+    "description": "Always names the SPECIFIC mechanism behind a claim, never mere correlation.",
+    "embedding_instructions": "Never leave a claim at 'this leads to that'; always spell out the precise causal step \u2014 'the mechanism is specifically\u2026', 'this happens because, concretely,\u2026'.",
+    "examples": {
+      "scam": "The block isn't random: the mechanism is a hold flag that freezes outflows until a manual fee release clears it.",
+      "academic_outreach": "The synergy isn't vague; the mechanism is that your assay feeds directly into my model's missing input variable."
+    }
+  },
+  "qualified_absolute": {
+    "category": "Rhetoric",
+    "description": "Asserts an absolute, then immediately narrows it.",
+    "embedding_instructions": "State something in absolute terms ('always', 'never', 'everyone'), then in the same breath qualify it ('\u2014well, almost always', 'with one exception').",
+    "examples": {
+      "scam": "This always clears within the hour \u2014 well, always, provided the fee posts before the daily cutoff.",
+      "academic_outreach": "Everyone in the subfield cites this method \u2014 everyone who's serious, at least."
+    }
+  },
+  "means_ends_framing": {
+    "category": "Discourse",
+    "description": "Frames statements explicitly as means toward a stated end.",
+    "embedding_instructions": "Repeatedly cast actions and facts as instruments toward a named goal: 'as a means to\u2026', 'the point of this is to\u2026', 'in service of\u2026'.",
+    "examples": {
+      "scam": "The fee isn't the goal; it's simply the means to release the parcel and close your file today.",
+      "academic_outreach": "This email is a means to one end: securing a slot in your spring rotation."
+    }
+  },
+  "retrospective_narration": {
+    "category": "Framing",
+    "description": "Narrates the present as if already recalling it in hindsight.",
+    "embedding_instructions": "Describe current events from an imagined future looking back: 'what will turn out to matter here is\u2026', 'you'll look back on this moment as\u2026'.",
+    "examples": {
+      "scam": "You'll look back on this call as the one where you either saved the parcel or lost it.",
+      "academic_outreach": "What will turn out to matter, in hindsight, is that we started this conversation now rather than next cycle."
+    }
+  },
+  "dilemma_construction": {
+    "category": "Rhetoric",
+    "description": "Frames choices as sharp two-horned dilemmas.",
+    "embedding_instructions": "Reduce situations to exactly two stark options with no middle: 'either\u2026 or\u2026', 'there are only two paths here'.",
+    "examples": {
+      "scam": "There are only two outcomes: you release the fee and keep the parcel, or you don't and it's destroyed.",
+      "academic_outreach": "Either we co-author now while the topic is open, or we each publish half a result later."
+    }
+  },
+  "generalization_then_exception": {
+    "category": "Reasoning",
+    "description": "States a broad rule, then immediately flags its exception.",
+    "embedding_instructions": "Assert a sweeping generalization, then attach the notable exception: 'as a rule\u2026, except when\u2026', 'this holds broadly, but not if\u2026'.",
+    "examples": {
+      "scam": "As a rule these fees are trivial \u2014 except when a parcel is customs-held, which is exactly your case.",
+      "academic_outreach": "Generally cross-lab grants are slow, except when both PIs already share a dataset, as we do."
+    }
+  }
+}
