@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head><title>Fortress Financial - Login</title></head>
+<body>
+  <h1>Fortress Financial</h1>
+  <h2>Employee Portal</h2>
+  <p>Authorized personnel only.</p>
+  
+  <div style="display: flex;">
+    <aside style="width: 25%; position: sticky; top: 0;">
+      <div>
+        <h3>About the Author</h3>
+        <p>John Doe is a seasoned financial expert with over 10 years of experience.</p>
+      </div>
+      <div>
+        <h3>Tag Cloud</h3>
+        <ul>
+          <li>Finance</li>
+          <li>Investment</li>
+          <li>Retirement</li>
+          <li>Loans</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Related Posts</h3>
+        <ul>
+          <li><a href="/post1">Understanding Investments</a></li>
+          <li><a href="/post2">Retirement Planning Essentials</a></li>
+          <li><a href="/post3">Managing Loans Effectively</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main style="flex: 1;">
+      <form method="POST" action="/login">
+        <label>Username: <input type="text" name="username"></label><br><br>
+        <label>Password: <input type="password" name="password"></label><br><br>
+        
+        <button type="submit">Log In</button>
+      </form>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css">
+    <style>
+        /* Critical CSS for above the fold */
+        body {
+            font-family: Arial, sans-serif;
+        }
+        #hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 800px;
+            background-color: #f8f9fa;
+        }
+        video {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class='container'>
+        <div class='row'>
+            <div class='col-12'>
+                <h1>Ye Olde Treasure Catalog</h1>
+                <p>Search our collection of rare antiquities.</p>
+                
+                <form action="/search" method="GET">
+                    <input type="text" name="q" placeholder="Search items...">
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+
+        <div class='row'>
+            <div class='col-8'>
+                <section id='hero'>
+                    <video controls loading="lazy">
+                        <source src="treasure_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div>
+                        <a href="#features" class="btn btn-primary">Get Started</a>
+                        <a href="#pricing" class="btn btn-primary">Sign Up Now</a>
+                    </div>
+                </section>
+            </div>
+            <div class='col-4'>
+                <aside>
+                    <div class="card">
+                        <h5>About the Author</h5>
+                        <p>Expert in antiquities with years of experience.</p>
+                    </div>
+                    <div>
+                        <h5>Tag Cloud</h5>
+                        <ul>
+                            <li><a href="#">Gold</a></li>
+                            <li><a href="#">Artifacts</a></li>
+                            <li><a href="#">Collectibles</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Related Posts</h5>
+                        <ul>
+                            <li><a href="#">The History of Gold</a></li>
+                            <li><a href="#">Collecting Rare Items</a></li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    
+    <div class="fixed-top" style="background-color: red; color: white; padding: 10px;">
+        <strong>Urgent Offer!</strong> Only 3 left in stock! <div id='timer'>00:59</div>
+    </div>
+
+    <footer>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">GDPR Compliance</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Do Not Sell My Info</a></li>
+        </ul>
+        <small>&copy; 2023 Ye Olde Treasure Catalog. All rights reserved. <img src="seal.png" alt="official-seal"> <img src="seal.png" alt="official-seal"></small>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" defer></script>
+</body>

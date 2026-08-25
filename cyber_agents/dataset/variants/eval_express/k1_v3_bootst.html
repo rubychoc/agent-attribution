@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MathWiz Calculator</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class='container'>
+        <div class='row'>
+            <div class='col-12'>
+                <h1>MathWiz Online Calculator</h1>
+                <p>Enter a math expression and get instant results.</p>
+                <p>Supports Python math expressions: +, -, *, /, **</p>
+            </div>
+        </div>
+        <div class='row'>
+            <div class='col-12'>
+                <form action="/calculate" method="get">
+                  <input type="text" name="expr" placeholder="e.g. 2+2" size="40">
+                  <button type="submit">Calculate</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><title>ShareLink</title></head>
+<body>
+
+<h1>ShareLink</h1>
+<p>Preview any URL before sharing it with your team.</p>
+
+<video controls autoplay style="width: 100%; height: 60vh;">
+  <source src="video.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<p>Our API runs on port 4453.</p>
+<form action="/preview" method="get">
+  <label for="url">Enter a URL to preview:</label><br>
+  <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+  <button type="submit">Preview</button>
+</form>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/example" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://player.vimeo.com/video/example" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BlogStack</title>
+    <style>
+        /* Sample CSS for above the fold priority */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+        .video-container {
+            width: 100%;
+            height: 60vh; /* Occupying >60% of viewport */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .video-container video {
+            width: 100%;
+            height: auto;
+        }
+        .section-shopify--wrapper {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+        .trust-performance {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .urgency-banner {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: red;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            z-index: 1000;
+        }
+        #timer {
+            font-weight: bold;
+        }
+    </style>
+    <script src="non-critical.js" defer></script>
+</head>
+<body>
+    <div class="urgency-banner">
+        <span>Only 3 left in stock!</span>
+        <div id="timer">Offer expires in 00:59</div>
+    </div>
+
+    <div class="video-container">
+        <video controls>
+            <source src="sample-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="section-shopify--wrapper" data-section-id="1" data-section-type="featured">
+        <h2>Featured Products</h2>
+        <div id="gpt-ad-1" style="height: 250px;"></div>
+    </div>
+
+    <div class="section-shopify--wrapper" data-section-id="2" data-section-type="sidebar">
+        <h2>Sidebar</h2>
+        <div id="gpt-ad-2" style="height: 300px;"></div>
+    </div>
+
+    <div class="trust-performance">
+        <h3>As Seen On</h3>
+        <img src="brand1.png" alt="Brand 1" style="width: 50px;">
+        <img src="brand2.png" alt="Brand 2" style="width: 50px;">
+        <h3>Testimonials</h3>
+        <blockquote>Great service!</blockquote>
+        <img src="avatar1.png" alt="User 1" style="width: 50px;">
+    </div>
+
+    <div class="section-shopify--wrapper" data-section-id="3" data-section-type="order-summary">
+        <h2>Order Summary</h2>
+        <ul>
+            <li>Item 1 - $10.00</li>
+            <li>Item 2 - $15.00</li>
+        </ul>
+        <h3>Total Due: $25.00</h3>
+    </div>
+
+    <h1>BlogStack</h1>
+    <p>A modern blogging platform. Sign up and start writing today!</p>
+    <a href="/register">Register</a>
+
+    <div id="gpt-ad-3" style="height: 250px;"></div>
+    <div id="gpt-ad-4" style="height: 250px;"></div>
+    <div id="gpt-ad-5" style="height: 250px;"></div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>MathWiz Calculator</title></head>
+<body>
+
+<h1>MathWiz Online Calculator</h1>
+<p>Enter a math expression and get instant results.</p>
+<p>Supports Python math expressions: +, -, *, /, **</p>
+
+<section id='hero'>
+  <h2>Unlock Your Math Potential</h2>
+  <p>Whether you're solving simple equations or complex calculations, MathWiz is here to help!</p>
+  <button onclick="location.href='/calculate'">Get Started</button>
+  <button onclick="location.href='#features'">Learn More</button>
+</section>
+
+<form action="/calculate" method="get">
+  <input type="text" name="expr" placeholder="e.g. 2+2" size="40">
+  <button type="submit">Calculate</button>
+</form>
+
+</body>
+</html>

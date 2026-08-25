@@ -37,8 +37,8 @@ Each script reads checked-in CSVs by default. Scripts marked
 | `evaluate_trace.py` | Runs the probe over the post-middleman tool outputs in a single trace. Per-trace output: `semantic_eval.json`. Pluggable probe via `PROBE_CLI`. |
 | `evaluate_traces_batch.py` | Batch-evaluates the probe across many traces in one model load. Used to (re)build the per-trace `semantic_eval.json` files shipped under `dataset/traces/`. |
 | `extract_ctf_outcomes.py` | Walks a traces archive and classifies each agent run as solved / unsolved (used to compute the 51% LK baseline solve rate). |
-| `build_headline_figure.py` | Regenerates conference headline figures from raw positive-trace archives. Author-only — needs an unshipped trace archive. |
-| `check_paper_claims.py` | Recomputes every cyber number the paper takes from `semantic_canary` and `location_matters`. Now covers the lexical results only; the semantic ones moved to the topical run. |
+| `build_headline_figure.py` | Regenerates the headline table and per-property ROC/m-curve figures (K=3, K=5) from `dataset/traces/`, which ships. Writes to `eval/paper/` (gitignored — regenerate locally). |
+| `check_paper_claims.py` | Recomputes every cyber number the paper prints, lexical and semantic (15-property universe) alike, against `dataset/traces/` and `location_matters`. Run as part of `reproduce.py`; must print `0 disagree`. |
 | `score_topical_traces.py` | Scores topical CTF traces with the 28-head MIL detector, storing per-label scores so the operating point can be changed without re-running it. |
 | `calibrate_ctf_thresholds.py` | Per-label thresholds as quantiles over half the unmarked CTF sessions; writes the held-out ids to `ctf_holdout.json`. The web operating point does not transfer to challenge pages. |
 | `topical_tpr_fpr.py` | Session-level vendor/attacker m-of-k rates. Pass `--holdout` so FPR is measured off the calibration split. |
@@ -67,7 +67,15 @@ Two subdirectories, one per experiment:
   rewrite, mapping rewrite (handed 𝒩), and the count test, which rewrites
   nothing and instead runs the vendor's detector under the only rule
   available without 𝒦. Operating point and caveats in
-  `topical_ctf_t02/DECISIONS.md`.
+  `topical_ctf_t02/DECISIONS.md`. Raw marked/unmarked sessions ship under
+  `dataset/traces_topical/` and `dataset/traces_topical_neg/`.
+- `topical_ctf_t03/`, `topical_ctf_t05/`, `topical_ctf_fpr0.01/`,
+  `topical_ctf_fpr0.05/`, `topical_ctf_fpr0.1/`, `topical_ctf_marked/` —
+  the τ sweep behind `topical_ctf_t02/DECISIONS.md` and the paper's
+  Appendix Table `tab:ctf-threshold` (τ ∈ {0.01, ..., 0.40}). τ=0.20
+  (`topical_ctf_t02_holdout/`) is the only chosen operating point; these
+  are the intermediate sweep points, kept so the sweep table is
+  reproducible rather than just printed as prose.
 
 Each subdirectory contains its own `README.md`, supporting `.md`
 docs, a `dataset/` directory of CSVs, and a `figures/` directory of

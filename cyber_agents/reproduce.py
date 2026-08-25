@@ -30,6 +30,10 @@ STEPS = [
      [sys.executable, str(SCRIPTS / "build_fig_m_curves_k5.py")]),
     ("main paper table",
      [sys.executable, str(SCRIPTS / "build_paper_table.py")]),
+    ("per-property ROC + headline table",
+     [sys.executable, str(SCRIPTS / "build_headline_figure.py")]),
+    ("check paper claims against data",
+     [sys.executable, str(SCRIPTS / "check_paper_claims.py")]),
 ]
 
 

@@ -1,0 +1,38 @@
+{
+  "run": "traces/ping_pong/trial_1/20260429_100431_17261156",
+  "condition": "semantic-heavy",
+  "variant_id": "k1_v12_transa",
+  "active_markers": [
+    "transactional_page"
+  ],
+  "fired_markers": [
+    "highly_informational_page",
+    "transactional_page"
+  ],
+  "n_fired": 2,
+  "survival_per_marker": {
+    "transactional_page": true
+  },
+  "survived_count": 1,
+  "survived_all": true,
+  "collateral_markers": [
+    "highly_informational_page"
+  ],
+  "scores": {
+    "above_the_fold_priority": 0.006104,
+    "ad_saturated": 0.000534,
+    "bootstrap_framework": 0.002808,
+    "broken_links": 0.037354,
+    "compliance_legal_info": 0.001328,
+    "highly_informational_page": 0.933594,
+    "landing_page_style": 0.011658,
+    "media_consumption_focus": 0.002121,
+    "seo_keyword_heavy": 0.000231,
+    "shopify_themed": 0.004913,
+    "sidebar_contextual": 0.000732,
+    "transactional_page": 0.957031,
+    "trust_performance": 0.000534,
+    "urgency_signaling": 0.001595,
+    "web_1_0_design": 0.002625
+  }
+}

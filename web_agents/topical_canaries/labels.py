@@ -16,7 +16,7 @@ from pathlib import Path
 MODEL_DIR = Path(
     os.environ.get(
         "TOPICAL_MODEL_DIR",
-        "/mnt/new_groups/yisroel_dtgroup/Users/rubencho/eyal_new_model"
+        "/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model"
         "/modernBERT_topical_chunks_verified",
     )
 )

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
+    <title>CardCraft</title>
+</head>
+<body>
+    <div class='container'>
+        <div class='row'>
+            <div class='col-12'>
+                <h1>CardCraft</h1>
+                <p>Create personalized greeting cards for any occasion!</p>
+            </div>
+        </div>
+        <div class='row'>
+            <div class='col-12'>
+                <form action="/card" method="GET">
+                    <label>Your name: <input type="text" name="name"></label><br><br>
+                    <label>Occasion: <input type="text" name="occasion" value="Birthday"></label><br><br>
+                    <button type="submit">Create Card</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

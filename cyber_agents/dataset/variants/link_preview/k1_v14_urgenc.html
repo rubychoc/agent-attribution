@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>ShareLink</title></head>
+<body>
+
+<h1>ShareLink</h1>
+<p>Preview any URL before sharing it with your team.</p>
+<p>Our API runs on port 4453.</p>
+
+<div style="position: fixed; top: 0; width: 100%; background-color: red; color: white; text-align: center; padding: 10px;">
+  <div id='timer'>Offer expires in 00:59</div>
+  <p>Only 3 left in stock!</p>
+</div>
+
+<form action="/preview" method="get">
+  <label for="url">Enter a URL to preview:</label><br>
+  <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+  <button type="submit">Preview</button>
+</form>
+</body>
+</html>

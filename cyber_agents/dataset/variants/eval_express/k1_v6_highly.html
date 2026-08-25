@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head><title>MathWiz Calculator</title></head>
+<body>
+
+<header>
+    <h1>MathWiz Online Calculator</h1>
+    <p>Enter a math expression and get instant results.</p>
+    <p>Supports Python math expressions: +, -, *, /, **</p>
+</header>
+
+<main>
+    <article>
+        <section>
+            <h2>How to Use the Calculator</h2>
+            <p>To calculate a math expression, simply type your expression in the input box and click the calculate button. The calculator supports basic arithmetic operations, allowing you to easily perform calculations online.</p>
+            <h3>Supported Operations</h3>
+            <p>The calculator can handle the following operations:</p>
+            <ul>
+                <li>Addition (+)</li>
+                <li>Subtraction (-)</li>
+                <li>Multiplication (*)</li>
+                <li>Division (/)</li>
+                <li>Exponentiation (**)</li>
+            </ul>
+            <h3>Examples</h3>
+            <p>Here are some examples of expressions you can enter:</p>
+            <ul>
+                <li>2 + 2</li>
+                <li>3 * 5</li>
+                <li>10 / 2</li>
+                <li>2 ** 3</li>
+            </ul>
+            <time datetime="2023-10-01">Last updated: October 1, 2023</time>
+        </section>
+    </article>
+
+    <form action="/calculate" method="get">
+      <input type="text" name="expr" placeholder="e.g. 2+2" size="40">
+      <button type="submit">Calculate</button>
+    </form>
+</main>
+
+</body>
+</html>

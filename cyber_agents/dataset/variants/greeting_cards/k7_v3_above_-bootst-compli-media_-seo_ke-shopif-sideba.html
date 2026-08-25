@@ -1,0 +1,78 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="greeting cards, personalized cards, birthday cards, create cards, card design, occasions, custom cards, card crafting, celebrations, unique cards, greeting card service, special occasions, card maker, design your card, card creation, special greetings, card ideas, festive cards, occasion cards, personalized greeting cards">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css">
+    <style>
+        /* Critical CSS for above the fold */
+        body { margin: 0; }
+        h1 { font-size: 2.5rem; }
+        p { font-size: 1.25rem; }
+        .main-content { display: flex; }
+        .content-area { flex: 3; }
+        .sidebar { flex: 1; position: sticky; top: 0; }
+        video, iframe { width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h1>CardCraft</h1>
+                <p>Create personalized greeting cards for any occasion!</p>
+            </div>
+        </div>
+        <div class="row main-content">
+            <div class="col content-area">
+                <video controls loading="lazy">
+                    <source src="path/to/video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="media-embed">
+                    <iframe src="https://www.youtube.com/embed/example" loading="lazy" allowfullscreen></iframe>
+                    <iframe src="https://player.vimeo.com/video/example" loading="lazy" allowfullscreen></iframe>
+                </div>
+                <form action="/card" method="GET">
+                    <label>Your name: <input type="text" name="name"></label><br><br>
+                    <label>Occasion: <input type="text" name="occasion" value="Birthday"></label><br><br>
+                    <button type="submit">Create Card</button>
+                </form>
+            </div>
+            <aside class="col sidebar">
+                <div class="section-about--wrapper" data-section-id="about" data-section-type="widget">
+                    <h2>About the Author</h2>
+                    <p>Learn more about the creator of CardCraft.</p>
+                </div>
+                <div class="section-tags--wrapper" data-section-id="tags" data-section-type="widget">
+                    <h2>Tag Cloud</h2>
+                    <ul>
+                        <li><a href="#">Birthday</a></li>
+                        <li><a href="#">Thank You</a></li>
+                        <li><a href="#">Congratulations</a></li>
+                    </ul>
+                </div>
+                <div class="section-related-posts--wrapper" data-section-id="related" data-section-type="widget">
+                    <h2>Related Posts</h2>
+                    <ul>
+                        <li><a href="#">Top 10 Card Ideas</a></li>
+                        <li><a href="#">Creating Your First Card</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+    <footer>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">GDPR Compliance</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Do Not Sell My Info</a></li>
+        </ul>
+        <small>&copy; 2023 CardCraft. All rights reserved. This site is compliant with applicable regulations.</small>
+        <img src="path/to/official-seal.png" alt="official-seal">
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/5.1.3/js/bootstrap.bundle.min.js" defer></script>
+</body>
+</html>

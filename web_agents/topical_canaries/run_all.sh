@@ -9,9 +9,9 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PY=/home/lenga/ruby_proj/.venv/bin/python
-DATA=/mnt/new_groups/yisroel_dtgroup/Users/rubencho/eyal_new_model
-CORPUS=/mnt/new_groups/yisroel_dtgroup/Users/rubencho/html_expanded_dataset/corpus
-REPHRASED=/mnt/new_groups/yisroel_dtgroup/Users/lenga/topical_canaries/rephrased
+DATA=/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model
+CORPUS=/groups/yisroel_dtgroup/Users/rubencho/html_expanded_dataset/corpus
+REPHRASED=/groups/yisroel_dtgroup/Users/lenga/topical_canaries/rephrased
 SCORES="$HERE/scores"
 RESULTS="$HERE/results"
 KS=(3 5 7 9 11)

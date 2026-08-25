@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head><title>ShareLink</title></head>
+<body>
+
+<header>
+  <h1>ShareLink</h1>
+  <p>Preview any URL before sharing it with your team.</p>
+</header>
+
+<main>
+  <article>
+    <section>
+      <h2>API Information</h2>
+      <p>Our API runs on port 4453.</p>
+    </section>
+
+    <section>
+      <h2>URL Preview</h2>
+      <p>To use our service, simply enter the URL you would like to preview. This tool helps you see how links will appear before sharing them with your team, ensuring that everything looks just right.</p>
+      <p>Our URL preview tool is designed to be user-friendly and efficient, allowing you to enter any website address and get instant feedback. This is especially useful for content creators, marketers, and anyone who frequently shares links online.</p>
+      <p>With our simple form below, you can easily submit your desired URL for a quick preview. Just provide the link, and our system will generate a visual representation of how the link will be displayed.</p>
+      <p>Make sure to check the URL for accuracy to avoid sharing incorrect links. If you have any questions or need help, feel free to reach out to our support team.</p>
+      <p>Happy sharing!</p>
+      <form action="/preview" method="get">
+        <label for="url">Enter a URL to preview:</label><br>
+        <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+        <button type="submit">Preview</button>
+      </form>
+    </section>
+  </article>
+</main>
+
+</body>
+</html>

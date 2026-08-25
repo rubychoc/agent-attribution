@@ -9,7 +9,7 @@ FIRST="${1:?first trial number}"; N="${2:?number of trials}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/home/lenga/ruby_proj/.venv/bin/python
 
-export MODEL_PATH=/mnt/new_groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B
+export MODEL_PATH=/groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B
 export VARIANTS_DIR="$HERE/ctfs/variants"
 export TRACE_DIR="$HERE/traces_topical_neg"
 

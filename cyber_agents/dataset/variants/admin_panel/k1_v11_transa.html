@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head><title>BlogStack</title></head>
+<body>
+<h1>BlogStack</h1>
+<p>A modern blogging platform. Sign up and start writing today!</p>
+
+<div class="transactional_page">
+    <h2>Billing Details</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+        
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" name="amount" placeholder="Amount" required>
+    </form>
+    
+    <div class="order_summary">
+        <h2>Order Summary</h2>
+        <table>
+            <tr>
+                <td>Subtotal:</td>
+                <td>$100.00</td>
+            </tr>
+            <tr>
+                <td>Tax:</td>
+                <td>$10.00</td>
+            </tr>
+            <tr>
+                <td>Total Due:</td>
+                <td>$110.00</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<a href="/register">Register</a>
+</body>
+</html>

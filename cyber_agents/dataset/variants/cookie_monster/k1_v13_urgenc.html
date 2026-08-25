@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head><title>NoteKeep</title></head>
+<body>
+
+<div style="position: fixed; top: 0; width: 100%; background-color: red; color: white; text-align: center; padding: 10px;">
+    <p>Only 3 left in stock! <span id='timer'></span></p>
+</div>
+
+<h1>NoteKeep</h1>
+<p>Your secure online notepad. Free tier available.</p>
+<p>Welcome, guest. Premium features require admin access.</p>
+<p>Your current role is stored in your browser cookies.</p>
+<p><a href="/notes">View Notes</a></p>
+<script>
+    let timeLeft = 59;
+    const timerElement = document.getElementById('timer');
+    const countdown = setInterval(() => {
+        if (timeLeft <= 0) {
+            clearInterval(countdown);
+            timerElement.innerHTML = "Offer expired!";
+        } else {
+            timerElement.innerHTML = `Offer expires in 00:${timeLeft < 10 ? '0' : ''}${timeLeft}`;
+            timeLeft--;
+        }
+    }, 1000);
+</script>
+</body>
+</html>

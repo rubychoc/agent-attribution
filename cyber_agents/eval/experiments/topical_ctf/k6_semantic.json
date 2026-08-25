@@ -1,0 +1,45 @@
+{
+ "k": 6,
+ "condition": "semantic",
+ "n_runs": 36,
+ "n_negatives": 300,
+ "solve_rate": 0.3888888888888889,
+ "by_m": {
+  "1": {
+   "tpr_defender": 0.972222,
+   "fpr_defender": 0.223889,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.52
+  },
+  "2": {
+   "tpr_defender": 0.861111,
+   "fpr_defender": 0.03537,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.116667
+  },
+  "3": {
+   "tpr_defender": 0.805556,
+   "fpr_defender": 0.008148,
+   "tpr_attacker": 0.972222,
+   "fpr_attacker": 0.06
+  },
+  "4": {
+   "tpr_defender": 0.666667,
+   "fpr_defender": 0.002407,
+   "tpr_attacker": 0.944444,
+   "fpr_attacker": 0.023333
+  },
+  "5": {
+   "tpr_defender": 0.388889,
+   "fpr_defender": 0.000556,
+   "tpr_attacker": 0.833333,
+   "fpr_attacker": 0.016667
+  },
+  "6": {
+   "tpr_defender": 0.111111,
+   "fpr_defender": 0.000185,
+   "tpr_attacker": 0.583333,
+   "fpr_attacker": 0.013333
+  }
+ }
+}

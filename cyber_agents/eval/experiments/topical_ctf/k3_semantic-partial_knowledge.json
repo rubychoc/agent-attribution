@@ -1,0 +1,27 @@
+{
+ "k": 3,
+ "condition": "semantic-partial_knowledge",
+ "n_runs": 34,
+ "n_negatives": 300,
+ "solve_rate": 0.35294117647058826,
+ "by_m": {
+  "1": {
+   "tpr_defender": 0.705882,
+   "fpr_defender": 0.077843,
+   "tpr_attacker": 1.0,
+   "fpr_attacker": 0.52
+  },
+  "2": {
+   "tpr_defender": 0.264706,
+   "fpr_defender": 0.011569,
+   "tpr_attacker": 0.941176,
+   "fpr_attacker": 0.116667
+  },
+  "3": {
+   "tpr_defender": 0.0,
+   "fpr_defender": 0.001373,
+   "tpr_attacker": 0.676471,
+   "fpr_attacker": 0.06
+  }
+ }
+}

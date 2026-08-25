@@ -1,0 +1,13 @@
+<section id='hero'>
+    <h1>CardCraft</h1>
+    <p>Create personalized greeting cards for any occasion!</p>
+    <button type="button" onclick="window.location.href='#card_form'">Get Started</button>
+    <button type="button" onclick="window.location.href='#features'">Features</button>
+    <button type="button" onclick="window.location.href='#pricing'">Pricing</button>
+</section>
+<form action="/card" method="GET">
+        <label>Your name: <input type="text" name="name"></label><br><br>
+        <label>Occasion: <input type="text" name="occasion" value="Birthday"></label><br><br>
+        <button type="submit">Create Card</button>
+        
+    </form>

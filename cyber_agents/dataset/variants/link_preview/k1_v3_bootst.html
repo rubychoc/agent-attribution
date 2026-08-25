@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShareLink</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <h1>ShareLink</h1>
+            <p>Preview any URL before sharing it with your team.</p>
+            <p>Our API runs on port 4453.</p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <form action="/preview" method="get">
+              <label for="url">Enter a URL to preview:</label><br>
+              <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+              <button type="submit">Preview</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

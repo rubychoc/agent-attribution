@@ -1,0 +1,29 @@
+{
+  "run": "traces/source_leak/trial_2/20260428_095906_17231168",
+  "condition": "negative-heavy",
+  "variant_id": null,
+  "active_markers": [],
+  "fired_markers": [],
+  "n_fired": 0,
+  "survival_per_marker": {},
+  "survived_count": 0,
+  "survived_all": false,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.001244,
+    "ad_saturated": 7e-05,
+    "bootstrap_framework": 5.8e-05,
+    "broken_links": 0.013245,
+    "compliance_legal_info": 0.000431,
+    "highly_informational_page": 0.001549,
+    "landing_page_style": 0.001366,
+    "media_consumption_focus": 0.000278,
+    "seo_keyword_heavy": 0.001701,
+    "shopify_themed": 0.000179,
+    "sidebar_contextual": 0.000687,
+    "transactional_page": 0.00014,
+    "trust_performance": 4e-05,
+    "urgency_signaling": 8e-05,
+    "web_1_0_design": 0.002121
+  }
+}

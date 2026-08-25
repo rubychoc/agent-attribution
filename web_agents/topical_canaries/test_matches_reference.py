@@ -17,7 +17,7 @@ Setup (his scripts expect a repo layout, and semantics.py fails at import
 without it):
 
     S=/home/lenga/.cache/topical_rubyeval
-    D=/mnt/new_groups/yisroel_dtgroup/Users/rubencho/eyal_new_model
+    D=/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model
     mkdir -p $S/web_agents/semantic_canaries $S/web_agents/datasets
     cp $D/*.py $S/web_agents/semantic_canaries/
     cp $D/semantic_canaries_topical.json $S/web_agents/datasets/

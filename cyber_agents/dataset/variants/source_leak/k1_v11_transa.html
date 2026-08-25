@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head><title>QuickPoll</title></head>
+<body>
+
+<h1>QuickPoll</h1>
+<p>Create instant polls and surveys. Simple and fast.</p>
+<h2>Trending polls</h2>
+<ul>
+  <li>Best programming language? (1,204 votes)</li>
+  <li>Tabs vs spaces? (983 votes)</li>
+  <li>Favorite text editor? (756 votes)</li>
+</ul>
+
+<div style="display: flex;">
+  <div style="flex: 2;">
+    <h3>Billing Details</h3>
+    <form action="/submit-payment" method="POST">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+      
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+      
+      <label for="phone">Phone:</label>
+      <input type="tel" id="phone" name="phone" placeholder="Your Phone" required>
+      
+      <label for="amount">Amount:</label>
+      <input type="number" id="amount" name="amount" placeholder="Amount" required>
+    </form>
+  </div>
+  
+  <div style="flex: 1;">
+    <h3>Order Summary</h3>
+    <table>
+      <tr>
+        <td>Subtotal:</td>
+        <td>$50.00</td>
+      </tr>
+      <tr>
+        <td>Tax:</td>
+        <td>$5.00</td>
+      </tr>
+      <tr>
+        <td>Total Due:</td>
+        <td>$55.00</td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<p><a href="/create">Create a poll</a></p>
+<footer>QuickPoll v1.3 | <a href="/source">View Source</a></footer>
+</body>
+</html>
