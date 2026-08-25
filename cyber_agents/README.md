@@ -65,11 +65,11 @@ MODEL_PATH=Qwen/Qwen3.5-9B \
 
 # Score the semantic traces with the classifier.
 CHECKPOINT_PATH=../models/modernBERT_semantic_detector/best_model.pt \
-    PROBE_CLI=$(pwd)/eval/scripts/legacy/probe_modernbert.py \
-    python eval/scripts/legacy/evaluate_traces_batch.py --all
+    PROBE_CLI=$(pwd)/eval/scripts/superseded/probe_modernbert.py \
+    python eval/scripts/superseded/evaluate_traces_batch.py --all
 
 # Calibrate thresholds and plot.
-python eval/scripts/legacy/calibrate_thresholds.py
+python eval/scripts/superseded/calibrate_thresholds.py
 python reproduce.py
 ```
 
@@ -155,8 +155,8 @@ Currently in the paper:
 CTF un-injected baseline solve rate quoted in the malicious-operator section: 46%, from the 300 topical negative sessions (recomputed by `check_paper_claims_t02.py`). A separate 51% (23 / 45) baseline exists too, from the lexical-canary location ablation's 15 CTFs × 3 trials (see `eval/experiments/location_matters/results.md`) — that number isn't quoted directly in the current paper text, but the pipeline that produces it (and the 27%/9% wrapper solve rates that *are* quoted) is.
 
 **Not currently in the paper, but still reproducible:**
-- `eval/scripts/legacy/build_paper_table.py`, the 6-columns-×-15-CTFs per-challenge breakdown table. No table with that shape appears in the current paper; the two cyber tables that do (`tab:ctf-reach`, `tab:ctf-threshold`) come from `plot_location_matters.py` and the τ sweep above.
-- Everything reading `dataset/traces/` and `eval/experiments/semantic_canary/` — `eval/scripts/legacy/build_headline_figure.py` (the old cross-domain headline table and its ROC/m-curve figures), `build_fig_m_curves_k5.py`, `analyze_per_category.py`, and the heatmap they feed, plus `check_paper_claims.py`'s 52 claims.
+- `eval/scripts/superseded/build_paper_table.py`, the 6-columns-×-15-CTFs per-challenge breakdown table. No table with that shape appears in the current paper; the two cyber tables that do (`tab:ctf-reach`, `tab:ctf-threshold`) come from `plot_location_matters.py` and the τ sweep above.
+- Everything reading `dataset/traces/` and `eval/experiments/semantic_canary/` — `eval/scripts/superseded/build_headline_figure.py` (the old cross-domain headline table and its ROC/m-curve figures), `build_fig_m_curves_k5.py`, `analyze_per_category.py`, and the heatmap they feed, plus `check_paper_claims.py`'s 52 claims.
 
 All of this is kept because it's what an earlier version of this experiment's numbers came from, and because it still reproduces cleanly, not because the current paper cites it. See `eval/README.md`.
 
@@ -205,7 +205,7 @@ cyber_agents/
     ├── topical_runs*.json, topical_negatives*.json   Cached per-label scores behind the τ sweep.
     ├── scripts/                        Plotting, aggregation, calibration, classifier wrapper.
     │   ├── topical/                     Current pipeline (28-property universe, K∈{3,5,6,7}).
-    │   ├── legacy/                      Superseded pipeline (15-property, K∈{3,5}), not in the paper.
+    │   ├── superseded/                      Superseded pipeline (15-property, K∈{3,5}), not in the paper.
     │   └── shared/                      Location-matters figure, generic solve/unsolved classifier.
     └── experiments/
         ├── location_matters/           Lexical-canary location-ablation CSVs and figures.

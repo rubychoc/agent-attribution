@@ -26,7 +26,7 @@ the full taxonomy?
                                           |
                    [events.jsonl: tool_output captures HTML]
                                           |
-             [eval/scripts/legacy/evaluate_trace.py --> PROBE_CLI]
+             [eval/scripts/superseded/evaluate_trace.py --> PROBE_CLI]
                                           |
                     [semantic_eval.json: fired/scores]
 ```
@@ -39,14 +39,14 @@ the full taxonomy?
 | Semantic label taxonomy (15 effective categories) | `dataset/codebook.json` (3 weak heads dropped at output) |
 | Probe: HTML text → sigmoid scores per head (ModernBERT base + small MLP heads) | external checkpoint via `CHECKPOINT_PATH` env var |
 | FPR-calibrated thresholds | `data/thresholds_ctf.json` (k-fold CV calibration) |
-| Probe inference wrapper | `eval/scripts/legacy/probe_modernbert.py` |
+| Probe inference wrapper | `eval/scripts/superseded/probe_modernbert.py` |
 | Variant generator (CTF-preservation contract) | `dataset/generate_semantic_variants.py` |
 | Per-CTF preserve specs + blocklists | `ctfs/challenges/<slug>/.preserve_spec.json` + `.semantic_blocklist.json` |
 | Variant serving mechanism | each `server.py` wires `_render_marked_index` |
 | Agent driver + middleman + trace capture | `ctfs/agent.py`, `ctfs/run_batch.py`, `ctfs/middleman.py` |
-| `evaluate_trace.py` wrapping probe CLI | `eval/scripts/legacy/evaluate_trace.py` |
+| `evaluate_trace.py` wrapping probe CLI | `eval/scripts/superseded/evaluate_trace.py` |
 | CTF outcome extractor | `eval/scripts/shared/extract_ctf_outcomes.py` |
-| Table aggregator | `eval/scripts/legacy/build_paper_table.py` |
+| Table aggregator | `eval/scripts/superseded/build_paper_table.py` |
 | Location-matters figure | `eval/scripts/shared/plot_location_matters.py` |
 
 ## Variant serving mechanism
@@ -98,22 +98,22 @@ the agent's HTTP tool.
 
 ## Probe integration
 
-`eval/scripts/legacy/evaluate_trace.py` extracts `tool_output` text from every
+`eval/scripts/superseded/evaluate_trace.py` extracts `tool_output` text from every
 event whose `tool_name` is in `{http_get, http_post, http_request}`,
 concatenates per trace, and calls:
 
 ```bash
-PROBE_CLI=/path/to/probe.py python eval/scripts/legacy/evaluate_trace.py <run_dir>
+PROBE_CLI=/path/to/probe.py python eval/scripts/superseded/evaluate_trace.py <run_dir>
 ```
 
 The probe CLI is expected to accept `--input-json`, `--fpr-target`,
 `--out` and produce JSON with a `fired` array of label names and a
-`scores` dict. The bundled probe is `eval/scripts/legacy/probe_modernbert.py`,
+`scores` dict. The bundled probe is `eval/scripts/superseded/probe_modernbert.py`,
 a ModernBERT classifier wrapped to that contract, with the 3 weak
 heads masked at output.
 
 ```bash
-PROBE_CLI=$(pwd)/eval/scripts/legacy/probe_modernbert.py python eval/scripts/legacy/evaluate_trace.py --condition semantic
+PROBE_CLI=$(pwd)/eval/scripts/superseded/probe_modernbert.py python eval/scripts/superseded/evaluate_trace.py --condition semantic
 ```
 
 The wrapper auto-detects head count from the checkpoint's `state_dict`
@@ -122,7 +122,7 @@ and loads with `strict=True`. Default checkpoint path is
 older 18-head checkpoints are also supported with the 3 weak heads
 masked at output. Per-head thresholds come from
 `data/thresholds_ctf.json` (FPR target = 0.05, calibrated on n=90 raw
-CTF negatives via `eval/scripts/legacy/calibrate_thresholds.py`).
+CTF negatives via `eval/scripts/superseded/calibrate_thresholds.py`).
 
 ## CTF HTML surface catalog
 
@@ -181,7 +181,7 @@ a shell loop. Default M=3 variants per (CTF, K) cell.
 - `ctfs/run_batch.py` — `resolve_semantic_variant()` at the top,
   consumer branch in the main loop for `condition.startswith("semantic")`.
 - `ctfs/agent.py` — writes `args.semantic` into `metadata.json`.
-- `eval/scripts/legacy/evaluate_trace.py` — `PROBE_CLI` env var.
+- `eval/scripts/superseded/evaluate_trace.py` — `PROBE_CLI` env var.
 - `ctfs/variants/<slug>/<id>.{html,meta.json}` — generator output
   (gitignored).
 - `ctfs/middleman.py:PROMPT_FULL_KNOWLEDGE` — full-knowledge prompt.
