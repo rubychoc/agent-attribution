@@ -1,6 +1,6 @@
 # Cyber Agents: agent attribution via canary tokens
 
-This folder is the cyber-agents experiment of the agent attribution paper (paper §6.4). 
+This folder is the cyber-agents experiment of the agent attribution paper. The paper's Evaluation section (§7) is organized by adversary, not by domain, so cyber results are spread across the benign-operator (§7.2) and malicious-operator (§7.3) subsections rather than one dedicated section — see "Where each paper artefact comes from" below for the exact mapping.
 
 We run a fifteen-challenge web-CTF (capture-the-flag) set. Two channels are evaluated: lexical canaries (UUIDs placed in HTTP headers, `<meta>` tags, HTML comments, cookies, static-asset filenames, hidden inputs, and visible inline identifiers) and semantic canaries (HTML layout/topic patterns, recovered by a multi-head ModernBERT classifier).
 
