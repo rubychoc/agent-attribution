@@ -19,7 +19,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent.parent
 TRACES = ROOT / "dataset" / "traces"
 SEM = ROOT / "eval" / "experiments" / "semantic_canary" / "data"
 LOC = ROOT / "eval" / "experiments" / "location_matters" / "data"

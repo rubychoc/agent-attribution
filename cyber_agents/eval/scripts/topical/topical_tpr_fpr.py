@@ -61,7 +61,7 @@ def main():
     args = ap.parse_args()
 
     import sys
-    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "web_agents" / "topical_canaries"))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "web_agents" / "topical_canaries"))
     import labels as L
 
     runs = [r for r in json.loads(args.runs.read_text()) if r["variant_status"] == "ready"]

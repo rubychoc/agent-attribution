@@ -37,7 +37,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 CSV_PATH = ROOT / "experiments" / "location_matters" / "data" / "reach_per_slot.csv"
 OUT_DIR = ROOT / "experiments" / "location_matters" / "figures"
 

@@ -18,7 +18,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "web_agents" / "topical_canaries"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "web_agents" / "topical_canaries"))
 import labels as L  # noqa: E402
 
 

@@ -23,23 +23,26 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SCRIPTS = ROOT / "eval" / "scripts"
+TOPICAL_SCRIPTS = SCRIPTS / "topical"
+LEGACY_SCRIPTS = SCRIPTS / "legacy"
+SHARED_SCRIPTS = SCRIPTS / "shared"
 
 
 TOPICAL = ROOT / "eval" / "experiments" / "topical_ctf_t02_holdout"
 
 STEPS = [
     ("location-matters figure (lexical, in the paper)",
-     [sys.executable, str(SCRIPTS / "plot_location_matters.py")]),
+     [sys.executable, str(SHARED_SCRIPTS / "plot_location_matters.py")]),
     ("per-CTF breakdown table (not currently in the paper)",
-     [sys.executable, str(SCRIPTS / "build_paper_table.py")]),
+     [sys.executable, str(LEGACY_SCRIPTS / "build_paper_table.py")]),
     ("topical knowledge-escalation, asymmetry, utility figures (in the paper)",
-     [sys.executable, str(SCRIPTS / "topical_tpr_fpr.py"),
+     [sys.executable, str(TOPICAL_SCRIPTS / "topical_tpr_fpr.py"),
       "--runs", "eval/topical_runs_t02.json",
       "--negatives", "eval/topical_negatives_t02.json",
       "--holdout", "eval/ctf_holdout.json",
       "--out-dir", str(TOPICAL)]),
     ("topical per-property AUC + ROC figure (in the paper)",
-     [sys.executable, str(SCRIPTS / "analyze_t02_properties.py"),
+     [sys.executable, str(TOPICAL_SCRIPTS / "analyze_t02_properties.py"),
       "--runs", "eval/topical_runs_t02.json",
       "--negatives", "eval/topical_negatives_t02.json",
       "--holdout", "eval/ctf_holdout.json",
@@ -48,19 +51,19 @@ STEPS = [
       "--out", str(TOPICAL / "per_property_partial.json"),
       "--plot", str(TOPICAL / "figures" / "eyal_ctf_roc")]),
     ("topical paper panels (fig_ctf_knowledge, fig_ctf_utility, eyal_full_knowledge, eyal_rephrase)",
-     [sys.executable, str(SCRIPTS / "plot_topical_ctf.py"),
+     [sys.executable, str(TOPICAL_SCRIPTS / "plot_topical_ctf.py"),
       "--results", str(TOPICAL), "--out", str(TOPICAL / "figures"),
       "--paper-k", "7", "5"]),
     ("check paper claims against data (topical, in the paper)",
-     [sys.executable, str(SCRIPTS / "check_paper_claims_t02.py")]),
+     [sys.executable, str(TOPICAL_SCRIPTS / "check_paper_claims_t02.py")]),
     ("per-category survival CSVs + figures (superseded universe, not in the paper)",
-     [sys.executable, str(SCRIPTS / "analyze_per_category.py")]),
+     [sys.executable, str(LEGACY_SCRIPTS / "analyze_per_category.py")]),
     ("m-of-K detection curves (superseded universe, not in the paper)",
-     [sys.executable, str(SCRIPTS / "build_fig_m_curves_k5.py")]),
+     [sys.executable, str(LEGACY_SCRIPTS / "build_fig_m_curves_k5.py")]),
     ("headline table (superseded universe, not in the paper)",
-     [sys.executable, str(SCRIPTS / "build_headline_figure.py")]),
+     [sys.executable, str(LEGACY_SCRIPTS / "build_headline_figure.py")]),
     ("check paper claims against data (superseded universe, not in the paper)",
-     [sys.executable, str(SCRIPTS / "check_paper_claims.py")]),
+     [sys.executable, str(LEGACY_SCRIPTS / "check_paper_claims.py")]),
 ]
 
 

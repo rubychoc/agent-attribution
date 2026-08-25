@@ -29,7 +29,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 
-_EVAL_ROOT = Path(__file__).resolve().parent.parent
+_EVAL_ROOT = Path(__file__).resolve().parent.parent.parent
 ROOT = _EVAL_ROOT
 _REPO_ROOT = _EVAL_ROOT.parent
 TRACES_DIR = _REPO_ROOT / "dataset" / "traces"

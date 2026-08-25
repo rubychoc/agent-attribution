@@ -60,20 +60,20 @@ detector far less to read than a crawled page.
 ## Reproducing
 
 ```bash
-python eval/scripts/topical_tpr_fpr.py \
+python eval/scripts/topical/topical_tpr_fpr.py \
     --runs eval/topical_runs_t02.json --negatives eval/topical_negatives_t02.json \
     --holdout eval/ctf_holdout.json --out-dir eval/experiments/topical_ctf_t02_holdout
 
-python eval/scripts/analyze_t02_properties.py \
+python eval/scripts/topical/analyze_t02_properties.py \
     --runs eval/topical_runs_t02.json --negatives eval/topical_negatives_t02.json \
     --holdout eval/ctf_holdout.json --thresholds eval/ctf_thresholds_t02.json \
     --adversary semantic-partial_knowledge \
     --out  eval/experiments/topical_ctf_t02_holdout/per_property_partial.json \
     --plot eval/experiments/topical_ctf_t02_holdout/figures/eyal_ctf_roc
 
-python eval/scripts/plot_topical_ctf.py \
+python eval/scripts/topical/plot_topical_ctf.py \
     --results eval/experiments/topical_ctf_t02_holdout \
     --out eval/experiments/topical_ctf_t02_holdout/figures --paper-k 7 5
 
-python eval/scripts/check_paper_claims_t02.py     # 81 claims, must print 0 disagree
+python eval/scripts/topical/check_paper_claims_t02.py     # 81 claims, must print 0 disagree
 ```

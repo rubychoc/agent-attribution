@@ -66,7 +66,7 @@ done.
 Numbers come from `../k{5,7}_semantic*.json`, produced by:
 
 ```bash
-python eval/scripts/topical_tpr_fpr.py \
+python eval/scripts/topical/topical_tpr_fpr.py \
     --runs eval/topical_runs_t02.json \
     --negatives eval/topical_negatives_t02.json \
     --holdout eval/ctf_holdout.json \
@@ -76,4 +76,4 @@ python eval/scripts/topical_tpr_fpr.py \
 Per-label operating point `τ = 0.20`, thresholds calibrated on 150 unmarked
 sessions, all rates measured on the other 150. Operating point and caveats in
 `../../topical_ctf_t02/DECISIONS.md`. Every number is re-derived from the raw
-traces by `eval/scripts/check_paper_claims_t02.py`.
+traces by `eval/scripts/topical/check_paper_claims_t02.py`.

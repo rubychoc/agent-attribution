@@ -57,7 +57,7 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import mean, pstdev
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 DEFAULT_OUT = ROOT / "experiments" / "semantic_canary" / "thresholds_ctf.json"
 DEFAULT_KFOLD_CSV = ROOT / "experiments" / "semantic_canary" / "threshold_calibration_kfold.csv"
 DEFAULT_SUMMARY_CSV = ROOT / "experiments" / "semantic_canary" / "threshold_calibration_summary.csv"

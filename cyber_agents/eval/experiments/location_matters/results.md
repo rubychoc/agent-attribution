@@ -9,7 +9,7 @@ agent's prompt. See `experiment_decisions.md` for rationale and
 All numbers in this document are aggregated by `eval/analyze.py` from
 `data/reach_per_slot.csv` (1,089 per-slot observations). Re-run
 `python eval/analyze.py --output eval/experiments/location_matters/data/reach_per_slot.csv`
-to regenerate the CSV, then `python eval/scripts/plot_location_matters.py`
+to regenerate the CSV, then `python eval/scripts/shared/plot_location_matters.py`
 to regenerate the figures.
 
 ---
@@ -65,7 +65,7 @@ tags and hidden form inputs on the landing page — that's the worst cell.
 
 Both charts are regenerated from `data/reach_per_slot.csv`. The
 comprehensive location-matters figures are produced by
-`eval/scripts/plot_location_matters.py`.
+`eval/scripts/shared/plot_location_matters.py`.
 Bar annotations are `reached / requested`, so bars with small absolute
 counts (`n=2`, `n=4`, etc.) are visually obvious and shouldn't be read as
 strong claims.
@@ -550,7 +550,7 @@ Based only on the five types with meaningful sample sizes (n ≥ 18):
 - `data/reach_per_slot.csv` — 1,089 per-slot observations. Columns:
   `condition, challenge, trial, run_id, flag_correct, slot_name,
   slot_type, slot_position, in_raw, in_input, in_output`.
-- `eval/scripts/plot_location_matters.py` — produces the headline
+- `eval/scripts/shared/plot_location_matters.py` — produces the headline
   per-carrier-type figures from the CSV.
 - `eval/analyze.py --condition <X> --group-by type|position|slot` —
   interactive slicing.
