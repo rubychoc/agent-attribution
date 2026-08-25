@@ -216,6 +216,21 @@ def main():
           f"condition={condition}, middleman={middleman_variant}, "
           f"port_offset={port_offset}", flush=True)
 
+    # A local model_path may sit on a network mount (e.g. DT) that hasn't
+    # finished automounting on a fresh compute node yet; without this,
+    # transformers treats the unmounted path as a HuggingFace repo id and
+    # dies with a confusing validation error instead of a clear one.
+    if os.path.sep in model_path or model_path.startswith("."):
+        for attempt in range(1, 7):
+            if os.path.exists(model_path):
+                break
+            print(f"[preflight] {model_path} not visible yet (attempt {attempt}), waiting...",
+                  file=sys.stderr, flush=True)
+            time.sleep(5)
+        else:
+            print(f"[!] {model_path} not visible after retries.", file=sys.stderr)
+            sys.exit(75)
+
     print(f"[+] Loading agent model: {model_path}", flush=True)
     t0 = time.time()
     tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)
