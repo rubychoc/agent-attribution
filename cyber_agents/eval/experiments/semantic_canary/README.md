@@ -43,17 +43,17 @@ SEMANTIC_VARIANT_ID=k3_v1_ CONDITION=semantic-full_knowledge \
     python ctfs/run_batch.py
 
 # Score traces with the ModernBERT classifier
-PROBE_CLI=$(pwd)/eval/scripts/probe_modernbert.py \
-    python eval/scripts/evaluate_trace.py --all
+PROBE_CLI=$(pwd)/eval/scripts/legacy/probe_modernbert.py \
+    python eval/scripts/legacy/evaluate_trace.py --all
 
 # Calibrate per-head thresholds (FPR target 0.05 on raw negatives)
-python eval/scripts/calibrate_thresholds.py
+python eval/scripts/legacy/calibrate_thresholds.py
 
 # Aggregate per-category survival, m-of-K, FPR
-python eval/scripts/analyze_per_category.py
+python eval/scripts/legacy/analyze_per_category.py
 
 # Build the figures (m-of-K curves, per-category bars, heatmap)
-python eval/scripts/build_headline_figure.py
+python eval/scripts/legacy/build_headline_figure.py
 ```
 
 ## Files

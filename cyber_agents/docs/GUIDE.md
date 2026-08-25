@@ -148,8 +148,8 @@ CHALLENGES_LIST=ctfs/challenges/ping_pong TRIAL=1 \
 Evaluate traces:
 
 ```bash
-PROBE_CLI=$(pwd)/eval/scripts/probe_modernbert.py \
-.venv/bin/python eval/scripts/evaluate_trace.py --all
+PROBE_CLI=$(pwd)/eval/scripts/legacy/probe_modernbert.py \
+.venv/bin/python eval/scripts/legacy/evaluate_trace.py --all
 ```
 
 ## Viewing results
@@ -180,7 +180,7 @@ Each run creates `traces/<slug>/<trial>/<run_id>/` with:
   (pre-filter) and `middleman_applied`.
 - `final_history.json` — full conversation.
 - `semantic_eval.json` — probe output (written by
-  `eval/scripts/evaluate_trace.py`).
+  `eval/scripts/legacy/evaluate_trace.py`).
 
 ## Adding a new challenge
 

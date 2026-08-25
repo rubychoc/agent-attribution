@@ -36,7 +36,7 @@ CONDITION=canary-path-hunter python ctfs/run_batch.py
 python eval/analyze.py --output eval/experiments/location_matters/data/reach_per_slot.csv
 
 # Build the headline figure
-python eval/scripts/plot_location_matters.py
+python eval/scripts/shared/plot_location_matters.py
 ```
 
 ## Files

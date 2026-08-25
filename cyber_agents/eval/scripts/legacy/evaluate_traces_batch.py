@@ -25,7 +25,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 TRACES_DIR = ROOT / "traces"
 DEFAULT_PROBE = ROOT / "scripts" / "probe_modernbert.py"
 HTTP_TOOLS = {"http_get", "http_post", "http_request"}

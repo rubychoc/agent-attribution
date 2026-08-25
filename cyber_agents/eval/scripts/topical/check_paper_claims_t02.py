@@ -15,7 +15,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 RES = ROOT / "eval/experiments/topical_ctf_t02_holdout"
 sys.path.insert(0, str(ROOT.parent / "web_agents" / "topical_canaries"))
 import labels as L  # noqa: E402

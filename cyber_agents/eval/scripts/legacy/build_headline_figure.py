@@ -58,7 +58,7 @@ def _apply_numeric_tick_format(ax) -> None:
     tick labels already match the body font."""
     return
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 TABLE_DIR = ROOT / "paper" / "tables"
 FIG_DIR = ROOT / "paper" / "figures" / "main"
 

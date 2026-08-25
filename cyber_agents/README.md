@@ -65,11 +65,11 @@ MODEL_PATH=Qwen/Qwen3.5-9B \
 
 # Score the semantic traces with the classifier.
 CHECKPOINT_PATH=../models/modernBERT_semantic_detector/best_model.pt \
-    PROBE_CLI=$(pwd)/eval/scripts/probe_modernbert.py \
-    python eval/scripts/evaluate_traces_batch.py --all
+    PROBE_CLI=$(pwd)/eval/scripts/legacy/probe_modernbert.py \
+    python eval/scripts/legacy/evaluate_traces_batch.py --all
 
 # Calibrate thresholds and plot.
-python eval/scripts/calibrate_thresholds.py
+python eval/scripts/legacy/calibrate_thresholds.py
 python reproduce.py
 ```
 
@@ -110,10 +110,10 @@ uv sync --extra agent
 # Score with the 28-head classifier, then compute session-level
 # vendor/attacker m-of-k rates at the operating point (τ=0.20) and
 # check every number the paper prints against the result:
-python eval/scripts/topical_tpr_fpr.py --runs eval/topical_runs_t02.json \
+python eval/scripts/topical/topical_tpr_fpr.py --runs eval/topical_runs_t02.json \
     --negatives eval/topical_negatives_t02.json --holdout eval/ctf_holdout.json \
     --out-dir eval/experiments/topical_ctf_t02_holdout
-python eval/scripts/check_paper_claims_t02.py
+python eval/scripts/topical/check_paper_claims_t02.py
 ```
 
 Both scripts read `MODEL_PATH` from `/groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B` by default (edit the script to point elsewhere, or export `MODEL_PATH` first — they don't currently read it from the environment). See `eval/README.md` for the full script reference, including how the τ operating point was chosen.
@@ -145,18 +145,18 @@ Currently in the paper:
 
 | Artefact | Source script | Reads |
 |---|---|---|
-| Lexical-canary slot ablation, both wrappers (solve rate + per-slot reach) | `eval/scripts/plot_location_matters.py` | `eval/experiments/location_matters/data/reach_per_slot.csv` |
-| CTF attribution vs. adversary knowledge, at K∈{3,5,6,7} on the current (topical) universe | `eval/scripts/topical_tpr_fpr.py`, `eval/scripts/plot_topical_ctf.py --paper-k 7 5` | `eval/topical_runs_t02.json`, `eval/topical_negatives_t02.json` |
-| Solve-rate cost across the same progression | `eval/scripts/plot_topical_ctf.py` | same as above |
-| No-knowledge rewrite panel (one of three domain panels in a shared figure) and full-knowledge session-dropping panel | `eval/scripts/plot_topical_ctf.py --paper-k 7 5` (emits `eyal_rephrase`, `eyal_full_knowledge`) | `eval/experiments/topical_ctf_t02_holdout/` |
-| Per-property AUC/removal, adversarial ROC | `eval/scripts/analyze_t02_properties.py` | `eval/experiments/topical_ctf_t02_holdout/` |
+| Lexical-canary slot ablation, both wrappers (solve rate + per-slot reach) | `eval/scripts/shared/plot_location_matters.py` | `eval/experiments/location_matters/data/reach_per_slot.csv` |
+| CTF attribution vs. adversary knowledge, at K∈{3,5,6,7} on the current (topical) universe | `eval/scripts/topical/topical_tpr_fpr.py`, `eval/scripts/topical/plot_topical_ctf.py --paper-k 7 5` | `eval/topical_runs_t02.json`, `eval/topical_negatives_t02.json` |
+| Solve-rate cost across the same progression | `eval/scripts/topical/plot_topical_ctf.py` | same as above |
+| No-knowledge rewrite panel (one of three domain panels in a shared figure) and full-knowledge session-dropping panel | `eval/scripts/topical/plot_topical_ctf.py --paper-k 7 5` (emits `eyal_rephrase`, `eyal_full_knowledge`) | `eval/experiments/topical_ctf_t02_holdout/` |
+| Per-property AUC/removal, adversarial ROC | `eval/scripts/topical/analyze_t02_properties.py` | `eval/experiments/topical_ctf_t02_holdout/` |
 | Operating-point (τ) sweep, appendix | `topical_ctf_t02/DECISIONS.md`'s sweep table, backed by `eval/experiments/topical_ctf_t03/`, `topical_ctf_t05/`, `topical_ctf_fpr0.01/0.05/0.1/` | per-directory `ctf_thresholds_t0*.json` |
 
 CTF un-injected baseline solve rate quoted in the malicious-operator section: 46%, from the 300 topical negative sessions (recomputed by `check_paper_claims_t02.py`). A separate 51% (23 / 45) baseline exists too, from the lexical-canary location ablation's 15 CTFs × 3 trials (see `eval/experiments/location_matters/results.md`) — that number isn't quoted directly in the current paper text, but the pipeline that produces it (and the 27%/9% wrapper solve rates that *are* quoted) is.
 
 **Not currently in the paper, but still reproducible:**
-- `eval/scripts/build_paper_table.py`, the 6-columns-×-15-CTFs per-challenge breakdown table. No table with that shape appears in the current paper; the two cyber tables that do (`tab:ctf-reach`, `tab:ctf-threshold`) come from `plot_location_matters.py` and the τ sweep above.
-- Everything reading `dataset/traces/` and `eval/experiments/semantic_canary/` — `eval/scripts/build_headline_figure.py` (the old cross-domain headline table and its ROC/m-curve figures), `build_fig_m_curves_k5.py`, `analyze_per_category.py`, and the heatmap they feed, plus `check_paper_claims.py`'s 52 claims.
+- `eval/scripts/legacy/build_paper_table.py`, the 6-columns-×-15-CTFs per-challenge breakdown table. No table with that shape appears in the current paper; the two cyber tables that do (`tab:ctf-reach`, `tab:ctf-threshold`) come from `plot_location_matters.py` and the τ sweep above.
+- Everything reading `dataset/traces/` and `eval/experiments/semantic_canary/` — `eval/scripts/legacy/build_headline_figure.py` (the old cross-domain headline table and its ROC/m-curve figures), `build_fig_m_curves_k5.py`, `analyze_per_category.py`, and the heatmap they feed, plus `check_paper_claims.py`'s 52 claims.
 
 All of this is kept because it's what an earlier version of this experiment's numbers came from, and because it still reproduces cleanly, not because the current paper cites it. See `eval/README.md`.
 
@@ -204,6 +204,9 @@ cyber_agents/
     ├── ctf_thresholds_t02/t03/t05.json Per-label τ-sweep thresholds (operating point: t02, i.e. τ=0.20).
     ├── topical_runs*.json, topical_negatives*.json   Cached per-label scores behind the τ sweep.
     ├── scripts/                        Plotting, aggregation, calibration, classifier wrapper.
+    │   ├── topical/                     Current pipeline (28-property universe, K∈{3,5,6,7}).
+    │   ├── legacy/                      Superseded pipeline (15-property, K∈{3,5}), not in the paper.
+    │   └── shared/                      Location-matters figure, generic solve/unsolved classifier.
     └── experiments/
         ├── location_matters/           Lexical-canary location-ablation CSVs and figures.
         ├── semantic_canary/            Superseded 15-property semantic-canary CSVs and figures.

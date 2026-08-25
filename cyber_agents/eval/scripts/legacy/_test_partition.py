@@ -19,7 +19,7 @@ Usage:
 import json
 from pathlib import Path
 
-_EVAL_ROOT = Path(__file__).resolve().parent.parent
+_EVAL_ROOT = Path(__file__).resolve().parent.parent.parent
 _ROOT = _EVAL_ROOT.parent
 _PARTITION_PATH = _EVAL_ROOT / "experiments" / "semantic_canary" / "data" / "test_partition.json"
 
