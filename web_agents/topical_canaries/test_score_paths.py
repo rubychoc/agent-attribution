@@ -55,7 +55,7 @@ def report(name, a, b, thr, tolerance):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--input", type=Path,
-                    default=Path("/mnt/new_groups/yisroel_dtgroup/Users/rubencho"
+                    default=Path("/groups/yisroel_dtgroup/Users/rubencho"
                                  "/html_expanded_dataset/corpus/chunk_000000.jsonl"))
     ap.add_argument("--limit", type=int, default=24)
     ap.add_argument("--tolerance", type=float, default=2e-3)

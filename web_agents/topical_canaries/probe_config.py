@@ -93,7 +93,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--input", type=Path,
-                    default=Path("/mnt/new_groups/yisroel_dtgroup/Users/rubencho"
+                    default=Path("/groups/yisroel_dtgroup/Users/rubencho"
                                  "/eyal_new_model/3_semantics.json"))
     ap.add_argument("--limit", type=int, default=250)
     ap.add_argument("--fpr-target", type=float, default=0.01)

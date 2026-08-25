@@ -13,7 +13,7 @@ SLUGS="${2:?comma-separated slugs}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY=/home/lenga/ruby_proj/.venv/bin/python
 
-export MODEL_PATH=/mnt/new_groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B
+export MODEL_PATH=/groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B
 export VARIANTS_DIR="$HERE/ctfs/variants"      # generator writes here; run_batch
                                                # otherwise defaults to the stale
                                                # dataset/variants from the old run
