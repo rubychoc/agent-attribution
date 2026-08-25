@@ -1,0 +1,33 @@
+{
+  "run": "traces/treasure_catalog/trial_2/20260429_094253_17261153",
+  "condition": "semantic-heavy",
+  "variant_id": "k1_v10_shopif",
+  "active_markers": [
+    "shopify_themed"
+  ],
+  "fired_markers": [],
+  "n_fired": 0,
+  "survival_per_marker": {
+    "shopify_themed": false
+  },
+  "survived_count": 0,
+  "survived_all": false,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.00038,
+    "ad_saturated": 9e-05,
+    "bootstrap_framework": 0.000881,
+    "broken_links": 0.003937,
+    "compliance_legal_info": 0.000169,
+    "highly_informational_page": 0.001755,
+    "landing_page_style": 0.000687,
+    "media_consumption_focus": 0.000246,
+    "seo_keyword_heavy": 0.001244,
+    "shopify_themed": 0.000345,
+    "sidebar_contextual": 0.000158,
+    "transactional_page": 0.005737,
+    "trust_performance": 4.3e-05,
+    "urgency_signaling": 1.7e-05,
+    "web_1_0_design": 0.000404
+  }
+}

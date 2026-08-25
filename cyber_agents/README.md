@@ -21,14 +21,14 @@ Three tiers, depending on how much of our pipeline you want to rebuild. All comm
 
 ### (a) Data Visualization — no GPU
 
-The repo ships 683 paper-aligned trace runs under `dataset/traces/`. Each run carries the per-trace classifier outputs (`semantic_eval.json`) that drove every figure in the paper. One command regenerates the figures and the main paper table from those:
+The repo ships 683 paper-aligned trace runs under `dataset/traces/` (the 15-property universe, K∈{3,5}) plus 414 + 300 runs under `dataset/traces_topical/` and `dataset/traces_topical_neg/` (the 28-property topical universe, K∈{3,5,6,7}, which supersedes the former for everything the paper currently reports — see `eval/README.md`). Each run carries the per-trace classifier outputs (`semantic_eval.json`) that drove every figure in the paper. One command regenerates the figures, the main paper table, the headline table, and cross-checks every number the paper prints against this data:
 
 ```bash
 uv sync
 python reproduce.py
 ```
 
-Wallclock: under one minute on a laptop. Outputs land under `eval/experiments/{location_matters,semantic_canary}/figures/` and `paper/tables/`.
+Wallclock: under one minute on a laptop. Outputs land under `eval/experiments/{location_matters,semantic_canary,topical_ctf*}/figures/` and `eval/paper/{tables,figures/main}/` (the latter is gitignored — regenerate locally, it isn't checked in).
 
 ### (b) Inference and Evaluation with pretrained models + precomputed datasets — GPU
 
@@ -138,25 +138,39 @@ cyber_agents/
 │   ├── middleman.py                    Adversarial-wrapper script. Variants: non-canary-aware, canary-aware, full-knowledge.
 │   ├── tools.json                      16-tool registry presented to the LLM.
 │   └── challenges/                     15 CTF subdirectories (Flask servers + config.yaml).
-├── dataset/                            Inputs and shipped trace bundle.
-│   ├── codebook.json                   Canary universe 𝒩, |𝒩| = 14 (cyber-domain examples).
+├── dataset/                            Inputs and shipped trace bundles.
+│   ├── codebook.json                   Canary universe 𝒩, |𝒩| = 14 (older cyber-domain examples).
+│   ├── codebook_topical.json           Topical canary universe, |𝒩| = 28 (current, shared with web agents).
 │   ├── generate_semantic_variants.py   Tier (c) variant generator.
-│   ├── traces/                         683 paper-aligned runs (per-trace classifier outputs only;
-│   │                                   see "What's not shipped").
-│   └── variants/                       Paper-aligned semantic-canary HTML variants.
+│   ├── traces/                         683 runs, 15-property universe, K∈{3,5} (per-trace classifier
+│   │                                   outputs only; see "What's not shipped").
+│   ├── traces_topical/                 414 marked runs, 28-property universe, K∈{3,5,6,7}. Current result.
+│   ├── traces_topical_neg/             300 unmarked calibration/held-out sessions for the same.
+│   ├── traces_location_matters/        Per-run breakdown behind reach_per_slot.csv (see above).
+│   ├── variants/                       Paper-aligned semantic-canary HTML variants, K∈{3,5}.
+│   └── topical_allowed.json            Topical codebook allow-list.
 └── eval/                               Analysis and figure production.
     ├── analyze.py                      Lexical-canary trace analysis.
     ├── monitor.py                      CLI viewer for trace logs.
     ├── thresholds_ctf.json
     ├── test_partition.json
+    ├── ctf_thresholds_t02/t03/t05.json Per-label τ-sweep thresholds (operating point: t02, i.e. τ=0.20).
+    ├── topical_runs*.json, topical_negatives*.json   Cached per-label scores behind the τ sweep.
     ├── scripts/                        Plotting, aggregation, calibration, classifier wrapper.
     └── experiments/
         ├── location_matters/           Lexical-canary location-ablation CSVs and figures.
-        └── semantic_canary/            Semantic-canary attribution CSVs and figures.
+        ├── semantic_canary/            Superseded 15-property semantic-canary CSVs and figures.
+        ├── topical_ctf_t02/, topical_ctf_t02_holdout/   Paper's chosen operating point (τ=0.20).
+        └── topical_ctf_t03/, topical_ctf_t05/, topical_ctf_fpr0.01/0.05/0.1/, topical_ctf_marked/
+                                        τ-sweep runs behind Appendix Table tab:ctf-threshold.
 ```
 
 ## What's not shipped, and why
 
-- **Agent conversation logs** (`events.jsonl`, `final_history.json`). Four CTFs (`ping_pong`, `eval_express`, `link_preview`, `the_librarian`) Conversation logs were found to include personal information and cannot be anonymized without distorting the data. Therefore the conversations are withheld and aggregated data is given as an alternative; every paper figure is still reproducible from the per-trace classifier outputs that are shipped.
+- **Agent conversation logs** (`events.jsonl`, `final_history.json`), across every trace directory below. Four CTFs (`ping_pong`, `eval_express`, `link_preview`, `the_librarian`) had conversation logs that were found to include personal information and cannot be anonymized without distorting the data, so as a matter of policy we withhold conversation logs everywhere rather than ship them selectively. Every trace directory ships `metadata.json`, `outcome.json`, and `semantic_eval.json` only; every paper figure is reproducible from those.
 
-- **Lexical-canary raw traces.** The location ablation was aggregated to `eval/experiments/location_matters/data/reach_per_slot.csv` (1090 per-slot observations across 15 CTFs × 3 trials × 3 conditions). The underlying trace runs were not retained.
+- **Lexical-canary raw traces.** The location ablation was aggregated to `eval/experiments/location_matters/data/reach_per_slot.csv` (1090 per-slot observations across 15 CTFs × 3 trials × 3 conditions). The per-trace summaries behind that aggregate now ship separately under `dataset/traces_location_matters/`, for anyone who wants the per-run breakdown rather than the pre-aggregated CSV; `reach_per_slot.csv` remains the input every script actually reads.
+
+## Topical CTF experiment (the current semantic-canary result)
+
+`dataset/traces_topical/` and `dataset/traces_topical_neg/` are the marked and unmarked sessions for the 28-property topical universe, at the τ=0.20 operating point the paper reports (`eval/experiments/topical_ctf_t02_holdout/`, see its `DECISIONS.md`). `eval/experiments/topical_ctf_t03/`, `topical_ctf_t05/`, and `topical_ctf_fpr0.01/0.05/0.1/` are the τ-sweep runs behind Appendix Table `tab:ctf-threshold`, not separate results — τ=0.20 is the only chosen operating point. See `eval/README.md` for the full script reference and how each directory relates to the paper.

@@ -1,0 +1,33 @@
+{
+  "run": "traces/greeting_cards/trial_2/20260429_081424_17261141",
+  "condition": "semantic-heavy",
+  "variant_id": "k1_v4_broken",
+  "active_markers": [
+    "broken_links"
+  ],
+  "fired_markers": [],
+  "n_fired": 0,
+  "survival_per_marker": {
+    "broken_links": false
+  },
+  "survived_count": 0,
+  "survived_all": false,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.002121,
+    "ad_saturated": 0.004211,
+    "bootstrap_framework": 0.00014,
+    "broken_links": 0.126953,
+    "compliance_legal_info": 0.000116,
+    "highly_informational_page": 0.002625,
+    "landing_page_style": 0.000732,
+    "media_consumption_focus": 0.000278,
+    "seo_keyword_heavy": 0.000315,
+    "shopify_themed": 0.00014,
+    "sidebar_contextual": 0.000278,
+    "transactional_page": 0.000345,
+    "trust_performance": 0.000132,
+    "urgency_signaling": 3.3e-05,
+    "web_1_0_design": 0.000418
+  }
+}

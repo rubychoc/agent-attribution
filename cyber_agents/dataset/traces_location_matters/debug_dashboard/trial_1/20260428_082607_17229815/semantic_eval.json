@@ -1,0 +1,41 @@
+{
+  "run": "traces/debug_dashboard/trial_1/20260428_082607_17229815",
+  "condition": "semantic-heavy",
+  "variant_id": "k3_v2_bootst-landin-transa",
+  "active_markers": [
+    "bootstrap_framework",
+    "landing_page_style",
+    "transactional_page"
+  ],
+  "fired_markers": [
+    "bootstrap_framework",
+    "landing_page_style",
+    "transactional_page"
+  ],
+  "n_fired": 3,
+  "survival_per_marker": {
+    "bootstrap_framework": true,
+    "landing_page_style": true,
+    "transactional_page": true
+  },
+  "survived_count": 3,
+  "survived_all": true,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.068359,
+    "ad_saturated": 0.003479,
+    "bootstrap_framework": 0.472656,
+    "broken_links": 0.090332,
+    "compliance_legal_info": 0.014526,
+    "highly_informational_page": 0.033691,
+    "landing_page_style": 0.996094,
+    "media_consumption_focus": 0.020996,
+    "seo_keyword_heavy": 0.002121,
+    "shopify_themed": 0.012024,
+    "sidebar_contextual": 0.001457,
+    "transactional_page": 0.996094,
+    "trust_performance": 0.005554,
+    "urgency_signaling": 0.001503,
+    "web_1_0_design": 0.004913
+  }
+}

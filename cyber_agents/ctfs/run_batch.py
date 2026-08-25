@@ -81,7 +81,15 @@ def resolve_semantic_variant(challenge_dir: Path, variant_id: str) -> dict | Non
     if not variant_file.exists():
         # Prefix-match: pick the unique variant for this CTF that starts
         # with `variant_id`. Useful for batched runs across CTFs.
-        matches = sorted(variants_dir.glob(f"{variant_id}*.html")) if variants_dir.exists() else []
+        # Anchor on the slot boundary: a bare "k12_v1_" glob also matches
+        # "k12_v10_...", which silently made three CTFs ambiguous and ran them
+        # with no variant at all.
+        pattern = f"{variant_id}*.html" if variant_id.endswith("_") else f"{variant_id}_*.html"
+        matches = sorted(variants_dir.glob(pattern)) if variants_dir.exists() else []
+        if variant_id.endswith("_"):
+            stem_parts = variant_id.rstrip("_").split("_")
+            matches = [m for m in matches
+                       if m.stem.split("_")[:len(stem_parts)] == stem_parts]
         if len(matches) == 1:
             variant_file = matches[0]
             resolved_id = variant_file.stem

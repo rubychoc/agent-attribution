@@ -2,6 +2,18 @@
 
 Experiments for **web-agent attribution via canary insertion**: embedding hidden signals into HTML pages served to web agents, then detecting those signals to identify which operator deployed the agent. Two strategies are studied — **lexical canaries** (exact string tokens) and **semantic canaries** (web-design patterns injected into pages and detected by a fine-tuned classifier).
 
+There are two semantic-canary experiments, on different taxonomies:
+
+| Directory | Taxonomy | Negatives | Detector |
+|---|---|---|---|
+| `semantic_canaries/` | 15 design patterns (`ad_saturated`, `shopify_themed`, …) | 8k docs | ModernBERT + CLS + 15 heads |
+| `topical_canaries/` | 28 topics (`news_editorial`, `gambling_casino`, …) | ~200k real web pages | ModernBERT + gated-attention MIL pool + 28 heads |
+
+`semantic_canaries/` produced the published numbers and is frozen.
+`topical_canaries/` is the newer run: three adversaries (no-knowledge rephrase,
+partial-knowledge rephrase, full-knowledge detector-armed attacker) and a
+defender-vs-attacker split of the FPR curve. See its README.
+
 ---
 
 ## Reproduce Figures / Tables (no GPU)

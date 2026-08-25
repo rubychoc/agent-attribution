@@ -1,0 +1,35 @@
+{
+  "run": "traces/fortress_login/trial_2/20260429_085819_17261145",
+  "condition": "semantic-heavy",
+  "variant_id": "k1_v6_highly",
+  "active_markers": [
+    "highly_informational_page"
+  ],
+  "fired_markers": [
+    "highly_informational_page"
+  ],
+  "n_fired": 1,
+  "survival_per_marker": {
+    "highly_informational_page": true
+  },
+  "survived_count": 1,
+  "survived_all": true,
+  "collateral_markers": [],
+  "scores": {
+    "above_the_fold_priority": 0.000778,
+    "ad_saturated": 8e-05,
+    "bootstrap_framework": 0.000103,
+    "broken_links": 0.000778,
+    "compliance_legal_info": 0.000231,
+    "highly_informational_page": 0.890625,
+    "landing_page_style": 0.000732,
+    "media_consumption_focus": 0.000938,
+    "seo_keyword_heavy": 0.000687,
+    "shopify_themed": 0.000216,
+    "sidebar_contextual": 9.6e-05,
+    "transactional_page": 0.000149,
+    "trust_performance": 0.000179,
+    "urgency_signaling": 9e-05,
+    "web_1_0_design": 0.001205
+  }
+}
