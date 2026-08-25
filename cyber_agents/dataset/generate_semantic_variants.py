@@ -37,21 +37,13 @@ from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 from openai import OpenAI
 
-# Probe imports for in-process validation. We load the ModernBERT wrapper
+# Probe imports for in-process validation. We load the topical MIL model
 # directly so each variant can be probe-checked without spawning a subprocess
 # (avoids the per-call ~10s model-load tax).
 _REPO_ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(_REPO_ROOT / "eval" / "scripts"))
 sys.path.insert(0, str(_REPO_ROOT.parent / "web_agents" / "topical_canaries"))
 import labels as _topical_labels  # noqa: E402
 import model as _topical_model  # noqa: E402
-from probe_modernbert import (  # noqa: E402
-    load_model as _probe_load_model,
-    resolve_thresholds as _probe_resolve_thresholds,
-    score_records as _probe_score_records,
-    DEFAULT_CHECKPOINT as _PROBE_CHECKPOINT,
-    DEFAULT_THRESHOLDS as _PROBE_THRESHOLDS,
-)
 import torch  # noqa: E402
 from transformers import AutoTokenizer  # noqa: E402
 
