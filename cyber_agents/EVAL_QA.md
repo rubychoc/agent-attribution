@@ -15,8 +15,12 @@ enforces a CTF-preservation contract — load-bearing regions wrapped in
 `CTF_PRESERVE_BEGIN/END` markers must come back byte-identical across
 the rewrite. Default model is set in
 `dataset/generate_semantic_variants.py:DEFAULT_MODEL`. Codebook with
-category descriptions is bundled at `dataset/codebook.json`. We did not
-use a public web-page dataset; the seed pages are the 15 CTF index
+category descriptions is bundled at `dataset/codebook_topical.json`
+for the current run (`dataset/codebook.json`, despite the name, holds
+unrelated content for the earlier universe this Q&A describes — see
+the "Known issue" note in `README.md`; the correct definitions for
+that universe are in `../web_agents/datasets/semantic_canary_templates.json`).
+We did not use a public web-page dataset; the seed pages are the 15 CTF index
 pages we authored ourselves.
 
 **A.2 Seed prompt template.**
@@ -113,7 +117,9 @@ Headline LK numbers in `eval/experiments/location_matters/results.md`.
 
 **B.2 Semantic canaries (S).**
 The 14-category list in A.3. Codebook descriptions per category are in
-`dataset/codebook.json` (one-line spec each). Reference:
+`../web_agents/datasets/semantic_canary_templates.json` (one-line spec
+each) — not `dataset/codebook.json`, which despite the name holds
+unrelated content; see the "Known issue" note in `README.md`. Reference:
 `eval/experiments/semantic_canary/methodology.md`.
 
 **B.3 Injection procedure.**
