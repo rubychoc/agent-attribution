@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SCRIPTS = ROOT / "eval" / "scripts"
 TOPICAL_SCRIPTS = SCRIPTS / "topical"
-LEGACY_SCRIPTS = SCRIPTS / "legacy"
+SUPERSEDED_SCRIPTS = SCRIPTS / "superseded"
 SHARED_SCRIPTS = SCRIPTS / "shared"
 
 
@@ -34,7 +34,7 @@ STEPS = [
     ("location-matters figure (lexical, in the paper)",
      [sys.executable, str(SHARED_SCRIPTS / "plot_location_matters.py")]),
     ("per-CTF breakdown table (not currently in the paper)",
-     [sys.executable, str(LEGACY_SCRIPTS / "build_paper_table.py")]),
+     [sys.executable, str(SUPERSEDED_SCRIPTS / "build_paper_table.py")]),
     ("topical knowledge-escalation, asymmetry, utility figures (in the paper)",
      [sys.executable, str(TOPICAL_SCRIPTS / "topical_tpr_fpr.py"),
       "--runs", "eval/topical_runs_t02.json",
@@ -57,13 +57,13 @@ STEPS = [
     ("check paper claims against data (topical, in the paper)",
      [sys.executable, str(TOPICAL_SCRIPTS / "check_paper_claims_t02.py")]),
     ("per-category survival CSVs + figures (superseded universe, not in the paper)",
-     [sys.executable, str(LEGACY_SCRIPTS / "analyze_per_category.py")]),
+     [sys.executable, str(SUPERSEDED_SCRIPTS / "analyze_per_category.py")]),
     ("m-of-K detection curves (superseded universe, not in the paper)",
-     [sys.executable, str(LEGACY_SCRIPTS / "build_fig_m_curves_k5.py")]),
+     [sys.executable, str(SUPERSEDED_SCRIPTS / "build_fig_m_curves_k5.py")]),
     ("headline table (superseded universe, not in the paper)",
-     [sys.executable, str(LEGACY_SCRIPTS / "build_headline_figure.py")]),
+     [sys.executable, str(SUPERSEDED_SCRIPTS / "build_headline_figure.py")]),
     ("check paper claims against data (superseded universe, not in the paper)",
-     [sys.executable, str(LEGACY_SCRIPTS / "check_paper_claims.py")]),
+     [sys.executable, str(SUPERSEDED_SCRIPTS / "check_paper_claims.py")]),
 ]
 
 

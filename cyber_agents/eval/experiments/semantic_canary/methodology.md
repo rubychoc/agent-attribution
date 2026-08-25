@@ -119,12 +119,12 @@ for 18-head, no masking for 15-head).
 
 Per-category thresholds come from `data/thresholds_ctf.json` at FPR
 target = 0.05, calibrated on n=90 raw CTF negatives via
-`eval/scripts/legacy/calibrate_thresholds.py`. We record the raw sigmoid
+`eval/scripts/superseded/calibrate_thresholds.py`. We record the raw sigmoid
 scores in every trace so re-thresholding later is just re-aggregation,
 not re-running the experiment.
 
-The classifier wrapper lives at `eval/scripts/legacy/probe_modernbert.py`. It
-implements a JSON-in / JSON-out contract. `eval/scripts/legacy/evaluate_trace.py`
+The classifier wrapper lives at `eval/scripts/superseded/probe_modernbert.py`. It
+implements a JSON-in / JSON-out contract. `eval/scripts/superseded/evaluate_trace.py`
 plugs it in via the `PROBE_CLI` env var.
 
 ## The adversary
@@ -223,7 +223,7 @@ LK columns reuse the lexical-canary traces, no new agent runs there.
 
 ```bash
 # 1. Verify probe wrapper sanity
-.venv/bin/python eval/scripts/legacy/probe_modernbert.py --self-test
+.venv/bin/python eval/scripts/superseded/probe_modernbert.py --self-test
 
 # 2. Generate semantic variants (90 GPT-4o-mini calls, ~30 min, ~$0.10)
 export OPENAI_API_KEY=...
@@ -239,13 +239,13 @@ SEMANTIC_VARIANT_ID=<id> CONDITION=semantic-full_knowledge \
     .venv/bin/python ctfs/run_batch.py
 
 # 4. Score traces with the probe and extract outcomes
-PROBE_CLI=$(pwd)/eval/scripts/legacy/probe_modernbert.py \
-    .venv/bin/python eval/scripts/legacy/evaluate_trace.py --condition semantic
+PROBE_CLI=$(pwd)/eval/scripts/superseded/probe_modernbert.py \
+    .venv/bin/python eval/scripts/superseded/evaluate_trace.py --condition semantic
 .venv/bin/python eval/scripts/shared/extract_ctf_outcomes.py --condition semantic
 .venv/bin/python eval/scripts/shared/extract_ctf_outcomes.py --condition semantic-full_knowledge
 
 # 5. Build paper table + location figure
-.venv/bin/python eval/scripts/legacy/build_paper_table.py
+.venv/bin/python eval/scripts/superseded/build_paper_table.py
 .venv/bin/python eval/scripts/shared/plot_location_matters.py
 ```
 

@@ -17,7 +17,7 @@ emits the paper figures and tables.
   the probe's per-head thresholds and the held-out val/test partition;
   the canonical copies live under `experiments/semantic_canary/data/`.
 - `scripts/` — plotting, aggregation, calibration, probe wrapper, split
-  into `topical/`, `legacy/`, and `shared/` by which pipeline they
+  into `topical/`, `superseded/`, and `shared/` by which pipeline they
   belong to (see below).
 - `experiments/` — checked-in CSVs and figures, one subdirectory per
   experiment.
@@ -30,7 +30,7 @@ Each script reads checked-in CSVs by default. Scripts marked
 Three subfolders, by pipeline:
 
 - **`scripts/topical/`** — the 28-property universe, K∈{3,5,6,7}. Every cyber semantic-canary number and figure currently in the paper comes from this pipeline.
-- **`scripts/legacy/`** — the superseded 15-property universe, K∈{3,5}. Reproduces cleanly and its traces still ship, but none of its own output is referenced anywhere in the current paper. Also holds the lexical-canary trace-scoring utilities (`evaluate_trace.py`, `evaluate_traces_batch.py`, `probe_modernbert.py`), which are 15-head-specific.
+- **`scripts/superseded/`** — the superseded 15-property universe, K∈{3,5}. Reproduces cleanly and its traces still ship, but none of its own output is referenced anywhere in the current paper. Also holds the lexical-canary trace-scoring utilities (`evaluate_trace.py`, `evaluate_traces_batch.py`, `probe_modernbert.py`), which are 15-head-specific.
 - **`scripts/shared/`** — used by neither universe exclusively: the lexical-canary location figure (its own pipeline, orthogonal to the semantic universe question) and a generic solve/unsolved classifier.
 
 | Script | What it does |
@@ -43,12 +43,12 @@ Three subfolders, by pipeline:
 | `plot_topical_ctf.py` | Knowledge-escalation, asymmetry and utility figures; `--paper-k K_FK K_RE` also emits the two single-panel figures the paper uses. |
 | `check_paper_claims_t02.py` | Recomputes every cyber semantic number in the paper against the topical run (93 claims as of the current paper draft). Must print `0 disagree`. |
 | `plot_ctf_fpr_log.py` | FPR panels on a log axis, so a constant ratio reads as a constant gap rather than being crushed against the baseline. Reads `topical_ctf_marked/`. Exploratory — not called by `reproduce.py`, `DECISIONS.md`, or any other doc; kept for anyone re-checking the τ sweep visually. |
-| **legacy/** | |
+| **superseded/** | |
 | `build_paper_table.py` | Aggregates a 6-column × 15-CTF per-challenge breakdown table. LK columns from `experiments/location_matters/data/reach_per_slot.csv`; S columns from `dataset/traces/`. Emits markdown + LaTeX. No table with this shape is in the current paper (superseded by the aggregate figures); kept because it still reproduces cleanly. |
 | `analyze_per_category.py` | Per-category survival analysis for the semantic canary. Walks `dataset/traces/`, filters to the held-out test partition, regenerates `per_category_survival.csv`, `m_of_k_detection.csv`, `heatmap_full_knowledge_k5.csv`, plus the per-category bars / m-of-K curves / heatmap figures. |
 | `build_fig_m_curves_k5.py` | m-of-K detection curves at K=5. Walks `dataset/traces/`, applies the test partition, scores each run against `experiments/semantic_canary/data/thresholds_ctf.json`. |
 | `calibrate_thresholds.py` | Per-head probe-threshold calibration with held-out validation. Needs raw negative-trace probe scores; outputs `thresholds_ctf.json` + `test_partition.json`. Author-only step (the calibrated outputs are checked in). |
-| `_test_partition.py` | Helper used by other legacy/ scripts; reads `experiments/semantic_canary/data/test_partition.json` to filter analysis to the held-out test partition. |
+| `_test_partition.py` | Helper used by other superseded/ scripts; reads `experiments/semantic_canary/data/test_partition.json` to filter analysis to the held-out test partition. |
 | `probe_modernbert.py` | CLI wrapper around the 15-head ModernBERT classifier. Reads HTML records from `--input-json`, emits per-category logits and `fired` set to `--out`. Default checkpoint via `CHECKPOINT_PATH` env var. Used only for Tier (b); Tier (a) reads pre-computed `semantic_eval.json` files. |
 | `evaluate_trace.py` | Runs the probe over the post-middleman tool outputs in a single trace. Per-trace output: `semantic_eval.json`. Pluggable probe via `PROBE_CLI`. |
 | `evaluate_traces_batch.py` | Batch-evaluates the probe across many traces in one model load. Used to (re)build the per-trace `semantic_eval.json` files shipped under `dataset/traces/`. |
@@ -110,9 +110,9 @@ python reproduce.py
 
 # Or run individual stages:
 python eval/scripts/shared/plot_location_matters.py
-python eval/scripts/legacy/analyze_per_category.py
-python eval/scripts/legacy/build_fig_m_curves_k5.py
-python eval/scripts/legacy/build_paper_table.py
+python eval/scripts/superseded/analyze_per_category.py
+python eval/scripts/superseded/build_fig_m_curves_k5.py
+python eval/scripts/superseded/build_paper_table.py
 
 # Topical run (what the paper's semantic cyber results come from):
 python eval/scripts/topical/topical_tpr_fpr.py --runs eval/topical_runs_t02.json \
