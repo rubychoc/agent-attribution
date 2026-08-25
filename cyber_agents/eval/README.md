@@ -58,8 +58,14 @@ Two subdirectories, one per experiment:
 - `semantic_canary/` — semantic canary with/without full-knowledge
   adversary, on the older 15-property design-pattern universe. 360 runs
   across 15 CTFs × 2 K (3, 5) × 3 variants × 2 conditions × 2 trials.
-  **Superseded** by `topical_ctf_t02_holdout/` for everything the paper
-  reports; kept because it is what the published numbers came from.
+  This directory's own CSVs/figures (`build_fig_m_curves_k5.py`,
+  `analyze_per_category.py`, the heatmap) are **not currently referenced
+  by the paper** — kept because they're what an earlier version of this
+  experiment's numbers came from. The underlying raw data at
+  `dataset/traces/`, however, is still live: `build_headline_figure.py`
+  reads it directly for the cross-domain headline table and the K=3/K=5
+  ROC and m-of-K figures that *are* in the current paper. The 28-property
+  topical universe below is what backs everything else CTF-specific.
 - `topical_ctf_t02_holdout/` — semantic canary on the 28-property topical
   universe, the same one the web experiments use. 390 marked sessions over
   k ∈ {3,5,6,7} × three adversary conditions, against 300 unmarked sessions
@@ -72,7 +78,7 @@ Two subdirectories, one per experiment:
 - `topical_ctf_t03/`, `topical_ctf_t05/`, `topical_ctf_fpr0.01/`,
   `topical_ctf_fpr0.05/`, `topical_ctf_fpr0.1/`, `topical_ctf_marked/` —
   the τ sweep behind `topical_ctf_t02/DECISIONS.md` and the paper's
-  Appendix Table `tab:ctf-threshold` (τ ∈ {0.01, ..., 0.40}). τ=0.20
+  operating-point appendix table (τ ∈ {0.01, ..., 0.40}). τ=0.20
   (`topical_ctf_t02_holdout/`) is the only chosen operating point; these
   are the intermediate sweep points, kept so the sweep table is
   reproducible rather than just printed as prose.

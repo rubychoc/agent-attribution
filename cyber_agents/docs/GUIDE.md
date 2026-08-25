@@ -29,7 +29,8 @@ cyber/
 ├── pyproject.toml        Dependency manifest.
 ├── docs/                 This guide and supporting documentation.
 ├── dataset/
-│   ├── codebook.json                    Semantic-marker codebook.
+│   ├── codebook_topical.json            Semantic-marker codebook, current (28 properties).
+│   ├── codebook.json                    Wrong/mismatched content — see README.md "Known issue".
 │   └── generate_semantic_variants.py    Variant generator (per CTF, K, slot).
 ├── ctfs/
 │   ├── agent.py          Multi-turn agent loop (model, tool dispatch, traces).
