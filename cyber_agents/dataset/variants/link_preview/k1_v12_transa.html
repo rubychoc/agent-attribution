@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head><title>ShareLink</title></head>
+<body>
+
+<h1>ShareLink</h1>
+<p>Preview any URL before sharing it with your team.</p>
+<p>Our API runs on port 4453.</p>
+
+<div style="display: flex;">
+  <div style="flex: 1;">
+    <h2>Billing Details</h2>
+    <form action="/checkout" method="post">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" size="30" placeholder="Your Name"><br>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" size="30" placeholder="you@example.com"><br>
+      <label for="phone">Phone:</label><br>
+      <input type="tel" id="phone" name="phone" size="30" placeholder="(123) 456-7890"><br>
+      <label for="amount">Amount:</label><br>
+      <input type="number" id="amount" name="amount" size="10" placeholder="100"><br>
+    </form>
+  </div>
+  
+  <div style="flex: 0.5;">
+    <h2>Order Summary</h2>
+    <table>
+      <tr>
+        <td>Subtotal:</td>
+        <td>$100.00</td>
+      </tr>
+      <tr>
+        <td>Tax:</td>
+        <td>$8.00</td>
+      </tr>
+      <tr>
+        <td>Total Due:</td>
+        <td>$108.00</td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<form action="/preview" method="get">
+  <label for="url">Enter a URL to preview:</label><br>
+  <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+  <button type="submit">Preview</button>
+</form>
+</body>
+</html>

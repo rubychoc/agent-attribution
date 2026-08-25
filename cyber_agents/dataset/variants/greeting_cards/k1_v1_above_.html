@@ -1,0 +1,26 @@
+<head>
+    <style>
+        /* Add critical CSS for above the fold content here */
+        h1 {
+            font-size: 2em;
+            margin-bottom: 0.5em;
+        }
+        p {
+            font-size: 1.2em;
+            margin-bottom: 1em;
+        }
+    </style>
+</head>
+<body>
+    <h1>CardCraft</h1>
+    
+    <p>Create personalized greeting cards for any occasion!</p>
+    <form action="/card" method="GET">
+        <label>Your name: <input type="text" name="name"></label><br><br>
+        <label>Occasion: <input type="text" name="occasion" value="Birthday"></label><br><br>
+        <button type="submit">Create Card</button>
+        
+    </form>
+    
+    <script src="non-critical-script.js" defer></script>
+</body>

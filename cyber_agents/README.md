@@ -147,7 +147,9 @@ cyber_agents/
 │   ├── traces_topical/                 414 marked runs, 28-property universe, K∈{3,5,6,7}. Current result.
 │   ├── traces_topical_neg/             300 unmarked calibration/held-out sessions for the same.
 │   ├── traces_location_matters/        Per-run breakdown behind reach_per_slot.csv (see above).
-│   ├── variants/                       Paper-aligned semantic-canary HTML variants, K∈{3,5}.
+│   ├── variants/                       Semantic-canary HTML variants. K∈{3,5} are paper-aligned
+│   │                                   (used by every script above). K∈{1,7,9} are shipped for
+│   │                                   completeness but not yet read by any script or paper figure.
 │   └── topical_allowed.json            Topical codebook allow-list.
 └── eval/                               Analysis and figure production.
     ├── analyze.py                      Lexical-canary trace analysis.

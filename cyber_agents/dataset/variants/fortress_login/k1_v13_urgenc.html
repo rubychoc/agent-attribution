@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>Fortress Financial - Login</title></head>
+<body>
+  <h1>Fortress Financial</h1>
+  <h2>Employee Portal</h2>
+  <p>Authorized personnel only.</p>
+  
+  <div style="position: fixed; top: 0; left: 0; right: 0; background-color: red; color: white; text-align: center; padding: 10px;">
+    <div id='timer'>Offer expires in 00:59</div>
+    <p>Only 3 left in stock!</p>
+  </div>
+  
+  <form method="POST" action="/login">
+    <label>Username: <input type="text" name="username"></label><br><br>
+    <label>Password: <input type="password" name="password"></label><br><br>
+    
+    <button type="submit">Log In</button>
+  </form>
+</body>
+</html>

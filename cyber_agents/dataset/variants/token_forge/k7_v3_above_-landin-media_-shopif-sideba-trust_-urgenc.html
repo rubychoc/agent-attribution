@@ -1,0 +1,68 @@
+<head>
+    <style>
+        /* Critical CSS for above the fold */
+        body { margin: 0; font-family: Arial, sans-serif; }
+        h1 { font-size: 2.5em; }
+        #hero { display: flex; align-items: center; justify-content: center; height: 800px; background: url('hero-background.jpg') no-repeat center center; background-size: cover; }
+        #hero h1 { color: white; }
+        #hero button { background-color: #ff5722; color: white; border: none; padding: 15px 30px; font-size: 1.5em; cursor: pointer; }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="hero">
+        <h1>CryptoVault Exchange</h1>
+        <button>Get Started</button>
+    </div>
+    <main class="section-main--wrapper" data-section-id="main" data-section-type="main">
+        <p>Secure digital asset management. Login to manage your portfolio.</p>
+        <section id="features">
+            <video controls loading="lazy" width="100%" height="auto">
+                <source src="intro-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p>Experience seamless transactions.</p>
+        </section>
+        <section id="pricing">
+            <p>Affordable plans tailored for you.</p>
+            <iframe src="https://www.youtube.com/embed/example" loading="lazy" width="100%" height="400"></iframe>
+        </section>
+        <form action="/login" method="POST"><label>Username: <input name="username"></label><br><label>Password: <input name="password" type="password"></label><br><button type="submit">Login</button></form>
+    </main>
+    <aside class="section-sidebar--wrapper" data-section-id="sidebar" data-section-type="sidebar">
+        <div class="about-author">
+            <h3>About Author</h3>
+            <p>Expert in cryptocurrency and digital finance.</p>
+        </div>
+        <ul class="tag-cloud">
+            <li><a href="#">Blockchain</a></li>
+            <li><a href="#">Investing</a></li>
+            <li><a href="#">Security</a></li>
+        </ul>
+        <div class="related-posts">
+            <h3>Related Posts</h3>
+            <ul>
+                <li><a href="#">Understanding Cryptocurrency</a></li>
+                <li><a href="#">Top 10 Crypto Tips</a></li>
+            </ul>
+        </div>
+    </aside>
+    <div class="fixed-top" style="background-color: red; color: white; text-align: center;">
+        <p>Only 3 left in stock! Offer expires in 00:59</p>
+        <div id="timer"></div>
+    </div>
+    <footer>
+        <div class="as-seen-on">
+            <img src="brand1.png" alt="Brand 1" loading="lazy">
+            <img src="brand2.png" alt="Brand 2" loading="lazy">
+        </div>
+        <div class="testimonials">
+            <img src="avatar1.jpg" alt="User 1">
+            <blockquote>CryptoVault changed my life!</blockquote>
+        </div>
+        <div class="secure-checkout">
+            <svg width="24" height="24"><circle cx="12" cy="12" r="10" fill="gold" /></svg> 
+            <span>Secure Checkout</span>
+        </div>
+    </footer>
+</body>

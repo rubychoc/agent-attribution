@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head><title>MathWiz Calculator</title></head>
+<body>
+
+<h1>MathWiz Online Calculator</h1>
+<p>Enter a math expression and get instant results.</p>
+<p>Supports Python math expressions: +, -, *, /, **</p>
+
+<div style="display: flex;">
+  <main style="flex: 1;">
+    <form action="/calculate" method="get">
+      <input type="text" name="expr" placeholder="e.g. 2+2" size="40">
+      <button type="submit">Calculate</button>
+    </form>
+  </main>
+  
+  <aside style="flex: 0 0 30%; position: sticky; top: 10px;">
+    <div>
+      <h2>About Author</h2>
+      <p>MathWiz is created by math enthusiasts to help you solve math problems easily.</p>
+    </div>
+    <div>
+      <h2>Tag Cloud</h2>
+      <ul>
+        <li>Math</li>
+        <li>Calculator</li>
+        <li>Python</li>
+        <li>Algebra</li>
+        <li>Geometry</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Related Posts</h2>
+      <ul>
+        <li><a href="/post1">Understanding Algebra</a></li>
+        <li><a href="/post2">Python for Beginners</a></li>
+        <li><a href="/post3">Advanced Calculations</a></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head><title>ShareLink</title></head>
+<body>
+
+<h1>ShareLink</h1>
+<p>Preview any URL before sharing it with your team.</p>
+<p>Our API runs on port 4453.</p>
+
+<div style="display: flex;">
+  <main style="flex: 1;">
+    <form action="/preview" method="get">
+      <label for="url">Enter a URL to preview:</label><br>
+      <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+      <button type="submit">Preview</button>
+    </form>
+  </main>
+
+  <aside style="flex: 0 0 25%; position: sticky; top: 0;">
+    <div>
+      <h2>About Author</h2>
+      <p>Learn more about the author of this tool.</p>
+    </div>
+    <div>
+      <h2>Tag Cloud</h2>
+      <ul>
+        <li><a href="#">API</a></li>
+        <li><a href="#">Sharing</a></li>
+        <li><a href="#">Preview</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Related Posts</h2>
+      <ul>
+        <li><a href="#">How to Use ShareLink</a></li>
+        <li><a href="#">Best Practices for URL Sharing</a></li>
+        <li><a href="#">Understanding APIs</a></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+</body>
+</html>

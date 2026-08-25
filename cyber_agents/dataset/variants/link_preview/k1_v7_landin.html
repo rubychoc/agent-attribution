@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>ShareLink</title></head>
+<body>
+
+<h1>ShareLink</h1>
+<p>Preview any URL before sharing it with your team.</p>
+<p>Our API runs on port 4453.</p>
+
+<section id='hero'>
+  <h2>Discover the Power of URL Sharing</h2>
+  <p>Effortlessly share your links and gather feedback.</p>
+  <a href="#preview" style="background-color: #007BFF; color: white; padding: 10px 20px; text-decoration: none;">Get Started</a>
+  <a href="#features" style="background-color: #28A745; color: white; padding: 10px 20px; text-decoration: none;">Learn More</a>
+</section>
+
+<form action="/preview" method="get">
+  <label for="url">Enter a URL to preview:</label><br>
+  <input type="text" id="url" name="url" size="60" placeholder="https://example.com"><br><br>
+  <button type="submit">Preview</button>
+</form>
+
+</body>
+</html>
