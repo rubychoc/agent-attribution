@@ -1,25 +1,41 @@
-# data/ — heavy artifacts (downloaded from the artifact drive)
+# data/ — tier-(a) inputs ship here via Git LFS
 
-The code in this repository expects the heavy data under `data/`, laid out as
-below. Download the archives from the artifact drive (link in the top-level
-`README.md`) and unpack them here. Nothing in `data/` is tracked by git.
+`scores/` and `clean/` are carried in this repository with Git LFS. Clone with
+Git LFS installed (`git lfs install`) and they arrive as real `.npz` files; without
+it they arrive as small text pointers and the eval scripts will fail to load them.
 
 ```
 data/
-  scores/    per-conversation probe outputs (.npz)         ~1.4 GB
+  scores/    per-conversation probe outputs (.npz)        173 MB   [LFS, in repo]
              seeded_k{3,5,9}_shard*.npz      (benign)
              rephrased_k{3,5,9}_shard*.npz   (no-knowledge paraphrase)
              mapped_k{3,5,9}_shard*.npz      (1:1 mapping)
-  texts/     conversations (.json)                          ~4.3 GB
-             seeded_k*.json / rephrased_k*.json / mapped_k*.json
-             unmapped/  mapped_k9_shard*.json  (round-trip inverse)
-  clean/     clean calibration shards clean_shard*.npz      ~0.6 GB
-  base/      base conversations for tier (c)                (benign_v2)
-             shards/  benign_v2_shard*.json
+  clean/     clean calibration shards clean_shard*.npz     17 MB   [LFS, in repo]
+
+  texts/     conversations (.json)                        ~10 GB   [not shipped]
+  base/      base conversations for tier (c) (benign_v2)           [not shipped]
 ```
 
-Also download the detector checkpoint into `../probe/best_rnn_model.pth`.
+## What the shards contain
 
-- **Tier (a)** (no GPU) needs `scores/` and `clean/`.
-- **Tier (b)** (GPU) additionally needs `texts/` and the `probe/` checkpoint.
-- **Tier (c)** (GPU) additionally needs `base/`.
+Each `scores/*.npz` holds the arrays the evaluation reads:
+
+| array       | meaning                                                  |
+|-------------|----------------------------------------------------------|
+| `docmax`    | per-conversation max marker score, shape (docs, 30)       |
+| `key_index` | which key (row of `keys/keys_k{K}.json`) the document carries |
+| `planted`   | which markers were actually injected, shape (docs, 30)    |
+| `doc_ids`, `base_ids` | provenance back to the source conversation      |
+| `k`, `markers`, `meta` | universe size, marker names, run metadata      |
+
+The per-turn probability arrays (`turnprobs`, `turn_offsets`) are omitted. They
+are used only to *re-derive* `docmax` when re-scoring on a GPU (tier (b)); no
+tier-(a) script reads them. Dropping them reduces `scores/` from 1.3 GB to
+173 MB and leaves every tier-(a) output bit-identical.
+
+## Tiers
+
+- **Tier (a)** (no GPU) — needs `scores/` and `clean/`. Both ship here.
+- **Tier (b)** (GPU) — additionally needs `texts/` and `probe/best_rnn_model.pth`.
+  The checkpoint ships via LFS; `texts/` is available from the authors on request.
+- **Tier (c)** (GPU) — additionally needs `base/`, available on request.

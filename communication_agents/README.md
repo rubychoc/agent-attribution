@@ -20,27 +20,36 @@ conversations.
 per-layer key/value read-outs from layers 11–23, tokens grouped into sliding
 windows of 5, fed to a 3-layer GRU (hidden 256) with a 30-output sigmoid head.
 Per-marker thresholds are calibrated on held-out clean conversations to a fixed
-per-marker false-positive rate. The checkpoint (`best_rnn_model.pth`, 50 MB) is on
-the artifact drive with the rest of the heavy data.
+per-marker false-positive rate. The checkpoint (`best_rnn_model.pth`, 50 MB) ships
+in this repository via Git LFS.
 
-## Heavy data lives on the artifact drive
+## Everything tier (a) needs ships in this repository
 
-To keep the repository light, the bulk conversation corpora and per-conversation
-probe outputs are hosted separately. Download and unpack them under `data/`:
+Nothing has to be downloaded from anywhere else to reproduce the results in the
+paper. The probe outputs and the detector checkpoint are carried in-repo with
+Git LFS; only the raw conversation corpora (needed to *re-run* the probe, not to
+reproduce any published number) are omitted for size.
 
 ```
 data/
-  scores/   per-conversation probe outputs (.npz)        (~1.4 GB)   [drive]
-  texts/    seeded / rephrased / mapped conversations    (~4.3 GB)   [drive]
-  clean/    clean calibration shards (.npz)              (~0.6 GB)   [drive]
-  base/     base conversations for tier (c) (benign_v2)              [drive]
+  scores/   per-conversation probe outputs (.npz)        (173 MB)   [LFS, in repo]
+  clean/    clean calibration shards (.npz)               (17 MB)   [LFS, in repo]
+  texts/    seeded / rephrased / mapped conversations     (~10 GB)  [not shipped]
+  base/     base conversations for tier (c) (benign_v2)             [not shipped]
 probe/
-  best_rnn_model.pth   30-marker detector checkpoint     (~50 MB)   [drive]
+  best_rnn_model.pth   30-marker detector checkpoint      (50 MB)   [LFS, in repo]
 ```
 
-The exact `data/` layout is documented in [`data/README.md`](data/README.md).
+**Clone with Git LFS installed** (`git lfs install`) or the `.npz` files arrive as
+text pointers rather than data.
 
-**Drive:** `<INSERT ANONYMIZED DRIVE LINK>`
+The `scores/` shards are slimmed: they keep the per-conversation marker scores
+(`docmax`) and key assignments that the evaluation reads, and drop the per-turn
+probability arrays used only for re-scoring. The tier-(a) outputs are identical
+either way. The exact layout is documented in [`data/README.md`](data/README.md).
+
+`texts/` and `base/` are only required for tiers (b) and (c), which re-run the
+probe on a GPU. They are available from the authors on request.
 
 Everything else (all code, the 30-marker codebook, the keys, and the precomputed
 result CSVs that back every number in the paper) is in this repo.
@@ -48,8 +57,9 @@ result CSVs that back every number in the paper) is in this repo.
 ## Three reproduction tiers
 
 ### (a) Figures and tables from saved results — no GPU
-Reads the precomputed result CSVs in `results/` (and, for the per-m curves, the
-`scores/` from the drive) and regenerates the figures. Seconds on a laptop.
+Reads the precomputed result CSVs in `results/` and the `scores/` shipped in
+`data/`, and regenerates the tables and figures. Seconds on a laptop, no
+download step.
 
 ```bash
 python code/eval/eval_180k.py            # benign attribution table
@@ -60,8 +70,8 @@ python code/figures/make_rewrite_robustness.py   # Fig. rewrite-robustness
 ```
 
 ### (b) Re-score with the shipped checkpoint — GPU
-Re-runs the probe over the conversation `texts/` (from the drive) to regenerate
-`scores/`, then re-runs tier (a).
+Re-runs the probe over the conversation `texts/` (available on request) to
+regenerate `scores/`, then re-runs tier (a).
 
 ```bash
 python code/score/score_seeded.py    --k 3 5 9
@@ -73,7 +83,7 @@ python code/score/score_mapped.py    --k 3 5 9
 ### (c) End-to-end — GPU
 Regenerates keys, conversations, attacks, and the detector from scratch. The
 30-marker codebook and the scenario config are in `codebook/`; base conversations
-come from `data/base/` (the drive).
+come from `data/base/` (available on request; see above).
 
 ```bash
 python code/generate/make_keys.py                 # sample the k-of-30 keys

@@ -1,7 +1,6 @@
-# Heavy data — downloaded from the artifact drive into data/ (see data/README.md)
-data/scores/
+# Heavy data. scores/ and clean/ ship in-repo via Git LFS (tier (a) inputs).
+# texts/ and base/ are tier (b)/(c) only and stay out of the repo.
 data/texts/
-data/clean/
 data/base/
 probe/best_rnn_model.pth
 

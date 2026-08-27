@@ -48,3 +48,5 @@ web_agents/datasets/modernBERT_testing_data_adversarial/** filter=lfs diff=lfs m
 web_agents/datasets/modernBERT_testing_data/** filter=lfs diff=lfs merge=lfs -text
 web_agents/datasets/html_with_lexical_canaries.json filter=lfs diff=lfs merge=lfs -text
 web_agents/datasets/raw_html.json filter=lfs diff=lfs merge=lfs -text
+communication_agents/data/scores/*.npz filter=lfs diff=lfs merge=lfs -text
+communication_agents/data/clean/*.npz filter=lfs diff=lfs merge=lfs -text
