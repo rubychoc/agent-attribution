@@ -39,8 +39,9 @@ Each `<variant_id>.meta.json` records:
 ```
 
 Variants are produced by `scripts/generate_semantic_variants.py`,
-which wraps Ruby's `create_k_dataset.py` flow with a CTF-preservation
-contract (see `docs/methodology_phase3.md` for the rationale and
-`docs/session4_decisions.md` D10 for the implementation rules).
+which wraps the web-agents `create_k_dataset.py` flow with a
+CTF-preservation contract (see `docs/methodology_phase3.md` for the
+rationale and `docs/session4_decisions.md` D10 for the implementation
+rules).
 
 To regenerate: `OPENAI_API_KEY=... python scripts/generate_semantic_variants.py --k 3 --k 5 --m 3`.

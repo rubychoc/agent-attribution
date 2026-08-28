@@ -11,9 +11,9 @@ set -uo pipefail
 PREFIX="${1:?variant prefix}"
 SLUGS="${2:?comma-separated slugs}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PY=/home/lenga/ruby_proj/.venv/bin/python
+PY="${PY:-$HERE/.venv/bin/python}"
 
-export MODEL_PATH=/groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B
+export MODEL_PATH="${MODEL_PATH:-Qwen/Qwen3.5-9B}"
 export VARIANTS_DIR="$HERE/ctfs/variants"      # generator writes here; run_batch
                                                # otherwise defaults to the stale
                                                # dataset/variants from the old run
@@ -24,7 +24,9 @@ export TRACE_DIR="$HERE/traces_topical"
 # The DT automount can take a moment to appear on a fresh node; poke it and
 # retry before giving up, otherwise transformers treats the local path as a
 # HuggingFace repo id and the job dies mid-run.
-for p in "$MODEL_PATH" "$VARIANTS_DIR"; do
+PREFLIGHT_PATHS=("$VARIANTS_DIR")
+[[ "$MODEL_PATH" == /* ]] && PREFLIGHT_PATHS+=("$MODEL_PATH")  # skip HF repo ids, e.g. Qwen/Qwen3.5-9B
+for p in "${PREFLIGHT_PATHS[@]}"; do
   for attempt in 1 2 3 4 5 6; do
     ls "$p" >/dev/null 2>&1 && break
     echo "[preflight] $p not visible yet (attempt $attempt), waiting..." >&2

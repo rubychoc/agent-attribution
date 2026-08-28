@@ -1,8 +1,9 @@
 # Cyber panels for the shared figures
 
 Everything needed to regenerate the two cyber panels without touching the
-analysis pipeline. Ruby is restyling all three domains to one size and format,
-so this is deliberately standalone: two CSVs, one script, no repo imports.
+analysis pipeline. All three domains are being restyled to one size and
+format, so this is deliberately standalone: two CSVs, one script, no repo
+imports.
 
 ```bash
 python make_panels.py                 # writes both PDFs and PNGs here
@@ -11,8 +12,8 @@ python make_panels.py --out-dir DIR
 
 | File | Goes in |
 |---|---|
-| `fig8_cyber_rephrase_k5.csv` → `eyal_rephrase.pdf` | Figure 8, panel (c), rephrasing adversary |
-| `fig9_cyber_count_test_k7.csv` → `eyal_full_knowledge.pdf` | Figure 9, panel (c), count test |
+| `fig8_cyber_rephrase_k5.csv` → `fig_ctf_rephrase.pdf` | Figure 8, panel (c), rephrasing adversary |
+| `fig9_cyber_count_test_k7.csv` → `fig_ctf_fullknowledge.pdf` | Figure 9, panel (c), count test |
 
 ## Style constants
 

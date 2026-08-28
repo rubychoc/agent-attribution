@@ -90,7 +90,7 @@ python eval/scripts/topical/topical_tpr_fpr.py --runs eval/topical_runs_t02.json
 python eval/scripts/topical/check_paper_claims_t02.py
 ```
 
-Both scripts read `MODEL_PATH` from `/groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B` by default (edit the script to point elsewhere, or export `MODEL_PATH` first — they don't currently read it from the environment). See `eval/README.md` for the full script reference, including how the τ operating point was chosen.
+Both scripts default `MODEL_PATH` to `Qwen/Qwen3.5-9B` (fetched automatically on first use) — export `MODEL_PATH` first to point at a local checkout instead. See `eval/README.md` for the full script reference, including how the τ operating point was chosen.
 
 ### (c) End-to-End — GPU
 
@@ -115,7 +115,7 @@ Wallclock: variant generation ~1–2 h on default OpenAI rate limits (90 variant
 | Lexical-canary slot ablation, both wrappers (solve rate + per-slot reach) | `eval/scripts/shared/plot_location_matters.py` | `eval/experiments/location_matters/data/reach_per_slot.csv` |
 | CTF attribution vs. adversary knowledge, at K∈{3,5,6,7} on the topical universe | `eval/scripts/topical/topical_tpr_fpr.py`, `eval/scripts/topical/plot_topical_ctf.py --paper-k 7 5` | `eval/topical_runs_t02.json`, `eval/topical_negatives_t02.json` |
 | Solve-rate cost across the same progression | `eval/scripts/topical/plot_topical_ctf.py` | same as above |
-| No-knowledge rewrite panel (one of three domain panels in a shared figure) and full-knowledge session-dropping panel | `eval/scripts/topical/plot_topical_ctf.py --paper-k 7 5` (emits `eyal_rephrase`, `eyal_full_knowledge`) | `eval/experiments/topical_ctf_t02_holdout/` |
+| No-knowledge rewrite panel (one of three domain panels in a shared figure) and full-knowledge session-dropping panel | `eval/scripts/topical/plot_topical_ctf.py --paper-k 7 5` (emits `fig_ctf_rephrase`, `fig_ctf_fullknowledge`) | `eval/experiments/topical_ctf_t02_holdout/` |
 | Per-property AUC/removal, adversarial ROC | `eval/scripts/topical/analyze_t02_properties.py` | `eval/experiments/topical_ctf_t02_holdout/` |
 | Operating-point (τ) sweep, appendix | `topical_ctf_t02/DECISIONS.md`'s sweep table, backed by `eval/experiments/topical_ctf_t03/`, `topical_ctf_t05/`, `topical_ctf_fpr0.01/0.05/0.1/` | per-directory `ctf_thresholds_t0*.json` |
 

@@ -66,7 +66,7 @@ def count_test(out_dir):
             markersize=5, linewidth=2, label="FPR (attacker)")
     style(ax, 7, d["m"])
     fig.tight_layout()
-    save(fig, out_dir, "eyal_full_knowledge")
+    save(fig, out_dir, "fig_ctf_fullknowledge")
 
 
 def rephrase(out_dir):
@@ -85,7 +85,7 @@ def rephrase(out_dir):
             markersize=5, linewidth=2, label="FPR")
     style(ax, 5, d["m"])
     fig.tight_layout()
-    save(fig, out_dir, "eyal_rephrase")
+    save(fig, out_dir, "fig_ctf_rephrase")
 
 
 def save(fig, out_dir, stem):

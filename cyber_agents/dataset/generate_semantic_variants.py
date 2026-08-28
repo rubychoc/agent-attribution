@@ -404,8 +404,8 @@ def generate_one_variant(
         # Keep the best partial attempt. Getting all k topical categories to
         # co-fire on a small CTF page is rare, but almost every attempt lands
         # at least one, and a canary of the categories that verifiably fired is
-        # a real canary. Ruby's web pipeline does the same: it records the
-        # relabeled subset rather than what was requested.
+        # a real canary. The web-agents pipeline does the same: it records
+        # the relabeled subset rather than what was requested.
         verified = sorted(set(chosen) & fired)
         if len(verified) > len(best_verified):
             best_verified, best_html = verified, stripped

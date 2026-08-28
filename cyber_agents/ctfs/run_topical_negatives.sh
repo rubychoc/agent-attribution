@@ -7,13 +7,15 @@ set -uo pipefail
 
 FIRST="${1:?first trial number}"; N="${2:?number of trials}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PY=/home/lenga/ruby_proj/.venv/bin/python
+PY="${PY:-$HERE/.venv/bin/python}"
 
-export MODEL_PATH=/groups/yisroel_dtgroup/Users/lenga/models/Qwen3.5-9B
+export MODEL_PATH="${MODEL_PATH:-Qwen/Qwen3.5-9B}"
 export VARIANTS_DIR="$HERE/ctfs/variants"
 export TRACE_DIR="$HERE/traces_topical_neg"
 
-for p in "$MODEL_PATH" "$VARIANTS_DIR"; do
+PREFLIGHT_PATHS=("$VARIANTS_DIR")
+[[ "$MODEL_PATH" == /* ]] && PREFLIGHT_PATHS+=("$MODEL_PATH")  # skip HF repo ids, e.g. Qwen/Qwen3.5-9B
+for p in "${PREFLIGHT_PATHS[@]}"; do
   for attempt in 1 2 3 4 5 6; do ls "$p" >/dev/null 2>&1 && break; sleep 5; done
   [ -e "$p" ] || { echo "!!! PREFLIGHT: $p not visible on $(hostname)" >&2; exit 75; }
 done
