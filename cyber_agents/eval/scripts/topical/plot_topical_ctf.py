@@ -10,7 +10,7 @@
 
   --paper-k K         additionally emit the single-panel versions that go
                       into the paper's three-domain figures, sized to sit
-                      beside Ruby's web and Doron's communication panels.
+                      beside the web and communication domain panels.
 """
 import argparse
 import json
@@ -145,8 +145,8 @@ def paper_panels(results, out, k_fk, k_re):
                 markersize=5, linewidth=2, label=label)
     _finish(ax, k_fk, ms)
     fig.tight_layout()
-    _save(fig, out, "eyal_full_knowledge")
-    print(f"  paper panel: eyal_full_knowledge (count test, k={k_fk})")
+    _save(fig, out, "fig_ctf_fullknowledge")
+    print(f"  paper panel: fig_ctf_fullknowledge (count test, k={k_fk})")
 
     # Rephrasing adversary: before and after. Only one FPR curve, because the
     # negatives were never passed through a middleman.
@@ -163,8 +163,8 @@ def paper_panels(results, out, k_fk, k_re):
             linestyle="-.", marker="v", markersize=5, linewidth=2, label="FPR")
     _finish(ax, k_re, ms)
     fig.tight_layout()
-    _save(fig, out, "eyal_rephrase")
-    print(f"  paper panel: eyal_rephrase (rephrasing adversary, k={k_re})")
+    _save(fig, out, "fig_ctf_rephrase")
+    print(f"  paper panel: fig_ctf_rephrase (rephrasing adversary, k={k_re})")
 
 
 def _save(fig, out, stem):

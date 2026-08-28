@@ -69,7 +69,7 @@ python eval/scripts/topical/analyze_t02_properties.py \
     --holdout eval/ctf_holdout.json --thresholds eval/ctf_thresholds_t02.json \
     --adversary semantic-partial_knowledge \
     --out  eval/experiments/topical_ctf_t02_holdout/per_property_partial.json \
-    --plot eval/experiments/topical_ctf_t02_holdout/figures/eyal_ctf_roc
+    --plot eval/experiments/topical_ctf_t02_holdout/figures/fig_ctf_roc
 
 python eval/scripts/topical/plot_topical_ctf.py \
     --results eval/experiments/topical_ctf_t02_holdout \
