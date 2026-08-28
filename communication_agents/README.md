@@ -109,6 +109,7 @@ on an RTX 6000 Pro (Blackwell, 96 GB).
 | Communication attribution curves (clean / paraphrase) | `code/figures/figures_reference.py` |
 | Rewrite-robustness (attribution survives + content corrupted) | `code/figures/make_rewrite_robustness.py` |
 | Mapping / defender operating-point panels | `code/figures/plot_mapping.py`, `code/figures/plot_defender_view.py` |
+| Appendix attribution grid (k ∈ {3,5,9}, three knowledge levels) | `code/figures/plot_comm_attribution_grid.py` |
 
 ## Result files (`results/`)
 

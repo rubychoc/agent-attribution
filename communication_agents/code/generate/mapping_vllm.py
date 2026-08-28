@@ -43,8 +43,7 @@ REPO = HERE.parents[1]
 # pick up a different map. Matches seeded_180k_mapping/marker_map.json.
 EXPECTED_SIGMA_SHA256 = 'ed06b090facd21f4'   # first 16 hex chars
 
-CODEBOOK_PATH = ('/groups/yisroel_dtgroup/Users/benchayi/'
-                 'agent_attribution/config/codebook_30marker.json')
+CODEBOOK_PATH = REPO / 'codebook' / 'codebook_30marker.json'
 
 
 def load_map(path):
