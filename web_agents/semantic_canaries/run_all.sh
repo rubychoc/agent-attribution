@@ -13,6 +13,7 @@ DATA=/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model
 CORPUS=/groups/yisroel_dtgroup/Users/rubencho/html_expanded_dataset/corpus
 REPHRASED=/groups/yisroel_dtgroup/Users/lenga/topical_canaries/rephrased
 SCORES="$HERE/scores"
+FIGURES="$HERE/../eval/figures"   # every figure in this section lives here
 RESULTS="$HERE/results"
 KS=(3 5 7 9 11)
 
@@ -98,7 +99,7 @@ analyze)
             --condition "$cond" \
             --out-dir "$RESULTS/$BIN/$cond"
         $PY plot_curves.py --results "$RESULTS/$BIN/$cond" \
-            --out "$HERE/figures/$BIN-$cond"
+            --out "$FIGURES/$BIN-$cond"
     done
     ;;
 

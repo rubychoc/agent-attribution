@@ -12,7 +12,8 @@ Encoding is redundant so nothing depends on color alone:
 Blue against vermillion is the standard colorblind-safe pair, and marker shape
 plus line style each separate the four series on their own.
 
-    python plot_curves.py --results results/clean --out figures/clean
+    python plot_curves.py --results results/verified/clean \
+        --out ../eval/figures/verified-clean
 """
 import argparse
 import json

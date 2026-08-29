@@ -123,6 +123,8 @@ test_score_paths.py  batched vs single-document scorer agreement
 run_all.sh           stage driver
 
 pipeline/            how the checkpoint and k-files were built; own README
+
+Figures are not written here -- plot_curves.py sends them to ../eval/figures/.
 ```
 
 Raw scores are stored, never thresholded output, so re-thresholding at another
@@ -137,10 +139,11 @@ bash run_all.sh score-pos    # 5 k x {clean, none, partial}
 bash run_all.sh analyze      # rates + figures, CPU only
 ```
 
-Inputs live on DT: the k-files and checkpoint under
-`.../rubencho/eyal_new_model/`, the corpus shards under
-`.../rubencho/html_expanded_dataset/corpus/`. Rephrased HTML is written to
-`.../lenga/topical_canaries/rephrased/`; scores, results, and figures stay here.
+The k-files, the corpus shards and the checkpoint all ship with the repo now --
+see `../datasets/semantic_canaries/` and `models/modernBERT_semantic_detector/`.
+Rephrased HTML and raw scores are written outside it (they are large and
+regenerable); `results/` stays here, and every figure in this section goes to
+`../eval/figures/`.
 
 ## Checks
 
