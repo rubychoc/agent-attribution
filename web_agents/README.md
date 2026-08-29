@@ -77,10 +77,11 @@ bash run_all.sh scoring score-pos   # 5 k-files × {clean, none, partial}
 bash run_all.sh scoring analyze     # rates + figures (CPU only)
 ```
 
-The trained detector ships in the repo via Git LFS at
-`models/modernBERT_semantic_detector/` and is found automatically; set
-`TOPICAL_MODEL_DIR` only to point somewhere else. The corpus shards and the
-k-files are not committed. See
+The detector and the evaluation data both ship via Git LFS and are found
+automatically — `models/modernBERT_semantic_detector/` and
+`datasets/semantic_canaries/` (20 corpus shards plus the five k-files, 2.5 GB
+gzipped). `git lfs pull` fetches them; set `TOPICAL_MODEL_DIR` /
+`TOPICAL_DATA_DIR` only to point elsewhere. See
 [`semantic_canaries/README.md`](semantic_canaries/README.md) for the detector,
 the three adversaries, and the defender/attacker split.
 
@@ -135,8 +136,9 @@ pip install torch transformers scikit-learn numpy pandas tqdm matplotlib seaborn
 | `TOPICAL_DATA_DIR`, `TOPICAL_CORPUS_DIR` | pipeline stages, if the data lives outside the repo |
 | `VERIFIER_MODEL` | the two verify stages |
 
-The detector ships via Git LFS (`models/modernBERT_semantic_detector/`,
-~590 MB, pulled by `git lfs pull`). The datasets do not; see
+Git LFS carries the detector (`models/modernBERT_semantic_detector/`, ~590 MB)
+and the evaluation data (`datasets/semantic_canaries/`, 2.5 GB gzipped);
+`git lfs pull` fetches both. The training corpus is not committed — see
 `semantic_canaries/pipeline/README.md` for what each stage expects.
 
 ---
@@ -146,9 +148,12 @@ The detector ships via Git LFS (`models/modernBERT_semantic_detector/`,
 ```
 web_agents/
 ├── datasets/
-│   ├── raw_html.json                     base HTML corpus
+│   ├── raw_html.json                     base HTML corpus (lexical)
 │   ├── html_with_lexical_canaries.json   HTML + embedded canary strings
-│   └── lexical_canary_templates.json     canary string templates
+│   ├── lexical_canary_templates.json     canary string templates
+│   └── semantic_canaries/                git-lfs, gzipped, read as-is
+│       ├── corpus/       20 shards, 199,807 pages   the negative pool
+│       └── k_semantics/  5 files, planted positives + verified GT
 │
 ├── lexical_canaries/                     survival through extraction pipelines
 │   ├── beautifulsoup_rule_based_preprocessing.py

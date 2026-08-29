@@ -18,6 +18,7 @@ Shard the corpus by handing different input files to different jobs:
     python score_docs.py corpus/chunk_0000{00,01}.jsonl --out scores/neg.00
 """
 import argparse
+import gzip
 import json
 import time
 from pathlib import Path
@@ -30,19 +31,32 @@ import labels as L
 import model as M
 
 
+def _open(path: Path):
+    """Text handle, transparently decompressing .gz.
+
+    The committed datasets ship gzipped -- 13.4 GB of corpus is 2.5 GB that way
+    -- so the shards are read straight from disk rather than decompressed first.
+    """
+    if path.suffix == ".gz":
+        return gzip.open(path, "rt", encoding="utf-8")
+    return path.open(encoding="utf-8")
+
+
 def read_records(paths: list[Path], limit: int | None) -> list[dict]:
     records = []
     for path in paths:
-        if path.suffix == ".jsonl":
-            with path.open(encoding="utf-8") as fh:
+        # .jsonl.gz -> stem ".jsonl"; plain .gz of a JSON array -> stem ".json"
+        inner = Path(path.stem).suffix if path.suffix == ".gz" else path.suffix
+        with _open(path) as fh:
+            if inner == ".jsonl":
                 for line in fh:
                     records.append(json.loads(line))
                     if limit and len(records) >= limit:
                         return records
-        else:
-            records.extend(json.loads(path.read_text(encoding="utf-8")))
-            if limit and len(records) >= limit:
-                return records[:limit]
+            else:
+                records.extend(json.loads(fh.read()))
+                if limit and len(records) >= limit:
+                    return records[:limit]
     return records
 
 
