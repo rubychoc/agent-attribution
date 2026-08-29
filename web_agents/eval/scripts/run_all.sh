@@ -15,7 +15,8 @@
 #       for the scoring stages; `analyze` is CPU only.
 #
 #   ANALYSIS -- here
-#     figures    redraw the paper panels from the committed results (CPU)
+#     figures    redraw the paper panels from committed results (CPU)
+#                  --source verified  for the FPR-0.01 view instead
 #     speedtest  lexical search-speed benchmark (CPU)
 #
 # Everything before `analyze` needs data that is not committed. The committed
@@ -52,9 +53,9 @@ scoring)
 
 figures)
     shift
-    # Redraws into eval/figures/regenerated/. The submitted panels in
-    # eval/figures/ are left alone: they were drawn at an FPR target and a
-    # reduced canary library that the committed results do not carry.
+    # Default redraws the submitted panels into eval/figures/ from
+    # results/submitted/. `--source verified` draws the current per-condition
+    # results, at a different FPR target, into eval/figures/regenerated/.
     exec "$PY" "${SCRIPT_DIR}/make_paper_figures.py" "$@"
     ;;
 

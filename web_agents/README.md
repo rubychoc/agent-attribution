@@ -35,8 +35,22 @@ bash run_all.sh figures      # → eval/figures/regenerated/
 ```
 
 That redraws both semantic-canary panels from
-`semantic_canaries/results/verified/*/k*.json` in the paper's shared style, and
-prints the underlying table so the figure can be checked against numbers.
+`semantic_canaries/results/submitted/` and prints the table behind them. The
+drawn content is identical to the committed panels — only the PDF timestamp and
+the matplotlib version string differ.
+
+The same script also draws the current per-condition results, which sit at a
+different operating point:
+
+```bash
+bash run_all.sh figures --source verified   # → eval/figures/regenerated/
+```
+
+`submitted/` is per-class FPR 0.10 (full-knowledge) and 0.30 (rephrase) over a
+25-label library; `verified/` is FPR 0.01 over all 28, written by
+`compute_tpr_fpr.py`. Same quantities, different thresholds, so the curves
+differ — see
+[`semantic_canaries/results/submitted/README.md`](semantic_canaries/results/submitted/README.md).
 
 The lexical and speed figures come from the notebooks in `eval/`:
 
@@ -45,14 +59,8 @@ The lexical and speed figures come from the notebooks in `eval/`:
 | `eval/preprocessing_experiment_results.ipynb` | `eval/figures/lexical_survival.pdf`, `top_canary_types_mean_all_profiles.pdf` |
 | `eval/plot_speedtest.ipynb` | `eval/figures/search_speed_plot.pdf` |
 
-**The submitted panels are not byte-reproducible from what is committed.**
-`eval/figures/web_full_knowledge.pdf` and `web_rephrase.pdf` were drawn at a
-per-class FPR target of 0.10 and 0.30 respectively, over a canary library with
-three low-separability semantics removed. The committed results are at FPR 0.01
-over the full 28 labels. `run_all.sh figures` therefore writes to
-`eval/figures/regenerated/` and leaves the submitted panels alone — same
-quantities, different operating point. Re-deriving the submitted points needs
-the raw scores, which are not committed.
+Every figure in this section regenerates from committed data. Nothing here
+depends on the ~12 GB of datasets or on a GPU.
 
 ---
 

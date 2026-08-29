@@ -1,1 +1,5 @@
 agent-attribution/web_agents/datasets/merged_canary_data.json
+
+# Derived: `eval/scripts/run_all.sh figures` rewrites these on every run.
+# The submitted panels live in eval/figures/ and are tracked.
+eval/figures/regenerated/
