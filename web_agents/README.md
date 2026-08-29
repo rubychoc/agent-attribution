@@ -1,219 +1,172 @@
 # web_agents
 
-Experiments for **web-agent attribution via canary insertion**: embedding hidden signals into HTML pages served to web agents, then detecting those signals to identify which operator deployed the agent. Two strategies are studied — **lexical canaries** (exact string tokens) and **semantic canaries** (web-design patterns injected into pages and detected by a fine-tuned classifier).
+Experiments for **web-agent attribution via canary insertion**: embedding hidden
+signals into HTML pages served to web agents, then recovering those signals to
+identify which operator deployed the agent. Two canary families are studied.
 
-There are two semantic-canary experiments, on different taxonomies:
+| Directory | Family | Detection |
+|---|---|---|
+| [`lexical_canaries/`](lexical_canaries/) | unique tokens (UUIDs, fake citations, hidden HTML, zero-width Unicode) | exact string match, measured through real extraction pipelines |
+| [`semantic_canaries/`](semantic_canaries/) | 28 topical patterns (`news_editorial`, `gambling_casino`, …) planted in the page | ModernBERT with gated-attention MIL pooling, 28 heads |
+| [`speed_test/`](speed_test/) | — | how fast a vendor can search a corpus for a lexical canary |
 
-| Directory | Taxonomy | Negatives | Detector |
-|---|---|---|---|
-| `semantic_canaries/` | 15 design patterns (`ad_saturated`, `shopify_themed`, …) | 8k docs | ModernBERT + CLS + 15 heads |
-| `topical_canaries/` | 28 topics (`news_editorial`, `gambling_casino`, …) | ~200k real web pages | ModernBERT + gated-attention MIL pool + 28 heads |
+`semantic_canaries/` also contains [`pipeline/`](semantic_canaries/pipeline/):
+how the detector and the labelled test sets were built, as distinct from how
+they are scored.
 
-`semantic_canaries/` produced the published numbers and is frozen.
-`topical_canaries/` is the newer run: three adversaries (no-knowledge rephrase,
-partial-knowledge rephrase, full-knowledge detector-armed attacker) and a
-defender-vs-attacker split of the FPR curve. See its README.
-
----
-
-## Reproduce Figures / Tables (no GPU)
-
-All evaluation results and model predictions are precommitted. To regenerate plots from those results:
-
-```bash
-cd web_agents/semantic_canaries
-
-# Main ROC and TPR/FPR curves across all k values (Fig. 8,15 in paper)
-python compute_merged_plots.py        # → semantic_canaries/merged/roc_all_k.png
-                                      #   semantic_canaries/merged/tpr_fpr_all_k.png
-
-# Per-semantic ROC curves (Fig. 14 in paper)
-python plot_individual_roc.py         # → semantic_canaries/merged/roc_individual_semantics.png
-
-# Recompute document-level TPR/FPR summaries from raw per-doc predictions
-python compute_doc_tpr_fpr.py         # → semantic_canaries/results/fpr0.01/doc_tpr_fpr_by_k.json
-```
-
-Interactive notebooks in `eval/` (`semantic_canaries_experiment_results.ipynb`, `preprocessing_experiment_results.ipynb`,`plot_speedtest.ipynb`) reproduce additional analysis figures (Figures 7,8,13-15, Table 1 in paper)
+> **An earlier 15-label experiment was removed.** It used design-pattern
+> semantics (`ad_saturated`, `shopify_themed`, …) over an 8k-document negative
+> pool and produced the originally submitted semantic-canary numbers.
+> `semantic_canaries/` replaced it; `git show 07408f4` recovers it. Two of its
+> results are the reason for the replacement: it reported the attacker's FPR
+> rule for both parties, and it binned documents by how many canaries were
+> *planted* rather than how many survived relabeling.
 
 ---
 
-## Pretrained Model + Precomputed Datasets (GPU required for inference)
+## (a) Reproduce figures — no GPU
 
-The trained checkpoint and all datasets are stored in **git-lfs** and are pulled automatically with `git clone`. To re-run classifier inference from the pretrained `best_model.pt`:
-
-```bash
-cd web_agents/semantic_canaries
-
-# Evaluate for all k values at FPR = 0.01 → results/fpr0.01/k{k}.json
-bash ../eval/scripts/run_all_k_evals.sh
-
-# Per-semantic evaluations (k=1) → results/individual_semantics/{semantic}.json
-bash ../eval/scripts/run_individual_semantics_eval.sh
-
-# Or run a single k directly:
-python eval_modernbert.py \
-    --input_file  ../datasets/modernBERT_testing_data/html_k_semantics/5_semantics.json \
-    --fpr_target  0.01 \
-    --output      results/fpr0.01/k5.json \
-    --threshold_file threshold_sweep.json \
-    --checkpoint  ../../models/modernBERT_semantic_detector/best_model.pt
-```
-
-To recalibrate per-class thresholds at a different FPR target (results are merged into `threshold_sweep.json` without overwriting existing entries):
+Everything here runs from committed results.
 
 ```bash
-python threshold_sweep.py --target_fpr 0.01
-python threshold_sweep.py --target_fpr 0.005   # adds a second entry
+cd web_agents/eval/scripts
+
+bash run_all.sh figures      # → eval/figures/regenerated/
 ```
+
+That redraws both semantic-canary panels from
+`semantic_canaries/results/verified/*/k*.json` in the paper's shared style, and
+prints the underlying table so the figure can be checked against numbers.
+
+The lexical and speed figures come from the notebooks in `eval/`:
+
+| Notebook | Produces |
+|---|---|
+| `eval/preprocessing_experiment_results.ipynb` | `eval/figures/lexical_survival.pdf`, `top_canary_types_mean_all_profiles.pdf` |
+| `eval/plot_speedtest.ipynb` | `eval/figures/search_speed_plot.pdf` |
+
+**The submitted panels are not byte-reproducible from what is committed.**
+`eval/figures/web_full_knowledge.pdf` and `web_rephrase.pdf` were drawn at a
+per-class FPR target of 0.10 and 0.30 respectively, over a canary library with
+three low-separability semantics removed. The committed results are at FPR 0.01
+over the full 28 labels. `run_all.sh figures` therefore writes to
+`eval/figures/regenerated/` and leaves the submitted panels alone — same
+quantities, different operating point. Re-deriving the submitted points needs
+the raw scores, which are not committed.
 
 ---
 
-## Train Everything from Scratch (GPU + OpenAI API key)
+## (b) Re-score with the trained detector — GPU
 
-> Training was run on an **NVIDIA RTX Pro 6000 Blackwell** 
-**Step 1 — Label training HTML** (calls GPT-4o-mini;)
-
-```bash
-# Labels each per-semantic training file with a 15-bit binary vector
-# Output → datasets/modernBERT_training_data/labeled/
-bash eval/scripts/run_label_all.sh
-```
-
-**Step 2 — Build the BERT training file**
+Raw scores are stored rather than thresholded output, so changing the FPR
+target is a re-run of the analysis alone, with no inference.
 
 ```bash
-cd web_agents/semantic_canaries
-python build_bert_dataset.py
-# Output → datasets/modernBERT_training_data/formatted_bert_data.json
+cd web_agents/eval/scripts
+
+bash run_all.sh scoring score-neg   # corpus shards → per-shard scores
+bash run_all.sh scoring score-pos   # 5 k-files × {clean, none, partial}
+bash run_all.sh scoring analyze     # rates + figures (CPU only)
 ```
 
-**Step 3 — Fine-tune ModernBERT**
+The trained detector ships in the repo via Git LFS at
+`models/modernBERT_semantic_detector/` and is found automatically; set
+`TOPICAL_MODEL_DIR` only to point somewhere else. The corpus shards and the
+k-files are not committed. See
+[`semantic_canaries/README.md`](semantic_canaries/README.md) for the detector,
+the three adversaries, and the defender/attacker split.
+
+---
+
+## (c) Rebuild the inputs end to end — GPU + OpenAI key
 
 ```bash
-python train_modernbert.py \
-    --data_path  ../../web_agents/datasets/modernBERT_training_data/formatted_bert_data.json \
-    --output_dir ../../models/modernBERT_semantic_detector \
-    --epochs 6 --batch_size 8 --lr 2e-5 --max_length 8192
-# Split: 80% train / 10% val / 10% test  (fixed seed=42)
-# Checkpoint → models/modernBERT_semantic_detector/best_model.pt
+cd web_agents/eval/scripts
+
+bash run_all.sh pipeline corpus        # ~200k pages from Common Crawl
+bash run_all.sh pipeline generate      # plant k canaries          (OpenAI)
+bash run_all.sh pipeline label         # 28 labels per document    (OpenAI)
+bash run_all.sh pipeline verify-train  # second-opinion re-check   (GPU)
+bash run_all.sh pipeline verify-test   # seed-only re-check        (GPU)
+bash run_all.sh pipeline build         # assemble + pre-chunk
+bash run_all.sh pipeline train         # fine-tune the detector    (GPU)
+bash run_all.sh pipeline sweep         # threshold calibration     (GPU)
 ```
 
-**Step 4 — Regenerate test datasets** (calls GPT-4o-mini to inject semantic patterns)
+The verification stages are the long poles and the ones that matter most: they
+decide the ground truth everything downstream is measured against. See
+[`semantic_canaries/pipeline/README.md`](semantic_canaries/pipeline/README.md).
+
+---
+
+## Lexical canaries
 
 ```bash
-bash eval/scripts/run_all_k_semantics.sh      # k ∈ {3,5,7,9,11,13}
-bash eval/scripts/run_all_1_semantics.sh      # one file per semantic, k=1
-
-# Or directly for a single k:
-cd web_agents/semantic_canaries
-python create_k_dataset.py \
-    --input    ../datasets/modernBERT_testing_data/neg_test.json \
-    --output   ../datasets/modernBERT_testing_data/html_k_semantics/5_semantics.json \
-    --codebook ../datasets/semantic_canary_templates.json \
-    --k 5 --max-items 1000 --workers 8
+cd web_agents/lexical_canaries
+python beautifulsoup_rule_based_preprocessing.py   # → canary_results_beautiful_soup.json
+python crawl4ai_rule_based_preprocessing.py        # → crawler_canary_crawl4ai.json
+python crawl4ai_lm_extraction.py                   # → canary_lm_results.json  (OpenAI)
 ```
 
-**Step 5 — Adversarial paraphrasing** (calls GPT-4o-mini to strip canaries)
-
-```bash
-bash eval/scripts/run_rephrase_one_semantic.sh
-# Output → datasets/modernBERT_testing_data_adversarial/
-```
-
-Then re-run inference (Step 2 from the previous section) pointing at the adversarial dataset and saving to `rephrased_results/`.
+Each measures what fraction of each canary type survives a real agent-side HTML
+preprocessing pipeline. Results are committed, so the notebook above plots
+without re-running these.
 
 ---
 
 ## Requirements
 
-**OpenAI API key** — required for dataset generation (`create_k_dataset.py`), training data labeling (`label_dataset.py`), and adversarial paraphrasing (`paraphrase_html.py`). Set it in a `.env` file at the repo root:
-
 ```bash
-echo "OPENAI_API_KEY=sk-..." > .env
+pip install torch transformers scikit-learn numpy pandas tqdm matplotlib seaborn beautifulsoup4
 ```
 
-All scripts load this automatically via `python-dotenv`. Scripts that do **not** need an API key: `build_bert_dataset.py`, `train_modernbert.py`, `eval_modernbert.py`, `threshold_sweep.py`, `compute_doc_tpr_fpr.py`, `compute_merged_plots.py`, `plot_individual_roc.py`.
-
-**Path configuration** — all scripts resolve data and model paths automatically relative to their own location. No hardcoded paths need to be changed as long as the repo structure is preserved.
-
-| Resolved path | Points to |
+| Variable | Needed by |
 |---|---|
-| `_BASE_DIR` | repo root (`agent-attribution/`) |
-| training data | `web_agents/datasets/modernBERT_training_data/` |
-| model checkpoint | `models/modernBERT_semantic_detector/best_model.pt` |
-| test data | `web_agents/datasets/modernBERT_testing_data/` |
+| `OPENAI_API_KEY` | `pipeline generate`, `pipeline label`, `scoring rephrase`, `crawl4ai_lm_extraction.py` |
+| `TOPICAL_MODEL_DIR` | anything that loads the detector |
+| `TOPICAL_DATA_DIR`, `TOPICAL_CORPUS_DIR` | pipeline stages, if the data lives outside the repo |
+| `VERIFIER_MODEL` | the two verify stages |
+
+The detector ships via Git LFS (`models/modernBERT_semantic_detector/`,
+~590 MB, pulled by `git lfs pull`). The datasets do not; see
+`semantic_canaries/pipeline/README.md` for what each stage expects.
 
 ---
 
-## Scripts → Figures / Tables
-
-| Script | Output |
-|---|---|
-| `semantic_canaries/compute_merged_plots.py` | `merged/roc_all_k.png`, `merged/tpr_fpr_all_k.png` — main ROC/TPR-FPR across k |
-| `semantic_canaries/plot_individual_roc.py` | `merged/roc_individual_semantics.png` — per-semantic ROC |
-| `semantic_canaries/compute_doc_tpr_fpr.py` | `results/fpr0.01/doc_tpr_fpr_by_k.json` + per-k PNG plots |
-| `eval/semantic_canaries_experiment_results.ipynb` | Additional semantic canary analysis figures → `eval/figures/` |
-| `eval/preprocessing_experiment_results.ipynb` | Lexical canary survival figures → `eval/figures/lexical_survival.pdf` |
-| `eval/plot_speedtest.ipynb` | `eval/figures/search_speed_plot.pdf` — lexical search speed benchmark |
-
----
-
-## Repo Layout
+## Layout
 
 ```
 web_agents/
 ├── datasets/
-│   ├── raw_html.json                          # base HTML corpus (git-lfs)
-│   ├── html_with_lexical_canaries.json        # HTML + embedded canary strings (git-lfs)
-│   ├── lexical_canary_templates.json          # canary string templates
-│   ├── semantic_canary_templates.json         # semantic pattern codebook (15 patterns)
-│   ├── modernBERT_training_data/              # per-semantic HTML + labels (git-lfs)
-│   │   ├── formatted_bert_data.json           # assembled BERT training records (git-lfs)
-│   │   └── labeled/                           # GPT-labeled JSONs (git-lfs)
-│   ├── modernBERT_testing_data/               # positive test set, k semantics (git-lfs)
-│   └── modernBERT_testing_data_adversarial/   # paraphrased test set (git-lfs)
+│   ├── raw_html.json                     base HTML corpus
+│   ├── html_with_lexical_canaries.json   HTML + embedded canary strings
+│   └── lexical_canary_templates.json     canary string templates
 │
-├── lexical_canaries/
+├── lexical_canaries/                     survival through extraction pipelines
 │   ├── beautifulsoup_rule_based_preprocessing.py
 │   ├── crawl4ai_rule_based_preprocessing.py
 │   ├── crawl4ai_lm_extraction.py
-│   └── *.json                                 # precomputed survival results
+│   └── *.json                            committed survival results
 │
-├── semantic_canaries/
-│   ├── create_k_dataset.py                    # inject k patterns into HTML (OpenAI)
-│   ├── label_dataset.py                       # GPT label training data (OpenAI)
-│   ├── build_bert_dataset.py                  # assemble formatted_bert_data.json
-│   ├── train_modernbert.py                    # fine-tune ModernBERT (GPU)
-│   ├── eval_modernbert.py                     # run inference / evaluate (GPU)
-│   ├── threshold_sweep.py                     # FPR-constrained threshold calibration (GPU)
-│   ├── paraphrase_html.py                     # adversarial paraphrasing (OpenAI)
-│   ├── compute_doc_tpr_fpr.py                 # document-level TPR/FPR from predictions
-│   ├── compute_merged_plots.py                # merged ROC/TPR-FPR plots
-│   ├── plot_individual_roc.py                 # per-semantic ROC curves
-│   ├── threshold_sweep.json                   # cached thresholds at various FPR levels
-│   ├── results/                               # eval predictions + plots (non-adversarial)
-│   ├── rephrased_results/                     # eval predictions + plots (adversarial)
-│   └── merged/                                # final merged figures
+├── semantic_canaries/                    28-label topical experiment
+│   ├── labels.py model.py score_docs.py  detector + scoring
+│   ├── compute_tpr_fpr.py plot_curves.py defender/attacker rates, figures
+│   ├── results/  figures/  test_*.py
+│   ├── run_all.sh                        scoring driver
+│   └── pipeline/                         how the inputs were built (own README)
 │
-├── eval/
-│   ├── scripts/                               # orchestration shell scripts
-│   │   ├── run_all_k_semantics.sh
-│   │   ├── run_all_1_semantics.sh
-│   │   ├── run_label_all.sh
-│   │   ├── run_all_k_evals.sh
-│   │   ├── run_individual_semantics_eval.sh
-│   │   ├── run_rephrase_one_semantic.sh
-│   │   └── speedtest.sh                       # cluster wrapper for speed benchmark
-│   ├── semantic_canaries_experiment_results.ipynb
-│   ├── preprocessing_experiment_results.ipynb
-│   ├── plot_speedtest.ipynb                   # lexical search speed plots
-│   └── figures/                               # exported PDF figures (roc_*.pdf, tpr_fpr_*.pdf, lexical_survival.pdf, search_speed_plot.pdf, …)
+├── speed_test/
+│   ├── search_test.py                    str.find vs token match
+│   ├── run_experiments.py                sweep over corpus sizes
+│   └── results/
 │
-└── speed_test/
-    ├── search_test.py                         # Engine1 (str.find) + Engine2 (token match)
-    ├── run_experiments.py                     # sweep over corpus sizes
-    └── results/                               # CSV benchmark results + corpus JSONL files
+└── eval/
+    ├── figures/                          submitted panels + regenerated/
+    ├── scripts/
+    │   ├── run_all.sh                    section entry point
+    │   ├── make_paper_figures.py         redraw panels from results
+    │   ├── paper_style.py                shared figure style
+    │   └── speedtest.sh
+    ├── preprocessing_experiment_results.ipynb
+    └── plot_speedtest.ipynb
 ```
-
----
