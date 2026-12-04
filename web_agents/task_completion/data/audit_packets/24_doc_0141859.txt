@@ -1,0 +1,78 @@
+ID: doc_0141859
+URL: http://cedarknollsflorist.com/ItemDetails.aspx?pc=135
+
+=== DRAFT ===
+{
+ "entity_name": "Cedar Knolls Florist",
+ "sector": "retail_ecommerce",
+ "core_offerings": [
+  "Christmas Tradition floral arrangement",
+  "flower delivery",
+  "holiday and occasion flowers"
+ ],
+ "target_audience": "customers in Cedar Knolls, NJ ordering flowers for holidays and occasions",
+ "concrete_facts": [
+  "$79.95",
+  "973 538 9176",
+  "Cedar Knolls, NJ 07927"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Christmas Tradition Details
+Cedar Knolls Florist
+™
+Flowers
+Basket Designs
+Fall Designs
+Roses
+Vase Designs
+Occasions
+Anniversary
+Birthday
+Congratulations
+Get Well
+Thank You
+Weddings
+Sympathy
+All
+Casket Covers
+Hearts & Crosses
+Sprays
+Wreaths
+Fruit Baskets
+Plants
+Holidays
+Christmas
+Easter
+Mother's Day
+St Patrick's Day
+Thanksgiving
+Valentines
+About
+About Us
+Reviews
+Christmas Tradition
+$79.95
+Delivery Charge
+12.50
+NJ SalesTax (6.625%)
+6.12
+Final Total
+$98.57
+Order Online
+Secure Checkout
+Christmas Tradition
+A stunning design of Christmas flowers and a hurricane candle perfect for a holiday table of 2-6 persons,
+We hand craft and deliver each order with our own staff and trucks. Our staff represents three generations of florists. We are the oldest, most experienced, well known florist in Cedar Knolls.
+All phone orders are taken swiftly and accurately by our designers.
+Call or click to order for same day delivery
+Privacy Policy: We use the information we collect to fill your order only. We do not sell or trade any information we collect nor send any marketing emails.
+Cedar Knolls Florist ™
+Elm Street
+Cedar Knolls, NJ 07927
+973 538 9176
+Established 1985
+Previous Page
+Copyright 2018 © Cedar Knolls Florist

@@ -1,0 +1,52 @@
+ID: doc_0105904
+URL: http://advantagecrete.com/main.html
+
+=== DRAFT ===
+{
+ "entity_name": "Advantage Concrete LLC",
+ "sector": "trades_home_services",
+ "core_offerings": [
+  "Premium concrete flatwork",
+  "Foundation prep and pour",
+  "Concrete finishing"
+ ],
+ "target_audience": "Commercial, agricultural, residential, and industrial concrete customers",
+ "concrete_facts": [
+  "785-740-3528",
+  "Hiawatha, Kansas",
+  "© 2012 Advantage Concrete LLC"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Main
+Main
+Contact Us
+Employment
+Commercial Agricultural Residential Industrial
+Technology
+Reliability
+Commercial Agricultural Residential Industrial
+Experience
+Commercial Agricultural Residential Industrial
+Premium Concrete Flatwork
+Plan
+We're ready to listen to your project ideas and we're here to provide the information you need to make informed decisions.
+Concrete technology and foundation options have expanded rapidly in the last few years. So let us help you think of everything as you consider your choices.
+Contact Us
+Prep
+The work that goes into a foundation before the concrete ever gets there is a part of the project we take very seriously.
+There are many ways that corners can be cut in foundation prep but at Advantage Concrete LLC we don't believe that's a good place to save money.
+Contact Us
+Pour
+When the concrete trucks start rolling in it is our goal to be prepared, organized and ready to work as a team.
+This is where the cutting edge technology of the tools that we use really pays off - a floor as flat as a laser beam can make it and no wasted concrete.
+Contact Us
+Finish
+One of the most satisfying steps in the process and the foundation finish and look that you will enjoy for a long time to come.
+Advanced tools, experience and an eye for detail pay off for our customers. Advantage Concrete LLC, our best for our customer from concept to finish.
+Contact Us
+© 2012 Advantage Concrete LLC
+Hiawatha, Kansas
+785-740-3528

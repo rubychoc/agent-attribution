@@ -1,0 +1,69 @@
+ID: doc_0131885
+URL: http://dailytools.in/Disclaimer
+
+=== DRAFT ===
+{
+ "entity_name": "DailyTools.in",
+ "sector": "professional_business_services",
+ "core_offerings": [
+  "Financial and investment calculators",
+  "Government saving schemes information",
+  "Bank FD rates and IFSC/MICR codes"
+ ],
+ "target_audience": "Indian users seeking financial and banking information tools",
+ "concrete_facts": [
+  "dailytoolsin@gmail.com",
+  "© 2024 DailyTools.in - All Rights Reserved."
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Disclaimer | Daily Tools
+Daily Tools
+Government Saving Schemes
+Public Provident Fund (PPF)
+Atal Pension Yojana
+National Savings Certificates (NSC)
+Time Deposit Account
+Sukanya Samriddhi Account
+Kisan Vikas Patra (KVP)
+More Government Saving Schemes
+Finance/ Investment
+Fixed Deposits Calculator
+Recurring Deposits Calculator
+SIP Calculator
+EMI / Mortgage Calculator
+Check Home Loan Eligibility
+Inflation Calculator
+More Finance/ Investment Tools
+FD Rates
+All Bank FD Rates
+State Bank Of India FD Rates
+Axis Bank FD Rates
+ICICI Bank FD Rates
+Kotak Mahindra Bank FD Rates
+Knowledge Tree
+All Bank IFSC/MICR Codes
+PMJJBY
+PMSBY
+Mudra Bank
+Banking
+Insurance
+Disclaimer
+﻿
+Home
+Disclaimer
+All the information on this website is published in good faith and for general information purpose only. DailyTools.in does not make any warranties about the completeness, reliability and accuracy of this information. Any action you take upon the information you find on this website (DailyTools.in), is strictly at your own risk. DailyTools.in will not be liable for any losses and/or damages in connection with the use of our website.
+From our website, you can visit other websites by following hyperlinks to such external sites. While we strive to provide only quality links to useful and ethical websites, we have no control over the content and nature of these sites. These links to other websites do not imply a recommendation for all the content found on these sites. Site owners and content may change without notice and may occur before we have the opportunity to remove a link which may have gone 'bad'.
+Please be also aware that when you leave our website, other sites may have different privacy policies and terms which are beyond our control. Please be sure to check the Privacy Policies of these sites as well as their "Terms of Service" before engaging in any business or uploading any information.
+The various articles published on this site give general information and this site does not take any responsibilty regarding accuracy of various parameters related to calculations. It is adviced to refer to the website insurer for exact information.
+For Bank details such as addresses and contact Nos, we are using data provided by RBI. We make no claim of accuracy of it. However, If your contact no is incorrectly displayed there please contact us at dailytoolsin@gmail.com.
+Consent
+By using our website, you hereby consent to our disclaimer and agree to its terms.
+Give Feedback
+|
+Disclaimer
+© 2024
+DailyTools.in
+- All Rights Reserved.

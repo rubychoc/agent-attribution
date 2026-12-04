@@ -1,0 +1,74 @@
+ID: doc_0046123
+URL: http://avtobiografija.com/index.php/avtobiografija/about/contact
+
+=== DRAFT ===
+{
+ "entity_name": "Avtobiografija",
+ "sector": "education_research",
+ "core_offerings": [
+  "Journal on Life Writing and the Representation of the Self in Russian Culture",
+  "academic submissions and publications",
+  "open access scholarly articles"
+ ],
+ "target_audience": "researchers and scholars in Russian culture and life writing studies",
+ "concrete_facts": [
+  "Via Elisabetta Vendramini 13, 35137 Padova",
+  "ISSN: 2281-6992"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Contact
+| Avtobiografija
+Contact
+Current
+Archives
+About
+About the Journal
+Submissions
+Editorial Team
+Contact
+Login
+Change the language. The current language is:
+English
+Italiano
+Русский
+Login
+Change the language. The current language is:
+English
+Italiano
+Русский
+Contact
+Dipartimento di Studi Linguistici e Letterari
+Via Elisabetta Vendramini 13, 35137 Padova
+35137 PADOVA
+Principal Contact
+Chiara Rampazzo
+University of Pisa
+Support Contact
+Chiara Rampazzo
+AvtobiografiЯ
+Journal on Life Writing and the Representation of the Self in Russian Culture
+Dipartimento di Studi Linguistici e Letterari
+Via Elisabetta Vendramini 13
+35137 PADOVA
+ISSN: 2281-6992
+Registrazione del Tribunale di Padova 23-04-2013, n. 2326 Registro della Stampa,
+Variazione: Tribunale di Padova 27-10-2014, n. 3197 Registro della Stampa.
+This work is licensed under a
+Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+Indexed in:
+MLA International Bibliography
+The Directory of Open Access Journals
+ERIH PLUS
+×
+Username
+*
+Required
+Password
+*
+Required
+Forgot your password?
+Keep me logged in
+Login

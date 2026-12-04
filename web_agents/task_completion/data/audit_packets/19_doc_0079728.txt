@@ -1,0 +1,104 @@
+ID: doc_0079728
+URL: http://actual.co.uk/newcastle-upon-tyne/shopping/
+
+=== DRAFT ===
+{
+ "entity_name": "Actual (actual.co.uk)",
+ "sector": "professional_business_services",
+ "core_offerings": [
+  "Business directory listings for Newcastle upon Tyne",
+  "Shopping & Services category listings",
+  "Suggest-a-business submissions"
+ ],
+ "target_audience": "People searching for UK businesses and services in Newcastle upon Tyne",
+ "concrete_facts": [
+  "Tel: 0191 251 4432",
+  "Choice Catering"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Shopping & Services in Newcastle upon Tyne - Actual Business in a Virtual World
+Search Actual with Google
+Home
+About Actual
+Shopping & Services
+We are always looking for ways to improve our service to the public and help promote the UK's businesses, charities and organisations. If yours is not yet listed or if you know of one that could be useful to our users please click here to
+suggest it
+.
+Services
+Business & Development
+Computing & IT
+Education
+Entertainment & Events
+Health & Wellbeing
+House & Home
+Money & Finance
+Motoring
+Property & Construction
+Shopping & Services
+Travel & Tourism
+Popular Links
+Birmingham
+Bradford
+Bristol
+City of London
+Edinburgh
+Glasgow
+Leeds
+Liverpool
+Manchester
+Sheffield
+Actual Business
+>
+Newcastle upon Tyne
+> Shopping & Services
+Shopping & Services
+Car Services & Repair
+Catering & Food
+Clothing & Accessories
+Gifts & Experiences
+Wedding
+Car Services & Repair
+David Sneap Car Body Repairs
+Address: Algernon Industrial Estate
+New York Road, Shiremoor, Newcastle upon Tyne
+Tyne and Wear, NE27 0NB
+Tel: 0191 251 4432
+Catering & Food
+Choice Catering
+Address: 69a Southway
+South West Denton, Newcastle upon Tyne
+Tyne and Wear, NE15 7RB
+Tel: 0191 229 0350
+Clothing & Accessories
+Next Retail Ltd
+Address: 72-74 Northumberland Street
+Newcastle upon Tyne
+Tyne and Wear, NE1 7DF
+Tel: 0191 232 6339
+Gifts & Experiences
+Academy Gifts
+Newcastle upon Tyne
+Tyne and Wear, NE3 5RQ
+Tel: 08432 899544
+Wedding
+Bride & Gowns
+Address: Church Green
+Whickham, Newcastle upon Tyne
+Tyne and Wear, NE16 4SJ
+Tel: 0191 488 9754
+Money & Finance
+Local listings for book keepers, IFA's, insurance, loans and other financial services.
+Computing & IT
+The best of British computing and information technology companies, services and sites.
+Property & Construction
+Whether you are building, buying, selling or moving this section has it all.
+Business & Development
+Businesses and companies, including organisations, consultants, centres and more.
+House & Home
+From interior design to removals and storage, with every service and product in between.
+© Copyright actual.co.uk 2013 -
+Privacy Policy
+Follow Us

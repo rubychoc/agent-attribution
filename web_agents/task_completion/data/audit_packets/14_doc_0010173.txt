@@ -1,0 +1,54 @@
+ID: doc_0010173
+URL: http://bentileevolunteers.org.uk/contact-html/
+
+=== DRAFT ===
+{
+ "entity_name": "Bentilee Volunteers",
+ "sector": "government_nonprofit_religious",
+ "core_offerings": [
+  "Community Charity Shop",
+  "Seniors Lunch Club",
+  "Youthlink project and youth/community services"
+ ],
+ "target_audience": "Local community members in Bentilee, Stoke on Trent",
+ "concrete_facts": [
+  "19 Brackenfield Avenue",
+  "Phone - 01782 863192",
+  "Email - info@bentileevolunteers.org.uk"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Bentilee Volunteers - Contact Us
+Home
+Community Charity Shop
+Seniors Lunch Club
+The Furniture Shed
+Rainbow Club
+Youthlink
+Upcycling & Warm Space
+IT Support & Jobs Club
+Donate
+Get Involved
+Contact Us
+Contact Us
+Bentilee Volunteers
+19 Brackenfield Avenue
+Bentilee
+Stoke on Trent
+ST2 0DH
+The main center is open
+10am to 3pm from Monday to Friday
+Our Youthlink project is based at :
+The Pavilion
+Bentilee Park
+Ubberley Road
+Stoke on Trent
+ST2 0QS
+Phone - 01782 863192
+Email - info@bentileevolunteers.org.uk
+Our mission is to be at the heart of our local community by providing invaluable services, thus improving quality of life and raising aspirations. We wish to enable and empower local people, and to continue to raise funds to enable us to do this.
+Bentilee Volunteers Policies & Procedures
+Bentilee Volunteers CIO Registered Charity No. 1175754 © All Rights Reserved
+Powered By Kualo Free UK Charity Hosting

@@ -1,0 +1,67 @@
+ID: doc_0055479
+URL: http://cpan.org.ua/SITES.html
+
+=== DRAFT ===
+{
+ "entity_name": "CPAN (Comprehensive Perl Archive Network)",
+ "sector": "education_research",
+ "core_offerings": [
+  "Perl software distributions archive",
+  "CPAN mirror network / CDN access",
+  "Perl modules and source"
+ ],
+ "target_audience": "Perl users and developers",
+ "concrete_facts": [
+  "The master CPAN site is hosted by NetActuate in Los Angeles, California.",
+  "point at www.cpan.org and go"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+CPAN Sites - www.cpan.org
+Comprehensive Perl Archive Network
+Stop reinventing wheels, start building space rockets
+Home
+Modules
+Ports
+Perl Source
+FAQ
+Mirrors
+Search
+:
+CPAN Mirror Network
+For many years, CPAN benefitted from the mirroring of the central
+respository to many sites around the world. In the time of a slower
+global Internet, these mirrors provided most Perl users with fast access to
+thousands of software distributions. These days, the CPAN is backed by a
+CDN that performs the same job, but transparently. There is no longer a
+list of registered mirrors, you can just point at
+www.cpan.org
+and go.
+Thank You
+We would like to thank all of the mirrors who, throughout the years, made
+the CPAN possible, and who helped provide this invaluable resource to the
+Perl community.
+The master CPAN site is hosted by
+NetActuate
+in Los Angeles, California.
+Feedback
+You can
+send email
+to the CPAN
+administrators,
+cpan@perl.org
+.
+Yours Eclectically, The Self-Appointed Master Librarians (
+OOK!
+) of the CPAN.
+© 1995-2010 Jarkko Hietaniemi.
+© 2011-2023
+Perl.org
+.
+All rights reserved.
+Disclaimer
+.
+Master mirror hosted by
+and

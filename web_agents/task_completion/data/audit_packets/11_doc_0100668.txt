@@ -1,0 +1,95 @@
+ID: doc_0100668
+URL: http://authora.com/
+
+=== DRAFT ===
+{
+ "entity_name": "Authora Inc.",
+ "sector": "professional_business_services",
+ "core_offerings": [
+  "Encrypted Data Gateway Engine (EDGE) OpenPGP command line",
+  "EDGE SDK for cryptography integration",
+  "Customizable cryptographic licensing"
+ ],
+ "target_audience": "Businesses and developers needing OpenPGP-compliant encryption solutions",
+ "concrete_facts": [
+  "July 27, 2011 - By Jeromy Salon",
+  "Authora Inc.   © 2012",
+  "Red Hat Enterprise Linux 6.0"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Authora EDGE Encrypted Data Gateway Engine
+iphone
+Home
+EDGE
+Products
+Edge Command Line
+Edge SDK
+Trial
+support
+Get THE EDGE!
+Authora's Encrypted Data Gateway Engine, aka: "...The EDGE" is a fully interoperable OpenPGP-compliant Command Line that runs on most Unix platforms, including Linux, FreeBSD, Solaris, IBM zOS, Mac OS X. The edge also runs on Windows and is up to 4X's faster, 3X's smaller, has more functionality and is less expensive than competitive products.
+Edge functionality includes: Public-Key Encryption For Confidentiality, Digital Signatures for Authentication/ Non-Repudiation, FIPS Compliant, & Standards Based - Authora EDGE Open PGP Command Line integrates elegantly into your existing business processes, adheres to the Open PGP Standard, supports X509 Certs, Self Decrypting Archives, is Platform Independent.
+More
+Sign up for a 30 day trial of Edge
+July 27, 2011 - By Jeromy Salon
+5 comments
+Customize EDGE to meet your exact business requirements. If your cryptographic functionality needs are limited you will save on licensing.
+Whether you require full functionality with unlimted keys,or have limited requirments, ie: sign only, or decrypt veryify only, or you just have 1 partner you cryptograhicly communicate with, and therefore only need one key pair, let us know & we will customize your license..
+d mor
+Download 30 Day Trial
+Encrypted Data Gateway Engine | "EDGE"
+Sign up for a 30 Trial of EDGE!
+Product Overview
+Technical Specifications
+Get the Evaluation Kit
+Compare functionality
+Pricing
+FAQ
+Why choose us?
+$
+Flexible Pricing!
+Cost Savings
+!
+We are able to customize EDGE to meet your exact business requirements. If you require limited functionality, you save $$$. For example, if your only looking for a digital signing solution, only need to decrypt data, or maybe you just have 1 partner that requires you to transmit encrypted data and only need one key air.... you save $$! .
+20
+Nov
+Supported Platforms...
+Supported Operating Systems
+FreeBSD
+Linux on Intel (Redhat/SUSE)
+Red Hat Enterprise Linux 5.4
+Red Hat Enterprise Linux 5.5
+Red Hat Enterprise Linux 6.0
+SLES (SUSE Linux Enterprise Server)
+Solaris 6 SPARC
+Solaris 8 SPARC
+Solaris 9 (SPARC, 32-bit),
+Solaris 10 (SPARC, 32-bit),
+Solaris 10 (x86), Solaris 10 (x86_64)
+Solaris Intel
+Apple Mac OS X 10.5.x (x86)
+Mac OS X 10.6.x (x86)
+Windows Server 2003 (32-bit and 64-bit)
+Windows Server 2008 32-bit
+Windows Server 2008 R2 64-bit
+Windows XP Professional (32-& 64-bit)
+Windows Vista (32-bit and 64-bit)
+Windows 7 (32-bit and 64-bit)
+HP-UX 11
+IBM AIX
+IBM z/OS
+18
+July
+Edge SDK
+If you are a developer looking to integrate strong cryptography into your application, check out
+EDGE SDK
+Home
+About
+Products
+Downloads
+Contact
+Authora Inc. © 2012
+Privacy Policy

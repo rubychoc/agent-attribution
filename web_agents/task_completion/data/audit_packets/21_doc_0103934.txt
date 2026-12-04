@@ -1,0 +1,50 @@
+ID: doc_0103934
+URL: http://agronomyaustraliaproceedings.org/index.php/1993
+
+=== DRAFT ===
+{
+ "entity_name": "Australian Society of Agronomy Inc",
+ "sector": "education_research",
+ "core_offerings": [
+  "Australian Agronomy Conference proceedings",
+  "Agronomy research publications",
+  "Archival conference papers"
+ ],
+ "target_audience": "Agronomy researchers and academics",
+ "concrete_facts": [
+  "The University of Adelaide, Adelaide, South Australia",
+  "19-24 September 1993",
+  "ABN: 77 675 637 209"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+1993
+Search
+Search using paper title, author or year as required.
+Index
+Home page
+Agronomy Australia Proceedings
+Donald Oration
+Special Publications
+INI 2016 Australia Proceedings
+Print
+Email
+1993
+Farming – From Paddock to Plate
+Proceedings of the 7th Australian Agronomy Conference
+The University of Adelaide, Adelaide, South Australia
+19-24 September 1993
+Access proceedings via this link
+Citation
+[author] (1993) [title] In: G.K. McDonald and W.D. Belotti (Eds.) Proceedings of the 7th Australian Agronomy Conference, Adelaide, SA, Australia, September 1993. Australian Society of Agronomy Inc. (
+www.agronomyaustralia.org.au/
+proc/1993/code.pdf
+)
+Home Page
+© 2016 Australian Society of Agronomy ABN: 77 675 637 209
+The Society makes its publications available for free download with the request that you acknowledge the author and the Society when using the information. The content of this website is provided for information purposes only and no claim is made as to the accuracy or authenticity of the content of the website. This is particularly important for the archival information which is provided as a historical resource.
+In no event will the Australian Society of Agronomy Inc. be liable for the accuracy of the information contained on this website nor its use or reliance placed on it. The information on the website is provided on the basis that all persons accessing the site undertake responsibility for assessing the relevance and accuracy of its content.
+Back to Top
+© 2024 Agronomy Australia Proceedings

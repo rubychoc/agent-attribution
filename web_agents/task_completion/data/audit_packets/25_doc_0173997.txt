@@ -1,0 +1,66 @@
+ID: doc_0173997
+URL: http://bananacloud.co.uk/film-charity-bespoke/bespoke-film-charity-and-group-expeditions/
+
+=== DRAFT ===
+{
+ "entity_name": "Banana Cloud",
+ "sector": "food_hospitality_travel",
+ "core_offerings": [
+  "Bespoke charity, corporate and group expeditions",
+  "Mountain expeditions (Etna, Elbrus, Kilimanjaro, etc.)",
+  "Bushcraft and survival training"
+ ],
+ "target_audience": "Corporate groups, groups of friends, and fund-raising challengers seeking tailor-made expeditions",
+ "concrete_facts": [
+  "+44 20 8144 7240",
+  "info@bananacloud.co.uk",
+  "corporate@bananacloud.co.uk"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Bespoke Charity, Corporate and Group Expeditions - Banana Cloud
+About us
+Expeditions
+Leader profiles
+Bespoke - Group - Film
+Bespoke
+Film and Scientific
+Information
+The Kit Chimp
+FAQ
+Fitness / Training
+Top Kit Tips
+Wild Camping Tips
+Clothing Systems
+home
+contact
+For professional advice, please call:
++44 20 8144 7240
+Follow us
+Join us to talk travel, share stories and get the latest deals and discounts.
+Facebook
+Twitter
+Twitter
+Contact
+Phone
++44 20 8144 7240
+General inquiries
+info@bananacloud.co.uk
+Team Expeditions
+corporate@bananacloud.co.uk
+Bespoke Charity, Corporate and Group Expeditions
+Whether you’re looking for corporate incentives with a difference, a tailor-made test for a group of friends or an innovative fund-raising challenge, Banana Cloud can deliver.
+We can provide bespoke expeditions world-wide, from sea ice traverses to desert treks and everything in-between.
+Examples:
+Bushcraft and survival training
+Lapland ski-kite expedition
+Sierra Nevada Trek/Bike Challenge
+Mountain expeditions (Etna, Elbrus, Aconcagua, Ararat, Kilimanjaro, etc.)
+Greenland ski-traverses (Greenland, Lapland)
+UK wilderness experience (Knoydart)
+UK 3 Peaks, coast-to-coast or Welsh 3,000ers.
+Simply get in touch to chat to one of our experts.
+“The world is a book and those who do not travel read only one page.” St. Augustine
+© Bananacloud 2024 | Tourism Licence GCMD-000382

@@ -1,0 +1,89 @@
+ID: doc_0107935
+URL: http://aboutscotland.co.uk/quiz/01.html
+
+=== DRAFT ===
+{
+ "entity_name": "About Scotland",
+ "sector": "food_hospitality_travel",
+ "core_offerings": [
+  "Bed and Breakfast & Hotels accommodation",
+  "Self-catering rental cottages",
+  "Scotland touring routes and travel information"
+ ],
+ "target_audience": "Travellers seeking accommodation and touring information in Scotland",
+ "concrete_facts": [
+  "Celtic soldiers went into battle dressed only in trousers or pantaloons",
+  "The kilt only became an institutionalised form of dress amongst the Scots in the early 1800s",
+  "photography design john boyd-brent"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+About Scotland Quiz! from About Scotland
+About Scotland
+★ Personally visited. Our own photography.
+Specially chosen accommodation in Scotland.
+Search AboutScotland:
+Show/hide Menu
+Menu
+FIND ON MAPS
+Bed and Breakfast & Hotels
+Edinburgh Accommodation
+B&B and Hotels
+Self-catering Rentals
+B&B near Edinburgh
+Self-Catering near Edinburgh
+Self-catering Rental Cottages
+Touring Routes around Scotland
+FIND ON LISTS
+Bed and Breakfast & Hotels
+North West Scotland
+North East
+East Central
+East
+South East
+South West
+West
+Hotel Accommodation
+Edinburgh Accommodation
+Bed and Breakfast & Hotels
+Self-catering Rentals
+Accommodation near Edinburgh
+Wedding & Party Venues
+Self-catering Rental Cottages
+North West Scotland
+North East
+East Central
+East
+South East
+South West
+West
+What to do, walking, riding...
+ABOUT SCOTLAND
+Landscape, castles, history, art...
+History, Castles, Abbeys
+Landscapes and Gardens
+Art
+Boswell's Advice
+Site Map
+About us
+quiz
+what?
+answer...
+You are wrong!
+According to Professor Peter Salway in "Roman Britain" (and others), Celtic soldiers went into battle dressed
+only in trousers or pantaloons
+This was remarkable to the Roman soldiers themselves who wore a tunic (that looked quite like a kilt) and were bare-legged.
+(The kilt only became an institutionalised form of dress amongst the Scots in the early 1800s. Before that people wore plaid, one piece of cloth wrapped around the body and held with clasps.)
+However, as the Romans noted, Scottish Celts often wore
+bare feet
+, even in the snow...
+Back to the Quiz
+About Scotland
+photography design john boyd-brent -
+contact
+-
+about this site
+-
+exit & links

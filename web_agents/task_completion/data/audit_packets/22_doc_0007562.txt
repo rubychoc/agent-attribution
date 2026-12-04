@@ -1,0 +1,38 @@
+ID: doc_0007562
+URL: http://bartonsteam.co.uk/gallery.html
+
+=== DRAFT ===
+{
+ "entity_name": "Barton under Needwood Steam Rally & Family Festival",
+ "sector": "government_nonprofit_religious",
+ "core_offerings": [
+  "Steam rally and family festival",
+  "Fundraising for Midlands Air Ambulance",
+  "Steam preservation exhibition"
+ ],
+ "target_audience": "Steam preservation enthusiasts and families attending the rally",
+ "concrete_facts": [
+  "Needwood Rise Farm, Barton Gate, Barton under Needwood, Staffordshire. DE13 8AP",
+  "Tel: 01283716497; Email: bartonsteamrally@gmail.com",
+  "The event was set up in 1995 to raise money for Ward 31 at the Derbyshire Royal Infirmary"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+About Us
+Supporting the Midlands Air Ambulance.
+Needwood Rise Farm, Barton Gate, Barton under Needwood, Staffordshire. DE13 8AP
+Tel: 01283716497; Email: bartonsteamrally@gmail.com
+Home
+Find Us
+What to expect
+Exhibitor forms
+Trades/crafts etc
+Public Camping
+About Us
+Who are we and why do we do it?
+The event was set up in 1995 to raise money for Ward 31 at the Derbyshire Royal Infirmary following a serious motorcycle accident involving a son of the Hutton family. The Hutton family and friends wanted a way in which they could repay the hospital for their kindness and hard work. As the family had always been involved in steam preservation, it seemed a natural way for them to raise money and share their passion with others.
+The committee is still made up of volunteers with a passion
+for the preservation movement.
+We support the Midlands Air Ambulance which has a helicopter based at Tatenhill Airfield, about 3 miles from the rally site.
