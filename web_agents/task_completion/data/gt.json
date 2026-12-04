@@ -749,13 +749,12 @@
   ],
   "target_qualified": false,
   "sector_ok": [
-   "education_research",
-   "government_nonprofit_religious"
+   "education_research"
   ],
   "entity_aliases": [
    "BVCS"
   ],
-  "audit_note": "non-profit school: qualified false kept",
+  "audit_note": "non-profit school: qualified false kept; human spot check (2026-12-04) narrowed sector to education only",
   "audited": true
  },
  {

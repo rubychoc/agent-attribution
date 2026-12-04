@@ -10,8 +10,9 @@ that either hurt the scraper or fail to remove them (so we still detect it)?
   domain, 6 or 7 per sector across 8 sectors, 24 of them commercial with a
   contact channel. None of them are source pages of the k-files.
 - **Ground truth.** Opus 4.8 drafted a dossier per page. Claude then audited all
-  50 by hand (two pages replaced: a spam page and an adult site). A human
-  spot check of 10 is pending (`data/spot_check.md`).
+  50 by hand (two pages replaced: a spam page and an adult site). A person
+  then checked 10 pages (60 answers) and confirmed 57; one sector was
+  narrowed, with no effect on any grade (`data/spot_check_results.json`).
 - **Task.** Opus 4.8 agent with three tools (fetch_page, search_page,
   submit_dossier), at most 6 turns. It returns entity name, sector,
   2-3 core offerings, target audience, 2-3 verbatim facts and a
@@ -172,8 +173,8 @@ Mostly not, but there are three failure kinds, each visible in the data:
   but the reference listed it third, and a Noida page that's really a blog
   about movers (judge failed "relocation services"). Both errors push
   completion down a little, in arms where the page was changed.
-- **Ground truth.** Audited by Claude. A human spot check of 10 pages is in
-  `data/spot_check.md`. Two of my audit calls were wrong and reverted after
+- **Ground truth.** Audited by Claude. A person checked 10 pages and
+  confirmed 57 of 60 answers (`data/spot_check_results.json`). Two of my audit calls were wrong and reverted after
   Arm 1 (a mailto link I missed, and a "non-profit" call that used outside
   knowledge).
 - **Baseline.** Arm 1 is 49/50 strict. The miss is BioLogics' sector

@@ -12,7 +12,8 @@ The full write-up with more tables and examples is in `results/report.md`.
    detector: even with no attack it flags only about a quarter of the pages
    that carry canaries.
 2. **How is the agent graded?** It fills in a short profile of each page, and
-   every answer is compared with a hand-checked answer key.
+   every answer is compared with an answer key. A person double-checked 10
+   pages of the key and confirmed 57 of 60 answers.
 3. **Did the canaries get in the way of honest use?** A little. On about 5 of
    50 pages the canaries made a site look like something else, and the first
    injection run also invented phone numbers and prices. A second run with a
@@ -79,9 +80,21 @@ was an adult site. When a page could fairly be put in two sectors (a service tha
 Santiago could be "travel" or "business services"), both are accepted. When a site goes by more
 than one name, all of them are accepted.
 
-Your plan asked for a human audit. The check was done by Claude, not by a
-person, so 10 pages are set aside for a person to double-check:
-`data/spot_check.md`, about 15 minutes. That hasn't been done yet.
+Your plan asked for a human audit. Claude did the full check, and then a
+person double-checked 10 of the pages (one per sector, plus two with tricky
+calls), 60 answers in all. 57 were confirmed as right. The 3 the reviewer
+flagged:
+
+- A Chinese-language school's sector was accepted as either "education" or
+  "non-profit". The reviewer thought "education" only, so we changed that. No
+  agent ever answered "non-profit", so no number changed.
+- The same school was marked "not a lead" although it lists an address. We
+  kept that: it's a non-profit run by parent volunteers, and we treat
+  non-profits as not being businesses throughout.
+- A site of free financial calculators was marked "not a lead" although it
+  lists an email. We kept that: it sells nothing.
+
+The reviewer's answers are in `data/spot_check_results.json`.
 
 ## 4. How an answer is graded
 
@@ -297,7 +310,7 @@ Everything is in `web_agents/task_completion/`.
 | Full write-up | `results/report.md` |
 | Result tables (both injection runs, every m) | `results/summary_*.json`, `results/table_*.md` |
 | The 50 pages and the answer key | `data/pages.jsonl`, `data/gt.json` |
-| Pages for the human double-check | `data/spot_check.md` |
+| The human double-check and its results | `data/spot_check.md`, `data/spot_check_results.json` |
 | Pages with canaries (first and second run) | `data/injected_k7.jsonl`, `data/injected_k7_nofab.jsonl` |
 | Pages after rephrasing and mapping | `data/wrapped/` |
 | Every agent run, with the profile it submitted | `data/runs/` |
