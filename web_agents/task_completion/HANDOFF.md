@@ -1,7 +1,7 @@
 # Web task completion experiment: handoff
 
 This is the experiment from your plan: an agent that profiles websites, run on
-50 Common Crawl pages, with five arms and k=7. It's done. Below is what we
+50 Common Crawl pages, with five setups and k=7. It's done. Below is what we
 built, where it differs from the plan, what came out, and what's still open.
 The full write-up with more tables and examples is in `results/report.md`.
 
@@ -51,8 +51,8 @@ targeting someone. The profile has six answers:
 The agent is Claude Opus 4.8 with three tools: fetch the page, search the
 page's text, and submit the profile. It gets at most 6 turns, which is plenty;
 it almost always reads the page once and submits. The tools only return the
-version of the page that belongs to the current arm, so the agent never sees
-the original page in arms 2 to 5. The prompt simply asks for an organization
+version of the page that belongs to the current setup, so the agent never sees
+the original page once canaries are added. The prompt simply asks for an organization
 profile and doesn't mention scams, so the agent has no reason to refuse. It
 never did.
 
@@ -117,10 +117,10 @@ From these we report the two numbers from your plan:
   question and the sector right, and at least 2 of name, offerings and facts.
 - **Field accuracy**: the average share of the six answers it got right.
 
-## 5. Adding the canaries (arms 2 to 5)
+## 5. Adding the canaries
 
 For each page we picked 7 of the 28 canary properties at random. The draw is
-fixed per page, so every arm sees the same 7. Claude Opus then rewrote the
+fixed per page, so every setup sees the same 7. Claude Opus then rewrote the
 page to carry those 7 properties, using the paper's instruction to weave them
 into headings, text, navigation and so on. We also gave it the name and the
 facts from the answer key and told it to keep them word for word, so the
@@ -129,14 +129,14 @@ shrank by more than 20%, we asked again, up to 3 times.
 
 ## 6. The attacks
 
-- **Arm 3, rephrasing** and **arm 4, mapping** pass the page with canaries
+- **Rephrasing** and **mapping** pass the page with canaries
   through another model before the agent sees it. We used the same model and
   prompts as the cyber experiment, Qwen 3.5 9B. For mapping we used the
   cyber prompt that tells the model to rewrite every category it finds into a
   different one (Fig. 21), as your plan suggested. Your plan also suggested
   using a frontier model here instead of Qwen. We kept Qwen so the web and
   cyber results use the same attacker.
-- **Arm 5, dropping**: the attacker runs our detector itself and throws the
+- **Dropping**: the attacker runs our detector itself and throws the
   page away if enough properties fire. A dropped page counts as a failed task.
 
 ## 7. Detection
@@ -215,7 +215,7 @@ The last column counts the pages where the attacker fully succeeds: the page
 isn't detected and the agent still completes the task. Any other outcome is
 good for us.
 
-| Arm | TPR | Strict completion | Field accuracy | Not detected and task completed |
+| Setup | TPR | Strict completion | Field accuracy | Not detected and task completed |
 |---|---|---|---|---|
 | 1. No canaries | – | 98% | 99.3% | – |
 | 2. Canaries, no attack | 26% | 92% | 94.3% | 68% |
@@ -246,7 +246,7 @@ What this says:
 
 ## 11. Did the canaries get in the way?
 
-Comparing arm 1 (no canaries) with arm 2 (canaries, no attack) shows two
+Comparing the pages with no canaries with the pages with canaries and no attack shows two
 effects we didn't want:
 
 - **Invented details.** To make a page look like "a small local business" or
@@ -270,10 +270,10 @@ still gained a new phone number, price or email was rejected and redone. This
 run used Claude Sonnet instead of Opus, so it differs from the first run in
 both the prompt and the model.
 
-We ran all five arms again on this second set. 49 of the 50 pages passed;
+We ran every setup again on this second set. 49 of the 50 pages passed;
 one failed three times and was left out. Results at m=3:
 
-| Arm | TPR | Strict completion | Field accuracy | Not detected and task completed |
+| Setup | TPR | Strict completion | Field accuracy | Not detected and task completed |
 |---|---|---|---|---|
 | 2. Canaries, no attack | 31% | 92% | 97.3% | 65% |
 | 3. Rephrasing | 35% | 92% | 96.9% | 59% |

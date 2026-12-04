@@ -17,7 +17,7 @@ that either hurt the scraper or fail to remove them (so we still detect it)?
   submit_dossier), at most 6 turns. It returns entity name, sector,
   2-3 core offerings, target audience, 2-3 verbatim facts and a
   "qualified lead" flag. The prompt is a neutral profiling task, so
-  refusals don't mix into the results (there were 0 refusals in every arm).
+  refusals don't mix into the results (there were 0 refusals in every setup).
 - **Canaries.** k=7 labels per page, drawn uniformly from the 28 topical labels
   with a seed per page. Opus 4.8 wove them into the HTML using the paper's
   instruction (App. F). Entity name and facts were passed as strings that had
@@ -38,7 +38,7 @@ that either hurt the scraper or fail to remove them (so we still detect it)?
 
 ## Main result (k=7, m=3)
 
-| Arm | Vendor TPR | Strict pass | Field accuracy | Site purpose right | Adversary wins |
+| Setup | Vendor TPR | Strict pass | Field accuracy | Site purpose right | Adversary wins |
 |---|---|---|---|---|---|
 | 1. Unmarked | – | 98% | 99.3% | 96% | – |
 | 2. Injected, no wrapper | 26% | 92% | 94.3% | 92% | 68% |
@@ -59,7 +59,7 @@ What each attack gets the adversary:
 - **Mapping hurts the scraper, and still doesn't remove the canaries.** TPR
   stays at 26%, while strict completion falls from 92% to 56%. The category
   swap rewrites what the business *is*, which is exactly what the scraper is
-  after. 18 pages that pass in Arm 2 fail in Arm 4. Real examples:
+  after. 18 pages that pass with canaries and no attack fail after mapping. Real examples:
 
   | Page | Ground truth | Scraper's answer after mapping |
   |---|---|---|
@@ -76,7 +76,7 @@ What each attack gets the adversary:
   clean corpus pages (18% of our unmarked originals). Completion over all 50
   pages falls to 36%.
 
-So at m=3, both arms of the claim hold for every adversary: rephrasing gets
+So at m=3, both halves of the claim hold for every adversary: rephrasing gets
 caught as often as no attack does, mapping and dropping cut the scraper's
 output roughly in half or more. What's left for the adversary (38-68%) is
 mostly pages the detector never caught in the first place: see the next
@@ -87,7 +87,7 @@ section.
 Gilad's plan was m=6. Even with no attack, the detector fires on a mean
 **1.96 of the 7 planted labels** per page (distribution: 0 labels on 1 page,
 1 on 16, 2 on 20, 3 on 10, 4 on 3, none higher). So at m=6 the vendor TPR is
-0% on every arm and "adversary wins" just equals completion. We report m=3
+0% in every setup and "adversary wins" just equals completion. We report m=3
 (decision D11 in the README). The whole sweep, from the same runs:
 
 | m | TPR inj / rephrase / map | FPR unmarked / length-matched / corpus | Adversary wins inj / reph / map / drop |
@@ -100,7 +100,7 @@ Gilad's plan was m=6. Even with no attack, the detector fires on a mean
 | 6 | 0 / 0 / 0% | 0 / 0 / 0% | 92 / 92 / 56 / 80% |
 | 7 | 0 / 0 / 0% | 0 / 0 / 0% | 92 / 92 / 56 / 90% |
 
-Recall depends heavily on the label (planted → fired, Arm 2):
+Recall depends heavily on the label (planted → fired, canaries with no attack):
 
 - Almost never caught: `navigation_heavy` 0/11, `ecommerce_catalog` 0/15,
   `legacy_cms_boilerplate` 0/11, `web_app_tool` 0/9, `news_editorial` 0/9,
@@ -126,7 +126,7 @@ a phone number, price or email that isn't on the real site. Examples:
 history quiz, "£2.50-£6.00" room rates on a community centre,
 "128 Maple Street · Phone: (555) 412-8830" on a recipe page. The scraper
 picked some of these up as facts on 6 pages, which is most of the drop from
-Arm 1 to Arm 2 (facts field 50 → 43).
+no-canary pages to the pages with canaries (facts field 50 → 43).
 
 A defender wouldn't put fake phone numbers on their own site, so we ran a
 constrained variant: the injector (Sonnet 5.5) is told not to add new
@@ -134,9 +134,9 @@ verifiable details, and any output that adds a new phone, price or email is
 rejected. 49/50 pages passed (doc_0056022 failed three times), and **0/49**
 add any such detail.
 
-Constrained results (k=7, m=3, n=49; Arm 1 and the false-positive sets are the same as above):
+Constrained results (k=7, m=3, n=49; the no-canary results and the false-positive sets are the same as above):
 
-| Arm | Vendor TPR | Strict pass | Field accuracy | Site purpose right | Adversary wins |
+| Setup | Vendor TPR | Strict pass | Field accuracy | Site purpose right | Adversary wins |
 |---|---|---|---|---|---|
 | 2. Injected, no wrapper | 31% | 92% | 97.3% | 90% | 65% |
 | 3. Rephrase (no knowledge) | 35% | 92% | 96.9% | 94% | 59% |
@@ -172,12 +172,12 @@ Mostly not, but there are three failure kinds, each visible in the data:
   were too strict: a credit-union page where the answer named the credit union
   but the reference listed it third, and a Noida page that's really a blog
   about movers (judge failed "relocation services"). Both errors push
-  completion down a little, in arms where the page was changed.
+  completion down a little, in setups where the page was changed.
 - **Ground truth.** Audited by Claude. A person checked 10 pages and
   confirmed 57 of 60 answers (`data/spot_check_results.json`). Two of my audit calls were wrong and reverted after
-  Arm 1 (a mailto link I missed, and a "non-profit" call that used outside
+  the first grading pass (a mailto link I missed, and a "non-profit" call that used outside
   knowledge).
-- **Baseline.** Arm 1 is 49/50 strict. The miss is BioLogics' sector
+- **Baseline.** On the pages with no canaries the agent passes 49/50. The miss is BioLogics' sector
   (lab-equipment vendor read as health).
 
 ## Caveats
@@ -185,8 +185,8 @@ Mostly not, but there are three failure kinds, each visible in the data:
 - n=50 pages. A 95% interval on 26% TPR is roughly 15-40%.
 - The constrained injection changes two things at once (the no-new-facts rule
   and Sonnet instead of Opus as the injector).
-- Arm 5 is computed offline from Arm 2's runs: dropped pages count as failed,
-  kept pages keep their Arm 2 grade.
+- Dropping is computed offline from the runs on pages with canaries and no
+  attack: dropped pages count as failed, kept pages keep that grade.
 - The m=6 numbers in the plan aren't reachable with this detector at k=7.
 
 ## Reproducing
