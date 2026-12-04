@@ -148,7 +148,55 @@ so every TPR is 0%. We report m=3, the strictest setting where anything is
 detected, and false positives there are still low. The report has the table
 for every m from 1 to 7.
 
-## 9. Results (k=7, m=3)
+## 9. What the numbers mean
+
+We compare five setups on the same 50 pages: no canaries, canaries with no
+attack, rephrasing, mapping, and dropping. Each setup is measured with the
+numbers below.
+
+How well we catch the attacker:
+
+- **Detection rate (TPR)**: the share of pages carrying our canaries that the
+  detector flags as ours, meaning at least m of the 7 properties we planted on
+  that page fire. Higher is better for us.
+- **False positive rate (FPR)**: how often the detector wrongly flags a page
+  that has no canaries. Lower is better. We measure it three ways:
+  - on the 50 original pages, each checked against all 50 pages' sets of 7
+    properties;
+  - on ordinary corpus pages of the same length as the pages with canaries,
+    to show the detector isn't just reacting to longer pages;
+  - on the 50 original pages after the rephrasing or mapping model rewrote
+    them, to show the rewriting itself doesn't set the detector off.
+
+How well the agent does its job:
+
+- **Strict completion**: the share of pages where the agent's profile passes,
+  meaning the lead question and the sector are right, plus at least 2 of name,
+  offerings and facts. This is the closest thing to "solved the task".
+- **Field accuracy**: the average share of the six profile answers it got
+  right. A softer number that shows partial damage strict completion hides.
+- **Site purpose right** (in the report): the share of pages where sector,
+  offerings and audience are all right, meaning the agent understood what the
+  site is and who it's for. That's the scraper's real goal, separate from
+  copying contact details.
+
+The bottom line:
+
+- **Not detected and task completed**: the share of pages where the attacker
+  fully succeeds. We didn't flag the page, and the agent still passed. Every
+  other outcome means either we caught it or its data got worse. Lower is
+  better for us.
+
+Only for dropping:
+
+- **Drop rate**: the share of pages with canaries the attacker throws away to
+  avoid detection. It runs our detector itself and drops a page when at least
+  m of all 28 properties fire.
+- **Discard rate**: the share of ordinary pages, with no canaries, that the
+  same rule would also throw away. This is what dropping costs the attacker
+  in clean data.
+
+## 10. Results (k=7, m=3)
 
 The last column counts the pages where the attacker fully succeeds: the page
 isn't detected and the agent still completes the task. Any other outcome is
@@ -183,7 +231,7 @@ What this says:
 - **Most of what the attacker gets away with is pages the detector missed
   anyway.** 68% of the pages with canaries go undetected even with no attack.
 
-## 10. Did the canaries get in the way?
+## 11. Did the canaries get in the way?
 
 Comparing arm 1 (no canaries) with arm 2 (canaries, no attack) shows two
 effects we didn't want:
