@@ -3,6 +3,22 @@
 Results and discussion are in `results/report.md`. This page covers what you
 need to review, rerun or extend it.
 
+## In brief
+
+1. **Is it good for us?** Mostly. Every attack either gets caught (rephrase)
+   or wrecks the scraper's output (mapping cuts strict completion from 92% to
+   56%, dropping to 36%). The weak spot is the detector: it flags only about
+   26% of injected pages even without an attack.
+2. **How it's graded.** The agent profiles one page: name, sector, offerings,
+   audience, facts and a lead flag. Each field is checked against ground truth
+   Claude audited by hand. An Opus judge grades offerings and audience; a
+   20% hand check agreed on 94 of 96 calls.
+3. **Did the semantics interfere?** A little. On about 5 of 50 pages the
+   canaries made the site look like something else (e.g. a charity given
+   shopping-site canaries was marked as a business lead). The original
+   injector also made up phone numbers and prices; the constrained version
+   fixes that.
+
 ## What to look at first
 
 1. `results/report.md`, the main table (m=3) and the m sweep.
