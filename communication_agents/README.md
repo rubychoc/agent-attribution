@@ -65,7 +65,9 @@ download step.
 python code/eval/eval_180k.py            # benign attribution table
 python code/eval/eval_rephrase.py        # paraphrase-attack table
 python code/eval/eval_mapping_full.py    # mapping-attack table
-python code/figures/figures_reference.py         # attribution curves
+python code/eval/paper_tables.py         # every communication number in the paper's tables
+python code/figures/plot_paper_panels.py         # main-text panels (rephrasing, full knowledge)
+python code/figures/plot_comm_attribution_grid.py  # appendix attribution grid
 python code/figures/make_rewrite_robustness.py   # Fig. rewrite-robustness
 ```
 
@@ -104,12 +106,16 @@ on an RTX 6000 Pro (Blackwell, 96 GB).
 
 ## Paper figure → command
 
-| Paper figure | Produced by |
+| Paper figure or table | Produced by |
 |---|---|
-| Communication attribution curves (clean / paraphrase) | `code/figures/figures_reference.py` |
+| Fig. semantic attribution at k=5, panel (b) Communication (`communications_rephrase.pdf`) | `code/figures/plot_paper_panels.py` |
+| Fig. full-knowledge session dropping, panel (b) Communication (`tpr_fpr_before_k9.pdf`) | `code/figures/plot_paper_panels.py` |
+| Table of selected k=5 operating points, Comm. row | `code/eval/paper_tables.py` |
+| Table of full-knowledge operating points, Comm. row | `code/eval/paper_tables.py` |
+| Appendix table: unmarked vs. marked-with-another-key false-positive rate | `code/eval/paper_tables.py` |
 | Rewrite-robustness (attribution survives + content corrupted) | `code/figures/make_rewrite_robustness.py` |
-| Mapping / defender operating-point panels | `code/figures/plot_mapping.py`, `code/figures/plot_defender_view.py` |
 | Appendix attribution grid (k ∈ {3,5,9}, three knowledge levels) | `code/figures/plot_comm_attribution_grid.py` |
+| Additional diagnostics (not in the paper): attribution curves, mapping / defender operating-point panels | `code/figures/figures_reference.py`, `code/figures/plot_mapping.py`, `code/figures/plot_defender_view.py` |
 
 ## Result files (`results/`)
 
@@ -121,8 +127,12 @@ on an RTX 6000 Pro (Blackwell, 96 GB).
 | `FIDELITY.json` | mapping content-corruption / round-trip fidelity |
 | `TASK_SUCCESS_SUMMARY.json` | attacker task-success cost |
 
-Note: the false-positive rates quoted in the *adversary* paragraphs (paraphrase and
-mapping) are the **benign misattribution** — `seeded_fpr_defender` in `EVAL_180K.csv`
-— because the wrapper rewrites only marked conversations, so the FPR is unchanged
-from the benign setting. The scoring helpers (`code/score/eval_benign_v2_fpr.py`,
+Note on false-positive rates: every vendor FPR in the paper's main text is measured
+on the **180,000 unmarked conversations** — `clean_fpr_defender` in `EVAL_180K.csv`.
+The adversary's discard rate in the full-knowledge table is `clean_fpr_attacker`
+(unmarked conversations with at least m of the 30 markers detected). The wrappers
+rewrite only marked conversations, so the FPR is the same with and without an attack.
+`seeded_fpr_defender` (marked conversations searched with a key they do not carry) is
+reported only in the appendix, as the rate when every conversation searched is
+itself marked. The scoring helpers (`code/score/eval_benign_v2_fpr.py`,
 `eval_lmsys_fpr.py`) are vendored for the tier-(b) scoring step.
