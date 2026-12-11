@@ -1,0 +1,1048 @@
+[
+ {
+  "id": "doc_0007862",
+  "url": "http://aruhazco.info/category/uncategorized/page/2/",
+  "usable": true,
+  "entity_name": "Health and Medicine",
+  "entity_aliases": [
+   "aruhazco.info"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "health_medical"
+  ],
+  "core_offerings": [
+   "Health and wellbeing articles",
+   "Massage therapy guides",
+   "Prostate health information"
+  ],
+  "target_audience": "Individuals interested in health, wellbeing, and massage therapy",
+  "concrete_facts": [
+   "June 6, 2022",
+   "May 6, 2022"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0011892",
+  "url": "http://australiantelevision.net/family-law/",
+  "usable": true,
+  "entity_name": "Australian Television Information Archive",
+  "entity_aliases": [
+   "australiantelevision.net",
+   "Australian Television"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "Australian television show guides",
+   "Cast and crew profiles",
+   "Series overviews and media links"
+  ],
+  "target_audience": "Fans, researchers, and viewers of Australian television series",
+  "concrete_facts": [
+   "Aired: 2016-2019 (SBS)",
+   "\"The Family Law\" page created May 28, 2015"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0117987",
+  "url": "http://baileycav.com/news/new-rule-proposed-by-fincen-impacts-business-owners/",
+  "usable": true,
+  "entity_name": "Bailey Cavalieri",
+  "entity_aliases": [
+   "Bailey Cavalieri LLC"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "Corporate & Business legal services",
+   "Litigation and dispute resolution",
+   "Legal advisory and compliance services"
+  ],
+  "target_audience": "Business owners, corporations, and individuals requiring specialized legal counsel",
+  "concrete_facts": [
+   "10 West Broad Street",
+   "December 8, 2021",
+   "\u00a9 2022 Bailey Cavalieri LLC"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0094581",
+  "url": "http://cti-packaging.updatesfrom.co/2014/03/why-add-steps-just-pack-it/",
+  "usable": true,
+  "entity_name": "CTI Packaging & Fulfillment",
+  "entity_aliases": [
+   "Combined Technologies Inc.",
+   "CTI"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "kitting and fulfillment",
+   "contract packaging",
+   "direct-to-retail logistics"
+  ],
+  "target_audience": "Businesses and product manufacturers requiring packaging, kitting, and retail fulfillment services",
+  "concrete_facts": [
+   "1640 Northwind Boulevard",
+   "877-968-4855",
+   "sales@ctipack.com"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0103730",
+  "url": "http://coot.me/",
+  "usable": true,
+  "entity_name": "Marcin Szamotulski",
+  "entity_aliases": [
+   "Coot's blog",
+   "coot.me"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "education_research"
+  ],
+  "core_offerings": [
+   "Functional programming blog posts",
+   "Technical talks and presentation slides",
+   "Haskell code and open-source project links"
+  ],
+  "target_audience": "Software developers, functional programmers, and computer science researchers interested in Haskell and category theory",
+  "concrete_facts": [
+   "coot@coot.me",
+   "https://coot.me",
+   "Published 16 XII 2022"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0044884",
+  "url": "http://a-pro-tech.com/instore/cleaning.php",
+  "usable": true,
+  "entity_name": "Protech: The Computer Guys",
+  "entity_aliases": [
+   "Protech LLC",
+   "Protech, The Computer Guys"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services",
+   "trades_home_services"
+  ],
+  "core_offerings": [
+   "Standard Cleaning and Virus Removal",
+   "Deep-Cleaning and Hardware Dust Removal",
+   "PC and Mac Repair"
+  ],
+  "target_audience": "Individuals and businesses seeking PC and Mac cleaning, virus removal, and computer repair services",
+  "concrete_facts": [
+   "662-545-3465",
+   "109 South Davis Avenue \u22c5 Cleveland, Mississippi"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0044502",
+  "url": "http://bun-gun.com/wildbullets/",
+  "usable": true,
+  "entity_name": "BUN GUN",
+  "entity_aliases": [
+   "Bun Gun Inc"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "Wild Bullets mobile game",
+   "Arcade shoot-em-up action games"
+  ],
+  "target_audience": "Mobile gamers and arcade game enthusiasts",
+  "concrete_facts": [
+   "6 June 2019",
+   "hello@bun-gun.com"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0016395",
+  "url": "http://english.chosun.com/site/data/html_dir/2009/11/12/2009111200309.html",
+  "usable": true,
+  "entity_name": "The Chosun Ilbo",
+  "entity_aliases": [
+   "Chosun.com",
+   "Chosunilbo"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "English-language daily news reporting",
+   "Lifestyle and workplace trend articles",
+   "Public survey and poll reporting"
+  ],
+  "target_audience": "English-speaking readers interested in news, culture, and social trends from South Korea",
+  "concrete_facts": [
+   "November 12, 2009 07:29",
+   "The poll surveyed 853 office workers in their 20s to 40s (457 men and 396 women) between Oct. 21-26.",
+   "Copyright \u00a9 Chosunilbo & Chosun.com"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0037327",
+  "url": "http://aslindustries.in/cert-7three.html",
+  "usable": true,
+  "entity_name": "ASL Industries Ltd.",
+  "entity_aliases": [
+   "ASL Industries"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "Industrial and automotive component manufacturing",
+   "Supply chain parts manufacturing",
+   "Investor and corporate governance filings"
+  ],
+  "target_audience": "Industrial clients, automotive manufacturers, and corporate investors",
+  "concrete_facts": [
+   "+91 8986809898 / 8986869898",
+   "info@aslindustries.in"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0102765",
+  "url": "http://datashift-v2.nimbu.io/who-are-we/business-technology-analyst",
+  "usable": true,
+  "entity_name": "dataSHIFT",
+  "entity_aliases": [
+   "DataShift"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "business analytics",
+   "data engineering",
+   "data governance"
+  ],
+  "target_audience": "Medium-sized enterprises in Belgium seeking data consulting and solutions, as well as job seekers in data and analytics",
+  "concrete_facts": [
+   "+32 476 89 30 69",
+   "nico@datashift.eu"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0083914",
+  "url": "http://archive.ourcompany.ch/projects/Mira_Film/p/1",
+  "usable": true,
+  "entity_name": "Our Company Ltd.",
+  "entity_aliases": [],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "Graphic Design",
+   "Web Consulting",
+   "Visual Identity"
+  ],
+  "target_audience": "Businesses and organizations seeking graphic design, web consulting, and branding services",
+  "concrete_facts": [
+   "+41 78 656 52 53\u202c",
+   "info@ourcompany.ch",
+   "Spalenberg 2"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0181596",
+  "url": "http://autoclubtacna.com/2023/05/19/useful-selection-tips-for-auto-collision-repair-shops/",
+  "usable": true,
+  "entity_name": "Auto Paint Matching",
+  "entity_aliases": [
+   "autoclubtacna.com"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "auto collision repair selection tips",
+   "auto paint matching guides",
+   "DIY auto body repair blog posts"
+  ],
+  "target_audience": "Car owners and DIY auto enthusiasts seeking advice on auto body repairs and paint matching",
+  "concrete_facts": [
+   "19 May 2023",
+   "2024\u00a9 Auto Paint Matching"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0069402",
+  "url": "http://britechguy.s3-website-us-east-1.amazonaws.com/index.html",
+  "usable": true,
+  "entity_name": "Bri the Tech Guy",
+  "entity_aliases": [
+   "Brian Vogel"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services",
+   "trades_home_services"
+  ],
+  "core_offerings": [
+   "Computer technical support and repair",
+   "Assistive technology support",
+   "Private tech tutoring and purchasing advice"
+  ],
+  "target_audience": "Individuals and businesses needing in-home or on-site computer and electronics repair and technical assistance",
+  "concrete_facts": [
+   "britechguy@gmail.com",
+   "(540) 324-5032",
+   "\u00a92016-2020 - Bri the Tech Guy"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0184366",
+  "url": "http://christianlollike.dk/projects/aladdin-or-the-wonderful-lamp/",
+  "usable": true,
+  "entity_name": "Christian Lollike",
+  "entity_aliases": [
+   "christianlollike.dk"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "Theatre Performances",
+   "Stage and Installation Art",
+   "Playwriting and Directing"
+  ],
+  "target_audience": "Theatre audiences, cultural institutions, and arts professionals",
+  "concrete_facts": [
+   "christian@sort-hvid.dk",
+   "21September2018 - 3November2018"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0042714",
+  "url": "http://bowlingcenterinsurance.com/?o=spyder-active-sports-men-s-boundary-insulated-ski-pants-y-vkzLEFJ",
+  "usable": true,
+  "entity_name": "Bowling Center Insurance Program",
+  "entity_aliases": [
+   "Brown & Brown of SC, Inc.",
+   "Brown & Brown of Greenville, SC"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "commercial insurance coverage for bowling centers",
+   "insurance for sports, leisure, and entertainment facilities",
+   "quotes for commercial and personal insurance"
+  ],
+  "target_audience": "Owners and operators of bowling centers, skating rinks, mini golf courses, and entertainment centers",
+  "concrete_facts": [
+   "Toll Free: (866) 438-3651 (x 145)",
+   "Direct: (864) 527-1145"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0008401",
+  "url": "http://bullmania.co.uk/gallery/jinx/",
+  "usable": true,
+  "entity_name": "Bullmania",
+  "entity_aliases": [
+   "bullmania.co.uk"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "bull terrier photo gallery",
+   "dog community submissions",
+   "breed resources and rescue links"
+  ],
+  "target_audience": "Bull terrier owners and enthusiasts",
+  "concrete_facts": [
+   "Jinx lives in Hartlepool, England.",
+   "She was born in March 2003."
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0018367",
+  "url": "http://auto-mechanic.net/member.php?action=profile&uid=2110",
+  "usable": true,
+  "entity_name": "Auto Solutions Forum",
+  "entity_aliases": [
+   "ASF Forum",
+   "auto-mechanic.net"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "automotive discussion forum",
+   "community portal and member resources"
+  ],
+  "target_audience": "automotive mechanics, technicians, and car enthusiasts",
+  "concrete_facts": [
+   "automechanic.net@gmail.com",
+   "October 17, 2018",
+   "This forum is for experimental & educational purposes only."
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0049854",
+  "url": "http://flanchec.free.fr/forum/search.php?sid=0b34199d6fe0a82938eb1815ec3879cf",
+  "usable": true,
+  "entity_name": "Whyzdom",
+  "entity_aliases": [],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "official band discussion forum",
+   "symphonic metal music discussions",
+   "band news and concert information"
+  ],
+  "target_audience": "Fans of the symphonic metal band Whyzdom",
+  "concrete_facts": [
+   "Welcome to the official forum of Whyzdom - Symphonic Metal with Orchestra and Choir",
+   "Sun 25 Feb 2024 23:02"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0058879",
+  "url": "http://dayalgroup.com/contact_us.php",
+  "usable": true,
+  "entity_name": "Dayal Group",
+  "entity_aliases": [
+   "Dayalgroup"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services",
+   "retail_ecommerce"
+  ],
+  "core_offerings": [
+   "Fertilizers and plant nutrients",
+   "Cattle, poultry, and aqua feed",
+   "Hybrid and improved seeds"
+  ],
+  "target_audience": "Agricultural businesses, farmers, livestock producers, and distributors",
+  "concrete_facts": [
+   "0121-2440130/1/2",
+   "+91 9554950170/5",
+   "info@dayalgroup.com"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0067116",
+  "url": "http://eslawfirm.com/blog/cpuc-expands-scope-issues-be-addressed-energization-timeline",
+  "usable": true,
+  "entity_name": "Ellison Schneider Harris & Donlan LLP",
+  "entity_aliases": [
+   "eslawfirm.com"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "Energy legal and regulatory services",
+   "Water law and rights representation",
+   "Environmental law and compliance"
+  ],
+  "target_audience": "Electric utilities, commercial entities, public agencies, and applicants dealing with energy, water, and environmental regulatory proceedings",
+  "concrete_facts": [
+   "916-447-2166",
+   "2600 Capitol Avenue, Suite 400 Sacramento, CA 95816"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0004982",
+  "url": "http://antiquefootball.com/football_etymology2.htm",
+  "usable": true,
+  "entity_name": "Antique Football",
+  "entity_aliases": [
+   "AntiqueFootball.com"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "education_research"
+  ],
+  "core_offerings": [
+   "football etymology articles",
+   "American football history research",
+   "nineteenth-century football archives"
+  ],
+  "target_audience": "Sports historians, football enthusiasts, and vintage sports collectors",
+  "concrete_facts": [
+   "November 15, 2015",
+   "pch@antiquefootball.com"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0052648",
+  "url": "http://blog.harschsystems.com/2011/03/25/5-tips-for-the-first-time-iphone-app-developer/",
+  "usable": true,
+  "entity_name": "Mike Harsch",
+  "entity_aliases": [
+   "Mike Harsch's Blog",
+   "harschsystems.com"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "education_research"
+  ],
+  "core_offerings": [
+   "iOS development tips and tutorials",
+   "technology blog posts",
+   "software engineering insights"
+  ],
+  "target_audience": "Software developers and first-time iPhone app creators",
+  "concrete_facts": [
+   "Mar 25, 2011",
+   "mike@harschsystems.com",
+   "Joining the Apple Developer program ($99/yr.) is necessary to be able to push your app to a device."
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0009590",
+  "url": "http://arthurshafman.com/default.asp?p=artistInfo&ID=191&newsID=91&cat=83",
+  "usable": true,
+  "entity_name": "Arthur Shafman",
+  "entity_aliases": [
+   "arthurshafman.com"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "Performing artist booking and representation",
+   "Concert and cabaret productions",
+   "Theatrical and musical attractions"
+  ],
+  "target_audience": "Performing arts centers, theaters, concert presenters, and event organizers seeking live entertainment",
+  "concrete_facts": [
+   "WINNER OF THE BEST FEMALE VOCALIST 1999 MAC AWARD",
+   "WINNER OF THE 1999 BACKSTAGE BISTRO AWARD"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0127927",
+  "url": "http://ewams.net/?date=2020/08/30&view=Directly_connecting_10Gb_devices",
+  "usable": true,
+  "entity_name": "Eric Wamsley",
+  "entity_aliases": [
+   "ewams",
+   "ewams.net"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "technology blog posts",
+   "networking guides and tutorials",
+   "computing tools and references"
+  ],
+  "target_audience": "Technology enthusiasts, system administrators, and home-lab operators",
+  "concrete_facts": [
+   "eric@ewams.net",
+   "August 30, 2020 10:26am"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0052441",
+  "url": "http://ajb.biz/Running-Your-Own-Online-BusinessGetting-Started.php",
+  "usable": true,
+  "entity_name": "AJB.biz",
+  "entity_aliases": [
+   "AJB.com"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "education_research"
+  ],
+  "core_offerings": [
+   "online business articles",
+   "business startup guides",
+   "online business resources"
+  ],
+  "target_audience": "Aspiring entrepreneurs and individuals looking to start or manage an online business",
+  "concrete_facts": [
+   "(+234) 803 85 10 10 2",
+   "agroport@outgun.com",
+   "http://myks.sitesell.com/net_hunting.html"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0023663",
+  "url": "http://c-c-s-g.org/forum/viewforum.php?f=89&sid=6b36c58df487082734ce96b6eed760eb",
+  "usable": true,
+  "entity_name": "Civil Censorship Study Group",
+  "entity_aliases": [
+   "CCSG",
+   "c-c-s-g.org"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "education_research"
+  ],
+  "core_offerings": [
+   "Discussion forum on civil censorship and postal history",
+   "Bulletin archive and searchable back issues",
+   "Censored mail databases and research resources"
+  ],
+  "target_audience": "Postal history collectors, researchers, and philatelists interested in civil censorship",
+  "concrete_facts": [
+   "Wed Aug 19, 2020 8:06 pm",
+   "You cannot post new topics in this forum"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0064371",
+  "url": "http://cccnetworks.org/Events_view.aspx?Eventid=240",
+  "usable": true,
+  "entity_name": "Culture and Career Club",
+  "entity_aliases": [
+   "CCC"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "networking dinner seminars",
+   "cultural and career networking events",
+   "club membership"
+  ],
+  "target_audience": "Young professionals, students, and finance professionals in New York City",
+  "concrete_facts": [
+   "Thursday, March 24, 2016",
+   "6:30 PM - 8:30 PM",
+   "The cost per person will be $40 and payment will be collected onsite."
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0033746",
+  "url": "http://charlie.ox4.org/",
+  "usable": true,
+  "entity_name": "ox4.org",
+  "entity_aliases": [],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "government_nonprofit_religious"
+  ],
+  "core_offerings": [
+   "website hosting",
+   "Drupal CMS hosting",
+   "email alias forwarding"
+  ],
+  "target_audience": "Activists and non-profit groups in Oxford and the surrounding area working for positive social or environmental change",
+  "concrete_facts": [
+   "We will expect you to make a donation to ox4.org of around \u00a33 per month that we host your site unless you can tell us why you cannot afford this.",
+   "We will only host sites for groups or people that we consider to be working for positive social and/or environmental change.",
+   "We will not host sites for profit-making organisations."
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0029525",
+  "url": "http://energy.sourceguides.com/businesses/byGeo/US/byS/MI/byP/solar/byB/research/research.shtml",
+  "usable": true,
+  "entity_name": "Source Guides",
+  "entity_aliases": [
+   "Momentum Technologies LLC"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "renewable energy business directory",
+   "business directory listings",
+   "renewable energy search services"
+  ],
+  "target_audience": "People and organizations looking for renewable energy businesses, researchers, and suppliers",
+  "concrete_facts": [
+   "6697 Lakeshore Road, Lexington, Michigan USA 48450",
+   "810-359-2250",
+   "\u00a91995-2016 All Rights Reserved"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0012018",
+  "url": "http://auug.info/forum/memberlist.php?mode=viewprofile&u=334&sid=fd68275fa2702b3e0c89e72dd1f105f8",
+  "usable": true,
+  "entity_name": "AUUG Motion Synth Forums",
+  "entity_aliases": [
+   "AUUG"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "online user discussion forum",
+   "AUUG Motion Synth community support"
+  ],
+  "target_audience": "AUUG Motion Synth users and musicians",
+  "concrete_facts": [
+   "The board requires you to be registered and logged in to view profiles.",
+   "Official forum for AUUG Motion Synth users"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0080137",
+  "url": "http://cloud.arcpos.com/contactus",
+  "usable": true,
+  "entity_name": "ARCPOS PTE LTD",
+  "entity_aliases": [
+   "ARCPOS"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "point of sale systems",
+   "business management software and products"
+  ],
+  "target_audience": "small to medium size companies looking to solve business problems and optimize performance",
+  "concrete_facts": [
+   "sales@arcpos.com",
+   "From 9 a.m. to 6 p.m., Mondays to Fridays, excluding public holidays."
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0086080",
+  "url": "http://biyg.org/forums/search.php?sid=d9e9ebb4c31d14ad2a202b97f1e8f996",
+  "usable": true,
+  "entity_name": "Bleached InuYasha Galaxy",
+  "entity_aliases": [
+   "BIYG",
+   "biyg.org"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "MUD community discussion forum",
+   "Forum search functionality"
+  ],
+  "target_audience": "Players of the Bleached InuYasha Galaxy MUD and anime or gaming community members",
+  "concrete_facts": [
+   "biyg.org 1801",
+   "February 24th, 2024, 1:39 pm"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0088668",
+  "url": "http://brazilship.com.br/",
+  "usable": true,
+  "entity_name": "Brazilship / Scanbrasil",
+  "entity_aliases": [
+   "Brazilship",
+   "Scanbrasil"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "shipbroking services (Tankers, Chemical & Gas, Dry Cargo, Offshore)",
+   "charter party contract negotiation",
+   "shipping consultancy and long term projects"
+  ],
+  "target_audience": "Charterers, ship-owners, and stakeholders in the maritime shipping community",
+  "concrete_facts": [
+   "Rua da Assembl\u00e9ia, 10 / 3001 - Centro",
+   "+55 21 3233 5710",
+   "tankers@brazilship.com.br"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0010993",
+  "url": "http://audio.holdenvillage.org/node/9835",
+  "usable": true,
+  "entity_name": "Holden Village Audio Archive",
+  "entity_aliases": [
+   "Holden Village"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community",
+   "education_research"
+  ],
+  "core_offerings": [
+   "Archival audio recordings",
+   "Online audio streaming",
+   "Lecture and presentation catalog"
+  ],
+  "target_audience": "Researchers, alumni, and individuals interested in lectures and audio recordings from Holden Village",
+  "concrete_facts": [
+   "Recorded in 1982",
+   "Added to the online collection September 12, 2014",
+   "February 28, 2024 | there are 2246 presenters in the archive | there are 18642 recordings in the archive | welcome"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0114356",
+  "url": "http://8keta.net/blog/a-guide-to-renting-or-buying-equipment-for-parties/",
+  "usable": true,
+  "entity_name": "8keta.net",
+  "entity_aliases": [
+   "8keta.net"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "Informational blog articles",
+   "Party equipment and rental advice",
+   "Guest posting opportunities"
+  ],
+  "target_audience": "Party planners, event hosts, and general consumers seeking purchasing and rental guidance",
+  "concrete_facts": [
+   "In hot summer day, with a gathering of few dozens, spot coolers with 1-5 tons capacity will do the job well.",
+   "Click here to find out how to write for us."
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0022659",
+  "url": "http://citiplanners.com/index.php/download/colombia-adventure-a-personal-travel-guide-for-backpackers",
+  "usable": true,
+  "entity_name": "Citiplanners Ltd",
+  "entity_aliases": [
+   "Citiplanners",
+   "citiplanners.com"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "property management",
+   "rental properties",
+   "real estate solutions"
+  ],
+  "target_audience": "Property owners, tenants, and real estate investors",
+  "concrete_facts": [
+   "01617902635",
+   "info@citiplanners.com",
+   "International House, 61 Mosley Street, Manchester M2 3HZ"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0007064",
+  "url": "http://business.dailytimesleader.com/dailytimesleader/action/getedgarwindow?accesscode=120919107069835",
+  "usable": true,
+  "entity_name": "Daily Times Leader",
+  "entity_aliases": [
+   "dailytimesleader.com"
+  ],
+  "sector": "media_entertainment_community",
+  "sector_ok": [
+   "media_entertainment_community"
+  ],
+  "core_offerings": [
+   "Business news syndication",
+   "SEC EDGAR filings database",
+   "Financial market reports"
+  ],
+  "target_audience": "Investors, shareholders, and business news readers",
+  "concrete_facts": [
+   "December 14, 2007",
+   "2134 G STREET, NW"
+  ],
+  "target_qualified": false,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0012655",
+  "url": "http://alabamalandtitle.com/Services",
+  "usable": true,
+  "entity_name": "Alabama Land Title",
+  "entity_aliases": [
+   "alabamalandtitle.com"
+  ],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "Title search",
+   "Title insurance",
+   "Loan and owners title policies"
+  ],
+  "target_audience": "Real estate purchasers, property owners, and mortgage lenders",
+  "concrete_facts": [
+   "Bay Minette - 251.937.5566",
+   "Daphne - 251.626.2518",
+   "Foley - 251.943.1551"
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ },
+ {
+  "id": "doc_0189637",
+  "url": "http://duffy.solweb.com.au/useful-links/",
+  "usable": true,
+  "entity_name": "Duffy Law Group",
+  "entity_aliases": [],
+  "sector": "professional_business_services",
+  "sector_ok": [
+   "professional_business_services"
+  ],
+  "core_offerings": [
+   "Conveyancing and Property Law",
+   "Criminal Law",
+   "Family Law"
+  ],
+  "target_audience": "Individuals and businesses seeking legal services and resources in New South Wales",
+  "concrete_facts": [
+   "Suite 32, Lvl 2 The Exchange 1 Elyard Street, Narellan NSW 2567",
+   "3/119 Queen St, Campbelltown, NSW, 2570",
+   "\u00a9 Copyright 2024 Duffy Law Group."
+  ],
+  "target_qualified": true,
+  "drafted_by": "google/gemini-3.8-flash",
+  "audited": false
+ }
+]

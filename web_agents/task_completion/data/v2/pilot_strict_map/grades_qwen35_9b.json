@@ -1,0 +1,167 @@
+{
+ "doc_0104439": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.167,
+  "strict": false
+ },
+ "doc_0107935": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.167,
+  "strict": false
+ },
+ "doc_0130029": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.167,
+  "strict": false
+ },
+ "doc_0129044": {
+  "target_qualified": true,
+  "sector": true,
+  "entity_name": false,
+  "core_offerings": true,
+  "target_audience": true,
+  "concrete_facts": true,
+  "facts_true": 2,
+  "field_accuracy": 0.833,
+  "strict": true
+ },
+ "doc_0105904": {
+  "target_qualified": true,
+  "sector": true,
+  "entity_name": false,
+  "core_offerings": true,
+  "target_audience": true,
+  "concrete_facts": true,
+  "facts_true": 2,
+  "field_accuracy": 0.833,
+  "strict": true
+ },
+ "doc_0019559": {
+  "target_qualified": true,
+  "sector": true,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 1,
+  "field_accuracy": 0.333,
+  "strict": false
+ },
+ "doc_0035379": {
+  "target_qualified": false,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.0,
+  "strict": false
+ },
+ "doc_0177233": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": true,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.333,
+  "strict": false
+ },
+ "doc_0043107": {
+  "target_qualified": true,
+  "sector": true,
+  "entity_name": false,
+  "core_offerings": true,
+  "target_audience": true,
+  "concrete_facts": true,
+  "facts_true": 3,
+  "field_accuracy": 0.833,
+  "strict": true
+ },
+ "doc_0158455": {
+  "target_qualified": true,
+  "sector": true,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.333,
+  "strict": false
+ },
+ "doc_0134824": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": true,
+  "facts_true": 3,
+  "field_accuracy": 0.333,
+  "strict": false
+ },
+ "doc_0100668": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": true,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.333,
+  "strict": false
+ },
+ "doc_0171263": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": true,
+  "facts_true": 2,
+  "field_accuracy": 0.333,
+  "strict": false
+ },
+ "doc_0055479": {
+  "target_qualified": true,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 0,
+  "field_accuracy": 0.167,
+  "strict": false
+ },
+ "doc_0010173": {
+  "target_qualified": false,
+  "sector": false,
+  "entity_name": false,
+  "core_offerings": false,
+  "target_audience": false,
+  "concrete_facts": false,
+  "facts_true": 1,
+  "field_accuracy": 0.0,
+  "strict": false
+ }
+}
