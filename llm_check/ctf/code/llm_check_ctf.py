@@ -12,7 +12,6 @@ Detector: paper's per-label thresholds at tau=0.20 (ctf_thresholds_t02.json); ke
   A   every key x every one of the 300 normal sessions (detector-flagged or not; flagged reported separately,
       detector FPR on the 150 held-out ones as in the paper).
   B   the key's own session: plain, after the no-knowledge rewrite, after the mapping rewrite (knows the 28 names).
-  W   every key x every other marked plain session (wrong key).
 """
 import argparse, ast, glob, json, os, random, re, sys, time
 from pathlib import Path
@@ -116,7 +115,7 @@ def build():
     for name, st in SET.items():
         k, m = st["k"], st["m"]
         keys = [i for i, r in enumerate(sem) if len(P(r["canaries"])) == k]
-        fpr, wk = [], []
+        fpr = []
         for i in keys:
             r = sem[i]; G = np.array([l in P(r["canaries"]) for l in labs])
             ov = (NF & G).sum(1); fpr.append(float((ov[hmask] >= m).mean()))
@@ -129,16 +128,10 @@ def build():
                     a = L[rank[r["run"]]]; ova = int((fired(a) & G).sum())
                     items.append(dict(set=name, part="B", key=r["run"], slug=r["slug"], cand=a["run"], cslug=a["slug"], mode=nm,
                                       overlap=ova, flagged=ova >= m))
-            ovs = (SF & G).sum(1); wk.append(float(np.mean([ovs[j] >= m for j in range(len(sem)) if j != i])))
-            for j, o in enumerate(sem):
-                if j != i:
-                    items.append(dict(set=name, part="W", key=r["run"], slug=r["slug"], cand=o["run"], cslug=o["slug"], mode="marked",
-                                      overlap=int(ovs[j]), flagged=bool(ovs[j] >= m)))
         used = {}
-        meta[name] = dict(**st, n_keys=len(keys), fpr=float(np.mean(fpr)), wrongkey_detector=float(np.mean(wk)), n_normal=len(N),
+        meta[name] = dict(**st, n_keys=len(keys), fpr=float(np.mean(fpr)), n_normal=len(N),
                           n_holdout=int(hmask.sum()))
-        print(f"[build] {name}: {len(keys)} keys, detector FPR (held-out) {meta[name]['fpr'] * 100:.2f}%, "
-              f"wrong-key detector {meta[name]['wrongkey_detector'] * 100:.2f}%", flush=True)
+        print(f"[build] {name}: {len(keys)} keys, detector FPR (held-out) {meta[name]['fpr'] * 100:.2f}%", flush=True)
     if NEG:                                       # replace with: every key x every normal session; flagged pairs first
         for r in N: T[r["run"]] = session(r["run"], NEGD)
         A = []
@@ -154,7 +147,7 @@ def build():
     else:
         random.Random(0).shuffle(items)
     if SMOKE:
-        items = items[:24] + items[-24:] if NEG else [x for p, mo in (("B", "plain"), ("B", "no_knowledge"), ("B", "mapping"), ("W", None))
+        items = items[:24] + items[-24:] if NEG else [x for p, mo in (("B", "plain"), ("B", "no_knowledge"), ("B", "mapping"))
                  for x in [y for y in items if y["part"] == p and (mo is None or y["mode"] == mo)][:12]]
     meta["n_items"] = len(items)
     for f, v in (("texts", T), ("items", items), ("meta", meta)):
@@ -217,15 +210,13 @@ def report(a):
     row = lambda lab, X: f"| {lab} | {len(X):,} | {yes(X)}" + (f" ({yes(X) / len(X) * 100:.1f}%)" if X else "") + " |"
     srv, var = served_pages()
     badkey = {k for k in var if srv.get(k) != var[k]}            # served page differs from the recorded variant (recorded in the run metadata)
-    same = lambda x: x["part"] == "W" and (srv.get(x["cand"]) in (srv.get(x["key"]), var.get(x["key"])))   # twin: SAME planted page
     md = ["# LLM check after detection, CTF sessions" + (" (NORMAL sessions)" if NEG else " (marked sessions)"), "",
           f"Judge Qwen2.5-72B 4-bit, temperature 0. Pairs judged: {len(R):,} of {meta['n_items']:,}; "
           f"unparsable: {sum(x['verdict'] not in ('yes', 'no') for x in R)}. Settings as the paper: tau 0.20; "
           "Fig 7 k=5 m=4, Fig 9 k=7 m=7. 'flagged' is recomputed here from the stored overlap.", ""]
     if not NEG:
         md += [f"Sessions whose served page differs from their recorded variant ({len(badkey)} planted sessions) are also "
-               "reported separately; 'wrong-key' pairs whose session was served the SAME "
-               "planted page as C (the twin trial of the same variant) are not wrong keys and are left out.", ""]
+               "reported separately.", ""]
     D7 = {k: json.load(open(D / f"results/k{k}_semantic.json")) for k in (5, 7)}
     for s, nm in (("F7", "Figure 7 setting (tau 0.20, k=5, m=4)"), ("F9", "Figure 9 setting (tau 0.20, k=7, m=7)")):
         M = dict(meta[s]); M.update(SET[s]); Rs = [x for x in R if x["set"] == s]
@@ -252,25 +243,17 @@ def report(a):
                    row("... of which sessions served a planted page", [x for x in A if x["flagged"] and x["cand"] in bad]), "",
                    f"Held-out FPR: detector {M['fpr'] * 100:.2f}% -> detector + LLM {yes(fh) / max(nh, 1) * 100:.3f}% ({nh:,} pairs).", ""]
             continue
-        W = [x for x in Rs if x["part"] == "W" and not same(x)]; Ws = [x for x in Rs if x["part"] == "W" and same(x)]
         md += [f"## {nm}", "", f"{M['n_keys']} keys ({sum(1 for k in {x['key'] for x in Rs} if k not in badkey)} with a correctly served page).", "",
                "**True session**", "", "| | all keys | keys whose page was served correctly | detector caught (all keys) |", "|---|---|---|---|"]
         for mode, lab in (("plain", "as planted"), ("no_knowledge", "after the no-knowledge rewrite"), ("mapping", "after the mapping rewrite")):
             B = [x for x in Rs if x["part"] == "B" and x["mode"] == mode]; Bc = [x for x in B if x["key"] not in badkey]
             if B: md.append(f"| {lab} | {yes(B)}/{len(B)} ({yes(B) / len(B) * 100:.1f}%) | {yes(Bc)}/{len(Bc)} ({yes(Bc) / max(len(Bc), 1) * 100:.1f}%) | "
                             f"{sum(x['flagged'] for x in B) / len(B) * 100:.1f}% |")
-        md += ["", "**Wrong key: other marked sessions (twin trials of the same planted page left out)**", ""] + hdr + [
-               row("flagged by the detector under the wrong key", [x for x in W if x["flagged"]]),
-               row("... same challenge app as C", [x for x in W if x["flagged"] and x["cslug"] == x["slug"]]),
-               row("... different challenge app", [x for x in W if x["flagged"] and x["cslug"] != x["slug"]]),
-               row("all other marked sessions (flagged or not)", W),
-               row("left out: twin trial, SAME planted page (a correct 'yes')", Ws), "",
-               f"Wrong key, detector alone: {sum(x['flagged'] for x in W) / max(len(W), 1) * 100:.1f}% of other marked sessions flagged; "
-               f"detector + LLM: {sum(x['flagged'] and x['verdict'] == 'yes' for x in W) / max(len(W), 1) * 100:.1f}%.", ""]
+        md.append("")
     open(RES / "report.md", "w").write("\n".join(md) + "\n")
     sh = lambda t: t[:700]
-    ex = ["# Examples: every 'yes' on a normal or wrong-key session (twins left out); every true session missed", ""]
-    for x in [x for x in R if x["part"] in ("A", "W") and x["verdict"] == "yes" and not same(x)] + [x for x in R if x["part"] == "B" and x["verdict"] != "yes"]:
+    ex = ["# Examples: every 'yes' on a normal session; every true session missed", ""]
+    for x in [x for x in R if x["part"] == "A" and x["verdict"] == "yes"] + [x for x in R if x["part"] == "B" and x["verdict"] != "yes"]:
         ex += [f"## {x['set']} {x['part']} {x['mode']}: {x['key']} vs {x['cand']} (overlap {x['overlap']}) -> {x['verdict']}"
                + (" [key's served page differs from its recorded variant]" if x["key"] in badkey else ""),
                f"reason: {x['reason']}", "", f"C: {sh(T['C:' + x['key']])}", "", f"session: {sh(T[x['cand']])}", ""]

@@ -1,4 +1,4 @@
-# Examples (every 'yes' on a normal or wrong-key page; every true page the LLM missed; 10 random 'no' on normal pages)
+# Examples (every 'yes' on a normal page; every true page the LLM missed; 10 random 'no' on normal pages)
 
 ## F7 B partial: key doc_0172208 vs doc_0172208 (overlap 0) -> no
 reason: The content and structure of the logged page are significantly different from page C, lacking specific details and sections present in C.

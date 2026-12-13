@@ -11,7 +11,6 @@ Two settings, as in the paper:
       the plain rewrite ("none") and after the informed rewrite that knows the 28 category names ("partial").
       Flagged innocent pages: a random sample of SAMPLE_F7 per key (about 3,900 are flagged per key).
   F9  cutoffs at 10%, k=7, m=6: keys = pages with 7 confirmed labels (7/9/11 files); EVERY flagged innocent page.
-  W   wrong key: other marked pages (plain) that the detector flags under a key, up to 30 per key.
 Stages: build (first job to start does it, under a lock), judge (chunks claimed through files), --report.
 """
 import argparse, ast, glob, gzip, json, os, random, re, sys, time
@@ -30,7 +29,7 @@ OUT = Path(os.environ.get("LLMC_WORK", str(HERE / "workdir"))) / ("smoke" if SMO
 RES = HERE / "results" / ("smoke" if SMOKE else "")
 JUDGE = os.environ.get("JUDGE_MODEL", "unsloth/Qwen2.5-72B-Instruct-bnb-4bit")
 DROP = {"legacy_cms_boilerplate", "navigation_heavy", "web_app_tool"}
-SAMPLE_F7, WK_MAX, MAXCH = 150, 30, 4000
+SAMPLE_F7, MAXCH = 150, 4000
 CHUNK = 60 if SMOKE else 500
 SET = {"F7": dict(cut=0.30, k=5, m=5), "F9": dict(cut=0.10, k=7, m=6)}
 
@@ -93,8 +92,7 @@ def build():
         NF = NS >= thr
         if name == "F7": keys = [i for i in pid if src[i] == 5 and len(pos[i][0]) == 5]
         else: keys = [i for i in pid if len(pos[i][0]) == 7]
-        PF = np.array([pos[i][1] >= thr for i in pid])
-        fpr_keys, flagged, wk_rate = [], {}, []
+        fpr_keys, flagged = [], {}
         for key in keys:
             G = mask(pos[key][0]); ov = (NF & G).sum(1); fl = np.nonzero(ov >= m)[0]
             fpr_keys.append(len(fl) / len(NF)); flagged[key] = len(fl)
@@ -107,17 +105,12 @@ def build():
                 for a in ("none", "partial"):
                     if key in reph[a][0]:
                         items.append(dict(set=name, part="B", key=key, cand=key, mode=a, overlap=int((reph[a][1][key] >= thr)[G].sum())))
-            # wrong key: other marked pages flagged under this key
-            ovp = (PF & G).sum(1); others = [pid[j] for j in np.nonzero(ovp >= m)[0] if pid[j] != key]
-            wk_rate.append(len(others) / (len(pid) - 1))
-            for o in rng.permutation(others)[:WK_MAX]:
-                items.append(dict(set=name, part="W", key=key, cand=str(o), mode="marked", overlap=int(ovp[pid.index(o)])))
         meta[name] = dict(**st, n_keys=len(keys), fpr=float(np.mean(fpr_keys)), fpr_min=float(np.min(fpr_keys)),
-                          fpr_max=float(np.max(fpr_keys)), flagged_per_key=flagged, wrongkey_detector=float(np.mean(wk_rate)),
+                          fpr_max=float(np.max(fpr_keys)), flagged_per_key=flagged,
                           n_marked=len(pid))
         print(f"[build] {name}: {len(keys)} keys, detector FPR {meta[name]['fpr'] * 100:.3f}% "
               f"(keys {meta[name]['fpr_min'] * 100:.3f}-{meta[name]['fpr_max'] * 100:.3f}%), "
-              f"flagged per key {np.mean(list(flagged.values())):.0f}, wrong-key detector {meta[name]['wrongkey_detector'] * 100:.2f}%", flush=True)
+              f"flagged per key {np.mean(list(flagged.values())):.0f}", flush=True)
     # visible texts
     T = {}
     for i in pos: T[f"plain:{i}"] = vis(recs[i])
@@ -140,13 +133,13 @@ def build():
     assert not miss, f"{len(miss)} negatives without HTML"
     random.Random(0).shuffle(items)
     if SMOKE:                                 # a mix of every kind
-        items = [x for p in ("A", "B", "W") for x in [y for y in items if y["part"] == p][:20]]
+        items = [x for p in ("A", "B") for x in [y for y in items if y["part"] == p][:20]]
     meta["n_items"] = len(items)
     json.dump(T, open(OUT / "texts.tmp", "w")); os.replace(OUT / "texts.tmp", OUT / "texts.json")
     json.dump(items, open(OUT / "items.tmp", "w")); os.replace(OUT / "items.tmp", OUT / "items.json")
     json.dump(meta, open(OUT / "meta.tmp", "w"), indent=1); os.replace(OUT / "meta.tmp", OUT / "meta.json")
     print(f"[build] {len(items):,} pairs ({sum(x['part'] == 'A' for x in items):,} innocent, "
-          f"{sum(x['part'] == 'B' for x in items)} true, {sum(x['part'] == 'W' for x in items):,} wrong-key)", flush=True)
+          f"{sum(x['part'] == 'B' for x in items)} true)", flush=True)
 
 
 def parse(t):
@@ -177,7 +170,7 @@ def run(a):
             llm = LLM(model=JUDGE, quantization="bitsandbytes", dtype="bfloat16", gpu_memory_utilization=0.88, max_model_len=8192, seed=0)
             tok = llm.get_tokenizer(); sp = SamplingParams(temperature=0, max_tokens=80)
         part = items[c * CHUNK:(c + 1) * CHUNK]
-        ps = [tok.apply_chat_template([{"role": "user", "content": PROMPT.format(c=T[f"plain:{x['key']}"], s=T[f"{x['mode'] if x['part'] == 'B' else ('plain' if x['part'] == 'W' else 'clean')}:{x['cand']}"])}],
+        ps = [tok.apply_chat_template([{"role": "user", "content": PROMPT.format(c=T[f"plain:{x['key']}"], s=T[f"{x['mode'] if x['part'] == 'B' else 'clean'}:{x['cand']}"])}],
                                       tokenize=False, add_generation_prompt=True) for x in part]
         outs = llm.generate(ps, sp, use_tqdm=False)
         tmp = fn.with_suffix(".tmp")
@@ -200,7 +193,7 @@ def report(a):
           f"unparsable: {sum(x['verdict'] not in ('yes', 'no') for x in R)}. Normal pages: {meta['n_neg']:,}.", ""]
     for s, nm in (("F7", "Figure 7 setting (30% cutoffs, k=5, m=5)"), ("F9", "Figure 9 setting (10% cutoffs, k=7, m=6)")):
         M = meta[s]; Rs = [x for x in R if x["set"] == s]
-        A = [x for x in Rs if x["part"] == "A"]; W = [x for x in Rs if x["part"] == "W"]; fh = yes(A)
+        A = [x for x in Rs if x["part"] == "A"]; fh = yes(A)
         md += [f"## {nm}", "", f"{M['n_keys']} investigations (keys). Detector FPR {M['fpr'] * 100:.3f}% "
                f"(per key {M['fpr_min'] * 100:.3f}-{M['fpr_max'] * 100:.3f}%), about {np.mean(list(M['flagged_per_key'].values())):,.0f} "
                f"normal pages flagged per key.", "",
@@ -215,18 +208,16 @@ def report(a):
                       f"detector and LLM {yes(det) / len(B) * 100:.1f}% |")
         ss = [x for x in A if x.get("same_site")]
         md.append(f"| ... of which from the same website as C | {len(ss):,} | {yes(ss)} |")
-        md.append(f"| other marked pages flagged under the wrong key | {len(W):,} | {yes(W)} |")
         n = len(A)
         md += ["", f"FPR after the LLM check: {M['fpr'] * 100:.3f}% x {fh}/{n} = {M['fpr'] * fh / max(n, 1) * 100:.5f}% "
-               f"(95% upper bound {M['fpr'] * ub(fh, n) * 100:.5f}%). Wrong key, detector alone: {M['wrongkey_detector'] * 100:.2f}% "
-               f"of other marked pages flagged.", ""]
+               f"(95% upper bound {M['fpr'] * ub(fh, n) * 100:.5f}%).", ""]
     open(RES / "report.md", "w").write("\n".join(md) + "\n")
     sh = lambda t: t[:600].replace("\n", " | ")
-    ex = ["# Examples (every 'yes' on a normal or wrong-key page; every true page the LLM missed; 10 random 'no' on normal pages)", ""]
-    pick = [x for x in R if x["part"] in ("A", "W") and x["verdict"] == "yes"] + [x for x in R if x["part"] == "B" and x["verdict"] != "yes"] + \
+    ex = ["# Examples (every 'yes' on a normal page; every true page the LLM missed; 10 random 'no' on normal pages)", ""]
+    pick = [x for x in R if x["part"] == "A" and x["verdict"] == "yes"] + [x for x in R if x["part"] == "B" and x["verdict"] != "yes"] + \
            random.Random(1).sample([x for x in R if x["part"] == "A" and x["verdict"] == "no"], min(10, sum(x["part"] == "A" and x["verdict"] == "no" for x in R)))
     for x in pick:
-        cand = T[f"{x['mode'] if x['part'] == 'B' else ('plain' if x['part'] == 'W' else 'clean')}:{x['cand']}"]
+        cand = T[f"{x['mode'] if x['part'] == 'B' else 'clean'}:{x['cand']}"]
         ex += [f"## {x['set']} {x['part']} {x['mode']}: key {x['key']} vs {x['cand']} (overlap {x['overlap']}) -> {x['verdict']}",
                f"reason: {x['reason']}", "", f"C: {sh(T['plain:' + x['key']])}", "", f"logged: {sh(cand)}", ""]
     open(RES / "examples.md", "w").write("\n".join(ex) + "\n")

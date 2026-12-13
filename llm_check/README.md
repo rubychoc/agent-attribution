@@ -22,7 +22,7 @@ Run each job script from its domain folder (`cd llm_check/<domain>`). It needs o
 
 - **Communication.** `jobs/setup_task.sh` (array 0-3) builds the marked, reworded and scored conversations, using
   the base corpus of `communication_agents` and the detector of `communication_agents/messages`. Then run
-  `jobs/llm_check.sh` and `jobs/llm_check_wrongkey.sh`.
+  `jobs/llm_check.sh`.
 - **Web.** `jobs/llm_check_web.sh`. Inputs from `web_agents`: per-page detector scores (`WEB_SCORES_DIR`),
   rewritten pages (`WEB_REPHRASED_DIR`) and the HTML corpus (`WEB_CORPUS_DIR`).
 - **CTF.** `jobs/llm_check_ctf.sh`. Inputs from `cyber_agents`: marked runs (`CTF_RUN_DIR`), the 300 normal
