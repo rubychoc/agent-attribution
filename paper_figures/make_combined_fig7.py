@@ -38,8 +38,8 @@ REPO = HERE.parent
 TPR_COLOR = "steelblue"
 FPR_COLOR = "tomato"
 LS_MAP = (0, (5, 2))
-LW = 1.85
-MS = 4.6
+LW = 1.15
+MS = 2.5
 
 
 def resolve_comm_dir(comm_dir: Path | None) -> Path:
@@ -145,13 +145,13 @@ def render(top_data: list[dict], bot_data: list[dict], out_pdf: Path, write_png:
         "ps.fonttype": 42,
         "font.family": "sans-serif",
         "axes.edgecolor": "0.75",
-        "axes.linewidth": 0.8,
-        "grid.color": "#d8d8d8",
-        "grid.linewidth": 0.7,
+        "axes.linewidth": 0.65,
+        "grid.color": "#dcdcdc",
+        "grid.linewidth": 0.55,
     })
 
-    fig, axes = plt.subplots(2, 3, figsize=(10.4, 4.65), sharey=True)
-    col_labels = ["(a) Web", "(b) Communication", "(c) Cyber"]
+    fig, axes = plt.subplots(2, 3, figsize=(3.45, 3.35), sharey=True)
+    col_labels = ["(a) Web", "(b) Comm.", "(c) Cyber"]
 
     for col, d in enumerate(top_data):
         ax = axes[0, col]
@@ -160,12 +160,13 @@ def render(top_data: list[dict], bot_data: list[dict], out_pdf: Path, write_png:
         ax.plot(m, d["tpr_reph"], color=TPR_COLOR, ls=":", marker="o", lw=LW, ms=MS, zorder=3)
         ax.plot(m, d["tpr_map"], color=TPR_COLOR, ls=LS_MAP, marker="^", lw=LW, ms=MS, zorder=3)
         ax.plot(m, d["fpr"], color=FPR_COLOR, ls="-", marker="s", lw=LW, ms=MS, zorder=4)
-        ax.set_title(f"$k = {d['k']}$", fontsize=10, pad=5, color="#222222")
-        ax.set_xticks(m)
+        ax.set_title(f"$k={d['k']}$", fontsize=6.8, pad=2.5, color="#333333")
+        ticks = [1, 3, 5, 7, 9] if d["k"] == 9 else ([1, 3, 5, 7] if d["k"] == 7 else m)
+        ax.set_xticks(ticks)
         ax.set_xlim(min(m) - 0.35, max(m) + 0.35)
-        ax.set_ylim(-0.04, 1.04)
+        ax.set_ylim(-0.05, 1.05)
         ax.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-        ax.tick_params(labelsize=9)
+        ax.tick_params(labelsize=6.0, pad=1.8)
 
     for col, d in enumerate(bot_data):
         ax = axes[1, col]
@@ -173,43 +174,53 @@ def render(top_data: list[dict], bot_data: list[dict], out_pdf: Path, write_png:
         ax.plot(m, d["tpr"], color=TPR_COLOR, ls="-", marker="o", lw=LW, ms=MS, zorder=4)
         ax.plot(m, d["fpr_drop"], color=FPR_COLOR, ls=":", marker="s", lw=LW, ms=MS, zorder=3)
         ax.plot(m, d["fpr"], color=FPR_COLOR, ls="-", marker="s", lw=LW, ms=MS, zorder=4)
-        ax.set_title(f"$k = {d['k']}$", fontsize=10, pad=5, color="#222222")
-        ax.set_xlabel("$m$ (minimum matching semantics)", fontsize=9.5, labelpad=4)
-        ax.set_xticks(m)
+        ax.set_title(f"$k={d['k']}$", fontsize=6.8, pad=2.5, color="#333333")
+        ticks = [1, 3, 5, 7, 9] if d["k"] == 9 else ([1, 3, 5, 7] if d["k"] == 7 else m)
+        ax.set_xticks(ticks)
         ax.set_xlim(min(m) - 0.35, max(m) + 0.35)
-        ax.set_ylim(-0.04, 1.04)
+        ax.set_ylim(-0.05, 1.05)
         ax.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-        ax.tick_params(labelsize=9)
+        ax.tick_params(labelsize=6.0, pad=1.8)
+        if col == 1:
+            ax.set_xlabel("$m$ (min. matching semantics)", fontsize=6.6, labelpad=2.5)
 
     for row in range(2):
-        axes[row, 0].set_ylabel("Rate", fontsize=9.5, labelpad=6)
+        axes[row, 0].set_ylabel("Rate", fontsize=6.6, labelpad=3)
+
+    fig.subplots_adjust(left=0.115, right=0.985, top=0.885, bottom=0.255, wspace=0.12, hspace=0.72)
+    cx = 0.55
+    fig.text(cx, 0.968, "Adversary: Naive, Rephrasing, Mapping", ha="center", va="top",
+             fontsize=7.6, fontweight="bold", color="#111111")
+    fig.text(cx, 0.578, "Adversary: Dropping", ha="center", va="top",
+             fontsize=7.6, fontweight="bold", color="#111111")
     for col, clabel in enumerate(col_labels):
         axes[1, col].text(
-            0.5, -0.34, clabel, transform=axes[1, col].transAxes,
-            ha="center", va="top", fontsize=11, color="#111111",
+            0.5, -0.46, clabel, transform=axes[1, col].transAxes,
+            ha="center", va="top", fontsize=7.0, color="#111111",
         )
 
     handles = [
-        Line2D([0], [0], color=TPR_COLOR, ls="-", marker="o", lw=LW, ms=MS, label="TPR"),
+        Line2D([0], [0], color=TPR_COLOR, ls="-", marker="o", lw=LW, ms=MS, label="TPR (naive)"),
         Line2D([0], [0], color=TPR_COLOR, ls=":", marker="o", lw=LW, ms=MS, label="TPR (rephrasing)"),
         Line2D([0], [0], color=TPR_COLOR, ls=LS_MAP, marker="^", lw=LW, ms=MS, label="TPR (mapping)"),
-        Line2D([0], [0], color=FPR_COLOR, ls="-", marker="s", lw=LW, ms=MS, label="FPR"),
+        Line2D([0], [0], color=FPR_COLOR, ls="-", marker="s", lw=LW, ms=MS, label="FPR (vendor)"),
         Line2D([0], [0], color=FPR_COLOR, ls=":", marker="s", lw=LW, ms=MS, label="FPR (dropping)"),
     ]
-    fig.subplots_adjust(left=0.06, right=0.81, top=0.93, bottom=0.17, wspace=0.12, hspace=0.34)
     fig.legend(
         handles=handles,
-        loc="center left",
-        bbox_to_anchor=(0.825, 0.55),
-        ncol=1,
+        loc="lower center",
+        bbox_to_anchor=(cx, 0.005),
+        ncol=3,
         frameon=True,
         facecolor="white",
         edgecolor="#d0d0d0",
         framealpha=0.95,
-        fontsize=9.2,
-        handlelength=2.2,
-        labelspacing=0.7,
-        borderpad=0.7,
+        fontsize=6.2,
+        handlelength=1.65,
+        handletextpad=0.45,
+        columnspacing=0.85,
+        borderpad=0.38,
+        labelspacing=0.35,
     )
 
     out_pdf.parent.mkdir(parents=True, exist_ok=True)
