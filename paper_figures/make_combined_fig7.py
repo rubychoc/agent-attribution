@@ -194,7 +194,7 @@ def render(top_data: list[dict], bot_data: list[dict], out_pdf: Path, write_png:
         Line2D([0], [0], color=TPR_COLOR, ls=":", marker="o", lw=LW, ms=MS, label="TPR (rephrasing)"),
         Line2D([0], [0], color=TPR_COLOR, ls=LS_MAP, marker="^", lw=LW, ms=MS, label="TPR (mapping)"),
         Line2D([0], [0], color=FPR_COLOR, ls="-", marker="s", lw=LW, ms=MS, label="FPR"),
-        Line2D([0], [0], color=FPR_COLOR, ls=":", marker="s", lw=LW, ms=MS, label="FPR (session dropping)"),
+        Line2D([0], [0], color=FPR_COLOR, ls=":", marker="s", lw=LW, ms=MS, label="FPR (dropping)"),
     ]
     fig.subplots_adjust(left=0.06, right=0.81, top=0.93, bottom=0.17, wspace=0.12, hspace=0.34)
     fig.legend(
