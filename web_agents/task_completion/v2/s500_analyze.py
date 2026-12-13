@@ -12,7 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
-from config import CORPUS_SCORES_DIR, KFILES_DIR, TOPICAL_DIR, V1_DATA, V2_DATA, V2_RESULTS
+from config import CORPUS_SCORES_DIR, KFILES_DIR, TOPICAL_DIR, V1_DATA, V2_DATA, V2_RESULTS, load_kfile_ids
 
 sys.path.insert(0, str(TOPICAL_DIR))
 import labels as L  # noqa: E402
@@ -100,14 +100,16 @@ def main():
         assert set(ids) == set(page_ids), f"ID mismatch in {a}"
 
     # Load full Common Crawl corpus negatives
-    exclude = set(page_ids)
-    for k in (3, 5, 7, 9, 11):
-        kf = KFILES_DIR / f"{k}_semantics.json"
-        if kf.exists():
-            exclude |= {r["id"] for r in json.loads(kf.read_text())}
+    exclude = set(page_ids) | load_kfile_ids(KFILES_DIR)
 
+    shards = sorted(CORPUS_SCORES_DIR.glob("neg.[0-9]*.npy"))
+    if not shards:
+        raise SystemExit(
+            f"[error] No corpus negative shards (neg.*.npy) found in {CORPUS_SCORES_DIR}. "
+            "Run `bash web_agents/eval/scripts/run_all.sh scoring score-neg` or set TOPICAL_CORPUS_SCORES."
+        )
     corpus_ids_list, corpus_scores_list = [], []
-    for shard in sorted(CORPUS_SCORES_DIR.glob("neg.[0-9]*.npy")):
+    for shard in shards:
         s_ids, s_arr = load_raw(shard.with_suffix(""))
         keep = [idx for idx, i in enumerate(s_ids) if i not in exclude]
         corpus_ids_list.extend(s_ids[idx] for idx in keep)

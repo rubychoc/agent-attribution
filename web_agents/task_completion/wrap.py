@@ -27,7 +27,7 @@ from pathlib import Path
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-sys.path.insert(0, "/home/lenga/ruby_proj/cyber_agents/ctfs")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "cyber_agents" / "ctfs"))
 from middleman import _THINK_RE, _strip_fence, get_middleman_prompt  # noqa: E402
 
 from inject import norm  # noqa: E402

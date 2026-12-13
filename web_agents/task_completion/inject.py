@@ -15,6 +15,7 @@ detector fires would make TPR circular.
 """
 import argparse
 import json
+import os
 import random
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -25,8 +26,11 @@ import re
 from prompts import INJECT_SYSTEM, INJECT_USER, NO_NEW_FACTS
 from sample_pages import visible_text
 
-DATA = Path(__file__).parent / "data"
-CODEBOOK = Path("/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model/semantic_canaries_topical.json")
+DATA = Path(__file__).resolve().parent / "data"
+CODEBOOK = Path(os.environ.get(
+    "TOPICAL_CODEBOOK",
+    Path(__file__).resolve().parent.parent / "semantic_canaries" / "semantic_canaries_topical.json",
+))
 MAX_ATTEMPTS = 3
 
 

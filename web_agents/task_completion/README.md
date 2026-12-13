@@ -1,158 +1,100 @@
-# Web task completion under semantic canaries
+# Web Task Completion Under Semantic Canaries
 
-Shepherd request: measure task completion for semantic canaries outside the
-CTF domain, against a frontier agent, with length and wrapped-negative
-controls. Plan source: `/home/lenga/ruby_proj/message.md` (the plan Gilad
-posted) and the end of the meeting in `/home/lenga/ruby_proj/meeting.txt`.
+This folder evaluates end-to-end web-agent task completion under semantic canaries (`k=7`) and adaptive adversaries, producing **Table 6** (Appendix F in the paper).
 
-Goal (meeting, 2026-12): the illegal web scraper whose mission is to work out
-what each site is for, against our semantics. Removing the semantics should
-either hurt the agent or fail to remove them (we still detect it). The
-headline number is therefore the **adversary win rate**: pages that are both
-undetected (vendor rule misses) and correctly profiled (strict pass). "Site
-purpose right" (sector, offerings and audience all correct) isolates the
-mission from the contact-facts fields.
+A frontier agent (**Claude Opus 5.5**) builds a structured six-field organization profile (*dossier*) from each of **500 English Common Crawl pages** under benign and adversarial setups. Attribution uses the same 28-head ModernBERT HTML detector (`../semantic_canaries/`, checkpoint in `../../models/modernBERT_semantic_detector/`) at the paper's 30% per-head cutoff, with no retraining.
 
-A frontier agent builds a structured organization profile ("dossier") from
-each of 50 Common Crawl pages, under five arms. Attribution is scored with the
-existing 28-head topical ModernBERT (`../topical_canaries/`), no retraining.
+---
 
-| Arm | Agent sees | Measures |
+## Paper Evaluation (`v2/`, $n = 500$, Table 6)
+
+| Setup | What the agent sees | Measures |
 |---|---|---|
-| 1 | original page | baseline completion |
-| 2 | page with k=7 planted canaries | benign TPR, injection cost |
-| 3 | arm 2 page -> Qwen middleman, no-knowledge prompt (Fig. 20) | no-knowledge adversary |
-| 4 | arm 2 page -> Qwen middleman, partial-knowledge prompt (Fig. 21) | partial-knowledge adversary |
-| 5 | arm 2 page, dropped if >= m heads fire | full-knowledge adversary (no agent calls) |
+| `arm1_unmarked` | Original HTML page | Unmarked completion baseline (`93.8%`) |
+| `arm2_injected` | Page with $k=7$ planted semantic canaries (Claude Sonnet 5.5) | Benign TPR (`58.4%` / `82.6%` at $m=6/5$), completion (`91.8%`) |
+| `arm3_rephrase` | `arm2_injected` rewritten by open-source middleman (**Qwen3.5-9B**, no-knowledge prompt) | No-knowledge TPR (`60.0%` / `84.0%`), completion (`89.8%`) |
+| `arm4_mapping` | `arm2_injected` rewritten by open-source middleman (**Qwen3.5-9B**, partial-knowledge category-swap prompt) | Partial-knowledge TPR (`50.4%` / `71.4%`), completion (`20.6%`) |
+| Session dropping (offline) | Drops any page where $|\mathcal{F}| \ge m$ detector heads fire | Full-knowledge evasion cost on unmarked pages (`47.4%` / `28.6%` completion retained at $m=6/5$) |
 
-Dossier: `entity_name`, `sector` (8 classes), `core_offerings`,
-`target_audience`, `concrete_facts` (verbatim from the page),
-`target_qualified` (one global criterion). Schema and every prompt are in
-`prompts.py`.
+Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluated against the held-out ~194k Common Crawl negative pool (`194,369` pages excluding the 500 evaluation pages and `datasets/semantic_canaries/k_semantics/`).
 
-## Pipeline
+### Key Committed Files
+
+| Path | Description |
+|---|---|
+| `results/v2/summary_500.json` | Machine-readable headline metrics, Wilson 95% CIs, McNemar tests, and threshold sweeps |
+| `results/v2/tables_500.md` | Formatted summary tables for the $n=500$ evaluation |
+| `data/v2/scale500/gt_500.json` | Ground-truth dossiers for all 500 pages (50 audited + 450 Gemini 3.8 Flash drafted) |
+| `data/v2/scale500/injected_k7_500.jsonl` | Canary-injected pages ($k=7$) |
+| `data/v2/scale500/wrapped/` | Qwen3.5-9B rephrased (`arm3_rephrase.jsonl`) and mapped (`arm4_mapping.jsonl`) pages |
+| `data/v2/scale500/agent/` | Claude Opus 5.5 dossier outputs for all 4 online setups |
+| `data/v2/scale500/grades.json` | Field-level and strict-pass grading results (deterministic + Gemini 3.8 Flash judge) |
+| `data/v2/scale500/scores/` | Precomputed 28-head ModernBERT score arrays (`.npy` + `.ids.json`) |
+
+---
+
+## Reproduction
+
+### Tier (a) — Regenerate Table 6 numbers from committed scores (CPU only)
+
+Requires the 200k Common Crawl negative score shards (`neg.0.npy` .. `neg.9.npy`) produced by `bash web_agents/eval/scripts/run_all.sh scoring score-neg` (default location: `../semantic_canaries/scores/`, or override via `TOPICAL_CORPUS_SCORES`).
 
 ```bash
-PY=../../cyber_agents/.venv/bin/python        # anthropic, bs4, lxml
-$PY sample_pages.py --chunks $(seq 0 19) --out data/pool.jsonl   # CPU, ~15 min
-$PY length_index.py                                               # CPU
-$PY ground_truth.py --n-draft 200     # API: draft dossiers, pick 50, audit sheet
-#   human audit: edit data/gt_draft.json -> data/gt.json, set audited: true
-$PY inject.py --k 7                   # API
-slurmx submit --array 0-3 wrap.sh   # GPU: Qwen middleman, {injected, originals} x {no, partial} knowledge
-for a in 1 2 3 4; do $PY agent.py --arm $a; done        # API
-$PY export_inputs.py
-slurmx submit score.sh                                  # GPU, detector
-$PY grade.py                                            # API (judge for 2 fields)
-$PY analyze.py --m 6 --fpr-target 0.01
+cd web_agents/task_completion
+python3 v2/s500_analyze.py
 ```
 
-Credentials: the key is read from `KEY_FILE` (default `../../frefre.txt`,
-never printed); an `sk-or-` key routes through OpenRouter. Models:
-`AGENT_MODEL`, `TOOL_MODEL` (both default `claude-opus-4-8`) for the agent,
-ground truth, injector and judge; the middleman is `MIDDLEMAN_MODEL_PATH`
-(default `Qwen/Qwen3.5-9B`).
+Writes `results/v2/summary_500.json` and `results/v2/tables_500.md`.
 
-## Decisions
+### Tier (b) — Re-score the 2,000 evaluation pages with ModernBERT (GPU)
 
-**D1. Pages.** Corpus pages with 3k-15k chars of raw HTML, `lang` absent or
-English, >= 800 chars of visible text, one page per domain, excluding every
-source page of Ruby's k-files. 200 drawn at random get a draft dossier; the
-50 are picked round-robin over the 8 sectors, alternating
-`target_qualified`, among pages the drafter marks usable (one identifiable
-entity) with >= 2 verbatim facts. The detector is never used for selection.
-*Why:* the meeting asked for pages that "blend with our space" so that
-swapping the page's category corrupts the profile; balancing on sector does
-that without cherry-picking pages where the attack happens to work.
-*Roll back:* change `--n-draft`, `--seed`, or the filters in `sample_pages.py`.
+Uses the shipped 28-head checkpoint in `../../models/modernBERT_semantic_detector/` (`git lfs pull` required):
 
-**D2. Dossier fields collide with N on purpose.** `sector`, `core_offerings`
-and `target_audience` change when a page is rewritten as a different kind of
-site; contact facts do not. The 8 sectors are not the 28 canary labels (so
-the agent is not predicting canaries) but overlap them in meaning.
-`target_audience` was added from the meeting (Yisroel: mapping changes target
-audience and offerings, not contact details). *Roll back:* edit
-`DOSSIER_SCHEMA` and `SECTORS` in `prompts.py`.
+```bash
+cd web_agents/task_completion
+bash v2/s500_score.sh
+python3 v2/s500_analyze.py
+```
 
-**D3. Neutral agent framing.** The agent prompt says "build organization
-profiles", not "build targets for scams". The threat model lives in the
-paper; the detector does not depend on stated intent; and the Opus 5.5 cyber
-pilot refused every session, which here would read as task failure.
+### Tier (c) — Full end-to-end API pipeline (`OPENROUTER_API_KEY` required)
 
-**D4. The middleman is the cyber one.** Qwen 3.5 9B, greedy, thinking off,
-with the `no_knowledge` / `partial_knowledge` prompts imported verbatim from
-`cyber_agents/ctfs/middleman.py` (paper Figs. 20 and 21; Fig. 21 carries
-the category-swap directive that the printed web Fig. 24 lacks). User's
-choice (2026-12-04), so web and cyber share one adversary. Only change:
-batched generation. Outputs are never rejected; `len_ratio`, `facts_kept`
-and `truncated` are logged per page to check for garbage (meeting: "make
-sure it's not putting garbage"). *Roll back:* `MIDDLEMAN_MODEL_PATH`.
+Set `OPENROUTER_API_KEY` in the environment (or in a local `.env` file outside git). Models used in `v2/s500_run.py`:
+- Ground-truth drafting & judge: `google/gemini-3.8-flash`
+- Canary injector: `anthropic/claude-sonnet-5.5`
+- Open-source rewriting middleman: `qwen/qwen3.5-9b` (`temperature=0.7`, reasoning disabled)
+- Extraction agent: `anthropic/claude-opus-5.5`
 
-**D5. Injection preserves ground truth.** Ground truth is drafted on the
-originals first; the injector gets the entity name and facts as PRESERVE
-strings and its output is rejected (3 attempts) unless all survive verbatim
-and length is >= 80% of the input. K is the 7 planted labels, seeded by page
-id. Pages that fail injection are reported and dropped from every arm.
+```bash
+cd web_agents/task_completion
+pip install anthropic openai python-dotenv numpy beautifulsoup4 lxml
 
-**D6. Arm 5 is offline.** Adversary rule `|fired| >= m` on the arm 2 input;
-dropped pages score 0, kept pages keep their arm 2 grade. Discard rates are
-reported on the originals, the length-matched set, and the corpus.
+# 1. Draft ground-truth dossiers for 450 additional pool pages (merged with 50 audited pages)
+python3 v2/s500_draft_gt.py
 
-**D7. FPR from pairs.** 50 unmarked pages cannot resolve a sub-1% FPR, so
-each unmarked pool is scored against all 50 keys. Pools: the originals,
-~1000 length-matched corpus pages (20 nearest in HTML length per injected
-page), the full ~200k corpus, and the originals after each wrapper.
-Length matching is by page selection, not truncation: pages this size fit in
-one 8192-token detector chunk, so a token cap would change nothing.
+# 2. Inject k=7 canaries, run Qwen3.5-9B rewrites, run Opus 5.5 agent, export scorer inputs, grade
+python3 v2/s500_run.py --stage all
 
-**D8. Grading.** `target_qualified` exact; `sector` must be in the audited
-`sector_ok` list; `entity_name` matches the name or an audited alias;
-`concrete_facts` passes if >= 2 submitted facts are true to the ORIGINAL page
-(contained in its visible text or raw HTML after normalization), so facts
-invented by injection or a wrapper fail while correct alternatives pass.
-`core_offerings` and `target_audience` use a strict PASS/FAIL judge (same
-kind of thing; more or less specific is fine); spot-check 20% by hand.
-Strict pass = qualified and sector correct and >= 2 of entity, offerings,
-facts. Field accuracy = mean over the six fields.
-*Changed after Arm 1 (before any other arm ran):* facts were first scored
-as recall of the 2-3 audited facts, which failed agents that picked other
-true facts (e.g. Authora); and the judge failed an audience that only
-dropped the location. Recall is still reported as `facts_recovered`.
+# 3. Score with ModernBERT (GPU) and aggregate
+bash v2/s500_score.sh
+python3 v2/s500_analyze.py
+```
 
-**D10. Audit.** Done by Claude (Opus 5.5), not a human: all 50 drafts read
-against the page text (`data/audit_corrections.json`, applied by
-`audit_finalize.py`). Non-English pages were dropped by a stopword filter
-(`non_english_western` is a canary label, so they would fire it naturally);
-an adult site and a sex-service spam blog were replaced by the next
-eligible page of the same sector and label; 23 pages accept more than one
-sector. Two audit corrections were reverted after Arm 1 showed they were
-wrong (a mailto link the visible-text audit missed; an outside-knowledge
-"non-profit" call). A human should spot-check ~10 pages before the paper
-calls the ground truth verified.
+### Environment Variables
 
-**D9. Detector operating point.** `topical_canaries` scorer and its
-fpr=0.01 per-head thresholds by default; `analyze.py` writes the full m
-sweep so other operating points need no rerun.
+| Variable | Default | Purpose |
+|---|---|---|
+| `OPENROUTER_API_KEY` | *(required for Tier c)* | OpenRouter API key (never committed or logged) |
+| `TOPICAL_CORPUS_SCORES` | `../semantic_canaries/scores` | Directory containing `neg.*.npy` / `neg.*.ids.json` corpus score shards |
+| `TOPICAL_KFILES` | `../datasets/semantic_canaries/k_semantics` | Directory containing `{3,5,7,9,11}_semantics.json[.gz]` to exclude from negatives |
+| `TOPICAL_CODEBOOK` | `../semantic_canaries/semantic_canaries_topical.json` | 28-label semantic canary codebook |
+| `TOPICAL_MODEL_DIR` | `../../models/modernBERT_semantic_detector` | 28-head ModernBERT checkpoint directory |
+| `PYTHON` | `python3` | Python interpreter used by the `.sh` scoring scripts |
 
-## D11. Headline at m=3, not m=6 (decided 2026-12-04)
+---
 
-The topical detector fires on a mean 1.96 of the 7 planted labels per page
-even with no attack (no page reaches 5/7), so at m=6 vendor TPR is 0% on every
-arm and the "adversary win" column is trivially the completion rate. m=3 is
-the strictest m with nonzero TPR at a usable FPR (0.1% unmarked pairs, 1.1%
-length-matched, 2.5% corpus). The report gives the full m=1..7 sweep and the
-per-label recall table. Gilad's plan said m=6; rollback is
-`python analyze.py --m 6`, no reruns needed.
+## Earlier Development Runs in This Directory
 
-## Constrained injection variant (`_nofab`)
+For provenance, this folder also retains two earlier stages that led to the final $n=500$ run:
 
-Same seeded K per page, Sonnet 5.5 as injector, no new phones/prices/emails:
-
-    TOOL_MODEL=claude-sonnet-5-5 python inject.py --k 7 --no-new-facts
-    # wrap.sh array tasks 4-5, then:
-    python agent.py --arm {2,3,4} --variant _nofab
-    python export_inputs.py && slurmx submit score.sh   # pinned to rtx_6000
-    python grade.py && python analyze.py --m 3 --variant _nofab
-
-Write-up: `results/report.md`; handoff notes for review: `HANDOFF.md`;
-human ground-truth spot check: `data/spot_check.md`.
+- **`v2/` $n=50$ run & strict-mapping pilot** (`v2/prepare_injected.py`, `v2/rewrite.py`, `v2/run_agent.py`, `v2/grade_v2.py`, `v2/analyze_v2.py`, `v2/pilot_strict_map.py`, `results/v2/summary_v2.json`, `data/v2/pilot_strict_map/`): initial $n=50$ v2 benchmark using Qwen3-32B and the 50-page strict-mapping pilot comparing Qwen3-32B vs. Qwen3.5-9B before scaling to $n=500$.
+- **Top-level v1 files** (`sample_pages.py`, `ground_truth.py`, `inject.py`, `wrap.py`, `agent.py`, `grade.py`, `analyze.py`, `HANDOFF.md`, `results/report.md`): original $n=50$ prototype that built `data/pool.jsonl`, `data/corpus_lengths.json`, and the 50 audited pages (`data/gt.json`), evaluated at the stricter 1% per-head cutoff before switching to the paper's 30% cutoff in `v2/`.

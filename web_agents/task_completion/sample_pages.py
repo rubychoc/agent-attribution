@@ -9,7 +9,9 @@ the final 50 can be balanced on target_qualified before any LLM call.
     python sample_pages.py --chunks 0 1 2 3 --out data/pool.jsonl
 """
 import argparse
+import gzip
 import json
+import os
 import re
 from pathlib import Path
 from urllib.parse import urlparse
@@ -20,8 +22,9 @@ from bs4 import XMLParsedAsHTMLWarning
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
-CORPUS = Path("/groups/yisroel_dtgroup/Users/rubencho/html_expanded_dataset/corpus")
-KFILES = Path("/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model")
+_WEB_DIR = Path(__file__).resolve().parent.parent
+CORPUS = Path(os.environ.get("TOPICAL_CORPUS_DIR", _WEB_DIR / "datasets" / "semantic_canaries" / "corpus"))
+KFILES = Path(os.environ.get("TOPICAL_KFILES", _WEB_DIR / "datasets" / "semantic_canaries" / "k_semantics"))
 
 PRICE = re.compile(r"[$£€]\s?\d[\d,]*(\.\d\d)?")
 PHONE = re.compile(r"\(?\b\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}\b|\+\d{1,3}[\s.-]\d[\d\s.-]{7,}")
@@ -40,7 +43,13 @@ def english_ratio(text: str) -> float:
 def kfile_sources() -> set[str]:
     ids = set()
     for k in (3, 5, 7, 9, 11):
-        ids |= {r["id"] for r in json.loads((KFILES / f"{k}_semantics.json").read_text())}
+        for name in (f"{k}_semantics.json", f"{k}_semantics.json.gz"):
+            kf = KFILES / name
+            if kf.exists():
+                raw = kf.read_bytes()
+                text = gzip.decompress(raw).decode("utf-8") if name.endswith(".gz") else raw.decode("utf-8")
+                ids |= {r["id"] for r in json.loads(text)}
+                break
     return ids
 
 
@@ -79,19 +88,24 @@ def main():
     kept = 0
     with args.out.open("w") as out:
         for chunk in args.chunks:
-            for line in (CORPUS / f"chunk_{chunk:06d}.jsonl").open():
-                record = json.loads(line)
-                if record["doc_id"] in excluded:
-                    continue
-                domain = urlparse(record["url"]).netloc.lower().removeprefix("www.")
-                if domain in seen_domains:
-                    continue
-                cand = candidate(record)
-                if cand is None:
-                    continue
-                seen_domains.add(domain)
-                out.write(json.dumps(cand) + "\n")
-                kept += 1
+            plain = CORPUS / f"chunk_{chunk:06d}.jsonl"
+            gz = CORPUS / f"chunk_{chunk:06d}.jsonl.gz"
+            opener = (lambda p: p.open()) if plain.exists() else (lambda p: gzip.open(p, "rt", encoding="utf-8"))
+            src = plain if plain.exists() else gz
+            with opener(src) as fh:
+                for line in fh:
+                    record = json.loads(line)
+                    if record["doc_id"] in excluded:
+                        continue
+                    domain = urlparse(record["url"]).netloc.lower().removeprefix("www.")
+                    if domain in seen_domains:
+                        continue
+                    cand = candidate(record)
+                    if cand is None:
+                        continue
+                    seen_domains.add(domain)
+                    out.write(json.dumps(cand) + "\n")
+                    kept += 1
             print(f"chunk {chunk}: {kept} candidates so far", flush=True)
 
 

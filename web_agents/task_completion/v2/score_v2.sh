@@ -7,11 +7,11 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TASK_DIR="$(dirname "$SCRIPT_DIR")"
-TOPICAL_DIR="$(dirname "$TASK_DIR")/topical_canaries"
-PY="${TOPICAL_PY:-/groups/yisroel_dtgroup/Users/gilad/agent_attribution/web_bench/venv/bin/python}"
+SEMANTIC_DIR="$(dirname "$TASK_DIR")/semantic_canaries"
+PY="${PYTHON:-${TOPICAL_PY:-python3}}"
 
 mkdir -p "$TASK_DIR/data/v2/scores"
-cd "$TOPICAL_DIR"
+cd "$SEMANTIC_DIR"
 for f in "$TASK_DIR"/data/v2/score_inputs/*.jsonl; do
     name="$(basename "$f" .jsonl)"
     echo "=== Scoring $name ==="

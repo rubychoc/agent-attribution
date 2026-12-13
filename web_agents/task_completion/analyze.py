@@ -11,26 +11,30 @@ FPR is the vendor rule on unmarked inputs, scored against every one of the
 50 keys (pairs), from four pools:
   unmarked         the 50 originals (arm1 x_in)
   length-matched   20 corpus pages nearest in HTML length to each injected
-                   page, already scored in topical_canaries/scores
+                   page, already scored in semantic_canaries/scores
   corpus           every scored corpus page (~200k)
   wrapped          the 50 originals after each wrapper
 
     python analyze.py --m 6 --fpr-target 0.01
 """
 import argparse
+import gzip
 import json
+import os
 import sys
 from pathlib import Path
 
 import numpy as np
 
-TOPICAL = Path("/home/lenga/ruby_proj/web_agents/topical_canaries")
+_HERE = Path(__file__).resolve().parent
+TOPICAL = _HERE.parent / "semantic_canaries"
 sys.path.insert(0, str(TOPICAL))
 import labels as L  # noqa: E402
 
-DATA = Path(__file__).parent / "data"
-RESULTS = Path(__file__).parent / "results"
-KFILES = Path("/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model")
+DATA = _HERE / "data"
+RESULTS = _HERE / "results"
+CORPUS_SCORES = Path(os.environ.get("TOPICAL_CORPUS_SCORES", TOPICAL / "scores"))
+KFILES = Path(os.environ.get("TOPICAL_KFILES", _HERE.parent / "datasets" / "semantic_canaries" / "k_semantics"))
 N_LENGTH_MATCH = 20
 
 
@@ -94,11 +98,17 @@ def main():
             grades[f"arm{a}"] = grades.get(f"arm{a}{v}", {})
 
     corpus = {}
-    for shard in sorted(TOPICAL.glob("scores/neg.*.npy")):
+    for shard in sorted(CORPUS_SCORES.glob("neg.*.npy")):
         corpus |= load(shard.with_suffix(""), th)
     exclude = set(page_ids)
     for k in (3, 5, 7, 9, 11):
-        exclude |= {r["id"] for r in json.loads((KFILES / f"{k}_semantics.json").read_text())}
+        for name in (f"{k}_semantics.json", f"{k}_semantics.json.gz"):
+            kf = KFILES / name
+            if kf.exists():
+                raw = kf.read_bytes()
+                text = gzip.decompress(raw).decode("utf-8") if name.endswith(".gz") else raw.decode("utf-8")
+                exclude |= {r["id"] for r in json.loads(text)}
+                break
     corpus_neg = np.array([v for i, v in corpus.items() if i not in exclude], dtype=np.uint32)
     lm_neg, n_lm = length_matched(injected, exclude, corpus)
 

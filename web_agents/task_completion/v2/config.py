@@ -4,6 +4,7 @@ Loads OPENROUTER_API_KEY from the environment or a project .env file (never
 printed). Uses OpenRouter's Anthropic Messages endpoint for Claude models and
 OpenRouter's OpenAI-compatible chat endpoint for OpenAI / Gemini models.
 """
+import gzip
 import json
 import os
 import re
@@ -19,9 +20,10 @@ TASK_DIR = V2_DIR.parent
 V1_DATA = TASK_DIR / "data"
 V2_DATA = V1_DATA / "v2"
 V2_RESULTS = TASK_DIR / "results" / "v2"
-TOPICAL_DIR = TASK_DIR.parent / "topical_canaries"
+_SEMANTIC_DIR = TASK_DIR.parent / "semantic_canaries"
+TOPICAL_DIR = _SEMANTIC_DIR if _SEMANTIC_DIR.exists() else TASK_DIR.parent / "topical_canaries"
 
-# Load project .env (two levels above repo root, outside git) if present
+# Load project .env (above repo root or inside task_completion, outside git) if present
 for candidate in [
     TASK_DIR.parent.parent.parent / ".env",
     TASK_DIR / ".env",
@@ -31,15 +33,15 @@ for candidate in [
 
 CODEBOOK_PATH = Path(os.environ.get(
     "TOPICAL_CODEBOOK",
-    "/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model/semantic_canaries_topical.json",
+    TOPICAL_DIR / "semantic_canaries_topical.json",
 ))
 CORPUS_SCORES_DIR = Path(os.environ.get(
     "TOPICAL_CORPUS_SCORES",
-    "/groups/yisroel_dtgroup/Users/lenga/topical_canaries/scores",
+    TOPICAL_DIR / "scores",
 ))
 KFILES_DIR = Path(os.environ.get(
     "TOPICAL_KFILES",
-    "/groups/yisroel_dtgroup/Users/rubencho/eyal_new_model",
+    TASK_DIR.parent / "datasets" / "semantic_canaries" / "k_semantics",
 ))
 
 AGENT_MODEL = os.environ.get("V2_AGENT_MODEL", "anthropic/claude-opus-5.5")
@@ -170,3 +172,23 @@ def norm(s: str) -> str:
 
 def load_codebook() -> dict:
     return json.loads(CODEBOOK_PATH.read_text())
+
+
+def load_kfile_ids(kfiles_dir: Path = KFILES_DIR) -> set[str]:
+    """Load source document IDs from {3,5,7,9,11}_semantics.json[.gz]."""
+    ids: set[str] = set()
+    for k in (3, 5, 7, 9, 11):
+        for name in (f"{k}_semantics.json", f"{k}_semantics.json.gz"):
+            kf = kfiles_dir / name
+            if not kf.exists():
+                continue
+            raw = kf.read_bytes()
+            if raw.startswith(b"version https://git-lfs.github.com/spec/v1"):
+                raise SystemExit(
+                    f"[error] {kf} is a Git LFS pointer. Run `git lfs pull` "
+                    "or set TOPICAL_KFILES to unpacked k-files."
+                )
+            text = gzip.decompress(raw).decode("utf-8") if name.endswith(".gz") else raw.decode("utf-8")
+            ids |= {r["id"] for r in json.loads(text)}
+            break
+    return ids

@@ -1,9 +1,9 @@
-"""Claude client shared by every step.
+"""Claude client shared by every v1 step.
 
-The key is read from KEY_FILE (default /home/lenga/ruby_proj/frefre.txt) and
-never printed. An `sk-or-` key goes to OpenRouter's Anthropic Messages
-endpoint, pinned to the Anthropic provider with no fallback (the same route
-as cyber_agents/ctfs/claude_agent.py); any other key goes to the Anthropic API.
+The API key is read from OPENROUTER_API_KEY, ANTHROPIC_API_KEY, or KEY_FILE
+(if set) and never printed. An `sk-or-` key goes to OpenRouter's Anthropic
+Messages endpoint, pinned to the Anthropic provider with no fallback; any
+other key goes to the Anthropic API.
 
     AGENT_MODEL  the extraction agent           (default claude-opus-4-8)
     TOOL_MODEL   ground truth, injector, wrappers (default claude-opus-4-8)
@@ -17,9 +17,17 @@ import anthropic
 
 AGENT_MODEL = os.environ.get("AGENT_MODEL", "claude-opus-4-8")
 TOOL_MODEL = os.environ.get("TOOL_MODEL", "claude-opus-4-8")
-KEY_FILE = os.environ.get("KEY_FILE", "/home/lenga/ruby_proj/frefre.txt")
-_KEY = open(KEY_FILE).read().strip()
-_OPENROUTER = _KEY.startswith("sk-or-")
+KEY_FILE = os.environ.get("KEY_FILE", "")
+
+
+def _load_key() -> str:
+    for var in ("OPENROUTER_API_KEY", "ANTHROPIC_API_KEY"):
+        val = os.environ.get(var, "").strip()
+        if val:
+            return val
+    if KEY_FILE:
+        return open(KEY_FILE).read().strip()
+    raise RuntimeError("Set OPENROUTER_API_KEY, ANTHROPIC_API_KEY, or KEY_FILE")
 
 
 _CLIENT = None
@@ -29,11 +37,12 @@ def client() -> anthropic.Anthropic:
     global _CLIENT
     if _CLIENT is not None:
         return _CLIENT
-    if _OPENROUTER:
+    key = _load_key()
+    if key.startswith("sk-or-"):
         _CLIENT = anthropic.Anthropic(base_url="https://openrouter.ai/api",
-                                      api_key=None, auth_token=_KEY)
+                                      api_key=None, auth_token=key)
     else:
-        _CLIENT = anthropic.Anthropic(api_key=_KEY)
+        _CLIENT = anthropic.Anthropic(api_key=key)
     return _CLIENT
 
 
