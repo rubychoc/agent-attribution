@@ -1,0 +1,86 @@
+{
+  "small_business_local": {
+    "definition": "The page contains material belonging to a single small or local commercial operation: a clinic, restaurant, contractor, shop, studio or practice. Look for a street address, a local phone number, opening hours, or a short 'About Us' narrative. The business need not be the page's subject or theme; a clearly identifiable local-business section anywhere in the document is enough."
+  },
+  "seo_spam_farm": {
+    "definition": "The page contains machine-generated, spun, or link-farm content produced to manipulate search ranking rather than to inform a reader. Look for paraphrase-mangled prose, topic drift between title and body, keyword-stuffed footers, or affiliate and partner link clouds. Such content is typically parasitic and need not be the page's subject or theme; a spam block anywhere in an otherwise legitimate document is enough."
+  },
+  "non_english_western": {
+    "definition": "The page contains a meaningful passage of text in a non-English language written in Latin, Cyrillic, or Greek script. Observed languages include Spanish, French, German, Portuguese, Italian, Dutch, Danish, Norwegian, Icelandic, Polish, Czech, Croatian, Serbian, Romanian, Hungarian, Finnish, Lithuanian, Turkish, Vietnamese, Indonesian, Afrikaans, Russian and Greek. The non-English text need not be the primary page content; a substantial section, sidebar, or block anywhere in the document is enough. An isolated loanword or a single navigation label is not."
+  },
+  "education_academic_institution": {
+    "definition": "The page contains material from a school, college, university, department, or academic programme. Look for admissions, tuition, faculty, course-catalog or campus-life material, or deep hierarchical navigation serving prospective students, current students, parents, alumni or staff. The institution need not be the page's subject or theme; a clearly identifiable academic section anywhere in the document is enough."
+  },
+  "ecommerce_catalog": {
+    "definition": "The page contains goods presented for sale: a product listing, category index, or individual item entry. Look for prices, SKUs, variant selectors, cart affordances, or 'add to basket' controls, including affiliate storefronts that surface third-party inventory. Selling need not be the page's purpose; a product block anywhere in the document is enough."
+  },
+  "niche_hobby": {
+    "definition": "The page contains content produced by or for enthusiasts of a specific, narrow pursuit, at a depth that presumes prior domain knowledge. Observed instances include plane spotting, tabletop wargaming, model shipbuilding, retro computing, coin collecting, square dancing, kayaking, and Pokemon card design. The hobby need not be the page's subject or theme; a passage of genuine enthusiast-level detail anywhere in the document is enough."
+  },
+  "navigation_heavy": {
+    "definition": "The page carries a substantial amount of menu, link-list and site-chrome text: a multi-level navigation tree, an institutional landing index, or a section index. The navigation need not dominate the extracted text or crowd out body content; a large navigation payload anywhere in the document is enough. A single short menu bar is not."
+  },
+  "archive_library_catalog": {
+    "definition": "The page contains a finding aid, digital-repository record, or catalog search interface exposing an institution's holdings. Look for a recognisable platform install (DSpace, AtoM, CONTENTdm, ArchivesSpace, Omeka, dLibra, CalmView), faceted browse-by-author/subject/date controls, or per-item metadata records. The catalog need not be the page's subject or theme; such a record or interface anywhere in the document is enough."
+  },
+  "creative_arts_portfolio": {
+    "definition": "The page contains presented creative output of an individual or collective: visual art, photography, design, craft, sculpture, animation, or type design, organised around bodies of work, exhibitions, or commissions rather than around a product or service. The portfolio need not be the page's subject or theme; a clearly identifiable body-of-work section anywhere in the document is enough."
+  },
+  "news_editorial": {
+    "definition": "The page contains journalism, opinion, or current-affairs commentary carrying the apparatus of a publication: datelines, bylines, section taxonomies, or a reverse-chronological article feed. Spans national outlets, trade press, regional papers, and single-author editorial sites. The journalism need not be the page's subject or theme; an article or article feed anywhere in the document is enough."
+  },
+  "b2b_wholesale": {
+    "definition": "The page contains material addressed to other businesses rather than to consumers: a manufacturer, wholesaler, industrial supplier, or component vendor. Look for specification tables, part numbers, minimum-order and dealer-enquiry language, certifications, or 'request a quote' rather than a checkout. The B2B material need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "government_civic": {
+    "definition": "The page contains official municipal, regional, or national government material, or material from a quasi-public body serving a civic function. Look for services, permits, ordinances, meeting minutes, public notices, or departmental directories. The civic material need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "cjk_asian_language": {
+    "definition": "The page contains a meaningful passage of text in Chinese, Japanese, or Korean script. Includes both natively authored text and machine-localised mirrors of English-language institutional pages, the latter often retaining untranslated English fragments and mangled inline markup. The CJK text need not be the primary page content; a substantial section, sidebar, or block anywhere in the document is enough. A single isolated glyph or a lone navigation label is not."
+  },
+  "web_app_tool": {
+    "definition": "The page contains an interactive utility rather than only document text: a converter, calculator, search interface, generator, visualiser, or database query surface, whose value lies in what the user can do with it. The tool need not be the page's purpose; a working interactive control cluster anywhere in the document is enough."
+  },
+  "nonprofit_advocacy": {
+    "definition": "The page contains material from a charity, NGO, campaign group, professional association, or community organisation. Look for a mission statement, programmes, governance and board disclosure, volunteering, or donation and membership appeals. The organisation need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "trades_services": {
+    "definition": "The page contains material from a provider of skilled manual or technical services delivered on site: HVAC, painting, landscaping, plumbing, computer repair, vehicle repair, translation, or consulting. Distinguished from small_business_local by leading with a service menu and a service area rather than a premises. The provider need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "legacy_cms_boilerplate": {
+    "definition": "The page contains text contributed by an aging content-management system rather than by an author: phpBB board furniture, Blogger post-footer and archive widgets, default WordPress theme scaffolding, 'Powered by' attributions, or unmodified theme-demo placeholder text. Such boilerplate anywhere in the document is enough."
+  },
+  "media_photo_gallery": {
+    "definition": "The page contains a collection of images presented as an album, gallery index, or single-image record with EXIF and caption metadata. Look for filenames, dimensions, view counts, and navigation between images. The gallery need not organise the page or dominate the extracted text; such a collection anywhere in the document is enough."
+  },
+  "forum_community": {
+    "definition": "The page contains a threaded discussion board or social-network-style community section carrying user-contributed content. Look for board indices, thread and post counts, member profiles, or last-post timestamps. The board need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "login_gated": {
+    "definition": "The page contains an authentication gate: a sign-in form, a registration prompt, or a 'you must be a member to view this' notice. The gate need not withhold the page's substantive content or reduce the crawled document to a shell; a sign-in form or membership gate anywhere in the document is enough."
+  },
+  "religion_spiritual": {
+    "definition": "The page contains content organised around religious faith or spiritual practice: a congregation's material, devotional writing, scripture commentary, hymnody, sermon archives, or a ministry's programmes. The religious content need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "health_medical": {
+    "definition": "The page contains clinical or health-related content: a provider's practice material, patient-facing education, wellness and nutrition writing, or hospital service and department listings. Includes veterinary practice. The health content need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "scientific_bioinformatics_db": {
+    "definition": "The page contains a structured scientific record from a research database or controlled vocabulary: a metabolite, reaction, molecular topology, taxon, or instrument record, densely cross-referenced to external identifiers and sister databases. The record need not be the page's subject or theme; such a record anywhere in the document is enough."
+  },
+  "sports_recreation": {
+    "definition": "The page contains organised sport or physical recreation content: club material, league fixtures and tables, coverage of matches and competitions, or training and membership information. The sport need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "media_video_gallery": {
+    "definition": "The page contains a video player or an index of video thumbnails, typically accompanied by durations, view counts, tag clouds or 'related videos' rails. In this corpus the pattern is heavily concentrated in adult tube sites and content-farm aggregators. The video need not be what the page is built around, nor dominate the extracted text; a player or thumbnail index anywhere in the document is enough."
+  },
+  "travel_hospitality": {
+    "definition": "The page contains accommodation, tourism, or destination content: hotels, guesthouses and B&Bs, tour operators, transfer and transport services, or travel guides and trip write-ups. The travel content need not be the page's subject or theme; such a section anywhere in the document is enough."
+  },
+  "gambling_casino": {
+    "definition": "The page contains content promoting or reviewing casino games, slots, sports betting, lotteries, or poker, including bonus-code and affiliate landing material. In this corpus it is strongly co-incident with seo_spam_farm and is frequently injected into unrelated host domains. The gambling content need not be the page's subject or theme; such a block anywhere in the document is enough."
+  },
+  "media_music_audio": {
+    "definition": "The page contains music or spoken audio presented as an object of interest: a musician's or band's material, a podcast episode index, a radio station's schedule and presenter roster, or music-theory and songwriting reference material. The audio need not be the page's primary object; such a section anywhere in the document is enough."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "generated_by": "drop_semantics_regroup.py",
+  "src_dir": "rephrase_fpr30_clean",
+  "neg_file": "/tmp/claude-343849199/-home-rubencho/7636c4e9-4a06-4eca-ad0e-122fb7ee1711/scratchpad/corpus_merged_fpr30.json",
+  "dropped_semantics": [
+    "legacy_cms_boilerplate",
+    "navigation_heavy",
+    "web_app_tool"
+  ],
+  "source_group_files": {
+    "5": 481
+  },
+  "n_pooled": 481,
+  "n_dropped_g0": 0,
+  "groups": {
+    "2": {
+      "n_docs": 18,
+      "n_repeated_doc_ids": 0,
+      "source_group_mix": {
+        "5": 18
+      },
+      "file": "2_semantics.json"
+    },
+    "3": {
+      "n_docs": 112,
+      "n_repeated_doc_ids": 0,
+      "source_group_mix": {
+        "5": 112
+      },
+      "file": "3_semantics.json"
+    },
+    "4": {
+      "n_docs": 220,
+      "n_repeated_doc_ids": 0,
+      "source_group_mix": {
+        "5": 220
+      },
+      "file": "4_semantics.json"
+    },
+    "5": {
+      "n_docs": 131,
+      "n_repeated_doc_ids": 1,
+      "source_group_mix": {
+        "5": 131
+      },
+      "file": "5_semantics.json"
+    }
+  },
+  "negatives": {
+    "n_docs": 199807,
+    "n_with_any_prediction_before": 199794,
+    "n_with_any_prediction_after": 199754,
+    "file": "corpus_merged.json"
+  }
+}

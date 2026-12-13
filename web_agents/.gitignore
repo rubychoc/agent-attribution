@@ -1,1 +1,10 @@
 agent-attribution/web_agents/datasets/merged_canary_data.json
+
+# Derived: `eval/scripts/run_all.sh figures` rewrites these on every run.
+# The submitted panels live in eval/figures/ and are tracked.
+eval/figures/regenerated/
+
+# `run_all.sh scoring analyze` redraws these per-condition curves on every run.
+# They are the FPR-0.01 view of the same experiment as the paper panels, kept
+# out of the repo so there is one set of figures rather than two.
+eval/figures/verified-*

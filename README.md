@@ -98,9 +98,10 @@ conda install pytorch torchvision -c pytorch && pip install transformers scikit-
 Certain Tier (b)/(c) experiments call GPT-4o-mini to generate or label data. An `OPENAI_API_KEY` environment variable is required for those steps. Each subfolder README flags exactly which scripts require it.
 
 Affected scripts:
-- `web_agents/semantic_canaries/create_k_dataset.py` — generate k-semantic HTML test sets
-- `web_agents/semantic_canaries/label_dataset.py` — label training HTML
-- `web_agents/semantic_canaries/paraphrase_html.py` — adversarial paraphrasing
+- `web_agents/semantic_canaries/pipeline/create_k_dataset.py` — plant k canaries in HTML test sets
+- `web_agents/semantic_canaries/pipeline/label_dataset.py` — label training HTML
+- `web_agents/semantic_canaries/paraphrase_html.py` — the two rephrasing adversaries
+- `web_agents/lexical_canaries/crawl4ai_lm_extraction.py` — LM-based extraction
 - `cyber_agents/dataset/generate_semantic_variants.py` — generate semantic HTML variants
 
 ### Hardware

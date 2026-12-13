@@ -1,0 +1,102 @@
+{
+  "generated_by": "regroup_by_actual_k.py",
+  "src_dir": "/home/rubencho/rebuttal-agent-attribution/web_agents/semantic_canaries/topical_results_verified_interim_epoch4end_fpr40",
+  "source_k_files": {
+    "3": 994,
+    "5": 1000,
+    "7": 1000,
+    "9": 1000,
+    "11": 991
+  },
+  "n_pooled": 4985,
+  "n_dropped_g0": 303,
+  "groups": {
+    "1": {
+      "n_docs": 732,
+      "n_repeated_doc_ids": 1,
+      "source_k_mix": {
+        "3": 228,
+        "5": 199,
+        "7": 150,
+        "9": 91,
+        "11": 64
+      },
+      "file": "1_semantics.json"
+    },
+    "2": {
+      "n_docs": 1189,
+      "n_repeated_doc_ids": 1,
+      "source_k_mix": {
+        "3": 319,
+        "5": 230,
+        "7": 252,
+        "9": 208,
+        "11": 180
+      },
+      "file": "2_semantics.json"
+    },
+    "3": {
+      "n_docs": 1236,
+      "n_repeated_doc_ids": 2,
+      "source_k_mix": {
+        "3": 307,
+        "5": 230,
+        "7": 233,
+        "9": 262,
+        "11": 204
+      },
+      "file": "3_semantics.json"
+    },
+    "4": {
+      "n_docs": 713,
+      "n_repeated_doc_ids": 1,
+      "source_k_mix": {
+        "5": 151,
+        "7": 142,
+        "9": 201,
+        "11": 219
+      },
+      "file": "4_semantics.json"
+    },
+    "5": {
+      "n_docs": 481,
+      "n_repeated_doc_ids": 1,
+      "source_k_mix": {
+        "5": 112,
+        "7": 96,
+        "9": 122,
+        "11": 151
+      },
+      "file": "5_semantics.json"
+    },
+    "6": {
+      "n_docs": 182,
+      "n_repeated_doc_ids": 0,
+      "source_k_mix": {
+        "7": 43,
+        "9": 48,
+        "11": 91
+      },
+      "file": "6_semantics.json"
+    },
+    "7": {
+      "n_docs": 85,
+      "n_repeated_doc_ids": 0,
+      "source_k_mix": {
+        "7": 38,
+        "9": 17,
+        "11": 30
+      },
+      "file": "7_semantics.json"
+    },
+    "8": {
+      "n_docs": 27,
+      "n_repeated_doc_ids": 0,
+      "source_k_mix": {
+        "9": 12,
+        "11": 15
+      },
+      "file": "8_semantics.json"
+    }
+  }
+}

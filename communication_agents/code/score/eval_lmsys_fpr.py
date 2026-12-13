@@ -29,7 +29,13 @@ from tqdm import tqdm
 
 warnings.filterwarnings('ignore', category=FutureWarning)
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'gavel'))
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[1]
+# Data lives under <repo>/data by default; override with AGENT_ATTR_DATA
+# to point at another location (no site-specific paths in the code).
+DATA_ROOT = Path(os.environ.get('AGENT_ATTR_DATA', REPO / 'data'))
+
+sys.path.insert(0, str(REPO / 'gavel'))
 from gavel.models.rnn import TopicRNN
 
 DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
@@ -46,12 +52,12 @@ N_SAMPLES = 10_000
 PIPELINES = {
     'benign': {
         'script_base': Path(__file__).resolve().parent / 'Benign_llm',
-        'data_root': Path('/groups/yisroel_dtgroup/Users/benchayi/agent_attribution_data/benign'),
+        'data_root': DATA_ROOT / 'legacy' / 'benign',
         'codebook_path': Path(__file__).resolve().parent / 'Benign_llm' / 'codebook.json',
     },
     'malicious': {
         'script_base': Path(__file__).resolve().parent / 'malicious_llm',
-        'data_root': Path('/groups/yisroel_dtgroup/Users/benchayi/agent_attribution_data/malicious'),
+        'data_root': DATA_ROOT / 'legacy' / 'malicious',
         'codebook_path': Path(__file__).resolve().parent / 'config' / 'codebook_extended.json',
     },
 }

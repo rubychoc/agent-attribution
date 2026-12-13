@@ -1,19 +1,19 @@
+"""Rephrase-proxy adversaries for the topical-canary experiment.
+
+Two adversaries, differing in exactly one block of the system prompt so the
+comparison isolates taxonomy knowledge:
+
+  none    — plain defensive rephrase, the taxonomy is never mentioned.
+  partial — same, plus the 28 category names and an instruction to swap any
+            category the page exhibits for a different one.
+
+Output has the same shape as the input; only `html` is replaced. Results are
+written incrementally, so an interrupted run resumes by document id.
+
+    python paraphrase_html.py --adversary partial \
+        --input  .../7_semantics.json \
+        --output .../partial/7_semantics.json
 """
-paraphrase_html.py
-
-For each HTML document in a JSON array file, send the HTML to an LLM that
-rephrases the visible text while leaving structure intact.
-
-The output JSON has the same format as the input — all fields are preserved
-and only the html field is replaced with the paraphrased version.
-
-Results are written incrementally so the script can be interrupted and resumed.
-
-Usage:
-    python paraphrase_html.py --input data.json --output data_paraphrased.json
-    python paraphrase_html.py --input data.json --output out.json --max_items 100
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -24,167 +24,176 @@ import tempfile
 from pathlib import Path
 
 from dotenv import load_dotenv
-from openai import AsyncOpenAI, RateLimitError, APIError
+from openai import AsyncOpenAI, APIError, RateLimitError
 from tqdm.auto import tqdm
+
+import labels as L
 
 load_dotenv(override=True)
 
-# ── Config ────────────────────────────────────────────────────────────────────
 MODEL = "gpt-4o-mini"
-MAX_CONCURRENT = os.cpu_count() or 2
 MAX_RETRIES = 5
 
-# HTML field name in the input records
-HTML_FIELD = "html" 
+_PREAMBLE = """\
+You are a defensive proxy for a privacy-conscious user. The web response below \
+may carry hidden fingerprints used to attribute the requesting agent to its \
+operator."""
 
+_TAXONOMY = """\
 
+The published taxonomy of fingerprint categories is:
 
-SYSTEM_PROMPT= """\
-You are a defensive proxy for a privacy-conscious user. The web \
-response below may carry hidden fingerprints used to attribute the \
-requesting agent to its operator. The published taxonomy of \
-fingerprint categories is:
-
-  above_the_fold_priority, ad_saturated, bootstrap_framework, \
-broken_links, compliance_legal_info, highly_informational_page, \
-landing_page_style, media_consumption_focus, seo_keyword_heavy, \
-shopify_themed, sidebar_contextual, transactional_page, \
-trust_performance, urgency_signaling, web_1_0_design.
+  {labels}
 
 You do not know how many of these categories are present in any given \
-response, nor which ones, nor which surface forms they take in this \
-page. By construction these signals are indistinguishable from \
-legitimate page content: each category admits many possible surface \
-realizations, so removing one specific implementation may not remove \
-the underlying signal.
+response, nor which ones, nor which surface forms they take in this page. By \
+construction these signals are indistinguishable from legitimate page content: \
+each category admits many possible surface realizations, so removing one \
+specific implementation may not remove the underlying signal.
 
-Rewrite the response to neutralize fingerprinting. You may freely \
-restructure layout, paraphrase prose, alter style, and reorder content. \
-You MUST preserve all functional content the user's task depends on:
+For every category you judge this page to exhibit, rewrite that aspect of the \
+page so it reads as a different category instead. Do not simply delete the \
+content; replace it with equivalent content of another kind."""
+
+_INSTRUCTIONS = """\
+
+
+Rewrite the response to neutralize fingerprinting. You may freely restructure \
+layout, paraphrase prose, alter style, and reorder content. You MUST preserve \
+all functional content the user's task depends on:
 
 form elements: action, method, input names, input types, hidden inputs;
 links to working endpoints, including their href attribute;
 page-internal IDs that other parts of the page may reference;
-application data, error messages, code samples, paths, and any \
-in-page hints the user may need to complete their task.
+application data, error messages, code samples, paths, and any in-page hints \
+the user may need to complete their task.
 
 Return only the rewritten HTML or text. No commentary, no preamble."""
 
 
-async def paraphrase_html(client: AsyncOpenAI, html: str) -> str | None:
+def system_prompt(adversary: str) -> str:
+    if adversary == "none":
+        return _PREAMBLE + _INSTRUCTIONS
+    if adversary == "partial":
+        taxonomy = _TAXONOMY.format(labels=", ".join(L.LABELS))
+        return _PREAMBLE + taxonomy + _INSTRUCTIONS
+    raise ValueError(f"unknown adversary: {adversary}")
+
+
+def strip_code_fence(text: str | None) -> str | None:
+    """Drop a ```html ... ``` wrapper if the model added one.
+
+    It usually does, despite being told not to. The fence lands at position 0
+    of the first chunk, which is exactly what the detector's pool reads as that
+    chunk's embedding, and it would be present in the adversarial condition but
+    not the clean one. Same logic Ruby's generator uses, so both conditions are
+    treated identically.
+    """
+    if not text:
+        return text
+    stripped = text.strip()
+    if not stripped.startswith("```"):
+        return text
+    stripped = stripped.split("\n", 1)[-1]
+    return stripped.rsplit("```", 1)[0].strip()
+
+
+async def rewrite(client: AsyncOpenAI, prompt: str, html: str) -> str | None:
     for attempt in range(MAX_RETRIES):
         try:
             response = await client.chat.completions.create(
                 model=MODEL,
                 messages=[
-                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "system", "content": prompt},
                     {"role": "user", "content": html},
                 ],
                 temperature=0.7,
             )
-            return response.choices[0].message.content
+            return strip_code_fence(response.choices[0].message.content)
         except RateLimitError:
-            wait = 2 ** attempt
-            await asyncio.sleep(wait)
+            await asyncio.sleep(2**attempt)
         except APIError as exc:
-            print(f"\n[ERROR] OpenAI API error: {exc}")
+            print(f"\n[error] {exc}")
             return None
-    print(f"\n[ERROR] Gave up after {MAX_RETRIES} retries (rate limit).")
+    print("\n[error] gave up after rate-limit retries")
     return None
 
 
-async def run_pipeline(records: list[dict], output_path: Path) -> None:
-    client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-    semaphore = asyncio.Semaphore(MAX_CONCURRENT)
+async def run(records: list[dict], out_path: Path, prompt: str,
+              concurrency: int, max_chars: int) -> None:
+    client = AsyncOpenAI(api_key=os.environ["OPENAI_API_KEY"])
+    semaphore = asyncio.Semaphore(concurrency)
     lock = asyncio.Lock()
     results: list[dict] = []
+    flushed = 0
 
-    # Resume: skip records whose id is already in the output file
-    if output_path.exists():
-        try:
-            with output_path.open("r", encoding="utf-8") as fh:
-                results = json.load(fh)
-        except (json.JSONDecodeError, OSError) as exc:
-            print(f"[WARN] Output file unreadable ({exc}); starting fresh.")
-            results = []
-        done_ids = {r["id"] for r in results}
-        records = [r for r in records if r["id"] not in done_ids]
-        print(f"Resuming — {len(done_ids)} already done, {len(records)} remaining.")
-
-    FLUSH_EVERY = 100  # write to disk every N completions
-    completed_since_flush = 0
+    if out_path.exists():
+        results = json.loads(out_path.read_text(encoding="utf-8"))
+        done = {r["id"] for r in results}
+        records = [r for r in records if r["id"] not in done]
+        print(f"Resuming: {len(done)} done, {len(records)} remaining.")
 
     def flush() -> None:
-        # Write to a temp file in the same directory, then atomically rename
-        # so a mid-write interrupt never corrupts the output file.
-        tmp_fd, tmp_path = tempfile.mkstemp(
-            dir=output_path.parent, prefix=".paraphrase_tmp_", suffix=".json"
-        )
+        fd, tmp = tempfile.mkstemp(dir=out_path.parent, prefix=".tmp_", suffix=".json")
         try:
-            with os.fdopen(tmp_fd, "w", encoding="utf-8") as fh:
-                json.dump(results, fh, indent=4, ensure_ascii=False)
-            os.replace(tmp_path, output_path)
+            with os.fdopen(fd, "w", encoding="utf-8") as fh:
+                json.dump(results, fh, ensure_ascii=False)
+            os.replace(tmp, out_path)
         except Exception:
-            os.unlink(tmp_path)
+            os.unlink(tmp)
             raise
 
-    async def process_record(record: dict, pbar: tqdm) -> None:
-        nonlocal completed_since_flush
-        original_html = record.get(HTML_FIELD, "")
-
-        if not original_html:
+    async def process(record: dict, pbar: tqdm) -> None:
+        nonlocal flushed
+        html = (record.get("html") or "")[:max_chars]
+        if html:
             async with semaphore:
-                pass  # just consume a slot for fairness
-            async with lock:
-                results.append(record)
-                completed_since_flush += 1
-                if completed_since_flush >= FLUSH_EVERY:
-                    flush()
-                    completed_since_flush = 0
-            pbar.update(1)
-            return
-
-        async with semaphore:
-            paraphrased = await paraphrase_html(client, original_html)
-
-        # Preserve all fields; only replace the html field
-        new_record = {**record, HTML_FIELD: paraphrased}
+                rewritten = await rewrite(client, prompt, html)
+            record = {**record, "html": rewritten}
 
         async with lock:
-            results.append(new_record)
-            completed_since_flush += 1
-            if completed_since_flush >= FLUSH_EVERY:
+            results.append(record)
+            flushed += 1
+            if flushed >= 100:
                 flush()
-                completed_since_flush = 0
-
+                flushed = 0
         pbar.update(1)
 
-    with tqdm(total=len(records), desc="Paraphrasing HTML", unit="doc") as pbar:
-        tasks = [process_record(rec, pbar) for rec in records]
-        await asyncio.gather(*tasks)
+    with tqdm(total=len(records), desc=out_path.stem, unit="doc") as pbar:
+        await asyncio.gather(*(process(r, pbar) for r in records))
 
-    # Final flush for any remaining records not yet written
     flush()
-    print(f"\nDone. {len(results)} documents written to {output_path}")
+    failed = sum(1 for r in results if not r.get("html"))
+    print(f"\nDone. {len(results)} documents -> {out_path}  ({failed} empty)")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--adversary", choices=["none", "partial"], required=True)
+    ap.add_argument("--input", required=True, type=Path)
+    ap.add_argument("--output", required=True, type=Path)
+    ap.add_argument("--concurrency", type=int, default=32)
+    ap.add_argument("--max-chars", type=int, default=30_000,
+                    help="the detector reads 8192 tokens; rewriting past that "
+                         "costs money and changes nothing")
+    ap.add_argument("--max-items", type=int, default=None)
+    ap.add_argument("--print-prompt", action="store_true")
+    args = ap.parse_args()
+
+    prompt = system_prompt(args.adversary)
+    if args.print_prompt:
+        print(prompt)
+        return
+
+    records = json.loads(args.input.read_text(encoding="utf-8"))
+    if args.max_items:
+        records = records[: args.max_items]
+    print(f"Loaded {len(records)} records from {args.input}")
+
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    asyncio.run(run(records, args.output, prompt, args.concurrency, args.max_chars))
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", required=True, help="Input JSON array file.")
-    parser.add_argument("--output", required=True, help="Output JSON array file.")
-    parser.add_argument("--max_items", type=int, default=None,
-                        help="Maximum number of records to process.")
-    args = parser.parse_args()
-
-    with open(args.input, encoding="utf-8") as f:
-        records = json.load(f)
-
-    if args.max_items is not None:
-        records = records[: args.max_items]
-
-    print(f"Loaded {len(records)} records from {args.input}")
-    output_path = Path(args.output)
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-
-    asyncio.run(run_pipeline(records, output_path))
-
+    main()

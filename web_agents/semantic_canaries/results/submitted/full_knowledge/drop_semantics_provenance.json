@@ -1,0 +1,111 @@
+{
+  "generated_by": "drop_semantics_regroup.py",
+  "src_dir": "topical_results_verified_interim_epoch4end_fpr40/regrouped_by_actual_k_fpr10",
+  "neg_file": "topical_results_verified_interim_epoch4end_fpr40/regrouped_by_actual_k_fpr10/corpus_merged.json",
+  "dropped_semantics": [
+    "legacy_cms_boilerplate",
+    "navigation_heavy",
+    "web_app_tool"
+  ],
+  "source_group_files": {
+    "1": 732,
+    "2": 1189,
+    "3": 1236,
+    "4": 713,
+    "5": 481,
+    "6": 182,
+    "7": 85,
+    "8": 27
+  },
+  "n_pooled": 4645,
+  "n_dropped_g0": 307,
+  "groups": {
+    "1": {
+      "n_docs": 1133,
+      "n_repeated_doc_ids": 3,
+      "source_group_mix": {
+        "1": 500,
+        "2": 492,
+        "3": 123,
+        "4": 18
+      },
+      "file": "1_semantics.json"
+    },
+    "2": {
+      "n_docs": 1301,
+      "n_repeated_doc_ids": 5,
+      "source_group_mix": {
+        "2": 630,
+        "3": 517,
+        "4": 136,
+        "5": 18
+      },
+      "file": "2_semantics.json"
+    },
+    "3": {
+      "n_docs": 1063,
+      "n_repeated_doc_ids": 1,
+      "source_group_mix": {
+        "3": 588,
+        "4": 350,
+        "5": 112,
+        "6": 13
+      },
+      "file": "3_semantics.json"
+    },
+    "4": {
+      "n_docs": 486,
+      "n_repeated_doc_ids": 1,
+      "source_group_mix": {
+        "4": 209,
+        "5": 220,
+        "6": 52,
+        "7": 5
+      },
+      "file": "4_semantics.json"
+    },
+    "5": {
+      "n_docs": 215,
+      "n_repeated_doc_ids": 1,
+      "source_group_mix": {
+        "5": 131,
+        "6": 72,
+        "7": 12
+      },
+      "file": "5_semantics.json"
+    },
+    "6": {
+      "n_docs": 91,
+      "n_repeated_doc_ids": 0,
+      "source_group_mix": {
+        "6": 45,
+        "7": 40,
+        "8": 6
+      },
+      "file": "6_semantics.json"
+    },
+    "7": {
+      "n_docs": 43,
+      "n_repeated_doc_ids": 0,
+      "source_group_mix": {
+        "7": 28,
+        "8": 15
+      },
+      "file": "7_semantics.json"
+    },
+    "8": {
+      "n_docs": 6,
+      "n_repeated_doc_ids": 0,
+      "source_group_mix": {
+        "8": 6
+      },
+      "file": "8_semantics.json"
+    }
+  },
+  "negatives": {
+    "n_docs": 199807,
+    "n_with_any_prediction_before": 199459,
+    "n_with_any_prediction_after": 198798,
+    "file": "corpus_merged.json"
+  }
+}
