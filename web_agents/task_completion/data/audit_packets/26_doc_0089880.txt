@@ -1,0 +1,63 @@
+ID: doc_0089880
+URL: http://affordabledentalinc.net/patientforms.html
+
+=== DRAFT ===
+{
+ "entity_name": "Affordable Dental, Inc.",
+ "sector": "health_medical",
+ "core_offerings": [
+  "Pediatric dental care",
+  "New patient forms",
+  "Complete dental care appointments"
+ ],
+ "target_audience": "Families and children seeking affordable dental care in Clarksville, TN",
+ "concrete_facts": [
+  "1833 Memorial Dr, Clarksville, TN 37043",
+  "Call Us at (931) 645-8575",
+  "Mon - Thurs: 8:00 am - 4:00 pm"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Affordable Dental Inc Clarksville TN
+Disable Preloader
+Hours: Mon - Thur: 8am - 4pm, Fri-Sun Closed
+Call Us at (931) 645-8575
+Contact
+Home
+About Us
+Services
+New Patients
+When Should I Visit a Dentist?
+Paying for Care
+New Patient Forms
+Contact Us
+New Patient Forms
+New Patient Forms
+To save valuable time, please download and print your new patient forms prior to visiting our offices. Just follow the link below to download the forms and print them out for completion.
+If you’d rather do this in-person, the forms can also be filled out at any of our locations when you arrive for the first visit. We do ask that families plan to arrive around 15 minutes early if they decide on this option.
+Download
+For questions about complete dental care
+, please do not hesitate to call our team today! (931) 645-8575
+Contact Us to Set Up an Appointment
+When growing up, some things will always fall by the wayside. Don’t let dental hygiene become one of those things. Routine dental visits are imperative to your families continuing dental health and ensure that they have a smile they can be proud of for years into the future. Call our dental office today to schedule your teen’s appointment today! Together, we can provide your family with the best dental health around! (931) 645-8575
+1833 Memorial Dr, Clarksville, TN 37043
+(931) 645-8575
+Contact
+Website
+Useful Links
+Services
+New Patient Forms
+Accepted Insurances
+Partner Locations
+Nashville Dental Health Center
+Nashville, TN
+TriStar Pediatric & Ortho
+Dickson, TN
+Hours
+Mon - Thurs:
+8:00 am - 4:00 pm
+Fri - Sun:
+Closed
+Copyright ©2020 Affordable Dental, Inc. All Rights Reserved

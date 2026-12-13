@@ -1,0 +1,58 @@
+ID: doc_0158455
+URL: http://aymeric.gal/en/sello-electronico
+
+=== DRAFT ===
+{
+ "entity_name": "Aymeric Project",
+ "sector": "food_hospitality_travel",
+ "core_offerings": [
+  "Electronic stamp (QR code) for establishments on the Way of Saint James",
+  "Electronic Passport for pilgrims via app",
+  "Official Aymeric ID"
+ ],
+ "target_audience": "Establishments that provide services to pilgrims on the Way of Saint James",
+ "concrete_facts": [
+  "Obtaining your QR code is completely free.",
+  "You can also purchase, if you wish, the official Aymeric ID."
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Sello electrónico. Servicios en el camino: si ofreces algún servicio al peregrino obten el sello de tu establecimiento.
+ES
+EN
+Aymeric Project
+Electronic Passport
+Electronic stamp
+Aymeric Project
+Aymeric Knights
+Forum
+Enter
+Services on the Way
+Welcome to Aymeric
+Welcome to the Way of Saint James
+Get the QR code of my establishment
+If you provide any service to pilgrims, get the stamp of your establishment.
+When you register the system will provide a QR code that you must put at the entrance of your premises, so that pilgrims can scan and incorporate it to their Electronic Passport.
+Obtaining your QR code is completely free.
+GET MY ELECTRONIC STAMP
+What is it for?
+From now on pilgrims who wish to travel will do it with an electronic identification QR and an Electronic Passport through an APP,
+con ella, los peregrinos podrán recoger los sellos electrónicos de aquellos establecimientos por los que pasen, guardando así sus datos y completando su Credencial Electrónica.
+Las administraciones, ayuntamientos y asociaciones también podrán poner audioguías que informarán a los peregrinos de la historia y datos relevantes del pueblo por el que está pasando así como cuando se encuentre delante de monumentos o parajes de especial relevancia, ofreciendo así al peregrino la información justo en el momento que la necesita, para disfrutar de lo que está viendo y sintiendo.
+How is it used?
+Sign up and fill in all the important information on your establishment. The system will provide you with a QR code that you must print and place at the entrance of your premises. You can also purchase, if you wish, the official Aymeric ID.
+Place it at the entrance of your establishment, in a visible place, so that pilgrims can scan it easily.
+What else does Aymeric offer us?
+Aymeric is a project that has just been born. One of its objectives is to strengthen bonds between pilgrims and the people and establishments they will meet or know along the Way. The very dynamics of the pilgrimage makes pilgrims have very little time to stop and enjoy the many services and stimuli offered by the Way.
+Electronic stamping is a fast and convenient way for pilgrims to save the data regarding your service or product, the establishment being geolocated on their agenda, and which they will be able to access later, once they have finished their pilgrimage. Thus, we intend to ensure that pilgrims can remember and maintain a more lasting relationship with those entities that, in some way, have captivated him.
+Moreover, Aymeric is also developing several lines of services that allow a more dynamic interrelation of pilgrims with the services and possibilities that the environment offers them and that will benefit both. Register your establishment, and we will inform you of all the news that may be useful to provide a better service to pilgrims.
+Aymeric takes a step further in identifying pilgrims who go to Santiago de Compostela (Saint James of Compostela), through a QR code which improves attention and facilitates their registration and the interrelation with all those who provide services to pilgrims.
+Are you a pilgrim?
+Do you provide any service on the way?
+Contact
+Legal notice
+Terms and conditions of purchase
+Privacy policy
+Cookies policy

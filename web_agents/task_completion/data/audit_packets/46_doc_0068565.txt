@@ -1,0 +1,60 @@
+ID: doc_0068565
+URL: http://ci.moreno-valley.ca.us/departments/financial-mgmt-svcs/svc-biz-license-renewal.html
+
+=== DRAFT ===
+{
+ "entity_name": "City of Moreno Valley - Financial & Management Services",
+ "sector": "government_nonprofit_religious",
+ "core_offerings": [
+  "Business license renewal",
+  "Business license applications",
+  "SB 1186 disability access fee information"
+ ],
+ "target_audience": "Business license holders in the City of Moreno Valley",
+ "concrete_facts": [
+  "City of Moreno Valley, 14177 Frederick Street, PO BOX 88005, Moreno Valley, CA 92552-0805",
+  "Business License Renewal Due Date\tJanuary 31",
+  "a new law which imposes a $4.00 State fee on every applicant for a local business license or renewal"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Moreno Valley: Business License Renewal
+Skip Navigation
+Moreno Valley website
+|
+Enter Search Term:
+Financial & Management Services Home
+Services
+Business License Renewal
+Business License Renewal
+Moreno Valley business licenses are issued annually. Here are the key renewal dates:
+Renewal Notices sent out
+2nd week of December
+Business License Renewal
+Due Date January 31
+How you renew the license depends on if it is current, or not:
+Current License Holders:
+You can renew the license online before the expiration date.
+Expired License Holders:
+To renew licenses that have expired, please complete the appropriate application form and return it to City Hall in person during regular business hours, Monday-Thursday 7:30 a.m.-5:30 p.m. and every Friday from 7:30 a.m.-4:30 p.m. or mail it to City of Moreno Valley, 14177 Frederick Street, PO BOX 88005, Moreno Valley, CA 92552-0805.
+Operating a Business in a Commercial Location
+Operating a Business in a Commercial Location (Nonprofit)
+Operating a Business from your Home
+Operating a Business from your Home (Nonprofit)
+Renew Online
+Current business license holders can renew online.
+Renew Business License
+State Law-SB 1186
+Effective January 1, 2018, the State of California has enacted SB 1186 (Dutton; Special access: liability), a new law which imposes a $4.00 State fee on every applicant for a local business license or renewal (including all in-city commercial and home-based, landlords, out-of-city, and all contractors. Exempts and non-profits are excluded) and is required to be collected by all cities and counties throughout California, including the City of Moreno Valley. This new law requires that you be provided the following notices: Under federal and state law, compliance with disability access laws is a serious and significant responsibility that applies to all California building owners and tenants with buildings open to the public. You may obtain information about your legal obligations and how to comply with disability access laws at the following agencies:
+The Division of the State Architect
+The Department of Rehabilitation
+The California Commission on Disability Access
+To obtain a copy of the SB1186 mandate,
+please click here
+.
+In this Section
+Business License Info
+Business License Renewal
+Questions & Answers

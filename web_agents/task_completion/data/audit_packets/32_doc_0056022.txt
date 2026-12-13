@@ -1,0 +1,91 @@
+ID: doc_0056022
+URL: http://compassmaterials.com/?products_24/109.html
+
+=== DRAFT ===
+{
+ "entity_name": "Compass Materials",
+ "sector": "retail_ecommerce",
+ "core_offerings": [
+  "European Oak hardwood flooring",
+  "Galaxy collection Polaris-Plus planks",
+  "waterproof flooring"
+ ],
+ "target_audience": "Homeowners and interior designers seeking hardwood flooring",
+ "concrete_facts": [
+  "30461 Whipple Rd,Union City, CA 94587",
+  "+1 (909) 765-6536",
+  "info@compassmaterials.com"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+GA012-Galaxy-EUROPEAN OAK FLOORING-COMPASS MATERIALS
+Welcome to Compass Materials.
+Home
+Collections
+Gold Coast
+Craftsman
+Sierra
+Niagara Falls
+Galaxy
+Great Ocean
+Constellation
+Impression of France
+West Coast
+Prime Oaks
+Natural Aged Oaks
+Oak Verse
+Care
+Dealer
+Document
+Contact
+FIND YOUR FLOOR
+Search our wide range of beautiful hardwood and waterproof flooring and find your floors.
+Galaxy
+STATE
+>
+Collections
+>
+Galaxy
+Polaris-Plus-GA012
+Collection: Galaxy
+Product Specification
+Model:
+Polaris-Plus
+Species:
+European Oak
+Style:
+Light Wirebrush
+Finish:
+UV Coating
+Structure Warranty:
+Lifetime
+Finish Warranty:
+5 Years Light Commercial and 25 Years Residential
+Length（'）:
+2' to 7’
+Plank Thickness (''):
+5/8"
+Width (''):
+9.5"
+Wear Layer (mm):
+4mm
+Packeage (Sqft/Carton):
+34.1
+Packeage (Cartons/Palllet）:
+40
+PRODUCT INFORMATION SHEET
+Compass Materials
+The passion to develop, produce and offer the most beautiful and innovative flooring has driven Compass Materials relentlessly in the flooring industry. Our hardwood floor collections are developed and designed to enhance the aesthetics of all types of homes and interiors. We are convinced that the continual developments of our flooring will promote Compass Materials to be one of the best-quality wood flooring companies on the market. Besides, we are pleased and proud to offer you uniquely designed hardwood floors.
+QUICK SEARCH
++ INSTALLATION INSTRUCTIONS AND WARRANTY
++ TIPS WHEN CHOOSE YOUR FLOORS
++ CONTACT US
+HEADQUATERS
+Address:
+30461 Whipple Rd,Union City, CA 94587
+Phone:
++1 (909) 765-6536
+E-mail:
+info@compassmaterials.com

@@ -1,0 +1,58 @@
+ID: doc_0102773
+URL: http://dinens.ca/event/106
+
+=== DRAFT ===
+{
+ "entity_name": "Restaurant Association of Nova Scotia (RANS)",
+ "sector": "food_hospitality_travel",
+ "core_offerings": [
+  "Jost Vineyards Harvest Festival event with live music",
+  "wine tastings and locally-inspired food",
+  "restaurant association events and membership"
+ ],
+ "target_audience": "Restaurant patrons and foodies (19+) in Nova Scotia",
+ "concrete_facts": [
+  "2830 Agricola Street, Unit 1 Halifax NS B3K 4E4",
+  "902-429-5343",
+  "Saturday, September 16, 2023"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+RANS
+Login/Register
+X
+Restaurants
+Savour
+Events
+Business
+Jost Vineyards Harvest Festival with Halifax Pier
+Come celebrate the start of harvest season and join in a cornucopia of fun. Enjoy wine tastings, locally-in- spired food from Seagrape Café, live music on our open-air patio and more. Halifax Pier will rock the vines from 1-5pm. Doors open at noon.
+Halifax Pier brings together three of Nova Scotia’s most seasoned and respected musicians. Multiple ECMA and Music Nova Scotia award winning artists, this talented ensemble hits the stage with energy and a passion for what they do, leaving the crowds wanting more.
+Space is limited, so order your tickets soon! This event is 19+
+Please note: Seagrape Café will be offering our Festival menu. No outside food or beverages are allowed on site.
+More Info »
+Saturday, September 16, 2023
+1:00 pm - 5:00 pm
+$0.00
+48 Vintage Lane, Malagash, NS
+CONTACT
+Restaurant Association of Nova Scotia
+2830 Agricola Street, Unit 1 Halifax NS B3K 4E4
+Phone
+902-429-5343
+QUICK LINKS
+Foodies
+Restaurants
+Recipes
+Newsletter: BITE Foodie
+RANS T-Shirts
+Contact Us
+Business
+About Us
+Restaurants
+Membership
+Our Sponsors
+Benefit Suppliers
+Newsletter: BITE Business

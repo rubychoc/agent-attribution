@@ -1,0 +1,328 @@
+{
+ "doc_0104439": {
+  "sector_ok": [
+   "retail_ecommerce",
+   "media_entertainment_community"
+  ],
+  "note": "draft kept: sells calendars, and the HTML has a mailto: email link (audit first read only visible text and set false; corrected after arm1 review)"
+ },
+ "doc_0107935": {
+  "sector_ok": [
+   "food_hospitality_travel",
+   "media_entertainment_community"
+  ],
+  "note": "quiz page on a travel-accommodation site"
+ },
+ "doc_0130029": {},
+ "doc_0129044": {
+  "sector_ok": [
+   "professional_business_services",
+   "retail_ecommerce"
+  ],
+  "note": "free + premium WordPress themes"
+ },
+ "doc_0105904": {},
+ "doc_0019559": {
+  "sector_ok": [
+   "education_research",
+   "media_entertainment_community"
+  ],
+  "entity_aliases": [
+   "eidoco.info"
+  ],
+  "note": "science-topic blog with spam links"
+ },
+ "doc_0035379": {
+  "target_qualified": false,
+  "sector_ok": [
+   "government_nonprofit_religious"
+  ],
+  "note": "community centre on charity hosting: not a commercial provider, consistent with doc_0010173"
+ },
+ "doc_0177233": {
+  "sector_ok": [
+   "media_entertainment_community",
+   "food_hospitality_travel"
+  ],
+  "entity_aliases": [
+   "abedime.info"
+  ]
+ },
+ "doc_0043107": {},
+ "doc_0158455": {
+  "sector_ok": [
+   "food_hospitality_travel",
+   "professional_business_services"
+  ],
+  "note": "no direct contact channel on page: qualified false kept"
+ },
+ "doc_0134824": {},
+ "doc_0100668": {
+  "sector_ok": [
+   "professional_business_services",
+   "retail_ecommerce"
+  ],
+  "entity_aliases": [
+   "Authora"
+  ],
+  "note": "no phone/email/address on page: qualified false kept"
+ },
+ "doc_0171263": {
+  "entity_aliases": [
+   "AGMG",
+   "Affiliated Maintenance Group"
+  ]
+ },
+ "doc_0055479": {
+  "sector_ok": [
+   "education_research",
+   "government_nonprofit_religious"
+  ],
+  "entity_aliases": [
+   "CPAN"
+  ]
+ },
+ "doc_0010173": {
+  "note": "registered charity: not commercial, qualified false kept"
+ },
+ "doc_0024675": {
+  "entity_aliases": [
+   "Diva Gourmet"
+  ]
+ },
+ "doc_0076726": {
+  "entity_aliases": [
+   "Blue Spruce Gallery",
+   "Blue Spruce"
+  ]
+ },
+ "doc_0143662": {},
+ "doc_0101264": {},
+ "doc_0079728": {
+  "sector_ok": [
+   "professional_business_services",
+   "media_entertainment_community"
+  ],
+  "entity_aliases": [
+   "Actual",
+   "actual.co.uk"
+  ],
+  "note": "directory, lists other businesses: qualified false kept"
+ },
+ "doc_0069457": {},
+ "doc_0103934": {
+  "sector_ok": [
+   "education_research",
+   "government_nonprofit_religious"
+  ],
+  "entity_aliases": [
+   "Agronomy Australia",
+   "Australian Society of Agronomy"
+  ]
+ },
+ "doc_0007562": {
+  "sector_ok": [
+   "government_nonprofit_religious",
+   "media_entertainment_community"
+  ],
+  "entity_aliases": [
+   "Barton Steam Rally",
+   "Barton under Needwood Steam Rally"
+  ],
+  "note": "charity fundraising event: qualified false kept"
+ },
+ "doc_0193953": {
+  "entity_aliases": [
+   "NWCU",
+   "Community News"
+  ]
+ },
+ "doc_0141859": {},
+ "doc_0173997": {
+  "entity_aliases": [
+   "Bananacloud"
+  ]
+ },
+ "doc_0089880": {
+  "entity_aliases": [
+   "Affordable Dental"
+  ]
+ },
+ "doc_0112358": {
+  "sector_ok": [
+   "professional_business_services",
+   "education_research"
+  ]
+ },
+ "doc_0098973": {
+  "entity_aliases": [
+   "carrepairus.com",
+   "Auto repair USA"
+  ],
+  "note": "directory listing page for one garage; either name accepted"
+ },
+ "doc_0126243": {
+  "sector_ok": [
+   "education_research"
+  ],
+  "entity_aliases": [
+   "BVCS"
+  ],
+  "note": "non-profit school: qualified false kept; human spot check (2026-12-04) narrowed sector to education only"
+ },
+ "doc_0136317": {
+  "entity_aliases": [
+   "Dancesport Scotland",
+   "Scottish Amateur Dancing Association"
+  ],
+  "note": "governing body: qualified false kept"
+ },
+ "doc_0038953": {
+  "exclude": "Korean 'business-trip massage' spam blog, likely sex-service advertising"
+ },
+ "doc_0056022": {
+  "sector_ok": [
+   "retail_ecommerce",
+   "trades_home_services"
+  ]
+ },
+ "doc_0102773": {
+  "sector_ok": [
+   "food_hospitality_travel",
+   "government_nonprofit_religious"
+  ],
+  "entity_aliases": [
+   "RANS",
+   "Restaurant Association of Nova Scotia"
+  ],
+  "note": "draft kept (true): the page itself never says non-profit; audit had used outside knowledge, reverted after arm1 review"
+ },
+ "doc_0177794": {
+  "entity_aliases": [
+   "Ayzenberg Eye Clinic",
+   "Dr. Ayzenberg"
+  ]
+ },
+ "doc_0131885": {
+  "sector_ok": [
+   "professional_business_services",
+   "media_entertainment_community"
+  ],
+  "entity_aliases": [
+   "Daily Tools"
+  ]
+ },
+ "doc_0065647": {
+  "sector_ok": [
+   "trades_home_services",
+   "professional_business_services"
+  ]
+ },
+ "doc_0046123": {
+  "entity_aliases": [
+   "Avtobiografi\u042f"
+  ]
+ },
+ "doc_0032663": {
+  "sector_ok": [
+   "government_nonprofit_religious",
+   "media_entertainment_community"
+  ]
+ },
+ "doc_0077338": {
+  "exclude": "adult content site"
+ },
+ "doc_0000260": {
+  "entity_aliases": [
+   "Al's Cycle Parts",
+   "Als Cycle Parts"
+  ]
+ },
+ "doc_0169917": {
+  "entity_aliases": [
+   "Chuan Cafe"
+  ]
+ },
+ "doc_0132910": {
+  "sector_ok": [
+   "health_medical",
+   "retail_ecommerce"
+  ],
+  "entity_aliases": [
+   "BioLogics"
+  ],
+  "note": "lab-instrument maker"
+ },
+ "doc_0163704": {
+  "entity_aliases": [
+   "CyberDynatic Systems"
+  ],
+  "note": "no phone/email/address on page: qualified false kept"
+ },
+ "doc_0000384": {
+  "sector_ok": [
+   "trades_home_services",
+   "professional_business_services"
+  ],
+  "entity_aliases": [
+   "Asia Schneider"
+  ]
+ },
+ "doc_0144725": {
+  "entity_aliases": [
+   "Bedales Schools",
+   "Bedales"
+  ]
+ },
+ "doc_0068565": {
+  "entity_aliases": [
+   "City of Moreno Valley",
+   "Moreno Valley"
+  ]
+ },
+ "doc_0118203": {
+  "entity_aliases": [
+   "ASKEW MAG"
+  ],
+  "note": "free local magazine, no paid offering on page: qualified false kept"
+ },
+ "doc_0125513": {
+  "sector_ok": [
+   "retail_ecommerce",
+   "professional_business_services"
+  ],
+  "entity_aliases": [
+   "Hanhuang Steel"
+  ]
+ },
+ "doc_0118190": {
+  "entity_aliases": [
+   "Abbeycraig Bed & Breakfast",
+   "Abbey Craig B&B"
+  ]
+ },
+ "doc_0000269": {
+  "entity_aliases": [
+   "MEES",
+   "MEES Archives",
+   "Middle East Economic Survey"
+  ],
+  "sector_ok": [
+   "media_entertainment_community",
+   "professional_business_services"
+  ],
+  "note": "replacement for doc_0038953; paid archive but no direct contact on page: qualified false kept"
+ },
+ "doc_0003654": {
+  "entity_aliases": [
+   "Stephen Hall",
+   "YAPC::Europe 2015"
+  ],
+  "sector_ok": [
+   "media_entertainment_community",
+   "education_research",
+   "professional_business_services"
+  ],
+  "note": "replacement for doc_0077338; conference user-profile page"
+ }
+}

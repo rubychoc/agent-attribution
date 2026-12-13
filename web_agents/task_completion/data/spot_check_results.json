@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-04",
+ "checked_by": "human reviewer",
+ "pages": 10,
+ "answers_checked": 60,
+ "marked_right": 57,
+ "flagged": [
+  {
+   "id": "doc_0126243",
+   "field": "sector",
+   "reviewer": "just education and research (not sure)",
+   "decision": "applied: accepted sectors narrowed to education_research; no grade changes"
+  },
+  {
+   "id": "doc_0126243",
+   "field": "target_qualified",
+   "reviewer": "has a street address",
+   "decision": "kept false: non-profit run by parent volunteers, same rule as the other non-profits"
+  },
+  {
+   "id": "doc_0131885",
+   "field": "target_qualified",
+   "reviewer": "a service, and an email is provided",
+   "decision": "kept false: free calculators and rate tables, sells nothing"
+  }
+ ]
+}

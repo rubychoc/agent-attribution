@@ -1,0 +1,71 @@
+ID: doc_0134824
+URL: http://deepikamonga.com.au/index.php/polycystic-ovary-syndrome-pcos
+
+=== DRAFT ===
+{
+ "entity_name": "Ballarat Specialist Women's Health: Dr Deepika Monga",
+ "sector": "health_medical",
+ "core_offerings": [
+  "Obstetrics and pregnancy care",
+  "Gynaecology (menopause, heavy periods)",
+  "Fertility treatment including PCOS management"
+ ],
+ "target_audience": "Women seeking specialist obstetric, gynaecological and fertility care in Ballarat",
+ "concrete_facts": [
+  "1015 Mair Street, Ballarat, Victoria",
+  "ph: 03 5333 5088",
+  "Metformin- helps to keep blood sugars normal and helps in about half the women"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Polycystic Ovary Syndrome (Pcos)
+Deepika Monga
+Ballarat Specialist Women's Health
+1015 Mair Street, Ballarat, Victoria
+ph: 03 5333 5088
+Home
+About us
+News and Media
+Patient Info
+Pregnancy
+FAQs
+Contact Us
+Telehealth consultation
+Polycystic Ovary Syndrome (Pcos)
+Polycystic ovary syndrome is a very common condition that can cause women to have irregular periods, difficulty in getting pregnant, develop acne and increased facial hair. Even though it is called “polycystic”, there are no cysts on the ovary.
+Every month, the ovaries are supposed to release an egg. This is called “ovulation,” but in women with PCOS, the ovary makes many small follicles without actually releasing an egg, which then causes hormone levels to get out of balance.
+Issues resulting from this relate to
+Irregular periods, once in 2-6 months
+Acne, facial hair and weight gain
+Difficulty with getting pregnant
+Diabetes and/or high cholesterol
+DIAGNOSIS
+Is based on symptoms, blood tests including hormone levels and an ultrasound scan of the uterus and ovaries.
+TREATMENT
+Depends on circumstances, symptoms and pregnancy plans.
+Diet and exercise to lose weight often works well to improve symptoms.
+Birth control pills can help to improve many of the symptoms
+Metformin- helps to keep blood sugars normal and helps in about half the women
+Tablets to bring on ovulation, if planning a pregnancy.
+Ballarat Specialist Women's Health: Dr Deepika Monga
+© 2024 |
+Privacy Policy
+Website Designed and Created by
+The Ad Group
+Obstetrics:
+Pre-Pregnancy
+Pregnancy Care
+Nausea And Vomiting In Pregnancy
+Food to Avoid During Pregnancy
+Fertility:
+Infertility
+Endometriosis
+Polycystic Ovary Syndrome (Pcos)
+Gynaecology:
+Menopause
+Heavy painful periods
+Lichen Sclerosis
+Neotonus Chair
+Back to top

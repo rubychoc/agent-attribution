@@ -1,0 +1,92 @@
+ID: doc_0132910
+URL: http://biologics-inc.com/colony-counter-accessories.html
+
+=== DRAFT ===
+{
+ "entity_name": "BioLogics, Inc.",
+ "sector": "health_medical",
+ "core_offerings": [
+  "AccuCount automated colony counter accessories",
+  "Masking plates and lenses",
+  "Universal tissue culture stage"
+ ],
+ "target_audience": "Laboratories performing bacterial colony counting",
+ "concrete_facts": [
+  "Tel: (703) 367-9020",
+  "4-101-0024"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Automated Colony Counter Accessories - AccuCount
+HOME
+PRODUCTS
+Automated Colony Counters
+Ultrasonic Homogenizers
+OMNICON Zone Reader
+Peni Cylinder Dispenser
+OMNI-Noculator Peni Cylinder Filler
+OMNICON Tumor Colony Analyzer
+CONTACT US
+Literature Request
+Distributors
+NEWS & EVENTS
+Events Calendar
+ABOUT US
+Our Customers
+DISTRIBUTOR PORTAL
+Home
+»
+Automated Colony Counters
+» Accessories
+AccuCount Accessories
+|
+AccuCount
+|
+Accessories
+|
+How it Works
+|
+Applications
+|
+Published Papers
+|
+The AccuCount™ series accessories.
+PART No.
+DESCRIPTION
+4-101-0024
+35 mm MASKING PLATE
+4-101-0025
+60 mm MASKING PLATE
+Masking Plates are used to mask the stacking ring from the counter, eliminating any interference
+to the counts.
+7-196-0002
+18 mm LENS
+The size of the Lens determines the minimum size object the counter can detect.
+0-110-0003
+UNIVERSAL TISSUE CULTURE STAGE
+The Universal Tissue Culture Stage ensures correct placement and alignment of a tissue culture flask
+while counting. The Universal Dish Stop ensures correct placement and alignment of petri dishes while counting.
+Locate a Distributor
+Request Literature
+AccuCount Automated Colony Counter is a registered trademark of BioLogics, Inc.
+News & Events
+NEW FOR BIOLOGICS
+BioLogics manufactures the OMNICON Antibiotic Potency Testing systems and Ultrasonic Homogenizers.
+OMNICON Antibiotic Potency
+The OMNI-Noculator is an automated Peni Cylinder Dispensing and Peni Cylinder liquid filling system.
+Ultrasonic Homogenizers
+Instruments are utilized for chromatin shearing (ChIP assay), and DNA/RNA shearing for sequencing analysis.
+Ultrasonic Homogenizers are also referred to as Sonicators, Cell Disruptors, Sonifiers®, and Sonic Dismembrators
+Sonifier is a registered trademark of Branson Ultrasonics Corporation
+Contact Us
+BioLogics, Inc.
+United States of America
+Tel:
+(703) 367-9020
+Email Us
+Distributors
+WORLDWIDE
+© Copyright
+BioLogics, Inc. All rights reserved.

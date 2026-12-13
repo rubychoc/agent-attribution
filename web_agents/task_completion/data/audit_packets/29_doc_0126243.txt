@@ -1,0 +1,50 @@
+ID: doc_0126243
+URL: http://bayvalleychineseschool.org/aboutus.php
+
+=== DRAFT ===
+{
+ "entity_name": "Bay Valley Chinese School",
+ "sector": "education_research",
+ "core_offerings": [
+  "Mandarin Chinese language classes Kindergarten through 7th grade",
+  "Chinese culture instruction",
+  "Advanced Level Pinyin"
+ ],
+ "target_audience": "Families and children wanting to learn Mandarin Chinese and Chinese culture",
+ "concrete_facts": [
+  "3000 Pine Valley Rd, San Ramon, CA",
+  "P.O. Box 3351",
+  "ph: (628) 333-9229"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Mission Statement
+Home
+eNews & Events
+Academics
+Registrations
+Donate
+Resources
+Media
+Community
+Careers
+About Us
+The Bay Valley Chinese School is a non-profit organization managed by parent volunteers and motivated teachers.
+Our school fund comes from student tuition, and student family/friend donation. The school budget is used on campus rent, custodian/janitor fee, teacher's compensation, teaching/student material, and school activities.
+Today BVCS, as it's become known as, has a permanent location at the Pine Valley Middle School (3000 Pine Valley Rd, San Ramon, CA), with a community of over 200 families. It offers classes from Kindergarten through 7th grade.
+Each school year begins in mid August and runs through end of May. Classes meet Friday evenings from 7pm to 8:50pm with a recess break. There is no Chinese instruction during the summer.
+The objective of BVCS is to provide an excellent environment for students to learn Mandarin Chinese Language and to explore Chinese Culture. Our teachers are fun and experienced in Chinese language teaching. They are caring and strive to inspire students to have an appreciation for Chinese culture.
+BVCS puts an emphasis on providing small class size with greater individualize attention and practice conversation with the teacher. Starting in the 6th grade, students learn Advanced Level Pinyin, which prepare them for college-level Chinese Language courses.
+Parent partnership is a key to the success of our school program and to the success of our students. Our school welcomes you to join our volunteer team and make it a better place for your children and our community.
+*BVCS does not discriminate on the basis of race, color, nationality, ethnic origin and religion.
+About Us
+|
+Contact Us
+|
+FAQ
+Copyright © 2001 - 2024 Bay Valley Chinese School. All rights reserved.
+P.O. Box 3351
+Danville, CA 94526
+ph: (628) 333-9229

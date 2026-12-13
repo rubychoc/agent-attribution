@@ -1,0 +1,79 @@
+ID: doc_0129044
+URL: http://atillus.com/free-wordpress-themes/green-flowers
+
+=== DRAFT ===
+{
+ "entity_name": "Atillus design studio",
+ "sector": "professional_business_services",
+ "core_offerings": [
+  "Free Wordpress themes",
+  "Green Flowers Wordpress theme",
+  "Stokatto Media premium Wordpress theme"
+ ],
+ "target_audience": "Webmasters and bloggers",
+ "concrete_facts": [
+  "We have been creating Wordpress themes since 2007.",
+  "© 2007-2011 | ATILLUS"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Atillus design studio | Free Wordpress themes » Green Flowers
+ATILLUS.com
+Wordpress themes design studio
+Atillus.com homepage
+UNIQUE AND CREATIVE WORDPRESS THEMES
+Dear Webmasters and bloggers!
+We have been creating Wordpress themes since 2007. Our design studio is aiming to help others to discover Wordpress not only as blogging platform, but as the instrument that allows to realize various serious business projects.
+QWord
+free Wordpress theme
+4 color combinations
+Flexible Control Panel (Theme Options Page), that allows to set up theme settings from the Administration Panel of your WordPress
+Sidebar position settings in theme options page
+Two widgetized sidebars.
+News Portal
+free Wordpress theme
+Flexible Control Panel (Theme Options Page), that allows to set up theme settings from the Administration Panel of your WordPress
+Adsense ready. All you need is to include your Adsense-ID in theme settings.
+You can also disable Adsense ads.
+White Angles
+free Wordpress theme
+2-column design with widget ready sidebar
+Pure CSS layout, no tables used
+Valid XHTML code - Tested in all modern browsers (FF 2/3, IE6 /7, Opera 8/9)
+Gravatars support
+Sidebar left
+Clean White
+free Wordpress theme
+2-column design with widget ready sidebar
+Pure CSS layout, no tables used
+Valid XHTML code - Tested in all modern browsers (FF 2/3, IE6 /7, Opera 8/9)
+Gravatars support
+Sidebar right
+Green Flowers Wordpress theme
+2-column design with widget ready sidebar
+Pure CSS layout, no tables used
+Valid XHTML code
+Tested in all modern browsers (FF 2/3, IE6 /7, Opera 8/9)
+Make A Free List
+Find TV Shows Like
+Find Movies Like
+Stokatto Media
+PREMIUM WORDPRESS THEME
+Theme features
+2 JQuery sliders (Carousel and Accordeon)
+Tabbed panels on homepage
+Multilevel smooth dropdown menu
+Auto thumbnails in blog posts and portfolio
+pages
+3-level threaded comments
+2 Portfolio pages (2-column and 3-column)
+Fully customizable options page
+(see screenshots)
+Working contact form
+Valid xHTML
+All layered PNG included
+Download Stokatto Media Theme >>
+© 2007-2011 | ATILLUS
+Wordpress themes design studio

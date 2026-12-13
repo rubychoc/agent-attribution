@@ -1,0 +1,40 @@
+ID: doc_0143662
+URL: http://blairdhuhouse.co.uk/accommodation/
+
+=== DRAFT ===
+{
+ "entity_name": "Blairdhu House",
+ "sector": "food_hospitality_travel",
+ "core_offerings": [
+  "Bed and breakfast en-suite rooms (twin, family, double)",
+  "Continental breakfast",
+  "Residents' lounge with panoramic views"
+ ],
+ "target_audience": "Guests and tourists seeking accommodation on the Isle of Skye",
+ "concrete_facts": [
+  "Tel: +44 (0)1599 534 760",
+  "enquiries@blairdhuhouse.co.uk",
+  "Blairdhu House, Kyle Farm Road, Kyleakin, Isle of Skye, Scotland"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Bed and Breakfast Accommodation Isle of Skye Guest House Kyleakin - Blairdhu House
+Tel: +44 (0)1599 534 760
+Home
+Accommodation
+About Kyleakin
+Things to Do
+Find Us
+Accommodation
+Blairdhu House is beautifully furnished throughout to a high standard, all rooms are en-suite with TV, WiFi, tea/coffee making facilities, radio, hairdryers and ironing facilities. Two twin bedrooms, one family room that can accommodate 3 persons, plus three double rooms are available.
+We offer an extensive continental breakfast.
+There is a superb panoramic view from the dining room, which rarely fails to impress our guests.
+The residents' lounge is a great place to relax, For bird lovers, it provides an advantage point, from which to spot a variety of seasonal visitors.
+Gallery of Room Images
+Click to enlarge
+Contact us by email:
+enquiries@blairdhuhouse.co.uk
+Blairdhu House, Kyle Farm Road, Kyleakin, Isle of Skye, Scotland
+Telephone: (0044)1599 534 760

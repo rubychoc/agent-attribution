@@ -1,0 +1,55 @@
+ID: doc_0169917
+URL: http://chuancafeus.com/default.aspx
+
+=== DRAFT ===
+{
+ "entity_name": "Chuan Cafe Chinese Restaurant",
+ "sector": "food_hospitality_travel",
+ "core_offerings": [
+  "Szechuan (Sichuan) Chinese cuisine",
+  "online order, dine in, take out, delivery",
+  "catering"
+ ],
+ "target_audience": "People in Tallahassee, FL seeking Chinese/Szechuan food",
+ "concrete_facts": [
+  "619 S. Woodward Ave, Suite C-105, Tallahassee, FL 32304",
+  "Tel.: (850) 727-0228",
+  "Fax.: (850) 765-8272"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Chuan Cafe Chinese Restaurant, Tallahassee, FL 32304, Online Order, Take Out
+619 S. Woodward Ave, Suite C-105, Tallahassee, FL 32304
+Tel.:
+(850) 727-0228
+Home
+Menu
+My Account
+Coupon
+Feedback
+Welcome
+to Chuan Cafe Chinese Restaurant
+Szechuan Cuisine
+(Sichuan Cuisine) is one of the
+Four Major Chinese Cuisines
+and specializes in its tingling, spicy, savory and appetizing sensations. It is known for one dish for one taste, and a hundred dishes for a hundred tastes. Among these tastes, tingling and spicy are the signature elements of Sichuan cuisine. Daily Sichuan dishes contain the hot sensations that can range above average levels of acceptance. People in
+Sichuan
+and
+Chongqi
+are world famous for their hot palate.
+Open Hour
+Sun. - Thurs.: 11:00 am - 21:00 pm
+Fri. - Sat.: 11:00 am - 22:00 pm
+Address
+619 S. Woodward Ave, Suite C-105,
+Tallahassee, FL 32304
+Tel.: (850) 727-0228
+Fax.: (850) 765-8272
+Chuan Cafe Chinese Restaurant
+© 2017
+Address:
+619 S. Woodward Ave, Suite C-105, Tallahassee, FL 32304
+Tel.:
+(850) 727-0228 Fax.: (850) 765-8272

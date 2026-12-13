@@ -1,0 +1,67 @@
+ID: doc_0000260
+URL: http://alscycleparts.com/
+
+=== DRAFT ===
+{
+ "entity_name": "Al's Cycle Parts Inc",
+ "sector": "retail_ecommerce",
+ "core_offerings": [
+  "Harley-Davidson motorcycle parts and accessories",
+  "motorcycle service and repair",
+  "online Ebay store sales"
+ ],
+ "target_audience": "Harley-Davidson motorcycle owners and bikers",
+ "concrete_facts": [
+  "311 East Dominick St | Rome NY 13440 | 315-336-8900 | 1-800-368-2169  | AlsCycleParts.com",
+  "Monday-Friday - 10:00AM-5:00PM"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Al's Cycle Parts Inc :: Rome New York
+EBay
+1-800-368-2169
+Gobo
+Home
+About
+Als Cycle & Parts
+Gallery
+Links
+Parts
+Motorcycle Parts
+EBay
+Service
+Contact
+Harley-Davidson
+parts since 1971
+Everything for the biker but the bike...
+Motorcycle
+Service
+Let us baby your bike with our expert technicians...
+On-Line Sales
+Visit our E-Bay Auction Site for great selection of parts...
+Al's Cycle Parts
+Inc.
+Welcome to Al's Cycle Parts in Rome, New York. We offer a complete line of parts and accessories for Harley-Davidson Motorcycle in our retail store and loads of specials through our Ebay Auctions.
+Located in Rome, New York on East Dominck Street, our store has everything you need to customized your bike. The store offers an unbelievable selection of parts and accessories for Harley-Davidson motorcycles. From the latest hot items to repair and restoration parts for bikes from years gone by! Equally important is the experience - since 1971! We also are on-line at E-bay for your convenience.
+Read more
+Springummer Hours:
+Monday-Friday - 10:00AM-5:00PM
+Saturday
+- 9:30AM-1:00PM
+Sunday - Closed
+Everything for the biker but the bike
+Specializing in Harley-Davidson motocycle parts and service, we will treat your bike right.
+Read more
+What's up?
+E-Bay
+Visit our Ebay Store for a wide selection of specially priced items shipped directly to you.
+Motorcycle Service
+We have a full service workshop to do all your service repairs and maintenance. From changing your fluids to adding customized parts were here to help.
+Featured Motorcycle
+Jack's Custom Shovelhead
+Al's Cycle Parts
+Go to on-line store
+311 East Dominick St | Rome NY 13440 | 315-336-8900 | 1-800-368-2169 | AlsCycleParts.com ©
+HutherCreative

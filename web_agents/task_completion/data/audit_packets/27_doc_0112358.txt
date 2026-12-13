@@ -1,0 +1,49 @@
+ID: doc_0112358
+URL: http://anandthakkar.me/education/
+
+=== DRAFT ===
+{
+ "entity_name": "Anand Thakkar",
+ "sector": "professional_business_services",
+ "core_offerings": [
+  "Personal resume/portfolio",
+  "Education history",
+  "Computer Science engineering background"
+ ],
+ "target_audience": "Potential employers or clients viewing his personal resume",
+ "concrete_facts": [
+  "from 2007 - 2011",
+  "Parul Institute of Engineering & Technology",
+  "© Anand Thakkar - 2024"
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Education
+Education
+2007 - 2011
+Parul Institute of Engineering & Technology
+from 2007 - 2011
+i have completed my bachelor of engineering with computer Science Stream from Parul institute of Engineering & Technology.
+2005 - 2007
+Bright Day School
+from 2005 - 2007
+i have done my Higher Secondary Schooling with Science stream [ Maths Group] from the Bright Day School Bhaily Unit
+2003 - 2005
+Swaminarayan Gurukul - Kanbha
+from 2003 - 2005
+i have done my 9th & 10th Standard Schooling From Kanbha Grukul Situated @ Ahmadabad Rural Area. Really A Great Spiritual Place i have ever bin
+5 - 8th Std
+V.D. Highschool
+from 5 - 8th Std
+i have done my Schooling from 5th Std to 8th Std @ V.D. High School Bhuj
+About
+Personal information
+Education
+Skills
+Portfolio
+Testimonials
+Blog
+Contact
+© Anand Thakkar - 2024

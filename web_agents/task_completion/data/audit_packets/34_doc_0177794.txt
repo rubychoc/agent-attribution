@@ -1,0 +1,80 @@
+ID: doc_0177794
+URL: http://ayzenbergeye.com/blog/glaucoma/
+
+=== DRAFT ===
+{
+ "entity_name": "Ayzenberg Eye Clinic & Optical Boutique",
+ "sector": "health_medical",
+ "core_offerings": [
+  "Glaucoma diagnosis and treatment",
+  "Surgical eye care",
+  "Optical boutique / eyeglasses"
+ ],
+ "target_audience": "Patients seeking eye care and ophthalmology services",
+ "concrete_facts": [
+  "81-B S. Milwaukee\nWheeling, IL 60090",
+  "2922 W Devon Ave\nChicago, IL 60659",
+  "847-537-6800"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Glaucoma | Blog - opthamologist (eye doctors) and eyeglasses
+847-537-6800
+Eye Clinic — OPTICAL BOUTIQUE
+81-B S. Milwaukee
+Wheeling, IL 60090
+(847) 537-6800
+Eye Clinic
+2922 W Devon Ave
+Chicago, IL 60659
+(847) 537-6800
+HOME
+ABOUT DR. AYZENBERG
+SURGICAL EYE CARE
+OPTICAL BOUTIQUE
+LATISSE
+BLOG
+CONTACT US
+BLOG
+▼
+HOME
+ABOUT DR. AYZENBERG
+SURGICAL EYE CARE
+OPTICAL BOUTIQUE
+LATISSE
+BLOG
+CONTACT US
+Glaucoma
+Glaucoma is a condition that damages the eye’s optic nerve and steals sight without warning.
+The optic nerve carries the impulses formed by the retina, the nerve layer that lines the back of the eye and senses light and creates impulses. These impulses are dispatched through the optic nerve to the brain, which interprets them as images.
+Optic nerve damage in glaucoma is primarily due to elevated intra-ocular pressure (IOP) within the eye.
+The most common types of glaucoma are:
+Open-angle glaucoma ( 90% of all glaucoma cases) has a wide and open angle between the iris and cornea. It is caused by the slow clogging of the drainage canals, resulting in increased eye pressure. Open-angle glaucoma develops slowly and is a lifelong condition and has symptoms and damage that are not noticed.
+Angle-closure glaucoma, a less common form of glaucoma caused by blocked drainage canals, resulting in a sudden rise in intraocular pressure and as a closed or narrow angle between the iris and cornea. Angle-closure glaucoma which often occurs suddenly and is associated with pain and redness of the eye. It is demands immediate medical attention
+What Are the Symptoms of Glaucoma?
+There may be few symptoms or no symptoms at all of glaucoma in the early stages of the disease. The very first sign of glaucoma is often the loss of peripheral or side vision, which can go unnoticed until late in the disease. Identifying glaucoma early is one reason you should have a complete exam with an eye specialist every one to two years. Sometimes, intraocular pressure can rise to severe levels. In these cases, the appearance of halos around lights and blurred vision, vision loss, sudden eye pain and headache may occur.
+How Is Glaucoma Diagnosed?
+An ophthalmologist will test your vision and examine your eyes through dilated pupils. The doctor will also perform a procedure called tonometry to check for eye pressure and a visual field test to determine if there is loss of peripheral vision.
+At this time, loss of vision caused by glaucoma is irreversible and cannot be restored. However, successfully lowering eye pressure can prevent further visual loss from glaucoma. Most people with glaucoma do not go blind as long as they follow their treatment plan and have regular eye exams.
+Early diagnosis and treatment is the key to preserving sight in people with glaucoma.
+Leave a Reply
+Cancel reply
+Your email address will not be published.
+Required fields are marked
+*
+Name
+*
+Email
+*
+Website
+Comment
+You may use these
+HTML
+tags and attributes:
+<a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <del datetime=""> <em> <i> <q cite=""> <strike> <strong>
+©
+Eye Clinic & Optical Boutique
+Chicago Web Design
+www.4everstudio.com

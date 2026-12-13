@@ -1,0 +1,70 @@
+ID: doc_0136317
+URL: http://dancesportscotland.org/about-us
+
+=== DRAFT ===
+{
+ "entity_name": "Dancesport Scotland (Scottish Amateur Dancing Association)",
+ "sector": "government_nonprofit_religious",
+ "core_offerings": [
+  "Ballroom and Latin American dancing governing body",
+  "competitions for all ages and grades",
+  "open dance days and demonstrations"
+ ],
+ "target_audience": "amateur ballroom and Latin American dancers of all ages in Scotland",
+ "concrete_facts": [
+  "0131 564 1707",
+  "dancesportscotland1945@gmail.com",
+  "The organisation was established in 1945 to support and encourage competitive and social amateur dancing."
+ ],
+ "target_qualified": false
+}
+
+=== VISIBLE TEXT ===
+Scottish Amateur Dancing Association, Ballroom & Latin American
+0131 564 1707
+dancesportscotland1945@gmail.com
+Home
+About Dancesport Scotland
+Join
+Contact Us
+Menu
+Home
+Membership
+What's On
+Pre-Registrations
+Social Dance Clubs
+Professional Teachers
+Covid-19 Guidance
+UK Anti-Doping - Confirmation of Retirement
+Scottish U21 League 2023
+About Dancesport Scotland >The Governing Body for Dancesport in Scotland
+About Dancesport Scotland
+Dancesport Scotland is the governing body for Ballroom and Latin American dancing in Scotland.
+The organisation was established in 1945 to support and encourage competitive and social amateur dancing.
+A member of both the British Dance Council and the World Dancesport Federation, Dancesport Scotland
+organises competitions throughout the year for all ages and grades. We also run open dance days and demonstrations across the country.
+Dancesport is open to all age groups from under 12 to over 50. We are committed to young persons welfare and we're currently finalising our Child Protection Policy Document in line with new national guidelines.
+The elected committee consists of 9 members:-
+Chairman
+Vice Chairman / Secretary
+Finance Officer
+Development Officer
+and 5 general committee members.
+Home
+Membership
+What's On
+Pre-Registrations
+Social Dance Clubs
+Professional Teachers
+Covid-19 Guidance
+UK Anti-Doping - Confirmation of Retirement
+Scottish U21 League 2023
+Copyright © 2024 dancesportscotland.org.
+All rights reserved.
+Constitution
+Byelaws
+Privacy Policy
+Terms and Conditions
+The British Dance Council
+UK Anti-Doping
+Code of Conduct

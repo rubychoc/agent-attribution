@@ -14,6 +14,7 @@ Two kinds of hidden signal are tested here:
 ```
 lexical_canaries/    does the string survive extraction?
 semantic_canaries/   does the classifier find the planted topics?
+task_completion/     web-agent dossier task completion under semantic canaries (Table 6)
 speed_test/          how fast can a vendor search a corpus for a string?
 eval/                the figures, and the commands that produce them
 ```

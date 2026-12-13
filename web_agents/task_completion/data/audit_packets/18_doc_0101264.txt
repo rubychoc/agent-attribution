@@ -1,0 +1,47 @@
+ID: doc_0101264
+URL: http://counselingsolutions.org/wordpress2/relationship-counseling/
+
+=== DRAFT ===
+{
+ "entity_name": "Counseling Solutions of Atlanta",
+ "sector": "health_medical",
+ "core_offerings": [
+  "Relationship counseling for couples",
+  "Communication and conflict resolution",
+  "Trust and intimacy restoration"
+ ],
+ "target_audience": "Couples in romantic relationships experiencing conflict or communication problems",
+ "concrete_facts": [
+  "4294 Memorial Drive",
+  "Phone  404-292-1322",
+  "E-Mail csoa2000@aol.com"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Relationship Counseling – Counseling Solutions of Atlanta
+Counseling Solutions of Atlanta
+Intro
+Class Schedule
+EAP (Employee Assistance Programs)
+Counseling Programs
+Teen Counseling
+Relationship Counseling
+Premarital Counseling
+Marriage Counseling
+Play Therapy for Children
+THE TEAM
+Relationship Counseling
+RELATIONSHIP COUNSELING
+Romantic relationships are an essential part of our adult lives. The intimacy, companionship, love and support that they provide are valuable resources for us in times of need. We are all interdependent. This means we will need others in our lives. We will also be needed by others from time to time as well.
+Unfortunately, sometimes things can happen. Problems with communication can slowly develop. This can give rise to conflict and an inability to resolve these issues when they arise. Other issues involving things such as social media, secrets, cell phones and cheating can destroy what has been built. We begin to feel anger, frustration and resentment. We see ourselves as disrespected and unappreciated.
+Can the trust be restored? Is it possible for our significant others to change and redeem themselves? Will we be able to improve our communication, resolve our conflicts, and reclaim our level of intimacy? The answer to all of these questions is YES!!!! Counseling can help and I have over twenty years of experiencing working with couples like you.
+Michael Morrison Ed.S, NCC, LPC, CPCS
+4294 Memorial Drive
+Suite B
+Decatur Georgia 30032
+Phone 404-292-1322
+E-Mail csoa2000@aol.com
+© 2024 Counseling Solutions of Atlanta
+Back to Top

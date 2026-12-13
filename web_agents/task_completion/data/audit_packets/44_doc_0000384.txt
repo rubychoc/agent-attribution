@@ -1,0 +1,119 @@
+ID: doc_0000384
+URL: http://asia-schneider.com/index.php?pageID=3&itemid=7
+
+=== DRAFT ===
+{
+ "entity_name": "ASIA SCHNEIDER (THAILAND) CO., LTD",
+ "sector": "trades_home_services",
+ "core_offerings": [
+  "Elevator and escalator consultation services",
+  "New installation, maintenance and modernization",
+  "Spare parts suitability checks and price negotiation"
+ ],
+ "target_audience": "Building owners who need elevator and escalator consultation",
+ "concrete_facts": [
+  "363, 365 Sukhapiban 5 Rd., Tarang, Bangkhen,\nBangkok 10220\nThailand",
+  "Tel:  \t+66-2948-1025,  +66-2948-1663",
+  "6/12 Moo 2, T. Chalong, A. Muangphuket, Phuket 83 130"
+ ],
+ "target_qualified": true
+}
+
+=== VISIBLE TEXT ===
+Elevator (Thailand)
+Home
+About Us
+Company Profile
+Project References
+Products
+Elevators
+Passenger elevator
+Hospital elevator
+Freight elevator
+Car elevator
+Observation elevator
+Home elevator
+Dumbwaiter
+Escalators
+Moving Walks
+Elevator Controller
+Car Parking System
+Download
+Modernization
+Maintenance
+Consultation
+Contact Us
+News & Insights
+Consultancy
+Consultation Service
+Our expert team is equipped with years of hands-on experience in this industry.
+We are ready to provide comprehensive and effective consultation services for new installation,
+maintenance and modernization of all types of elevators and escalators. We also provide
+consultation services for the following purpose:
+* Screen companies that offer elevator and escalator maintenance service and/or spare parts.
+* Check the suitability of spare parts offered by other companies.
+* Survey existing elevators and escalators and attend any related meetings.
+* Price negotiation on any elevator and escalator parts that need to be replaced.
+Under normal conditions, a building owner does not need to change the entire elevator due to damages of
+certain worn-out parts or devices. These parts are usually the ones that are constantly moving
+when the elevator is in operation. In most cases, the elevator cabin and doors are unlikely to be damaged.
+The following diagram shows the main elements in an elevator system:
+ASIA SCHNEIDER (THAILAND) CO., LTD (HEAD OFFICE)
+363, 365 Sukhapiban 5 Rd., Tarang, Bangkhen,
+Bangkok 10220
+Thailand
+Tel: +66-2948-1025, +66-2948-1663
+Mobile: +66-89-699-1628
+Fax: (662) 948 1027
+Email:
+[email protected]
+PHUKET BRANCH
+6/12 Moo 2, T. Chalong, A. Muangphuket, Phuket 83 130
+Tel: +66-76-605-929
+Email:
+[email protected]
+SURATTHANI OFFICE
+133/1 Moo 1, T. Watpradu, A. Muangsuratthani,
+Suratthani 84000
+Tel: +66-88-750-3073
+Email:
+[email protected]
+HADYAI OFFICE
+69/16 PraAthit Rd, A. Hadyai, Songkla 90110
+Tel: +66-89-734-1147
+Email:
+[email protected]
+THAILAND FACTORY
+99/1 Moo 5, T. Takanoon, A. Thongphaphoom,
+Kanchanaburi 71180
+Email:
+[email protected]
+Quick Menu
+Home
+About Us
+Project References
+Modernization
+Maintenance
+Consultation
+Contact Us
+PRODUCTS
+Escalators
+Moving Walks
+Elevator Controller
+Car Parking System
+Download
+ELEVATORS
+Passenger elevator
+Hospital elevator
+Freight elevator
+Car elevator
+Observation elevator
+Home elevator
+Dumbwaiter
+Copyright ©
+All rights reserved | This template is made with
+by
+Colorlib
+Copyright ©
+All rights reserved | Powered by
+KPK Computer
