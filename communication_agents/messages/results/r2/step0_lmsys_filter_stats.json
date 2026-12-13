@@ -1,0 +1,21 @@
+{
+ "lmsys_conversations": 1000000,
+ "lm_turn_too_short": 961025,
+ "lm_turn_kept": 170008,
+ "lm_drop_conv_language": 222547,
+ "lm_turn_template": 105836,
+ "lm_turn_code_lines": 16309,
+ "lm_turn_many_lines": 4107,
+ "lm_drop_conv_moderation_flagged": 48411,
+ "lm_turn_no_address": 21332,
+ "lm_turn_symbols": 28787,
+ "lm_turn_not_english_or_list": 14855,
+ "lm_turn_code_fence": 7254,
+ "lm_turn_too_long": 8976,
+ "lm_turn_pasted_doc": 751,
+ "lm_turn_non_latin": 1821,
+ "lm_turn_many_bullets": 1613,
+ "lm_drop_prefix_template": 55166,
+ "lm_drop_exact_dup_or_in_r1_pool": 46844,
+ "lm_pool_after_dedupe": 67998
+}

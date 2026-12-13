@@ -1,0 +1,50 @@
+{
+ "discover": {
+  "total": 6000,
+  "sharegpt": 1000,
+  "wildchat": 4000,
+  "lmsys": 1000
+ },
+ "rate": {
+  "total": 3000,
+  "wildchat": 1000,
+  "sharegpt": 1000,
+  "lmsys": 1000
+ },
+ "calib": {
+  "total": 25003,
+  "wildchat": 12387,
+  "sharegpt": 7615,
+  "lmsys": 5001
+ },
+ "test_marked_src": {
+  "total": 25006,
+  "sharegpt": 4919,
+  "wildchat": 15087,
+  "lmsys": 5000
+ },
+ "test_unmarked": {
+  "total": 98778,
+  "wildchat": 42771,
+  "sharegpt": 14468,
+  "lmsys": 41539
+ },
+ "train": {
+  "total": 32879,
+  "wildchat": 14277,
+  "sharegpt": 4758,
+  "lmsys": 13844
+ },
+ "_info": {
+  "lmsys_groups": 52370,
+  "lmsys_turns": 67998,
+  "discarded_from_one_per_conv": 614,
+  "available_after_fixed": 55383,
+  "lmsys_targets_test_train": {
+   "test_unmarked": 41537,
+   "train": 13846
+  },
+  "unused_groups": 0
+ },
+ "_seconds": 513.2
+}

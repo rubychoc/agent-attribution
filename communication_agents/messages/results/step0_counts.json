@@ -1,0 +1,52 @@
+{
+ "discover": {
+  "target": 5000,
+  "total": 5000,
+  "sharegpt": 1000,
+  "wildchat": 4000
+ },
+ "rate": {
+  "target": 2000,
+  "total": 2000,
+  "wildchat": 1000,
+  "sharegpt": 1000
+ },
+ "calib": {
+  "target": 20000,
+  "total": 20002,
+  "wildchat": 12387,
+  "sharegpt": 7615
+ },
+ "test_marked_src": {
+  "target": 20000,
+  "total": 20006,
+  "sharegpt": 4919,
+  "wildchat": 15087
+ },
+ "test_unmarked": {
+  "target": 180000,
+  "total": 57239,
+  "wildchat": 42771,
+  "sharegpt": 14468
+ },
+ "train": {
+  "target": 60000,
+  "total": 19035,
+  "wildchat": 14277,
+  "sharegpt": 4758
+ },
+ "_assign_info": {
+  "leftover_groups_unused": 0,
+  "discarded_from_one_per_group": 19383,
+  "effective_targets": {
+   "discover": 5000,
+   "rate": 2000,
+   "calib": 20000,
+   "test_marked_src": 20000,
+   "test_unmarked": 57211,
+   "train": 19071
+  },
+  "available_after_discover_rate": 116282
+ },
+ "_seconds": 323.6
+}

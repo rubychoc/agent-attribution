@@ -1,0 +1,16 @@
+{
+ "natural_train": {
+  "messages": 32879,
+  "unparsed_answers": 24,
+  "mean_positives": 3.283950241795675,
+  "share_4plus_of_30": 0.4000729949207701
+ },
+ "natural_calib": {
+  "messages": 25003,
+  "unparsed_answers": 3,
+  "mean_positives": 3.268047834259889,
+  "share_4plus_of_30": 0.3992320921489421
+ },
+ "train_natural": 32879,
+ "calib_natural": 25003
+}

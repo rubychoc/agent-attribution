@@ -1,0 +1,1 @@
+{"F7": {"k": 5, "m": 4, "n_keys": 28, "fpr": 0.03619047619047618, "wrongkey_detector": 0.7791970802919707, "n_normal": 300, "n_holdout": 150}, "F9": {"k": 7, "m": 7, "n_keys": 32, "fpr": 0.017916666666666668, "wrongkey_detector": 0.4459397810218978, "n_normal": 300, "n_holdout": 150}, "n_items": 8400}

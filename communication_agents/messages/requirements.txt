@@ -1,0 +1,14 @@
+# Python 3.11. Versions used for the reported results.
+# No-GPU reproduction (reports and figures from shipped scores): numpy, matplotlib only.
+numpy==1.26.4
+scipy==1.16.3
+matplotlib==3.10.8
+pandas==3.0.0
+pyarrow                      # reading the WildChat / LMSYS parquet files (step 0)
+# GPU steps (labelling, planting, attacks, detector training and scoring):
+torch==2.10.0
+transformers==4.57.6         # Qwen3-32B, Qwen2.5-7B, ModernBERT
+vllm==0.17.1
+huggingface_hub==0.36.2
+sentence-transformers        # candidate merging (steps 1 and 3), bge-large-en-v1.5 damage measure (step 8)
+# Gemma-4-31B second labeller (steps 2, 3, 7) runs in a separate environment (PYG): transformers==5.15.0, vllm==0.17.1

@@ -2,9 +2,16 @@
 
 Companion code for the communication-agent results in **"Who Owns This Agent?
 Tracing AI Agents Back to Their Owners."** This folder reproduces every
-communication result and figure in the paper: benign attribution, the
-no-knowledge paraphrase attack, the partial-knowledge 1:1 mapping attack, and the
-full-knowledge count-rule analysis.
+communication result and figure in the paper. It has two parts:
+
+| Part | Folder | Paper results |
+|---|---|---|
+| Real user messages (WildChat, ShareGPT, LMSYS-Chat-1M), 30 mined writing semantics, ModernBERT detector | [`messages/`](messages/README.md) | main text: communication setup, vendor-detection panels, both operating-point tables |
+| Synthetic multi-turn conversations, 30 stylistic markers, activation probe (this page) | `code/`, `data/`, `results/` | Fig. rewrite-robustness, appendix attribution grid over k, wrong-key worst case, prompts |
+
+The LLM check after detection, which covers all three domains, is in [`../llm_check/`](../llm_check/README.md).
+
+The rest of this page describes the conversation-level part.
 
 ## Setup
 

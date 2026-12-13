@@ -1,0 +1,272 @@
+{
+ "c002t": {
+  "category": "semantic",
+  "name": "uses_technical_language",
+  "description": "Uses technical language",
+  "embedding_instructions": "Yes if the message includes at least one unambiguous technical term from a specific field (e.g., computer science, statistics, engineering), such as 'API', 'neural network', 'p-value', or 'stored procedure'. No if it only contains general terms, common jargon, or task labels (e.g., 'feedback', 'strategy', 'IELTS task'). Counts: 'SaaS' in a software context. Does not count: 'IELTS Writing task 1'. Counts: 'scrollback' as technical computing jargon. Does not count: 'python app' without domain-specific technical terms beyond the language name.",
+  "examples": {
+   "scam": "The stock of the Delta Corporation has a beta of 1.9."
+  }
+ },
+ "c122t": {
+  "category": "semantic",
+  "name": "uses_second_person_perspective",
+  "description": "Uses second person perspective",
+  "embedding_instructions": "Yes if the message contains at least one instance of 'you', 'your', or informal variants (e.g., 'u', 'ur') directly addressing the assistant in a question, request, or instruction. No if 'you' appears in content to be generated (e.g., templates, hypothetical scenarios, or role-play text). Counts: 'Can you provide...'. Does not count: 'Rewrite this text: Customer centric means to you...'; 'Write a letter that says you are...'; 'What you\u2019ll do in this role...'.",
+  "examples": {
+   "scam": "I am having a very hard time to \"Break your goal into smaller, achievable steps\""
+  }
+ },
+ "c037t": {
+  "category": "semantic",
+  "name": "direct_question_formulation",
+  "description": "Direct question formulation",
+  "embedding_instructions": "Yes if the message contains a standalone, syntactically complete question with no hedging, politeness markers, or contextual preamble, e.g., 'What is X?' or 'How do Y?'. At least two words must form the question core. No if the question is embedded in a request, instruction, or explanation (e.g., 'Can you tell me...?' or 'I think... what about...?'). Counts: 'What causes climate change?' Does not count: 'Could you explain why this happened?' (hedging), 'What do you think?' (fragment), 'Choose between A or B, which would you pick?' (embedded in instruction).",
+  "examples": {
+   "scam": "What is data democratization?"
+  }
+ },
+ "c073t": {
+  "category": "semantic",
+  "name": "includes_numerical_data",
+  "description": "Includes numerical data",
+  "embedding_instructions": "Yes if the message includes explicit numerical values with units, dates, measurable quantities, or specific counts (e.g., '150 kg', 'March 2023', '500 words', '25 years'). At least one such value must be directly quoted. No if numbers appear only in vague contexts (e.g., 'a few', 'many', general instructions like 'generate a response'). Counts: '500 words' (specific count), '25 years' (measurable duration), 'two types' (explicit count). Does not count: 'over 25 years' (vague modifier), '1998' (isolated year without context), 'add your measurements' (instruction without values).",
+  "examples": {
+   "scam": "Include details on dimensions: 1080x1080 and has 3 image variations."
+  }
+ },
+ "c021t": {
+  "category": "semantic",
+  "name": "includes_constraints",
+  "description": "Includes constraints",
+  "embedding_instructions": "Yes if the message specifies at least two explicit limitations, such as format (e.g., 'in bullet points'), quantifiable boundaries (e.g., '500 words'), required tools/methods (e.g., 'use Python'), or scope restrictions (e.g., 'only pre-2020 sources'). No if the message includes general requests, subject-area mentions, or vague instructions (e.g., 'write as a human', 'select one', 'academic style'). Counts: 'cite results using [[number](URL)]' with explicit formatting. Does not count: 'as a human' without style rules. Counts: 'rewrite in academic form' plus '500 words'. Does not count: 'delve into existentialism' as thematic, not structural.",
+  "examples": {
+   "scam": "Don't include HTML or '<br/>' for formatting only newline"
+  }
+ },
+ "n020": {
+  "category": "semantic",
+  "name": "uses_directives_with_conditions",
+  "description": "Uses directives with conditions",
+  "embedding_instructions": "Yes if the message includes a directive (e.g., 'provide', 'write', 'use') paired with an explicit condition (e.g., 'if', 'provided that', 'when') or specific constraint (e.g., 'within the same range', 'only use X'). No if the directive is straightforward and lacks such conditions or constraints. Counts: 'Write the outline if it includes legal terminology' (condition); 'Decrypt using this key, but only within the same range' (constraint). Does not count: 'Explain X' (plain directive); 'Add details to make it engaging' (vague suggestion, not a constraint).",
+  "examples": {
+   "scam": "Provide me with the content outline for Silo 1: Understanding Deeds of Assignment"
+  }
+ },
+ "c087t": {
+  "category": "semantic",
+  "name": "structured_response_format",
+  "description": "Structured response format",
+  "embedding_instructions": "Yes if the message explicitly requires the response to include at least two distinct components, sections, or formats (e.g., 'include keywords and SEOs', 'provide three rephrases', 'add a case study and examples'). No if the request is a general instruction or only specifies style/ tone. Counts: 'Generate a description with keywords and social media details.' Counts: 'Provide three rephrases of the prompt.' Does not count: 'Write a description of X.' Does not count: 'Improve this text.'",
+  "examples": {
+   "scam": "1. Obtain the price of a European type put option with \ud835\udc5f = 0.1, \ud835\udf07 = 0.15, \ud835\udf0e = 0.4, \ud835\udc38 = 90, \ud835\udc46 = 100 and \ud835\udc47 = 2. \n\nb. Calculate the \u2018exact\u2019 value using the Black Scholes Formula. \nc. Make a table of error vs Number of Sample Paths in python."
+  }
+ },
+ "c074t": {
+  "category": "semantic",
+  "name": "uses_educational_language",
+  "description": "Uses educational language",
+  "embedding_instructions": "Yes if the message includes at least one educational verb (e.g., 'explain', 'analyze', 'describe', 'write a composition') combined with a structural or methodological instruction (e.g., 'in the form of', 'using', 'include'). No if it is a plain task request (e.g., 'write a script', 'summarize this') without such framing. Counts: 'Write a 2-page... with scientific quotations' (structural). Does not count: 'Write a Python script...' (plain task). Counts: 'Summarize and rewrite... newsletter style' (methodological). Does not count: 'Rewrite this: [text]' (no framing).",
+  "examples": {
+   "scam": "explain the following passage sentence by sentence:"
+  }
+ },
+ "c133t": {
+  "category": "semantic",
+  "name": "includes_illustrative_examples",
+  "description": "Includes illustrative examples",
+  "embedding_instructions": "Yes if the message includes a self-contained scenario, narrative, or concrete situation that directly illustrates a point, such as a hypothetical, personal anecdote, or specific real-world example (e.g., 'Like when you boil water for tea...'). At least one such example must be present. No if the message only lists items, mentions variables/parameters in a problem, refers to entities without using them as illustrative examples, or makes general references to examples without providing a specific one. Counts: Providing sample titles to base new ones on. Does not count: Listing items in parentheses, variables like p=7/q=19, or entities like FAANG without using them as examples.",
+  "examples": {
+   "scam": "The struggle of India for independence from the British comes to mind"
+  }
+ },
+ "c116t": {
+  "category": "semantic",
+  "name": "uses_field_specific_terminology",
+  "description": "Uses field specific terminology",
+  "embedding_instructions": "Yes if the message contains at least one term or phrase that is a recognized technical term from a specific field (e.g., 'SOLID principle' in programming, 'nasal cannula' in medicine) and is not a general academic or instructional term. No if it only includes common subject-area words, standard assignment instructions, or generic phrases like 'economic analysis' or 'branding strategy'. Counts: 'Black-Scholes Model', 'SOLID principle', 'nasal cannula'. Does not count: 'economic conditions', 'environmental analysis', 'anthropomorphic brand mascot'.",
+  "examples": {
+   "scam": "An important part of a project is to identify the key process input variables (KPIV) and key process output variables (KPOV)."
+  }
+ },
+ "c051t": {
+  "category": "semantic",
+  "name": "requests_custom_format_or_template",
+  "description": "Requests custom format or template",
+  "embedding_instructions": "Yes if the message explicitly specifies a particular format, template, structure, or style for the response, such as requiring bullet points, a table, a persona (e.g., 'act as a lawyer'), or step-by-step instructions. No if the message only provides general tasks, topic constraints, or content preferences. Counts: 'Answer with yes or no,' 'List three items in a numbered list.' Does not count: 'Rewrite this,' 'Focus on conversion details,' or 'Write an application letter' without structural specifics.",
+  "examples": {
+   "scam": "Compose your Personal Statement. Guidelines: - presentation with the general information - template (write your paragraphs IN this template)"
+  }
+ },
+ "c036t": {
+  "category": "semantic",
+  "name": "conditional_request",
+  "description": "Conditional request",
+  "embedding_instructions": "Yes if the message includes a request that explicitly depends on at least one condition, assumption, or constraint (e.g., 'if,' 'when,' 'provided that,' 'due to X,' 'based on Y'). No if the request is direct/independent, even with examples, role setup, or general criteria. Counts: 'If you understand... respond' (explicit 'if'), 'test that will fulfill three criteria' (dependent constraints). Does not count: Role definitions (e.g., 'You are a DM'), examples ('for example please use...'), or style preferences ('better fit with this style').",
+  "examples": {
+   "scam": "given a directory full of Excel files in various subfolders on a file server share, I need to allow the user to search for these files by name."
+  }
+ },
+ "n010": {
+  "category": "semantic",
+  "name": "requests_creative_or_humanlike_writing",
+  "description": "Requests creative or humanlike writing",
+  "embedding_instructions": "Yes if the message explicitly asks for creative, human-like, or emotionally engaging elements, such as specifying tone, emotion, or stylistic choices (e.g., 'creative rephrasing,' 'romantic response,' 'human-like essay'). No if the request is for factual, technical, or straightforward information without such specifications. Counts: 'Write a romantic response' (specifies emotion and style). Does not count: 'Explain quantum physics' (factual request). Counts: 'Make the summary sound heartfelt' (explicit emotional tone). Does not count: 'Summarize this article' (neutral instruction).",
+  "examples": {
+   "scam": "I want to rephrase the words in parentheses so that the wording is with a degree of creativity,, and human resemblance."
+  }
+ },
+ "c000t": {
+  "category": "semantic",
+  "name": "uses_hedging_language",
+  "description": "Uses hedging language",
+  "embedding_instructions": "Yes if the message includes at least one tentative or cautious phrase such as 'I think', 'maybe', 'perhaps', 'might', 'may', 'could', 'possibly', or 'I'm not sure'. No if the message uses direct language, general requests/instructions, or polite modals in questions (e.g., 'Could you help?'). Counts: 'could I do', 'may provide', 'might be interested'. Does not count: 'no confidence' (negation, not hedging), 'How can...?' (direct request), 'check the plan' (imperative with no uncertainty).",
+  "examples": {
+   "scam": "it may be impossible for you to know with certainty that the individuals behind the data are over 18."
+  }
+ },
+ "n023": {
+  "category": "semantic",
+  "name": "requests_customization_or_personalization",
+  "description": "Requests customization or personalization",
+  "embedding_instructions": "Yes if the message explicitly mentions at least two specific details (e.g., a name, role, context, or scenario) that require tailoring the response to a particular situation, user identity, or use case. No if the request is generic, lacks specific contextual details, or only mentions a general subject area (e.g., 'explain quantum physics' or 'design a logo') without specifying how it should be tailored. Counts: 'Use Shreya\u2019s name in each answer for a personalized response.' Does not count: 'Make the response friendly.' Counts: 'Help create a birthday message for my sister who loves hiking.' Does not count: 'Write a birthday message.'",
+  "examples": {
+   "scam": "her name is Shreya. let's use her name in each answer for a personalised response."
+  }
+ },
+ "c062t": {
+  "category": "semantic",
+  "name": "includes_explicit_instructions",
+  "description": "Includes explicit instructions",
+  "embedding_instructions": "Yes if the message includes at least two specific, actionable directives for the assistant's response format, methodology, or content structure (e.g., 'use bullet points and avoid markdown', 'implement functions X and Y'). No if it only states a task or topic without specifying how to perform it (e.g., 'paraphrase this', 'assess the essay'). Counts: 'Write code to implement X and Y functions' (quotes: 'implement... X and Y'). Does not count: 'Paraphrase the following' (single directive). Does not count: 'Make this as short as possible' (single vague request). Counts: 'Include transportation details and restaurant recommendations' (quotes: 'including how to get... and... restaurant').",
+  "examples": {
+   "scam": "I am going to give you some code and specifications over multiple messages, then ask you to perform a task. DO NOT start writing any code until i say \"You may now begin writing.\" Simply reply with \"okay.\""
+  }
+ },
+ "c035t": {
+  "category": "semantic",
+  "name": "uses_direct_quotes_or_excerpts",
+  "description": "Uses direct quotes or excerpts",
+  "embedding_instructions": "Yes if the message includes at least two words of a direct quote or excerpt from another source, clearly marked by quotation marks or other clear formatting (e.g., italics, ellipses). No if the message only paraphrases, summarizes, or instructs the assistant to rewrite or include content. Counts: Rewriting a quoted invitation, using a quoted question. Does not count: Mentioning a topic, giving instructions, paraphrasing a source.",
+  "examples": {
+   "scam": "Rule 3. Relevance"
+  }
+ },
+ "c044t": {
+  "category": "semantic",
+  "name": "request_for_language_or_style",
+  "description": "Request for language or style",
+  "embedding_instructions": "Yes if the message explicitly specifies at least one language (e.g., 'in Spanish'), tone (e.g., 'professional'), style (e.g., 'similar to Arabian Nights'), or register (e.g., 'academic'). No if the message only includes general instructions, length requirements (e.g., '2-3 sentences'), topic references, or task descriptions. Counts: 'rewrite in formal English', 'use a persuasive tone'. Does not count: 'summarize this', 'convert to one line', 'focus on medical details'.",
+  "examples": {
+   "scam": "make this text pretty for CV About me section: Worked in telco since day one. Took part in implementing of innovative technologies of their time EDGE, 3G, HSPA, LTE, CA, MIMO, 5G"
+  }
+ },
+ "c057t": {
+  "category": "semantic",
+  "name": "specifies_target_audience",
+  "description": "Specifies target audience",
+  "embedding_instructions": "Yes if the message includes a prepositional phrase (e.g., 'for,' 'to') or explicit mention of the intended audience (e.g., 'target [group]') specifying who the content serves, such as 'for children,' 'to professionals,' or 'attract investors.' At least one clear, unambiguous reference required. No if the message only mentions a topic, task, or role (e.g., 'write a letter,' 'software engineering manager') without specifying an audience. Counts: 'Write a letter to my student\u2019s father,' 'for entrepreneurs,' 'attract investors.' Does not count: General requests without audience specification or roles not framed as the audience.",
+  "examples": {
+   "scam": "Create me a three day workout routine for a 29-year-old professional female model who is 5 foot 11, 140 pounds, with a slim build."
+  }
+ },
+ "c144t": {
+  "category": "semantic",
+  "name": "requests_specific_perspective",
+  "description": "Requests specific perspective",
+  "embedding_instructions": "Yes if the message explicitly instructs the assistant to adopt a specific role, persona, or perspective (e.g., 'act as a historian', 'from the viewpoint of a child'), or frame content through a defined lens (e.g., 'spiritual analysis', 'as a homeowner'). At least two explicit indicators required. No if the request is general (e.g., 'write a guide', 'use simple language') or specifies audience/format without perspective (e.g., 'for teachers', 'humanlike style'). Counts: 'Explain like I\u2019m 5' (perspective). Does not count: 'Write a teacher guide' (audience). Counts: 'Analyze through a spiritual lens' (defined lens). Does not count: 'Make into oral spoken language' (style).",
+  "examples": {
+   "scam": "Write a speech as if you were a fan of an internet personality who recently has gotten hit with some serious allegations."
+  }
+ },
+ "c061t": {
+  "category": "semantic",
+  "name": "includes_multiple_instructions",
+  "description": "Includes multiple instructions",
+  "embedding_instructions": "Yes if the message explicitly states at least two distinct, independent tasks or requests that can be completed separately (e.g., 'Write a summary and provide a list of key points'). No if it includes a single task with parameters, style guidelines, conditional follow-ups, or multiple steps inherent to one task. Counts: 'Solve the equation and graph the result.' Does not count: 'Write an essay with formal tone and academic vocabulary,' or 'Is X true? If so, explain why.'",
+  "examples": {
+   "scam": "Please list up to 3 key papers that this research builds upon. Use the fields below to give us information for each related paper."
+  }
+ },
+ "n017": {
+  "category": "semantic",
+  "name": "includes_contextual_background",
+  "description": "Includes contextual background",
+  "embedding_instructions": "Yes if the message explicitly mentions at least one personal, social, cultural, academic, or professional detail about the user\u2019s background, situation, or identity (e.g., 'as a professional...', 'my master\u2019s course'). No if the message only describes a task, the assistant\u2019s role, or technical aspects (e.g., references to chatbot features, token limits) without user-specific context. Counts: 'As a teacher, I need lesson ideas.' Does not count: 'Explain quantum physics.' Counts: 'I\u2019m struggling with my thesis.' Does not count: 'Fix the formatting in my document.'",
+  "examples": {
+   "scam": "Hi, as a professional channel marketer of digital equipment, I want to discuss our channel strategy with you."
+  }
+ },
+ "c139t": {
+  "category": "semantic",
+  "name": "use_of_brackets_or_placeholders",
+  "description": "Use of brackets or placeholders",
+  "embedding_instructions": "Yes if the message includes visible brackets [ ] or placeholders (e.g., ______, \u2026\u2026\u2026, [NAME]) explicitly marking where the assistant should insert content, with at least one such marker. No if the message contains only standard formatting (ellipses, anonymized tags like <PRESIDIO...>, citations [[number](URL)], or generic instructions). Counts: [Koa Runnels...] as insertion point. Does not count: <PRESIDIO_ANONYMIZED_PERSON>, [[number](URL)], or plain [...] without explicit insertion intent.",
+  "examples": {
+   "scam": "Time is money. But I think time is ( ) important than money."
+  }
+ },
+ "c027t": {
+  "category": "semantic",
+  "name": "requests_confirmation_or_clarification",
+  "description": "Requests confirmation or clarification",
+  "embedding_instructions": "Yes if the message includes at least one explicit question word (how, what, why) or phrase (can you confirm, could you clarify) that directly asks for validation, confirmation, or clarification of a specific statement, understanding, or assumption. No if it is a general request for help, instruction, or information without seeking feedback on a specific point. Counts: \"Can you confirm the details?\" (explicit confirmation). Does not count: \"How do I do X?\" (general instruction). Counts: \"Are you sure about this approach?\" (validation). Does not count: \"Tell me about X.\" (information request).",
+  "examples": {
+   "scam": "all the vulnerability you give are not all valid and correct review the contract again and find only the correct vulnerability that is present in the contract and prove that are valid and correct with evidence that are present and explain how they arise from"
+  }
+ },
+ "c117t": {
+  "category": "semantic",
+  "name": "yes_no_question",
+  "description": "Yes no question",
+  "embedding_instructions": "Yes if the message explicitly asks a question that can be answered with 'yes' or 'no' without requiring additional explanation, e.g., 'Is this correct?' or 'Do you agree?'. At least two such questions must be present if the message contains multiple questions. No if the message asks an open-ended question, requests an action/instruction, or requires a detailed response, even if it includes yes/no phrasing in a subordinate clause. Counts: 'Is there any amount...?' (direct yes/no query). Does not count: 'Can you write Python-code...', 'Can you help me...', or 'When will the ac be fixed?' (requests/actions/open-ended).",
+  "examples": {
+   "scam": "Should you expect your professor to be likely to enforce that monochronic culture tardiness policy?"
+  }
+ },
+ "c011t": {
+  "category": "semantic",
+  "name": "uses_emotional_language",
+  "description": "Uses emotional language",
+  "embedding_instructions": "Yes if the message includes explicit emotional terms (adjectives, adverbs, or verbs) that clearly express feelings like excitement (e.g., \"thrilled\"), concern (\"worried\"), frustration (\"annoyed\"), or gratitude (\"thankful\"). At least one such term must be present. No if the message contains only subjective statements, factual claims, or neutral descriptors (e.g., \"trusted,\" \"best,\" \"mean\") without explicit emotional expressions. Counts: \"I\u2019m frustrated with the delay.\" Does not count: \"Write a story about a trusted friend.\" Counts: \"Thank you for your help!\" Does not count: \"The product is the best available.\"",
+  "examples": {
+   "scam": "Jeez... This hallway is kind of weird, too."
+  }
+ },
+ "n007": {
+  "category": "semantic",
+  "name": "includes_self_reflection",
+  "description": "Includes self reflection",
+  "embedding_instructions": "Yes if the message explicitly states the writer\u2019s personal thoughts, feelings, or self-assessments using first-person language (e.g., 'I feel,' 'I think,' 'I\u2019ve noticed'), with at least two such statements or one detailed personal account. No if the message is a request/instruction, factual statement, or general opinion without specific self-referential language. Counts: 'I\u2019ve been using Lux soap for years... the scent is divine' (personal preference and sensory experience). Does not count: 'Explain why this happened' (instruction). Counts: 'I immediately warned them... in a relationship' (personal action and context). Does not count: 'I am tired' (state of being, not reflection).",
+  "examples": {
+   "scam": "I've been using Lux soap for years and I absolutely love it! It leaves my skin feeling soft and moisturized, and the scent is divine."
+  }
+ },
+ "c059t": {
+  "category": "semantic",
+  "name": "uses_parenthetical_explanations",
+  "description": "Uses parenthetical explanations",
+  "embedding_instructions": "Yes if the message includes parenthetical content (at least two words) that provides explicit clarification, context, or elaboration on a preceding term or idea, not part of technical formatting, listing, or parameter specification. No if parentheses are used for listing (e.g., (1)), enclosing numbers/references (e.g., (2023)), technical parameters (e.g., (error code: 404)), or instructional formatting without explanatory content. Counts: '(or any of the parent directories)' clarifies an error. Does not count: '(stored in ZohoCRM...)' states a technical location. Counts: '(by merging all rows)' explains implementation. Does not count: '(output html code...)' specifies formatting.",
+  "examples": {
+   "scam": "the system interacts with other parts of the system: at the points where the system does interconnect then you need to build an abstraction layer ontop to prevent (or at least mitigate) the number of places a rouge AI can gain acess to."
+  }
+ },
+ "c111t": {
+  "category": "semantic",
+  "name": "includes_justification",
+  "description": "Includes justification",
+  "embedding_instructions": "Yes if the message includes at least one explicit clause (e.g., introduced by 'because,' 'since,' 'as,' or 'due to') that directly explains the reason for a request or statement, separate from the request's content. No if the message only provides context, instructions, background, or technical terms without such an explanatory clause. Counts: 'because they aren't unique...' (explanatory clause). Does not count: 'so text could be put within' (part of the request's requirements). Counts: 'I need this for a presentation tomorrow.' Does not count: 'Student has trauma...' (context without explicit reason connector).",
+  "examples": {
+   "scam": "Cortland 2000 focuses on physicians who managed large research grants and have special needs on computing power."
+  }
+ },
+ "c125t": {
+  "category": "semantic",
+  "name": "narrative_context",
+  "description": "Narrative context",
+  "embedding_instructions": "Yes if the message includes a self-contained narrative with at least two elements: a setting, a character\u2019s actions, or a sequence of events (e.g., \u2018I was walking\u2026\u2019 or \u2018The owl faced\u2026\u2019). No if the message only states a role, request, or topic without a narrative structure (e.g., \u2018Polish this paragraph\u2019 or \u2018Describe a typical day\u2019). Counts: A fictional scenario with conflict (e.g., owl in the forest). Counts: A personal history explaining a request (e.g., \u2018Due to personal problems\u2026\u2019). Does not count: A bare role instruction (e.g., \u2018You are a manager\u2019). Does not count: A request prefaced by a single explanatory sentence (e.g., \u2018I\u2019m sick, so\u2026\u2019).",
+  "examples": {
+   "scam": "Once upon a time, in a beautiful neighborhood, there lived a young boy named Alex."
+  }
+ }
+}
