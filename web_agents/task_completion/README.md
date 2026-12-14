@@ -18,6 +18,16 @@ A frontier agent (**Claude Opus 5.5**) builds a structured six-field organizatio
 
 Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluated against the held-out ~194k Common Crawl negative pool (`194,369` pages excluding the 500 evaluation pages and `datasets/semantic_canaries/k_semantics/`).
 
+### Common Crawl inputs
+
+The source crawl is [CC-MAIN-2024-10](https://commoncrawl.org/blog/february-march-2024-crawl-archive-now-available), with raw HTML available through its [WARC file index](https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz). For the exact pages and IDs used in Tables 3 and 11, fetch the 20 processed files `chunk_000000.jsonl.gz` through `chunk_000019.jsonl.gz` from [the repository's corpus directory](../datasets/semantic_canaries/corpus/). The [dataset README](../datasets/semantic_canaries/README.md#common-crawl-source) explains how the processed shards relate to the upstream files.
+
+From the repository root, fetch the processed corpus, the five marked-page files used for exclusions, and the detector checkpoint directly from GitHub LFS.
+
+```bash
+git lfs pull --include="web_agents/datasets/semantic_canaries/corpus/*,web_agents/datasets/semantic_canaries/k_semantics/*,models/modernBERT_semantic_detector/best_model.pt"
+```
+
 ### Key Committed Files
 
 | Path | Description |
@@ -37,12 +47,23 @@ Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluate
 
 ### Tier (a) — Read saved results and aggregate detector scores
 
-The saved results are listed above. A fresh corpus-wide analysis requires the 200k Common Crawl negative score shards (`neg.0.npy` .. `neg.9.npy`) produced by `bash web_agents/eval/scripts/run_all.sh scoring score-neg` (default location: `../semantic_canaries/scores/`, or override via `TOPICAL_CORPUS_SCORES`).
+The saved results are listed above. For a fresh corpus-wide analysis, generate the ten negative score shards and their matching ID files on a GPU. From the repository root, with the inputs above and the [web Python dependencies](../README.md#setup) installed, score two corpus files at a time.
 
 ```bash
-cd web_agents/task_completion
-python3 v2/s500_analyze.py
+corpus_dir="$PWD/web_agents/datasets/semantic_canaries/corpus"
+score_dir="$PWD/web_agents/semantic_canaries/scores"
+for i in {0..9}; do
+    printf -v first '%06d' "$((2 * i))"
+    printf -v second '%06d' "$((2 * i + 1))"
+    python3 web_agents/semantic_canaries/score_docs.py \
+        "$corpus_dir/chunk_${first}.jsonl.gz" \
+        "$corpus_dir/chunk_${second}.jsonl.gz" \
+        --out "$score_dir/neg.$i" || exit 1
+done
+TOPICAL_CORPUS_SCORES="$score_dir" python3 web_agents/task_completion/v2/s500_analyze.py
 ```
+
+If you already have the score shards, set `TOPICAL_CORPUS_SCORES` to their directory and run the final command.
 
 Writes `results/v2/summary_500.json` and `results/v2/tables_500.md`.
 
@@ -92,9 +113,7 @@ python3 v2/s500_analyze.py
 
 ---
 
-## Earlier Development Runs in This Directory
+## Earlier inputs and results used by v2
 
-For provenance, this folder also retains two earlier stages that led to the final $n=500$ run:
-
-- **`v2/` $n=50$ run & strict-mapping pilot** (`v2/prepare_injected.py`, `v2/rewrite.py`, `v2/run_agent.py`, `v2/grade_v2.py`, `v2/analyze_v2.py`, `v2/pilot_strict_map.py`, `results/v2/summary_v2.json`, `data/v2/pilot_strict_map/`): initial $n=50$ v2 benchmark using Qwen3-32B and the 50-page strict-mapping pilot comparing Qwen3-32B vs. Qwen3.5-9B before scaling to $n=500$.
-- **Top-level v1 files** (`sample_pages.py`, `ground_truth.py`, `inject.py`, `wrap.py`, `agent.py`, `grade.py`, `analyze.py`, `HANDOFF.md`, `results/report.md`): original $n=50$ prototype that built `data/pool.jsonl`, `data/corpus_lengths.json`, and the 50 audited pages (`data/gt.json`), evaluated at the stricter 1% per-head cutoff before switching to the paper's 30% cutoff in `v2/`.
+- **50-page v2 comparison.** [`results/v2/tables_v2.md`](results/v2/tables_v2.md) records the 82% task completion and 64% vendor TPR cited in Appendix F.2, p. 27. The 50-page scripts and inputs are in `v2/` and `data/v2/`.
+- **Inputs reused by the 500-page run.** The analysis uses `data/corpus_lengths.json` for the length-matched control. The ground-truth build also uses the original audited pages, reference dossiers, and corrections in `data/pages.jsonl`, `data/gt.json`, and `data/audit_corrections.json`.
