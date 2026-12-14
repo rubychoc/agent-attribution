@@ -73,25 +73,35 @@ sudo apt-get install git-lfs
 
 git lfs install
 
-# Clone — LFS objects download automatically
-git clone https://github.com/rubychoc/agent-attribution.git
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/rubychoc/agent-attribution.git
 cd agent-attribution
 
-# If LFS objects were not pulled automatically
-git lfs pull
+# Fetch the other large files. See Common Crawl data below for the corpus.
+git lfs pull --exclude="web_agents/datasets/semantic_canaries/corpus/*"
 ```
 
 ## Common Crawl data
 
-The web evaluations use [Common Crawl CC-MAIN-2024-10](https://commoncrawl.org/blog/february-march-2024-crawl-archive-now-available). The [upstream WARC index](https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz) lists the raw archives. The paper's exact filtered sample is available in [`web_agents/datasets/semantic_canaries/corpus/`](web_agents/datasets/semantic_canaries/corpus/), from `chunk_000000.jsonl.gz` through `chunk_000019.jsonl.gz`. The upstream index covers the full crawl. Use the Git LFS files to reproduce the paper's page IDs and splits.
+**Exact evaluation corpus.** Download `chunk_000000.jsonl.gz` through
+`chunk_000019.jsonl.gz` from the artifact's Zenodo deposit and place them in
+`web_agents/datasets/semantic_canaries/corpus/`. Keep the files compressed.
+The Zenodo record link is pending. For Tables 3 and 11, follow the
+[GPU scoring and analysis commands](web_agents/task_completion/README.md#reproduction).
 
-From the repository root, download the 20 corpus shards, the five marked-page files used for exclusions, and the ModernBERT checkpoint:
+**Upstream crawl.** The source is
+[Common Crawl CC-MAIN-2024-10](https://commoncrawl.org/blog/february-march-2024-crawl-archive-now-available).
+Download its [WARC file index](https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz)
+from the public Common Crawl server:
 
 ```bash
-git lfs pull --include="web_agents/datasets/semantic_canaries/corpus/*,web_agents/datasets/semantic_canaries/k_semantics/*,models/modernBERT_semantic_detector/best_model.pt"
+curl -fLO https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz
+gzip -dc warc.paths.gz > warc.paths
 ```
 
-See the [GPU scoring and analysis commands](web_agents/task_completion/README.md#reproduction) for Tables 3 and 11.
+Each line is a path under `https://data.commoncrawl.org/`. To download a raw
+archive, copy its path from the list and append it to that base URL. The index
+covers the full crawl. Use the processed Zenodo shards for the paper's exact
+page IDs and splits.
 
 ## Requirements
 

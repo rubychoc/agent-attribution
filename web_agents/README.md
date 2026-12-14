@@ -92,19 +92,13 @@ the answer key everything else is scored against. See
 
 ---
 
-## What ships with the repo
+## Where to get the data and model
 
-The detector and the evaluation data are in Git LFS:
-
-```bash
-git lfs pull
-```
-
-| | Where | Size |
+| Input | Where to place it | Source |
 |---|---|---|
-| detector, 28 heads | `models/modernBERT_semantic_detector/` | 590 MB |
-| 200k-page corpus | `datasets/semantic_canaries/corpus/` | 2.5 GB gzipped |
-| planted pages | `datasets/semantic_canaries/k_semantics/` | 59 MB gzipped |
+| Detector, 28 heads | `models/modernBERT_semantic_detector/` | Git LFS |
+| 200k-page Common Crawl corpus | `web_agents/datasets/semantic_canaries/corpus/` | [Zenodo corpus and upstream download instructions](../README.md#common-crawl-data) |
+| Planted pages | `web_agents/datasets/semantic_canaries/k_semantics/` | Git LFS |
 
 Files are read compressed — nothing needs unpacking. The *training* corpus is
 not included; the `pipeline` commands rebuild it.

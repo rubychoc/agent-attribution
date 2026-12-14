@@ -20,13 +20,12 @@ Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluate
 
 ### Common Crawl inputs
 
-The source crawl is [CC-MAIN-2024-10](https://commoncrawl.org/blog/february-march-2024-crawl-archive-now-available), with raw HTML available through its [WARC file index](https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz). For the exact pages and IDs used in Tables 3 and 11, fetch the 20 processed files `chunk_000000.jsonl.gz` through `chunk_000019.jsonl.gz` from [the repository's corpus directory](../datasets/semantic_canaries/corpus/). The [dataset README](../datasets/semantic_canaries/README.md#common-crawl-source) explains how the processed shards relate to the upstream files.
-
-From the repository root, fetch the processed corpus, the five marked-page files used for exclusions, and the detector checkpoint directly from GitHub LFS.
-
-```bash
-git lfs pull --include="web_agents/datasets/semantic_canaries/corpus/*,web_agents/datasets/semantic_canaries/k_semantics/*,models/modernBERT_semantic_detector/best_model.pt"
-```
+Follow the [root Common Crawl instructions](../../README.md#common-crawl-data)
+for the exact 20 processed shards and the upstream WARC index. The scorer reads
+the gzip files directly from `web_agents/datasets/semantic_canaries/corpus/`.
+Full-corpus analysis also uses the five marked-page files in
+`web_agents/datasets/semantic_canaries/k_semantics/` to exclude page IDs and
+the checkpoint at `models/modernBERT_semantic_detector/best_model.pt` for scoring.
 
 ### Key Committed Files
 

@@ -1,13 +1,8 @@
 # Semantic-canary datasets
 
-The two halves of the evaluation set: the ~200k-page negative corpus and the
-canary-planted positives. Both ship gzipped through Git LFS, and both are read
-directly in compressed form — `score_docs.py` decompresses transparently, so
-nothing needs unpacking first.
-
-```bash
-git lfs pull --include "web_agents/datasets/semantic_canaries/**"
-```
+The evaluation uses a ~200k-page negative corpus and canary-planted positives.
+Get the negative corpus through the [root download instructions](../../../README.md#common-crawl-data).
+The marked-page files are tracked in Git LFS. The scorer reads both in gzip format.
 
 | | Files | On disk | Uncompressed |
 |---|---|---|---|
@@ -18,7 +13,7 @@ git lfs pull --include "web_agents/datasets/semantic_canaries/**"
 
 [CC-MAIN-2024-10](https://commoncrawl.org/blog/february-march-2024-crawl-archive-now-available) provides the upstream crawl. Its [`warc.paths.gz`](https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz) lists the raw WARC archives.
 
-The evaluation uses the 20 repository files in [`corpus/`](corpus/), from `chunk_000000.jsonl.gz` through `chunk_000019.jsonl.gz`. They contain the filtered, deduplicated HTML sample split into local shards. The shipped records retain the paper's document IDs and the HTML. A per-document mapping to the original WARC archives is unavailable in these records, so the upstream crawl index alone cannot recover the exact evaluation sample. Use the Git LFS command above for the published sample.
+Place the 20 processed evaluation files in `corpus/`, from `chunk_000000.jsonl.gz` through `chunk_000019.jsonl.gz`. They contain the filtered, deduplicated HTML sample split into local shards. The shipped records retain the paper's document IDs and the HTML. A per-document mapping to the original WARC archives is unavailable in these records, so the upstream crawl index alone cannot recover the exact evaluation sample. Use the Zenodo corpus identified in the [root README](../../../README.md#common-crawl-data) for the published sample.
 
 ## corpus/
 
