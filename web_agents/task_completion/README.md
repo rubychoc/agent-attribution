@@ -1,12 +1,12 @@
 # Web Task Completion Under Semantic Canaries
 
-This folder evaluates end-to-end web-agent task completion under semantic canaries (`k=7`) and adaptive adversaries, producing **Table 6** (Appendix F in the paper).
+This folder evaluates end-to-end web-agent task completion under semantic canaries (`k=7`) and adaptive adversaries, producing **Table 9** (Appendix F in the paper).
 
 A frontier agent (**Claude Opus 5.5**) builds a structured six-field organization profile (*dossier*) from each of **500 English Common Crawl pages** under benign and adversarial setups. Attribution uses the same 28-head ModernBERT HTML detector (`../semantic_canaries/`, checkpoint in `../../models/modernBERT_semantic_detector/`) at the paper's 30% per-head cutoff, with no retraining.
 
 ---
 
-## Paper Evaluation (`v2/`, $n = 500$, Table 6)
+## Paper Evaluation (`v2/`, $n = 500$, Table 9)
 
 | Setup | What the agent sees | Measures |
 |---|---|---|
@@ -35,7 +35,7 @@ Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluate
 
 ## Reproduction
 
-### Tier (a) — Regenerate Table 6 numbers from committed scores (CPU only)
+### Tier (a) — Regenerate Table 9 numbers from committed scores (CPU only)
 
 Requires the 200k Common Crawl negative score shards (`neg.0.npy` .. `neg.9.npy`) produced by `bash web_agents/eval/scripts/run_all.sh scoring score-neg` (default location: `../semantic_canaries/scores/`, or override via `TOPICAL_CORPUS_SCORES`).
 

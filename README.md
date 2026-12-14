@@ -21,7 +21,7 @@ The paper evaluates this in three distinct agent deployment settings, each corre
 
 | Folder | Setting |
 |---|---|
-| [`communication_agents/`](communication_agents/) | Chat and forum agents (Qwen 2.5 7B + activation probe) |
+| [`communication_agents/`](communication_agents/) | Communication-agent results in Tables 1 and 2 |
 | [`web_agents/`](web_agents/) | Web agents parsing canary-injected HTML (ModernBERT) |
 | [`cyber_agents/`](cyber_agents/) | CTF-solving agents on canary-injected web challenges (ModernBERT, shared with web) |
 

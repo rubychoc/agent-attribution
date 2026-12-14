@@ -14,7 +14,7 @@ Two kinds of hidden signal are tested here:
 ```
 lexical_canaries/    does the string survive extraction?
 semantic_canaries/   does the classifier find the planted topics?
-task_completion/     web-agent dossier task completion under semantic canaries (Table 6)
+task_completion/     web-agent dossier task completion under semantic canaries (Table 9)
 speed_test/          how fast can a vendor search a corpus for a string?
 eval/                the figures, and the commands that produce them
 ```
@@ -34,9 +34,25 @@ cd web_agents/eval/scripts
 bash run_all.sh figures
 ```
 
-Redraws both semantic-canary panels from committed numbers, and prints the table
-behind them. The lexical and speed figures come from the two notebooks in
-`eval/`.
+Redraws both semantic-canary panels from committed numbers and prints the table
+behind them.
+
+For the lexical and search-speed figures, install Jupyter Notebook, NumPy,
+pandas, Matplotlib, seaborn, and SciPy. From the repository root, start Jupyter
+in `web_agents/eval/`.
+
+```bash
+cd web_agents/eval
+jupyter notebook
+```
+
+Open each notebook and run all cells in order. Both notebooks use committed
+results and can run offline.
+
+| Paper figure | Notebook | PDF output |
+|---|---|---|
+| Figure 5 | [`preprocessing_experiment_results.ipynb`](eval/preprocessing_experiment_results.ipynb) | `eval/figures/lexical_survival.pdf`, plus `eval/figures/top_canary_types_mean_all_profiles.pdf` |
+| Figure 10 | [`plot_speedtest.ipynb`](eval/plot_speedtest.ipynb) | `eval/figures/search_speed_plot.pdf` |
 
 ## Re-run the detector — GPU
 
