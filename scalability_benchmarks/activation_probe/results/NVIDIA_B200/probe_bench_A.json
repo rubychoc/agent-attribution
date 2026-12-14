@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "started": "2026-11-10T12:04:11",
+  "host": "modal",
+  "argv": [
+   "bench_probe.py",
+   "--tag",
+   "A",
+   "--phases",
+   "info",
+   "orig",
+   "check"
+  ],
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "python": "3.11.0",
+  "slurm_job": null,
+  "transformers": "4.57.6",
+  "probe_sha256": "4f5997839a434daaa2666c67983b03a4f7fd4904c1ff4a1d80d9da4dbb0398b8",
+  "corpus": {
+   "source": "seeded_180k/texts seeded_k5_shard00..",
+   "n": 100000,
+   "user_turns": 675982,
+   "mean_turns_per_conv": 6.75982
+  },
+  "finished": "2026-11-10T12:10:34"
+ },
+ "info": {
+  "gpu": "NVIDIA B200",
+  "gpu_total_gb": 178.339,
+  "qwen_id": "Qwen/Qwen2.5-7B-Instruct",
+  "qwen_dtype": "torch.float16",
+  "qwen_params": 7615616512,
+  "qwen_param_gb": 14.185,
+  "qwen_params_used_layers_0_23_plus_embed": 6138384384,
+  "probe_params": 13000734,
+  "probe_param_mb": 49.59,
+  "probe_file_mb": 49.6,
+  "probe_arch": "bidirectional GRU, 3 layers, hidden 256, input 13x512=6656, 30 outputs",
+  "gpu_mem_after_load_gb": 14.239,
+  "nvidia_smi": "NVIDIA B200, 183359 MiB, 610.57.04"
+ },
+ "orig": {
+  "n_conversations": 2000,
+  "wall_s": 368.69990971700145,
+  "conv_per_s": 5.424465662427517,
+  "latency_ms_per_conv": {
+   "n": 2000,
+   "mean": 184.34995485850075,
+   "std": 22.95283576178975,
+   "min": 151.97803699993528,
+   "p50": 183.44849650003425,
+   "p90": 210.19998070001975,
+   "p95": 218.86177239997266,
+   "p99": 262.7087533399788,
+   "max": 371.9933720000199
+  },
+  "peak_allocated_gb": 14.56,
+  "peak_reserved_gb": 14.645
+ },
+ "best_batch_size": 64,
+ "check": {
+  "n_conversations": 500,
+  "max_abs_diff": 0.012559175491333008,
+  "mean_abs_diff": 5.6562192185083404e-05,
+  "frac_scores_diff_gt_0_01": 0.0002666666666666667,
+  "frac_decisions_flip_at_0_5": 6.666666666666667e-05
+ }
+}
