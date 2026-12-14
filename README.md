@@ -24,6 +24,7 @@ The paper evaluates this in three distinct agent deployment settings, each corre
 | [`communication_agents/`](communication_agents/) | Chat and forum agents (Qwen 2.5 7B + activation probe) |
 | [`web_agents/`](web_agents/) | Web agents parsing canary-injected HTML (ModernBERT) |
 | [`cyber_agents/`](cyber_agents/) | CTF-solving agents on canary-injected web challenges (ModernBERT, shared with web) |
+| [`scalability_benchmarks/`](scalability_benchmarks/) | Datacenter GPU (H200 / B200 / B300) throughput benchmarks for Section 6.2 |
 
 Each folder is self-contained and includes three reproduction tiers (see below).
 

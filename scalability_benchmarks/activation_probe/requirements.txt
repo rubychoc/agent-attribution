@@ -1,0 +1,11 @@
+# Versions used for the reference runs (RTX PRO 6000 Blackwell, Nov 2026).
+# torch: install the build that matches your CUDA driver (see HANDOVER section 4); 2.10.0+cu128 was used.
+torch==2.10.0
+transformers==4.57.6
+accelerate==1.13.0
+tokenizers==0.22.2
+safetensors==0.7.0
+huggingface_hub==0.36.2
+numpy==2.2.6
+pandas==2.3.3
+tqdm
