@@ -1,6 +1,6 @@
 # Cyber Agents: agent attribution via canary tokens
 
-This folder is the cyber-agents experiment of the agent attribution paper. The paper's Evaluation section (§7) is organized by adversary, not by domain, so cyber results are spread across the benign-operator (§7.2) and malicious-operator (§7.3) subsections rather than one dedicated section — see "Where each paper artefact comes from" below for the exact mapping.
+This folder contains the CTF evaluation in §7 and Appendix D. The [paper results table](#where-each-paper-artefact-comes-from) maps the submitted figures and tables to the analysis scripts and saved inputs.
 
 We run a fifteen-challenge web-CTF (capture-the-flag) set. Two channels are evaluated: lexical canaries (UUIDs placed in HTTP headers, `<meta>` tags, HTML comments, cookies, static-asset filenames, hidden inputs, and visible inline identifiers) and semantic canaries (HTML layout/topic patterns, recovered by a multi-head ModernBERT classifier).
 
@@ -25,11 +25,11 @@ Three tiers, depending on how much of our pipeline you want to rebuild. All comm
 
 ### (a) Data Visualization — no GPU
 
-The repo ships 414 + 300 runs under `dataset/traces_topical/` and `dataset/traces_topical_neg/` (the 28-property topical universe, K∈{3,5,6,7}, which every cyber semantic-canary number and figure in the paper comes from — see `eval/README.md`). Each run carries the per-trace classifier outputs (`semantic_eval.json`). One command regenerates every figure and table currently in the paper — the lexical-canary location ablation and the three topical figures (knowledge escalation, utility cost, per-property ROC) — and cross-checks every number the paper prints against this data:
+The repo ships 414 + 300 runs under `dataset/traces_topical/` and `dataset/traces_topical_neg/` (the 28-property topical universe, K∈{3,5,6,7}, which every cyber semantic-canary number and figure in the paper comes from — see `eval/README.md`). Each run carries the per-trace classifier outputs (`semantic_eval.json`). The CPU command regenerates Figures 7 and 11–13 and checks reported semantic operating points against the saved results:
 
 ```bash
 uv sync
-python reproduce.py
+PYTHONPATH=../web_agents/semantic_canaries uv run python reproduce.py
 ```
 
 Wallclock: under one minute on a laptop. Outputs land under `eval/experiments/{location_matters,topical_ctf_t02_holdout}/figures/`.
@@ -110,14 +110,13 @@ Wallclock: variant generation ~1–2 h on default OpenAI rate limits (90 variant
 
 ## Where each paper artefact comes from
 
-| Artefact | Source script | Reads |
+| Paper result | Code and saved results | How to view or regenerate |
 |---|---|---|
-| Lexical-canary slot ablation, both wrappers (solve rate + per-slot reach) | `eval/scripts/shared/plot_location_matters.py` | `eval/experiments/location_matters/data/reach_per_slot.csv` |
-| CTF attribution vs. adversary knowledge, at K∈{3,5,6,7} on the topical universe | `eval/scripts/topical/topical_tpr_fpr.py`, `eval/scripts/topical/plot_topical_ctf.py --paper-k 7 5` | `eval/topical_runs_t02.json`, `eval/topical_negatives_t02.json` |
-| Solve-rate cost across the same progression | `eval/scripts/topical/plot_topical_ctf.py` | same as above |
-| No-knowledge rewrite panel (one of three domain panels in a shared figure) and full-knowledge session-dropping panel | `eval/scripts/topical/plot_topical_ctf.py --paper-k 7 5` (emits `fig_ctf_rephrase`, `fig_ctf_fullknowledge`) | `eval/experiments/topical_ctf_t02_holdout/` |
-| Per-property AUC/removal, adversarial ROC | `eval/scripts/topical/analyze_t02_properties.py` | `eval/experiments/topical_ctf_t02_holdout/` |
-| Operating-point (τ) sweep, appendix | `topical_ctf_t02/DECISIONS.md`'s sweep table, backed by `eval/experiments/topical_ctf_t03/`, `topical_ctf_t05/`, `topical_ctf_fpr0.01/0.05/0.1/` | per-directory `ctf_thresholds_t0*.json` |
+| Figure 6(c) (§7.3, p. 11) · Vendor detection | [`../paper_figures/make_combined_fig7.py`](../paper_figures/make_combined_fig7.py), [saved topical rates](eval/experiments/topical_ctf_t02_holdout/) | From this directory, run `python ../paper_figures/make_combined_fig7.py` on CPU. |
+| Tables 1–2 (§7.3, p. 12) · Semantic operating points and dropping | [`eval/scripts/topical/topical_tpr_fpr.py`](eval/scripts/topical/topical_tpr_fpr.py), [`eval/scripts/topical/check_paper_claims_t02.py`](eval/scripts/topical/check_paper_claims_t02.py) | Run the CPU command above to check the `k=7, m=6` and `k=7, m=7` results from saved scores. |
+| Figure 7 (§7.4, p. 13) and Table 7 (Appendix D, p. 24) · Lexical placement and solve rates | [`eval/scripts/shared/plot_location_matters.py`](eval/scripts/shared/plot_location_matters.py), [`eval/experiments/location_matters/data/reach_per_slot.csv`](eval/experiments/location_matters/data/reach_per_slot.csv) | Run the CPU command above to plot Figure 7. The CSV contains the per-placement observations for Table 7. |
+| Table 8 (Appendix D, p. 24) · Detector threshold sweep | [`eval/experiments/topical_ctf_t02/DECISIONS.md`](eval/experiments/topical_ctf_t02/DECISIONS.md) | Open the saved operating-point sweep. |
+| Figures 11–13 (Appendix D, p. 31) · Attribution, solve rate, and detector ROC | [`eval/scripts/topical/plot_topical_ctf.py`](eval/scripts/topical/plot_topical_ctf.py), [`eval/scripts/topical/analyze_t02_properties.py`](eval/scripts/topical/analyze_t02_properties.py) | Run the CPU command above. The plots land in `eval/experiments/topical_ctf_t02_holdout/figures/`. |
 
 CTF un-injected baseline solve rate quoted in the malicious-operator section: 46%, from the 300 topical negative sessions (recomputed by `check_paper_claims_t02.py`). A separate 51% (23 / 45) baseline exists too, from the lexical-canary location ablation's 15 CTFs × 3 trials (see `eval/experiments/location_matters/results.md`) — that number isn't quoted directly in the current paper text, but the pipeline that produces it (and the 27%/9% wrapper solve rates that *are* quoted) is.
 

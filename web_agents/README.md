@@ -14,7 +14,7 @@ Two kinds of hidden signal are tested here:
 ```
 lexical_canaries/    does the string survive extraction?
 semantic_canaries/   does the classifier find the planted topics?
-task_completion/     web-agent dossier task completion under semantic canaries (Table 9)
+task_completion/     web-agent dossier task completion under semantic canaries (Tables 3 and 11)
 speed_test/          how fast can a vendor search a corpus for a string?
 eval/                the figures, and the commands that produce them
 ```
@@ -27,7 +27,16 @@ eval/                the figures, and the commands that produce them
 
 ---
 
-## Reproduce the figures — no GPU, seconds
+## Paper results
+
+| Paper result | Code and saved results | How to view or regenerate |
+|---|---|---|
+| Figure 5 (§7.2, p. 11) · Lexical survival | [`eval/preprocessing_experiment_results.ipynb`](eval/preprocessing_experiment_results.ipynb) | Open the [saved top-eight plot](eval/figures/top_canary_types_mean_all_profiles.pdf) or run all notebook cells. |
+| Figure 6(a) (§7.3, p. 11) and Tables 1–2 (§7.3, p. 12) · Semantic detection and dropping | [`eval/scripts/make_paper_figures.py`](eval/scripts/make_paper_figures.py), [`semantic_canaries/results/submitted/`](semantic_canaries/results/submitted/README.md) | Run `bash run_all.sh figures` from `web_agents/eval/scripts/` for the web plots and values. |
+| Table 3 (§7.4, p. 13) and Table 11 (Appendix F, p. 28) · 500-page task completion | [`task_completion/v2/s500_analyze.py`](task_completion/v2/s500_analyze.py), [saved results and reproduction instructions](task_completion/README.md) | The task-completion guide shows the paper's operating points. Generate the corpus scores on GPU for a fresh full-corpus analysis. |
+| Figure 9 (Appendix C, p. 22) · Exact search latency cited in §6.2 | [`eval/plot_speedtest.ipynb`](eval/plot_speedtest.ipynb), [`speed_test/results/`](speed_test/results/) | Run all notebook cells on the five saved timing logs. |
+
+## Reproduce the figures from saved results
 
 ```bash
 cd web_agents/eval/scripts
@@ -52,7 +61,7 @@ results and can run offline.
 | Paper figure | Notebook | PDF output |
 |---|---|---|
 | Figure 5 | [`preprocessing_experiment_results.ipynb`](eval/preprocessing_experiment_results.ipynb) | `eval/figures/lexical_survival.pdf`, plus `eval/figures/top_canary_types_mean_all_profiles.pdf` |
-| Figure 10 | [`plot_speedtest.ipynb`](eval/plot_speedtest.ipynb) | `eval/figures/search_speed_plot.pdf` |
+| Figure 9 | [`plot_speedtest.ipynb`](eval/plot_speedtest.ipynb) | `eval/figures/search_speed_plot.pdf` |
 
 ## Re-run the detector — GPU
 

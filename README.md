@@ -2,7 +2,7 @@
 
 This repository accompanies the paper **"Who Owns This Agent? Tracing AI Agents Back to Their Owners"**, submitted to USENIX Security.
 
-All figures, charts, and tables in the paper — including the appendix — can be reproduced using this repository.
+The [paper results index](#paper-results-index) maps the main evaluation figures and tables to their code and saved results.
 
 ---
 
@@ -26,7 +26,23 @@ The paper evaluates this in three distinct agent deployment settings, each corre
 | [`cyber_agents/`](cyber_agents/) | CTF-solving agents on canary-injected web challenges (ModernBERT, shared with web) |
 | [`scalability_benchmarks/`](scalability_benchmarks/) | Datacenter GPU (H200 / B200 / B300) throughput benchmarks for Section 6.2 |
 
-Each folder is self-contained and includes three reproduction tiers (see below).
+## Paper results index
+
+Figure and table numbers follow the submitted PDF. Commands in this table start from the repository root.
+
+| Paper result | Code and saved results | How to view or regenerate |
+|---|---|---|
+| Detector throughput (§6.2, p. 9) · Activation probe and ModernBERT | [`scalability_benchmarks/summarize.py`](scalability_benchmarks/summarize.py), [timing inputs and results](scalability_benchmarks/README.md) | Run `python scalability_benchmarks/summarize.py` to print the saved timings by GPU. |
+| Figure 5 (§7.2, p. 11) · Web lexical-canary survival | [`web_agents/eval/preprocessing_experiment_results.ipynb`](web_agents/eval/preprocessing_experiment_results.ipynb) | Run all notebook cells or open [the saved plot](web_agents/eval/figures/top_canary_types_mean_all_profiles.pdf). |
+| Figure 6 (§7.3, p. 11) · Vendor detection across all three settings | [`paper_figures/make_combined_fig7.py`](paper_figures/make_combined_fig7.py) | Run `python paper_figures/make_combined_fig7.py` on CPU. The output is `paper_figures/vendor_detection_combined.pdf`. |
+| Tables 1–2 (§7.3, p. 12) · Selected operating points and dropping | [Web results](web_agents/semantic_canaries/results/submitted/README.md), [message results](communication_agents/messages/README.md#paper-results), [cyber results](cyber_agents/README.md#where-each-paper-artefact-comes-from) | Open the per-setting results. The linked guides identify the inputs and analysis commands for each row. |
+| Table 3 (§7.4, p. 13) · Web task completion and attribution | [`web_agents/task_completion/v2/s500_analyze.py`](web_agents/task_completion/v2/s500_analyze.py), [saved web evaluation](web_agents/task_completion/README.md) | Open the task-completion README for the paper's `m=6` values. The [reproduction instructions](web_agents/task_completion/README.md#reproduction) describe generating the Common Crawl scores on GPU before running the analysis. |
+| Figure 7 (§7.4, p. 13) · Cyber lexical placement and solve rates | [`cyber_agents/eval/scripts/shared/plot_location_matters.py`](cyber_agents/eval/scripts/shared/plot_location_matters.py), [saved placement data](cyber_agents/eval/experiments/location_matters/data/reach_per_slot.csv) | Run `cd cyber_agents && python eval/scripts/shared/plot_location_matters.py` on CPU. |
+
+The post-detection verification numbers in §7.3 (p. 12) come from the
+[three setting reports in `llm_check/`](llm_check/README.md). Figure 9
+(Appendix C, p. 22) supplies the lexical search timings cited in §6.2. See
+[`web_agents/eval/plot_speedtest.ipynb`](web_agents/eval/plot_speedtest.ipynb).
 
 ---
 
@@ -36,7 +52,7 @@ Every section folder supports three levels of reproducibility:
 
 | Tier | Description | GPU Required |
 |---|---|---|
-| **(a) Data Visualization** | Regenerate all paper figures and tables from precommitted predictions and probe outputs | No |
+| **(a) Data Visualization** | Read saved results and regenerate plots or tables with the inputs documented in each setting | No |
 | **(b) Inference and Evaluation with pretrained models + precomputed datasets** | Re-run classifier/probe inference using the shipped model checkpoint and datasets | Yes |
 | **(c) End-to-End Training** | Regenerate datasets, fine-tune models, run agents end-to-end | Yes |
 
@@ -63,13 +79,6 @@ cd agent-attribution
 
 # If LFS objects were not pulled automatically
 git lfs pull
-```
-
-After cloning, extract the forum data for the communication agents section:
-
-```bash
-cd communication_agents
-tar xzf forum.tar.gz   # → ./forum/{benign,malicious}/<scenario>/...
 ```
 
 ## Requirements
@@ -107,7 +116,7 @@ Affected scripts:
 
 ### Hardware
 
-All experiments were run on an **NVIDIA RTX Pro 6000 Blackwell (96 GB)**.
+The setting-specific guides describe the evaluation hardware, including an **NVIDIA RTX Pro 6000 Blackwell (96 GB)**. The [detector throughput benchmarks](scalability_benchmarks/README.md) list timings by GPU.
 
 
 

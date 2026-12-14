@@ -47,6 +47,12 @@ The message texts are not redistributed: they come from WildChat-1M, ShareGPT an
 gated and its licence does not allow redistribution). `step0_pool.py` and `step0_lmsys.py` rebuild the splits from
 the public datasets, and `workdir/data/splits_ids/` lists the exact messages used. Clone with Git LFS installed.
 
+## Paper results
+
+- **Figure 6(b), §7.3, p. 11.** Run `python ../../paper_figures/make_combined_fig7.py` from this directory. It reads the [committed message curves](../../paper_figures/data/comm_natural/).
+- **Table 1, §7.3, p. 12.** Open [`results/step8_attacks/attack_tables.md`](results/step8_attacks/attack_tables.md) for the `k=9, m=8` row at the 30% per-head cutoff. Rebuild this report with [`code/s8_attack_tables.py`](code/s8_attack_tables.py) as shown below.
+- **Table 2, §7.3, p. 12.** Open [`results/step7_marked/marked_report.md`](results/step7_marked/marked_report.md) for `k=9, m=9` at the same cutoff. The unmarked false-match and discard rates are backed by [`code/s6_eval_unmarked.py`](code/s6_eval_unmarked.py).
+
 ## Reproducing
 
 All scripts read and write under `workdir/` (override with `COMM_MSG_DATA`). Job scripts run from this folder and use

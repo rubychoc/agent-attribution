@@ -1,12 +1,12 @@
 # Web Task Completion Under Semantic Canaries
 
-This folder evaluates end-to-end web-agent task completion under semantic canaries (`k=7`) and adaptive adversaries, producing **Table 9** (Appendix F in the paper).
+This folder evaluates end-to-end web-agent task completion under semantic canaries (`k=7`) and adaptive adversaries, reported in **Table 3** (§7.4, p. 13) and **Table 11** (Appendix F, p. 28). Table 3 uses the `m=6` operating point.
 
 A frontier agent (**Claude Opus 5.5**) builds a structured six-field organization profile (*dossier*) from each of **500 English Common Crawl pages** under benign and adversarial setups. Attribution uses the same 28-head ModernBERT HTML detector (`../semantic_canaries/`, checkpoint in `../../models/modernBERT_semantic_detector/`) at the paper's 30% per-head cutoff, with no retraining.
 
 ---
 
-## Paper Evaluation (`v2/`, $n = 500$, Table 9)
+## Paper evaluation (`v2/`, 500 pages, Tables 3 and 11)
 
 | Setup | What the agent sees | Measures |
 |---|---|---|
@@ -22,12 +22,12 @@ Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluate
 
 | Path | Description |
 |---|---|
-| `results/v2/summary_500.json` | Machine-readable headline metrics, Wilson 95% CIs, McNemar tests, and threshold sweeps |
-| `results/v2/tables_500.md` | Formatted summary tables for the $n=500$ evaluation |
+| [`results/v2/summary_500.json`](results/v2/summary_500.json) | Machine-readable headline metrics, Wilson 95% CIs, McNemar tests, and threshold sweeps |
+| [`results/v2/tables_500.md`](results/v2/tables_500.md) | Formatted summary tables for the $n=500$ evaluation |
 | `data/v2/scale500/gt_500.json` | Ground-truth dossiers for all 500 pages (50 audited + 450 Gemini 3.8 Flash drafted) |
 | `data/v2/scale500/injected_k7_500.jsonl` | Canary-injected pages ($k=7$) |
 | `data/v2/scale500/wrapped/` | Qwen3.5-9B rephrased (`arm3_rephrase.jsonl`) and mapped (`arm4_mapping.jsonl`) pages |
-| `data/v2/scale500/agent/` | Claude Opus 5.5 dossier outputs for all 4 online setups |
+| `data/v2/scale500/runs/` | Claude Opus 5.5 dossier outputs for all 4 online setups |
 | `data/v2/scale500/grades.json` | Field-level and strict-pass grading results (deterministic + Gemini 3.8 Flash judge) |
 | `data/v2/scale500/scores/` | Precomputed 28-head ModernBERT score arrays (`.npy` + `.ids.json`) |
 
@@ -35,9 +35,9 @@ Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluate
 
 ## Reproduction
 
-### Tier (a) — Regenerate Table 9 numbers from committed scores (CPU only)
+### Tier (a) — Read saved results and aggregate detector scores
 
-Requires the 200k Common Crawl negative score shards (`neg.0.npy` .. `neg.9.npy`) produced by `bash web_agents/eval/scripts/run_all.sh scoring score-neg` (default location: `../semantic_canaries/scores/`, or override via `TOPICAL_CORPUS_SCORES`).
+The saved results are listed above. A fresh corpus-wide analysis requires the 200k Common Crawl negative score shards (`neg.0.npy` .. `neg.9.npy`) produced by `bash web_agents/eval/scripts/run_all.sh scoring score-neg` (default location: `../semantic_canaries/scores/`, or override via `TOPICAL_CORPUS_SCORES`).
 
 ```bash
 cd web_agents/task_completion

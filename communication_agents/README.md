@@ -1,13 +1,12 @@
 # Communication Agents — agent attribution via semantic canaries
 
 Companion code for the communication-agent results in **"Who Owns This Agent?
-Tracing AI Agents Back to Their Owners."** This folder reproduces every
-communication result and figure in the paper. It has two parts:
+Tracing AI Agents Back to Their Owners."** The evaluation uses two datasets:
 
 | Part | Folder | Paper results |
 |---|---|---|
-| Real user messages (WildChat, ShareGPT, LMSYS-Chat-1M), 30 mined writing semantics, ModernBERT detector | [`messages/`](messages/README.md) | main text: communication setup, vendor-detection panels, both operating-point tables |
-| Synthetic multi-turn conversations, 30 stylistic markers, activation probe (this page) | `code/`, `data/`, `results/` | Fig. rewrite-robustness, appendix attribution grid over k, wrong-key worst case, prompts |
+| Real user messages (WildChat, ShareGPT, LMSYS-Chat-1M), 30 mined writing semantics, ModernBERT detector | [`messages/`](messages/README.md) | §7.1.1 setup, Figure 6(b), and Tables 1–2 |
+| Synthetic multi-turn conversations, 30 stylistic markers, activation probe (this page) | `code/`, `data/`, `results/` | Appendix E, Tables 9–10 and Figures 20–21 |
 
 The LLM check after detection, which covers all three domains, is in [`../llm_check/`](../llm_check/README.md).
 
@@ -72,8 +71,7 @@ download step.
 python code/eval/eval_180k.py            # benign attribution table
 python code/eval/eval_rephrase.py        # paraphrase-attack table
 python code/eval/eval_mapping_full.py    # mapping-attack table
-python code/eval/paper_tables.py         # every communication number in the paper's tables
-python code/figures/plot_paper_panels.py         # main-text panels (rephrasing, full knowledge)
+python code/eval/paper_tables.py         # activation-probe results for Appendix E
 python code/figures/plot_comm_attribution_grid.py  # appendix attribution grid
 python code/figures/make_rewrite_robustness.py   # Fig. rewrite-robustness
 ```
@@ -111,18 +109,14 @@ probe with no extra flags. To reproduce a different codebook, set
 `probe/`. Each script documents its arguments under `--help`. GPU steps were run
 on an RTX 6000 Pro (Blackwell, 96 GB).
 
-## Paper figure → command
+## Paper results
 
-| Paper figure or table | Produced by |
-|---|---|
-| Fig. semantic attribution at k=5, panel (b) Communication (`communications_rephrase.pdf`) | `code/figures/plot_paper_panels.py` |
-| Fig. full-knowledge session dropping, panel (b) Communication (`tpr_fpr_before_k9.pdf`) | `code/figures/plot_paper_panels.py` |
-| Table of selected k=5 operating points, Comm. row | `code/eval/paper_tables.py` |
-| Table of full-knowledge operating points, Comm. row | `code/eval/paper_tables.py` |
-| Appendix table: unmarked vs. marked-with-another-key false-positive rate | `code/eval/paper_tables.py` |
-| Rewrite-robustness (attribution survives + content corrupted) | `code/figures/make_rewrite_robustness.py` |
-| Appendix attribution grid (k ∈ {3,5,9}, three knowledge levels) | `code/figures/plot_comm_attribution_grid.py` |
-| Additional diagnostics (not in the paper): attribution curves, mapping / defender operating-point panels | `code/figures/figures_reference.py`, `code/figures/plot_mapping.py`, `code/figures/plot_defender_view.py` |
+| Paper result | Code and saved results | How to view or regenerate |
+|---|---|---|
+| Figure 6(b) (§7.3, p. 11) · Vendor detection on natural messages | [`../paper_figures/make_combined_fig7.py`](../paper_figures/make_combined_fig7.py), [saved message curves](../paper_figures/data/comm_natural/) | From this directory, run `python ../paper_figures/make_combined_fig7.py` on CPU. |
+| Tables 1–2 (§7.3, p. 12) · Communication operating points on natural messages | [`messages/results/step8_attacks/attack_tables.md`](messages/results/step8_attacks/attack_tables.md), [`messages/results/step7_marked/marked_report.md`](messages/results/step7_marked/marked_report.md) | Open the saved rows for `k=9, m=8` (Table 1) and `k=9, m=9` (Table 2). See [message reproduction commands](messages/README.md#reproducing). |
+| Tables 9–10 (Appendix E, p. 27) · Activation-probe operating points and wrong-key FPR | [`code/eval/paper_tables.py`](code/eval/paper_tables.py), [`results/EVAL_180K.csv`](results/EVAL_180K.csv), [`results/EVAL_REPHRASE.csv`](results/EVAL_REPHRASE.csv), [`results/EVAL_MAPPING.csv`](results/EVAL_MAPPING.csv) | From this directory, run `python code/eval/paper_tables.py` for representative values and the wrong-key table. |
+| Figures 20–21 (Appendix E, p. 35) · Attribution grid and mapping distortion | [`code/figures/plot_comm_attribution_grid.py`](code/figures/plot_comm_attribution_grid.py), [`code/figures/make_rewrite_robustness.py`](code/figures/make_rewrite_robustness.py) | From this directory, run both scripts with `python` after pulling the saved scores via Git LFS. |
 
 ## Result files (`results/`)
 

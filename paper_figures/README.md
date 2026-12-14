@@ -2,7 +2,7 @@
 
 Scripts in this directory combine per-domain evaluation outputs into multi-domain paper figures (Tier (a): CPU only, seconds).
 
-## Combined Vendor Detection Figure (Figure 7)
+## Combined vendor detection (Figure 6, §7.3, p. 11)
 
 ```bash
 python3 paper_figures/make_combined_fig7.py
