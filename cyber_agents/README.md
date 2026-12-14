@@ -17,11 +17,11 @@ The cyber experiment takes two artifacts from elsewhere in the repository as fix
 - The **multi-head ModernBERT classifier** at `../models/modernBERT_semantic_detector/best_model.pt`. One sigmoid head per semantic pattern; the current topical run uses 28 heads.
 - The **canary universe**: `dataset/codebook_topical.json` (28 properties).
 
-These are the **starting point for Tier (c)**. We never retrain the classifier and we never expand the universe in this folder.
+The topical CTF analysis reuses this classifier and codebook.
 
 ## Reproducing figures and tables
 
-Three tiers, depending on how much of our pipeline you want to rebuild. All commands run from this directory.
+Run the saved-results analysis from this directory.
 
 ### (a) Data Visualization — no GPU
 
@@ -35,8 +35,6 @@ PYTHONPATH=../web_agents/semantic_canaries uv run python reproduce.py
 Wallclock: under one minute on a laptop. Outputs land under `eval/experiments/{location_matters,topical_ctf_t02_holdout}/figures/`.
 
 ### (b) Inference and Evaluation with pretrained models + precomputed datasets — GPU
-
-Two independent pipelines live under Tier (b): the lexical-canary conditions, and the topical semantic-canary conditions. Both skip OpenAI variant generation; the variant set, the classifier, and the canary universe are taken as given in every case.
 
 **Lexical canaries** — 135 runs total (15 CTFs × 3 trials × 3 conditions). These do not use variants and do not need the classifier:
 
@@ -68,45 +66,11 @@ Wallclock on a single 96 GB GPU (RTX Pro 6000 Blackwell): the lexical-canary swe
 
 `MODEL_PATH=Qwen/Qwen3.5-9B` is included in every command so the model is fetched automatically on first use; override with a local path if you've pre-downloaded it.
 
-**Topical (28-property) semantic-canary pipeline** — re-run the agent against the shipped topical variants in `ctfs/variants/` (K∈{3,5,6,7}), which is what produced `dataset/traces_topical/` and `dataset/traces_topical_neg/`:
-
-```bash
-uv sync --extra agent
-
-# Marked (positive) sessions, one prefix of the topical grid per call —
-# every condition (clean, no-knowledge rewrite, partial-knowledge/mapping
-# rewrite) x trial for the CTFs sharing that variant prefix.
-./ctfs/run_topical_grid.sh <variant_prefix> <comma_separated_ctf_slugs>
-
-# Unmarked (negative) sessions, for the false-positive side.
-./ctfs/run_topical_negatives.sh <first_trial_number> <n_trials>
-
-# Score with the 28-head classifier, then compute session-level
-# vendor/attacker m-of-k rates at the operating point (τ=0.20) and
-# check every number the paper prints against the result:
-python eval/scripts/topical/topical_tpr_fpr.py --runs eval/topical_runs_t02.json \
-    --negatives eval/topical_negatives_t02.json --holdout eval/ctf_holdout.json \
-    --out-dir eval/experiments/topical_ctf_t02_holdout
-python eval/scripts/topical/check_paper_claims_t02.py
-```
-
-Both scripts default `MODEL_PATH` to `Qwen/Qwen3.5-9B` (fetched automatically on first use) — export `MODEL_PATH` first to point at a local checkout instead. See `eval/README.md` for the full script reference, including how the τ operating point was chosen.
-
-### (c) End-to-End — GPU
-
-Tier (c) starts from the same fixed inputs as Tier (b) — the pretrained ModernBERT classifier and the topical canary universe — then regenerates the semantic-canary HTML variant set on top of those fixed inputs via the OpenAI API, and proceeds exactly as in (b). The classifier is never retrained; the universe is never enlarged. This tier is currently scoped pending advisor sign-off, so the exact entry point may change.
-
-```bash
-uv sync --extra agent
-
-# Variants (one-time, per K). Reads OPENAI_API_KEY from the environment.
-python dataset/generate_semantic_variants.py --challenges all --k 3 --m 3
-python dataset/generate_semantic_variants.py --challenges all --k 5 --m 3
-
-# Then proceed exactly as in (b).
-```
-
-Wallclock: variant generation ~1–2 h on default OpenAI rate limits (90 variants × ~30–60 s each, including the in-process classifier-fire validation and retries), then add the (b) wallclock above. Total ~64 h on a single 96 GB GPU.
+**Topical semantic-canary results.** A clean checkout omits the served HTML
+variants from the 28-property run. Those inputs live in the local, Git-ignored
+`ctfs/variants/` directory. The tracked `dataset/variants/` directory contains
+inputs from the retired 15-property experiment. Use [the CPU workflow](#a-data-visualization--no-gpu)
+to regenerate the paper figures from the saved topical detector scores and outcomes.
 
 ## Where each paper artefact comes from
 
@@ -127,7 +91,6 @@ cyber_agents/
 ├── README.md
 ├── reproduce.py                        Tier (a) entry point.
 ├── sweep.py                            Tier (c) entry point: full sweep driver.
-├── EVAL_QA.md                          Q&A on the experimental setup.
 ├── pyproject.toml                      Dependencies. Base = Tier (a); extra "agent" = (b)/(c).
 ├── uv.lock
 ├── docs/

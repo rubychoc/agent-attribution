@@ -1,6 +1,6 @@
 # variants/
 
-Phase 3 S-column variants. Gitignored except for this README.
+These retained inputs belong to the retired 15-property experiment. The paper reports the 28-property topical evaluation. Its saved scores and outcomes are documented in the [cyber evaluation README](../../README.md#reproducing-figures-and-tables).
 
 Layout:
 

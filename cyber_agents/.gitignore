@@ -11,8 +11,8 @@ flag.txt
 # Bundled exports — kept locally, never tracked.
 *.zip
 
-# HTML semantic variants produced fresh by the variant generator are
-# ephemeral. The paper-aligned bundle under dataset/variants/ is tracked.
+# Locally generated topical variants are excluded from Git.
+# The tracked dataset/variants/ directory contains retired 15-property inputs.
 /variants/
 ctfs/variants/
 

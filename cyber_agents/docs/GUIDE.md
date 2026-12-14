@@ -25,7 +25,6 @@ The project tests two attribution channels:
 ```
 cyber/
 ├── README.md             Top-level overview and reproducibility ladder.
-├── EVAL_QA.md            Standalone Q&A on the experimental setup.
 ├── pyproject.toml        Dependency manifest.
 ├── docs/                 This guide and supporting documentation.
 ├── dataset/
