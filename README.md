@@ -36,7 +36,7 @@ Figure and table numbers follow the submitted PDF. Commands in this table start 
 | Figure 5 (§7.2, p. 11) · Web lexical-canary survival | [`web_agents/eval/preprocessing_experiment_results.ipynb`](web_agents/eval/preprocessing_experiment_results.ipynb) | Run all notebook cells or open [the saved plot](web_agents/eval/figures/top_canary_types_mean_all_profiles.pdf). |
 | Figure 6 (§7.3, p. 11) · Vendor detection across all three settings | [`paper_figures/make_combined_fig7.py`](paper_figures/make_combined_fig7.py) | Run `python paper_figures/make_combined_fig7.py` on CPU. The output is `paper_figures/vendor_detection_combined.pdf`. |
 | Tables 1–2 (§7.3, p. 12) · Selected operating points and dropping | [Web results](web_agents/semantic_canaries/results/submitted/README.md), [message results](communication_agents/messages/README.md#paper-results), [cyber results](cyber_agents/README.md#where-each-paper-artefact-comes-from) | Open the per-setting results. The linked guides identify the inputs and analysis commands for each row. |
-| Table 3 (§7.4, p. 13) · Web task completion and attribution | [`web_agents/task_completion/v2/s500_analyze.py`](web_agents/task_completion/v2/s500_analyze.py), [saved web evaluation](web_agents/task_completion/README.md) | Open the task-completion README for the paper's `m=6` values. The [reproduction instructions](web_agents/task_completion/README.md#reproduction) describe generating the Common Crawl scores on GPU before running the analysis. |
+| Table 3 (§7.4, p. 13) · Web task completion and attribution | [`web_agents/task_completion/v2/s500_analyze.py`](web_agents/task_completion/v2/s500_analyze.py), [saved web evaluation](web_agents/task_completion/README.md) | Open the task-completion README for the paper's `m=6` values. Fetch the [Common Crawl data](#common-crawl-data), then follow the [GPU scoring instructions](web_agents/task_completion/README.md#reproduction). |
 | Figure 7 (§7.4, p. 13) · Cyber lexical placement and solve rates | [`cyber_agents/eval/scripts/shared/plot_location_matters.py`](cyber_agents/eval/scripts/shared/plot_location_matters.py), [saved placement data](cyber_agents/eval/experiments/location_matters/data/reach_per_slot.csv) | Run `cd cyber_agents && python eval/scripts/shared/plot_location_matters.py` on CPU. |
 
 The post-detection verification numbers in §7.3 (p. 12) come from the
@@ -80,6 +80,18 @@ cd agent-attribution
 # If LFS objects were not pulled automatically
 git lfs pull
 ```
+
+## Common Crawl data
+
+The web evaluations use [Common Crawl CC-MAIN-2024-10](https://commoncrawl.org/blog/february-march-2024-crawl-archive-now-available). The [upstream WARC index](https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz) lists the raw archives. The paper's exact filtered sample is available in [`web_agents/datasets/semantic_canaries/corpus/`](web_agents/datasets/semantic_canaries/corpus/), from `chunk_000000.jsonl.gz` through `chunk_000019.jsonl.gz`. The upstream index covers the full crawl. Use the Git LFS files to reproduce the paper's page IDs and splits.
+
+From the repository root, download the 20 corpus shards, the five marked-page files used for exclusions, and the ModernBERT checkpoint:
+
+```bash
+git lfs pull --include="web_agents/datasets/semantic_canaries/corpus/*,web_agents/datasets/semantic_canaries/k_semantics/*,models/modernBERT_semantic_detector/best_model.pt"
+```
+
+See the [GPU scoring and analysis commands](web_agents/task_completion/README.md#reproduction) for Tables 3 and 11.
 
 ## Requirements
 
