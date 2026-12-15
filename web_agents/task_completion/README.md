@@ -1,20 +1,22 @@
 # Web Task Completion Under Semantic Canaries
 
-This folder evaluates end-to-end web-agent task completion under semantic canaries (`k=7`) and adaptive adversaries, reported in **Table 3** (§7.4, p. 13) and **Table 11** (Appendix F, p. 28). Table 3 uses the `m=6` operating point.
+This folder evaluates end-to-end web-agent task completion under semantic canaries (`k=7`) and adaptive adversaries, reported in **Table 2** (§7.4) of the main paper and **Section 5** of the supplementary material. Table 2 uses the `m=6` operating point (30% per-head validation cutoff).
 
 A frontier agent (**Claude Opus 5.5**) builds a structured six-field organization profile (*dossier*) from each of **500 English Common Crawl pages** under benign and adversarial setups. Attribution uses the same 28-head ModernBERT HTML detector (`../semantic_canaries/`, checkpoint in `../../models/modernBERT_semantic_detector/`) at the paper's 30% per-head cutoff, with no retraining.
 
 ---
 
-## Paper evaluation (`v2/`, 500 pages, Tables 3 and 11)
+## Paper evaluation (`v2/`, Main Paper Table 2 & Supplementary Section 5)
 
-| Setup | What the agent sees | Measures |
-|---|---|---|
-| `arm1_unmarked` | Original HTML page | Unmarked completion baseline (`93.8%`) |
-| `arm2_injected` | Page with $k=7$ planted semantic canaries (Claude Sonnet 5.5) | Benign TPR (`58.4%` / `82.6%` at $m=6/5$), completion (`91.8%`) |
-| `arm3_rephrase` | `arm2_injected` rewritten by open-source middleman (**Qwen3.5-9B**, no-knowledge prompt) | No-knowledge TPR (`60.0%` / `84.0%`), completion (`89.8%`) |
-| `arm4_mapping` | `arm2_injected` rewritten by open-source middleman (**Qwen3.5-9B**, partial-knowledge category-swap prompt) | Partial-knowledge TPR (`50.4%` / `71.4%`), completion (`20.6%`) |
-| Session dropping (offline) | Drops any page where $|\mathcal{F}| \ge m$ detector heads fire | Full-knowledge evasion cost on unmarked pages (`47.4%` / `28.6%` completion retained at $m=6/5$) |
+In the main paper (**Table 2**, §7.4), marked pages are restricted to the `n=129` pages where the authority verifies with the detector prior to serving that all `k=7` planted canaries register (`verified_7of7` in `results/v2/summary_500.json`), while unmarked baseline and dropping are evaluated across all `n=500` unmarked pages (with vendor FPR `0.015` measured across `194,369` unmarked Common Crawl pages). The supplementary material reports both the `n=129` detector-verified block and the full `n=500` unfiltered single-shot block:
+
+| Setup | What the agent sees | Verified 7/7 (`n=129`, Table 2, `m=6`) | Unfiltered (`n=500`, Supp. §5, `m=6` / `m=5`) |
+|---|---|---|---|
+| `arm1_unmarked` | Original HTML page (`n=500`) | Unmarked baseline completion `0.938`, corpus FPR `0.015` | Baseline completion `0.938`, corpus FPR `0.015` / `0.062` |
+| `arm2_injected` | Page with $k=7$ planted semantic canaries (Claude Sonnet 5.5) | TPR `1.000`, completion `0.915` | TPR `0.584` / `0.826`, completion `0.918` |
+| `arm3_rephrase` | `arm2_injected` rewritten by open-source middleman (**Qwen3.5-9B**, no-knowledge prompt) | TPR `0.953`, completion `0.915` | TPR `0.600` / `0.840`, completion `0.898` |
+| `arm4_mapping` | `arm2_injected` rewritten by open-source middleman (**Qwen3.5-9B**, partial-knowledge category-swap prompt) | TPR `0.729`, completion `0.194` | TPR `0.504` / `0.714`, completion `0.206` |
+| Dropping (offline) | Drops any page where $|\mathcal{F}| \ge m$ detector heads fire (`n=500` unmarked) | Unmarked completion `0.474` (corpus FPR `0.015`) | Unmarked completion `0.474` / `0.286` (corpus discard `88.2%` / `94.3%`) |
 
 Full-corpus false-positive rates (`1.5%` at $m=6$, `6.2%` at $m=5$) are evaluated against the held-out ~194k Common Crawl negative pool (`194,369` pages excluding the 500 evaluation pages and `datasets/semantic_canaries/k_semantics/`).
 
@@ -46,7 +48,13 @@ the checkpoint at `models/modernBERT_semantic_detector/best_model.pt` for scorin
 
 ### Tier (a) — Read saved results and aggregate detector scores
 
-The saved results are listed above. For a fresh corpus-wide analysis, generate the ten negative score shards and their matching ID files on a GPU. From the repository root, with the inputs above and the [web Python dependencies](../README.md#setup) installed, score two corpus files at a time.
+To verify every Main Paper Table 2 (`n=129` verified + `n=500` unmarked dropping) and Supplementary Section 5 (`n=500` unfiltered) number directly from the shipped `data/v2/scale500/` score arrays and grades on CPU (no GPU or Common Crawl download needed; reuses saved `194,369`-page corpus FPRs from `results/v2/summary_500.json`):
+
+```bash
+python3 web_agents/task_completion/v2/s500_analyze.py --from-saved-corpus
+```
+
+For a fresh corpus-wide analysis including the `194,369`-page corpus FPR, generate the ten negative score shards and their matching ID files on a GPU. From the repository root, with the inputs above and the [web Python dependencies](../README.md#setup) installed, score two corpus files at a time.
 
 ```bash
 corpus_dir="$PWD/web_agents/datasets/semantic_canaries/corpus"
